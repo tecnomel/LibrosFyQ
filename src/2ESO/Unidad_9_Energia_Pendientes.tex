@@ -1,0 +1,392 @@
+\documentclass[12pt]{article}
+
+% Packages
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english,spanish,es-noquoting]{babel}
+\usepackage[a4paper, top=1.5cm, inner=2cm, outer=2cm]{geometry}
+
+\usepackage{estilocrispropio}
+\usepackage{array}
+\usepackage{colortbl}
+\newcolumntype{O}{>{\columncolor{myBlue!20}}l}
+
+% CARGA DE NEWPX CON SUS OPCIONES PRINCIPALES
+\usepackage[
+    scale=.98,        % Escala de la fuente (por defecto 1) [2, 5]
+    osf,              % Cifras de estilo antiguo (Old-style figures) en texto [2, 6]
+    p,                % Cifras proporcionales en texto [2, 6]
+    theoremfont,      % Fuente especial para teoremas (itálicas con puntuación recta) [3, 7]
+    trueslanted,      % \textsl produce texto inclinado real en lugar de itálicas [3, 7]
+    largesc,          % Aumenta el tamaño de las versalitas un 5.33% [3, 8]
+    tighter,          % Ajusta el espaciado entre palabras para que sea más compacto [3, 9]
+    vvarbb,           % Usa el estilo STIX para la negrita de pizarra (\mathbb) [10-12]
+    varg,             % Usa una 'g' itálica matemática de un solo lazo [13, 14]
+    boldermath,       % Hace que las itálicas romanas en matemáticas sean más gruesas [15]
+    amsthm            % Carga soporte para amsthm automáticamente [10]
+]{newpx}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% ENCABEZADO Y PIE DE PÁGINA
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chead{}
+\rhead{\includegraphics[scale=0.10]{images/logo_50_aniversario_b}}
+\lhead{Unidad 9: Energía}
+%\cfoot{Página \azuln{\thepage}\ de \azuln{\pageref{LastPage}}}
+%\cfoot{\azuln{\thepage}\ de \azuln{\pageref{LastPage}}}
+\cfoot{\azuln{\thepage}}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Document
+\begin{document}
+\Opensolutionfile{ans}[ans1]
+\pagestyle{fancy}
+\begin{center}
+    {\LARGE\bfseries Unidad 9: Energía}
+\end{center}
+
+% ================================================================
+% PENDIENTES (variante B) — Unidad 9: Energía
+% ================================================================
+
+\section{¿Qué es la energía?}
+\subsection{¿Cómo se mide la energía?}
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Un microondas suministra \qty{41800}{\joule} para calentar un cuenco de sopa.
+    \begin{enumerate}[label=\letraminuscula]
+        \item ¿Cuántas calorías son?
+        \item ¿Cuántos kWh son?
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \(\qty{41800}{\joule} \cdot \dfrac{\qty{1}{\calorie}}{\qty{4.18}{\joule}} = \textcolor{red}{\qty{10000}{\calorie}}\).
+            \item \(\qty{41800}{\joule} \cdot \dfrac{\qty{1}{\kwh}}{\qty{3.6e6}{\joule}} \approx \textcolor{red}{\qty{0.0116}{\kwh}}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    El contenido energético de \qty{100}{\g} de arroz cocido es aproximadamente \qty{130}{\kilo\calorie}. Escribe esta cantidad en julios.
+    \begin{solu}
+        \(\qty{130}{\kilo\calorie} = \qty{130000}{\calorie}\); \(\qty{130000}{\calorie} \cdot \qty{4.18}{\joule\per\calorie} = \qty{543400}{\joule} \approx \textcolor{red}{\qty{0.543}{\mega\joule}}\).
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Un horno eléctrico consume \qty{2}{\kwh} de energía eléctrica para asar un trozo de carne.
+    \begin{enumerate}[label=\letraminuscula]
+        \item Convierte esta energía en julios.
+        \item Convierte esta energía en calorías.
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \(\qty{2}{\kwh} \cdot \qty{3.6e6}{\joule\per\kwh} = \textcolor{red}{\qty{7200000}{\joule}} = \qty{7.2}{\mega\joule}\).
+            \item \(\qty{7200000}{\joule} \cdot \dfrac{\qty{1}{\calorie}}{\qty{4.18}{\joule}} \approx \qty{1722488}{\calorie} \approx \textcolor{red}{\qty{1722.5}{\kilo\calorie}}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Un aerogenerador produce \qty{1.8}{\mega\joule} de energía en una breve ráfaga. Expresa esta cantidad en kWh y en kcal.
+    \begin{solu}
+        \(\qty{1.8}{\mega\joule} = \qty{1800000}{\joule}\). \\
+        En kWh: \(\qty{1800000}{\joule} \cdot \dfrac{\qty{1}{\kwh}}{\qty{3.6e6}{\joule}} = \textcolor{red}{\qty{0.5}{\kwh}}\). \\
+        En kcal: \(\qty{1800000}{\joule} \cdot \dfrac{\qty{1}{\calorie}}{\qty{4.18}{\joule}} \approx \qty{430622}{\calorie} \approx \textcolor{red}{\qty{430.6}{\kilo\calorie}}\).
+    \end{solu}
+\end{exercisemyblue}
+
+
+\section{Formas de energía}
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Indica qué forma(s) de energía interviene(n) en cada situación: a) un coche en marcha; b) una tostadora haciendo tostadas; c) un arco tensado; d) un alpinista en la cima de una montaña; e) un microondas calentando comida; f) un altavoz que reproduce música.
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item Energía cinética (mecánica).
+            \item Energía eléctrica (transformada en energía térmica y radiante).
+            \item Energía potencial elástica.
+            \item Energía potencial gravitatoria.
+            \item Energía radiante (microondas), que se convierte en energía térmica en la comida.
+            \item Energía eléctrica transformada en energía sonora (mecánica).
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    ¿Qué tipos de energía intervienen cuando se usa un portátil con batería y qué transformaciones tienen lugar?
+    \begin{solu}
+        La batería almacena \textbf{energía química}, que se transforma en \textbf{energía eléctrica}. El portátil la transforma en \textbf{energía radiante} (luz de la pantalla), \textbf{sonido} (altavoces), \textbf{energía cinética} (el ventilador) y \textbf{energía térmica} (el portátil se calienta).
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Clasifica la transformación de energía principal que ocurre en cada caso (antes \(\to\) después): a) un ventilador eléctrico; b) el motor de un coche; c) una bombilla; d) un saltador que cae hacia el agua.
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item Energía eléctrica \(\to\) energía cinética.
+            \item Energía química (combustible) \(\to\) energía térmica \(\to\) energía cinética.
+            \item Energía eléctrica \(\to\) energía radiante \(+\) energía térmica.
+            \item Energía potencial gravitatoria \(\to\) energía cinética.
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+\section{Propiedades de la energía}
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Para cada aparato, escribe la cadena de transformaciones de energía desde la fuente de energía hasta la energía útil obtenida: a) una central de carbón; b) un panel solar que alimenta una calculadora; c) una tostadora.
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item Energía química (carbón) \(\to\) energía térmica (vapor) \(\to\) energía cinética (turbina) \(\to\) energía eléctrica.
+            \item Energía radiante (luz) \(\to\) energía eléctrica.
+            \item Energía eléctrica \(\to\) energía térmica (tuesta el pan).
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Un niño en un columpio deja de balancearse al cabo de un rato si nadie lo empuja. Usando las propiedades de la energía, explica por qué ocurre y di si se destruye algo de energía.
+    \begin{solu}
+        El rozamiento con el aire y en las cadenas \textbf{transforma} parte de la energía mecánica del columpio en energía térmica y sonido en cada balanceo (\textbf{degradación} de la energía), así que cada balanceo es más pequeño. No se destruye energía: se \textbf{conserva}, pero se convierte en calor que no podemos usar para mantener el columpio en movimiento.
+    \end{solu}
+\end{exercisemyblue}
+
+
+\subsection{Cómo intercambian energía los cuerpos}
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Identifica la propiedad de la energía que interviene en cada situación: a) al pisar el acelerador, el coche se mueve; b) una batería cargada conserva su energía mientras no se usa; c) un cubito de hielo se derrite en un vaso de zumo; d) una radio se calienta mientras suena la música; e) las líneas eléctricas llevan la electricidad desde una central hasta una ciudad.
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item La energía se \textbf{transforma} (química en térmica y cinética).
+            \item La energía se \textbf{almacena} (energía química).
+            \item La energía se \textbf{transfiere} en forma de calor (del zumo al hielo).
+            \item La energía se \textbf{degrada} (parte de la energía eléctrica se convierte en calor en lugar de sonido).
+            \item La energía se \textbf{transporta}.
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    El rendimiento de una máquina es la relación entre la energía que queremos obtener de ella y la energía que consume. Una lámpara consume \qty{40}{\joule} de energía eléctrica cada segundo y emite \qty{8}{\joule} de luz. Calcula su rendimiento y di qué ocurre con el resto de la energía.
+    \begin{solu}
+        Rendimiento \(= \dfrac{\qty{8}{\joule}}{\qty{40}{\joule}} = 0{,}2 = \textcolor{red}{\qty{20}{\percent}}\). \\
+        Los otros \qty{32}{\joule} por segundo se \textbf{degradan}: se convierten en calor.
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Se echa un cubito de hielo a \qty{0}{\celsius} en un vaso de agua a \qty{25}{\celsius}, dentro de un recipiente aislado. Describe qué ocurre con la energía de cada uno hasta que alcanzan el equilibrio térmico, y nombra la forma en que se intercambia la energía.
+    \begin{solu}
+        El calor fluye del agua más caliente (\qty{25}{\celsius}) al hielo más frío (\qty{0}{\celsius}): el agua se enfría y el hielo absorbe la energía y se derrite, hasta que todo está a la misma temperatura. La energía se intercambia \textbf{en forma de calor}.
+    \end{solu}
+\end{exercisemyblue}
+
+
+\subsection{Efectos del calor sobre la materia}
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Calcula el calor necesario para elevar la temperatura de \qty{2}{\kg} de agua de \qty{20}{\celsius} a \qty{70}{\celsius}. Da la respuesta en kJ y en kcal.
+    \begin{solu}
+        \(Q = \qty{2}{\kg} \cdot 4180 \dfrac{\text{J}}{\text{kg} \cdot {}^{\circ}\text{C}} \cdot (70-20)\ {}^{\circ}\text{C} = \qty{418000}{\joule} = \textcolor{red}{\qty{418}{\kilo\joule}}\). \\
+        En kcal: \(\qty{418000}{\joule} \cdot \dfrac{\qty{1}{\calorie}}{\qty{4.18}{\joule}} = \qty{100000}{\calorie} = \textcolor{red}{\qty{100}{\kilo\calorie}}\).
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Un trozo de \qty{0.5}{\kg} de un metal desconocido absorbe \qty{4500}{\joule} de calor y su temperatura sube de \qty{20}{\celsius} a \qty{40}{\celsius}. Calcula su calor específico.
+    \begin{solu}
+        \(c = \dfrac{Q}{m \cdot \Delta T} = \dfrac{\qty{4500}{\joule}}{\qty{0.5}{\kg} \cdot (40-20)\ {}^{\circ}\text{C}} = \dfrac{4500}{10} = \textcolor{red}{\qty{450}{\joule\per\kg\per\celsius}}\).
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Explica por qué los puentes tienen pequeños huecos (juntas de dilatación) en la calzada.
+    \begin{solu}
+        El hormigón y el acero del puente se \textbf{dilatan} cuando hace calor y se \textbf{contraen} cuando hace frío. Las juntas de dilatación dejan espacio para estos cambios de longitud, de modo que el puente no se agrieta ni se deforma.
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Indica si los sólidos, los líquidos o los gases son los que más se dilatan al calentarse, y explica cómo funciona un termómetro de líquido.
+    \begin{solu}
+        Los \textbf{gases} son los que más se dilatan, seguidos de los líquidos y después de los sólidos. En un termómetro, el líquido del interior del tubo se \textbf{dilata} cuando sube la temperatura y asciende por el tubo estrecho; la altura que alcanza nos indica la temperatura.
+    \end{solu}
+\end{exercisemyblue}
+
+
+\section{Fuentes de energía}
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Clasifica estas fuentes de energía como renovables o no renovables, e indica si cada una se usa \textbf{directamente} o para \textbf{generar electricidad}: a) agua que cae en una presa hidroeléctrica; b) butano en una cocina de gas; c) calor del interior de la Tierra usado para calentar edificios; d) petróleo quemado en una central.
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item Renovable; se usa para generar electricidad.
+            \item No renovable; se usa directamente.
+            \item Renovable (geotérmica); se usa directamente.
+            \item No renovable; se usa para generar electricidad.
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+\subsection{La energía eólica en Castilla-La Mancha}
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Explica dos ventajas y una desventaja de usar centrales nucleares para generar electricidad.
+    \begin{solu}
+        \textbf{Ventajas} (cualesquiera dos): producen una gran cantidad de electricidad de forma continua; no emiten \ch{CO2} mientras funcionan; una pequeña cantidad de combustible produce mucha energía. \\
+        \textbf{Desventaja} (cualquiera): producen residuos radiactivos que hay que almacenar durante mucho tiempo; un accidente puede ser muy grave; el uranio es un recurso no renovable.
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Un aerogenerador tiene una potencia nominal de \qty{3}{\mega\watt}. Si funciona a plena potencia durante \qty{5}{\hour}, calcula la energía que produce, en kWh y en MJ.
+    \begin{solu}
+        \(E = \qty{3000}{\kilo\watt} \cdot \qty{5}{\hour} = \textcolor{red}{\qty{15000}{\kwh}}\). \\
+        En MJ: \(\qty{15000}{\kwh} \cdot \qty{3.6e6}{\joule\per\kwh} = \qty{5.4e10}{\joule} = \textcolor{red}{\qty{54000}{\mega\joule}}\).
+    \end{solu}
+\end{exercisemyblue}
+
+
+\section{El impacto ambiental de la energía}
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Relaciona cada causa con su consecuencia medioambiental: a) un reactor nuclear en funcionamiento; b) un oleoducto con fugas; c) quemar gas natural para calefacción. \newline Consecuencias: 1. suelo y agua contaminados por petróleo; 2. residuos radiactivos que hay que almacenar durante mucho tiempo; 3. emisión de gases de efecto invernadero.
+    \begin{solu}
+        a) \(\to\) 2; \quad b) \(\to\) 1; \quad c) \(\to\) 3.
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Explica dos problemas medioambientales distintos causados por el uso del petróleo.
+    \begin{solu}
+        Quemar derivados del petróleo (gasolina, gasóleo\ldots) libera \ch{CO2}, que aumenta el \textbf{efecto invernadero} y provoca el \textbf{calentamiento global}. Además, los accidentes en la extracción y el transporte del petróleo causan \textbf{vertidos}, que contaminan el mar y las costas y matan a muchos animales.
+    \end{solu}
+\end{exercisemyblue}
+
+
+\section{La energía que usamos}
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    En otro país, el consumo total de energía por fuente primaria fue: petróleo \qty{40}{\percent}, gas natural \qty{25}{\percent}, carbón \qty{15}{\percent}, nuclear \qty{5}{\percent}, renovables \qty{15}{\percent}, de un total de \num{500} Mtep. Calcula la cantidad de energía, en Mtep, consumida de gas natural y de carbón.
+    \begin{solu}
+        Gas natural: \(500 \cdot \dfrac{25}{100} = \textcolor{red}{125}\) Mtep. \\
+        Carbón: \(500 \cdot \dfrac{15}{100} = \textcolor{red}{75}\) Mtep.
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Explica por qué el viento es una fuente de energía \textbf{primaria} pero la electricidad que llega a nuestras casas se cuenta como energía \textbf{final}.
+    \begin{solu}
+        El viento es una fuente que existe en la naturaleza, así que es primaria. Los aerogeneradores transforman su energía cinética en electricidad, que es lo que se entrega y usa el consumidor: energía \textbf{final}.
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Un país produjo 120 Mtep de energía primaria en un año, pero consumió 150 Mtep. ¿Fue ese país importador o exportador de energía ese año? Justifica tu respuesta y calcula el déficit de energía, en Mtep.
+    \begin{solu}
+        Como el consumo (150 Mtep) es mayor que la producción (120 Mtep), el país fue \textcolor{red}{\textbf{importador de energía}} ese año. \\
+        Déficit \(= 150 - 120 = \textcolor{red}{30 Mtoe}\).
+    \end{solu}
+\end{exercisemyblue}
+
+
+\section{Ahorro energético y desarrollo sostenible}
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Un frigorífico de categoría D (consumo medio) consume \qty{500}{\kwh} al año. Los frigoríficos de categoría A consumen aproximadamente un \qty{55}{\percent} \textbf{menos} que la media, y los de categoría G consumen aproximadamente un \qty{125}{\percent} \textbf{más} que la media.
+    \begin{enumerate}[label=\letraminuscula]
+        \item ¿Cuánto consumiría al año un frigorífico de categoría A?
+        \item ¿Cuánto consumiría al año un frigorífico de categoría G?
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \(\qty{500}{\kwh} \cdot (1 - 0{,}55) = 500 \cdot 0{,}45 = \textcolor{red}{\qty{225}{\kwh}}\) al año.
+            \item \(\qty{500}{\kwh} \cdot (1 + 1{,}25) = 500 \cdot 2{,}25 = \textcolor{red}{\qty{1125}{\kwh}}\) al año.
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Decide si cada acción ahorra energía y explica por qué: a) ducharse en lugar de bañarse; b) dejar abierta la puerta del frigorífico mientras buscamos algo de comer; c) lavar la ropa a \qty{30}{\celsius} en lugar de a \qty{60}{\celsius}.
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \textbf{Ahorra energía}: una ducha usa menos agua caliente, así que se necesita menos energía para calentarla.
+            \item \textbf{No ahorra energía}: entra aire caliente y el frigorífico tiene que trabajar más para volver a enfriarse.
+            \item \textbf{Ahorra energía}: calentar el agua a una temperatura más baja necesita menos energía.
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Un colegio sustituye 12 tubos fluorescentes (\qty{40}{\watt} cada uno) por 12 tubos LED (\qty{5}{\watt} cada uno), usados una media de \qty{3}{\hour} al día. Calcula la energía ahorrada al día, en kWh.
+    \begin{solu}
+        Tubos antiguos: \(12 \cdot \qty{40}{\watt} = \qty{480}{\watt} = \qty{0.48}{\kilo\watt}\); \(\qty{0.48}{\kilo\watt} \cdot \qty{3}{\hour} = \qty{1.44}{\kwh}\). \\
+        Tubos LED: \(12 \cdot \qty{5}{\watt} = \qty{60}{\watt} = \qty{0.06}{\kilo\watt}\); \(\qty{0.06}{\kilo\watt} \cdot \qty{3}{\hour} = \qty{0.18}{\kwh}\). \\
+        Energía ahorrada \(= 1{,}44 - 0{,}18 = \textcolor{red}{\qty{1.26}{\kwh}}\) al día.
+    \end{solu}
+\end{exercisemyblue}
+
+
+%----------------------------------------------------------------------------------------
+%	SOLUTIONS
+%----------------------------------------------------------------------------------------
+
+
+    \section{Soluciones}
+
+    \part{Soluciones de los ejercicios}
+%
+%
+    \Closesolutionfile{ans}
+%
+    \input{ans1}
+
+\end{document}

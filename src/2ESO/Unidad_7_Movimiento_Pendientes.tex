@@ -1,0 +1,559 @@
+\documentclass[12pt]{article}
+
+% Packages
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english,spanish,es-noquoting]{babel}
+\usepackage[a4paper, top=1.5cm, inner=2cm, outer=2cm]{geometry}
+
+\usepackage{estilocrispropio}
+\usepackage{array}
+\usepackage{colortbl}
+\newcolumntype{O}{>{\columncolor{myBlue!20}}l}
+
+% CARGA DE NEWPX CON SUS OPCIONES PRINCIPALES
+\usepackage[
+    scale=.98,        % Escala de la fuente (por defecto 1) [2, 5]
+    osf,              % Cifras de estilo antiguo (Old-style figures) en texto [2, 6]
+    p,                % Cifras proporcionales en texto [2, 6]
+    theoremfont,      % Fuente especial para teoremas (itálicas con puntuación recta) [3, 7]
+    trueslanted,      % \textsl produce texto inclinado real en lugar de itálicas [3, 7]
+    largesc,          % Aumenta el tamaño de las versalitas un 5.33% [3, 8]
+    tighter,          % Ajusta el espaciado entre palabras para que sea más compacto [3, 9]
+    vvarbb,           % Usa el estilo STIX para la negrita de pizarra (\mathbb) [10-12]
+    varg,             % Usa una 'g' itálica matemática de un solo lazo [13, 14]
+    boldermath,       % Hace que las itálicas romanas en matemáticas sean más gruesas [15]
+    amsthm            % Carga soporte para amsthm automáticamente [10]
+]{newpx}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% ENCABEZADO Y PIE DE PÁGINA
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chead{}
+\rhead{\includegraphics[scale=0.10]{images/logo_50_aniversario_b}}
+\lhead{Unidad 7: Movimiento}
+%\cfoot{Página \azuln{\thepage}\ de \azuln{\pageref{LastPage}}}
+%\cfoot{\azuln{\thepage}\ de \azuln{\pageref{LastPage}}}
+\cfoot{\azuln{\thepage}}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Document
+\begin{document}
+\Opensolutionfile{ans}[ans1]
+\pagestyle{fancy}
+\begin{center}
+    {\LARGE\bfseries Unidad 7: Movimiento}
+\end{center}
+
+% ================================================================
+% PENDIENTES (variante B) — Unidad 7: Movimiento
+% ================================================================
+
+\section{Introducción}
+\section{Magnitudes que describen el movimiento}
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Una nadadora hace cuatro largos de una piscina de \qty{25}{\m}, empezando y terminando en el mismo extremo.
+    \begin{enumerate}[label=\letraminuscula]
+        \item ¿Qué distancia ha recorrido la nadadora?
+        \item ¿Cuál es el desplazamiento de la nadadora?
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item Distancia recorrida \(= 4 \cdot \qty{25}{\m} = \textcolor{red}{\qty{100}{\m}}\).
+            \item Desplazamiento \(= \textcolor{red}{\qty{0}{\m}}\), porque termina en el mismo extremo de la piscina donde empezó.
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Un pasajero está sentado en un tren que se mueve a \qty{80}{\kmph} constantes, leyendo un libro.
+    \begin{enumerate}[label=\letraminuscula]
+        \item ¿El pasajero se mueve o está en reposo respecto al asiento del tren?
+        \item ¿Y respecto a una persona que está de pie en el andén? ¿Qué te dice esto sobre el movimiento?
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item En \textbf{reposo}: su posición respecto al asiento no cambia.
+            \item \textbf{En movimiento} a \qty{80}{\kmph}: su posición respecto al andén cambia. Esto muestra que el movimiento es \textbf{relativo}: depende del sistema de referencia.
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Un corredor trota \qty{150}{\m} hacia el este por un camino recto, luego da la vuelta y vuelve trotando \qty{60}{\m} hacia el oeste.
+    \begin{enumerate}[label=\letraminuscula]
+        \item Calcula la distancia recorrida.
+        \item Calcula el desplazamiento.
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item Distancia recorrida \(= \qty{150}{\m} + \qty{60}{\m} = \textcolor{red}{\qty{210}{\m}}\).
+            \item Desplazamiento \(= \qty{150}{\m} - \qty{60}{\m} = \textcolor{red}{\qty{90}{\m}}\) hacia el este.
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Un barco navega \qty{6}{\km} hacia el norte a lo largo de una costa recta, luego da la vuelta y navega \qty{9}{\km} hacia el sur.
+    \begin{enumerate}[label=\letraminuscula]
+        \item Calcula la distancia recorrida.
+        \item Calcula el desplazamiento.
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item Distancia recorrida \(= \qty{6}{\km} + \qty{9}{\km} = \textcolor{red}{\qty{15}{\km}}\).
+            \item Desplazamiento \(= \qty{9}{\km} - \qty{6}{\km} = \textcolor{red}{\qty{3}{\km}}\) hacia el sur.
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+\section{La velocidad}
+\subsection{Velocidad media y velocidad instantánea}
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    ¿Qué animal va más rápido: una hormiga a \qty{5}{\cm\per\s} o una oruga a \qty{6}{\m\per\minute}?
+    \begin{solu}
+        Convierte ambas velocidades a la misma unidad, \unit{\cm\per\s}: \\
+        Oruga: \(6 \dfrac{\text{m}}{\text{min}} \cdot \dfrac{\qty{100}{\cm}}{\qty{1}{\m}} \cdot \dfrac{\qty{1}{\minute}}{\qty{60}{\s}} = \qty{10}{\cm\per\s}\). \\
+        Como \qty{10}{\cm\per\s} \(>\) \qty{5}{\cm\per\s}, \textcolor{red}{\textbf{la oruga es más rápida}}.
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Un ciclista va a \qty{54}{\kmph} y un velocista corre a \qty{10}{\mps}. ¿Qué velocidad es mayor?
+    \begin{solu}
+        Convierte la velocidad del ciclista a \unit{\mps}: \(54 \dfrac{\text{km}}{\text{h}} \cdot \dfrac{\qty{1000}{\m}}{\qty{1}{\km}} \cdot \dfrac{\qty{1}{\hour}}{\qty{3600}{\s}} = \qty{15}{\mps}\). \\
+        Como \qty{15}{\mps} \(>\) \qty{10}{\mps}, \textcolor{red}{\textbf{el ciclista es más rápido}}.
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Un autobús recorre los \qty{150}{\km} que separan dos pueblos. Durante los primeros \qty{100}{\km} viaja a una velocidad media de \qty{100}{\kmph} y, durante los \qty{50}{\km} restantes, por una carretera de montaña, su velocidad media baja a \qty{25}{\kmph}.
+    \begin{enumerate}[label=\letraminuscula]
+        \item Calcula el tiempo empleado en cada parte del trayecto.
+        \item Calcula la velocidad media de todo el trayecto. ¿Es la media de \qty{100}{\kmph} y \qty{25}{\kmph}? Explica por qué sí o por qué no.
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \(t_1 = \dfrac{\qty{100}{\km}}{\qty{100}{\kmph}} = \qty{1}{\hour}\); \quad \(t_2 = \dfrac{\qty{50}{\km}}{\qty{25}{\kmph}} = \qty{2}{\hour}\).
+            \item Distancia total \(= \qty{150}{\km}\); tiempo total \(= 1 + 2 = \qty{3}{\hour}\). \\ \(v_{\text{average}} = \dfrac{150}{3} = \textcolor{red}{\qty{50}{\kmph}}\). \\ \textbf{No} es la media de las dos velocidades (\qty{62.5}{\kmph}): el autobús pasa más tiempo a la velocidad menor, así que la velocidad media es menor.
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Un tren recorre los primeros \qty{80}{\km} de un trayecto a \qty{160}{\kmph} constantes. Luego se detiene en una estación durante \qty{30}{\minute} y, por último, recorre los \qty{40}{\km} finales a \qty{80}{\kmph} constantes.
+    \begin{enumerate}[label=\letraminuscula]
+        \item Calcula el tiempo empleado en cada una de las tres etapas.
+        \item Calcula la velocidad media de todo el trayecto (incluida la parada).
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \(t_1 = \dfrac{\qty{80}{\km}}{\qty{160}{\kmph}} = \qty{0.5}{\hour}\); \quad \(t_2 = \qty{30}{\minute} = \qty{0.5}{\hour}\); \quad \(t_3 = \dfrac{\qty{40}{\km}}{\qty{80}{\kmph}} = \qty{0.5}{\hour}\).
+            \item Distancia total \(= 80 + 40 = \qty{120}{\km}\); tiempo total \(= 1{,}5\ \unit{\hour}\). \\ \(v_{\text{average}} = \dfrac{120}{1{,}5} = \textcolor{red}{\qty{80}{\kmph}}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+\section{Movimiento rectilíneo uniforme (MRU)}
+\subsection{Cálculo de la posición y del tiempo en el MRU}
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Despeja la incógnita y calcula (todos los objetos parten del origen y se mueven con MRU):
+    \begin{enumerate}[label=\letraminuscula]
+        \item La posición de un autobús que viaja a \qty{15}{\mps} durante \qty{60}{\s}.
+        \item El tiempo que necesita una hormiga que se mueve a \qty{0.01}{\mps} para recorrer \qty{2}{\m}.
+        \item El tiempo que necesita el sonido para recorrer \qty{850}{\m} (\(v = \qty{340}{\mps}\)).
+        \item La posición de un tren que se mueve a \qty{25}{\mps} después de \qty{4}{\minute} (cambia antes el tiempo a segundos).
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \(x = \qty{15}{\mps} \cdot \qty{60}{\s} = \textcolor{red}{\qty{900}{\m}}\).
+            \item \(t = \dfrac{\qty{2}{\m}}{\qty{0.01}{\mps}} = \textcolor{red}{\qty{200}{\s}}\).
+            \item \(t = \dfrac{\qty{850}{\m}}{\qty{340}{\mps}} = \textcolor{red}{\qty{2.5}{\s}}\).
+            \item \(t = \qty{4}{\minute} = \qty{240}{\s}\); \(x = \qty{25}{\mps} \cdot \qty{240}{\s} = \textcolor{red}{\qty{6000}{\m}}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+\subsection{Gráficas posición-tiempo del MRU}
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Una gráfica posición-tiempo muestra una recta horizontal sobre el eje del tiempo (\(x = \qty{0}{\m}\)), desde \(t=0\) hasta \(t=\qty{15}{\s}\).
+    \begin{enumerate}[label=\letraminuscula]
+        \item ¿Cuál es la velocidad del objeto?
+        \item ¿Se mueve el objeto? ¿Dónde se encuentra?
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \textcolor{red}{\(v = \qty{0}{\mps}\)}, ya que la posición no cambia.
+            \item No: está \textbf{en reposo}, situado en el \textbf{origen} del sistema de referencia todo el tiempo.
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    La gráfica posición-tiempo de un objeto con MRU es una recta que pasa por el origen \((0,0)\) y por el punto \((t,x) = (\qty{6}{\s}, \qty{9}{\m})\).
+    \begin{enumerate}[label=\letraminuscula]
+        \item ¿Estaba el objeto en el origen en \(t=0\)?
+        \item Calcula su velocidad.
+        \item Predice su posición en \(t=\qty{10}{\s}\).
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item Sí: la recta pasa por \((0,0)\).
+            \item \(v = \dfrac{\qty{9}{\m} - 0}{\qty{6}{\s} - 0} = \textcolor{red}{\qty{1.5}{\mps}}\).
+            \item \(x(10) = \qty{1.5}{\mps} \cdot \qty{10}{\s} = \textcolor{red}{\qty{15}{\m}}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    La gráfica posición-tiempo de un MRU se muestra a continuación.
+    \begin{center}
+        \begin{tikzpicture}
+            \begin{axis}[width=8.5cm, height=5.5cm, grid=both, grid style={line width=.1pt, draw=gray!30}, axis lines=left, xlabel={\(t\) (s)}, ylabel={\(x\) (m)}, xmin=0, xmax=10, ymin=0, ymax=60, xtick={0,2,...,10}, ytick={0,10,...,60}]
+                \addplot[very thick, blue, mark=*] coordinates {(0,50) (10,10)};
+            \end{axis}
+        \end{tikzpicture}
+    \end{center}
+    \begin{enumerate}[label=\letraminuscula]
+        \item ¿Cuál es la posición inicial \(x_i\) del objeto?
+        \item Calcula su velocidad usando \(x_i\), \(x_f\), \(t_i\) y \(t_f\).
+        \item ¿El objeto se aleja del origen o se acerca a él?
+        \item Lee en la gráfica la posición en \(t = \qty{5}{\s}\) y compruébala con un cálculo.
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item En \(t = 0\) la recta empieza en \(x_i = \textcolor{red}{\qty{50}{\m}}\).
+            \item \(v = \dfrac{\qty{10}{\m} - \qty{50}{\m}}{\qty{10}{\s} - \qty{0}{\s}} = \textcolor{red}{\qty{-4}{\mps}}\).
+            \item La recta baja (\(v < 0\)): se está \textbf{acercando} al origen.
+            \item En la gráfica, \(x = \qty{30}{\m}\). Cálculo: \(x = x_i + v \cdot t = \qty{50}{\m} + (\qty{-4}{\mps}) \cdot \qty{5}{\s} = \qty{30}{\m}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    La gráfica muestra la posición de una alumna que camina por un pasillo recto.
+    \begin{center}
+        \begin{tikzpicture}
+            \begin{axis}[width=8.5cm, height=5.5cm, grid=both, grid style={line width=.1pt, draw=gray!30}, axis lines=left, xlabel={\(t\) (s)}, ylabel={\(x\) (m)}, xmin=0, xmax=12, ymin=0, ymax=25, xtick={0,2,...,12}, ytick={0,5,...,25}]
+                \addplot[very thick, blue, mark=*] coordinates {(0,0) (4,20) (8,20) (12,10)};
+            \end{axis}
+        \end{tikzpicture}
+    \end{center}
+    \begin{enumerate}[label=\letraminuscula]
+        \item Describe qué hace la alumna en cada tramo: \(0\)--\(4\) s, \(4\)--\(8\) s y \(8\)--\(12\) s.
+        \item Calcula la velocidad en cada tramo.
+        \item Calcula la distancia total recorrida y el desplazamiento total.
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \(0\)--\(4\) s: se aleja del origen. \(4\)--\(8\) s: se queda en \(x = \qty{20}{\m}\) (en reposo). \(8\)--\(12\) s: vuelve hacia el origen, pero no llega.
+            \item \(v_1 = \dfrac{20 - 0}{4 - 0} = \qty{5}{\mps}\); \quad \(v_2 = \qty{0}{\mps}\); \quad \(v_3 = \dfrac{10 - 20}{12 - 8} = \qty{-2.5}{\mps}\).
+            \item Distancia recorrida \(= 20 + 0 + 10 = \textcolor{red}{\qty{30}{\m}}\). Desplazamiento \(= \qty{10}{\m} - \qty{0}{\m} = \textcolor{red}{\qty{10}{\m}}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    La gráfica muestra las posiciones de dos coches, \(A\) y \(B\), que se mueven por la misma carretera recta.
+    \begin{center}
+        \begin{tikzpicture}
+            \begin{axis}[width=8.5cm, height=5.5cm, grid=both, grid style={line width=.1pt, draw=gray!30}, axis lines=left, xlabel={\(t\) (s)}, ylabel={\(x\) (m)}, xmin=0, xmax=10, ymin=0, ymax=60, xtick={0,1,...,10}, ytick={0,10,...,60}, legend pos=north east, legend style={font=\small}]
+                \addplot[very thick, blue, mark=*] coordinates {(0,0) (10,40)};
+                \addlegendentry{coche \(A\)}
+                \addplot[very thick, red, mark=square*] coordinates {(0,48) (10,28)};
+                \addlegendentry{coche \(B\)}
+            \end{axis}
+        \end{tikzpicture}
+    \end{center}
+    \begin{enumerate}[label=\letraminuscula]
+        \item Calcula la velocidad de cada coche. ¿Qué significa el signo de cada velocidad?
+        \item ¿En qué instante y en qué posición se encuentran los dos coches?
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \(v_A = \dfrac{40 - 0}{10 - 0} = \textcolor{red}{\qty{4}{\mps}}\) (positiva: se aleja del origen). \(v_B = \dfrac{28 - 48}{10 - 0} = \textcolor{red}{\qty{-2}{\mps}}\) (negativa: se acerca al origen).
+            \item Se encuentran cuando \(4t = 48 - 2t\), así que \(t = \qty{8}{\s}\), y \(x = 4 \cdot 8 = \qty{32}{\m}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Un coche de juguete se mueve con MRU. Sus posiciones se anotan en esta tabla:
+    \begin{center}
+        \begin{tabular}{lcccccc}
+            \toprule
+            \(t\) (s) & 0 & 1 & 2 & 3 & 4 & 5 \\
+            \midrule
+            \(x\) (m) & 3 & 5 & 7 & 9 & 11 & 13 \\
+            \bottomrule
+        \end{tabular}
+    \end{center}
+    \begin{enumerate}[label=\letraminuscula]
+        \item Dibuja la gráfica posición-tiempo (\(t\) en el eje horizontal, \(x\) en el eje vertical).
+        \item ¿Qué forma tiene la gráfica? ¿Pasa por el origen? ¿Por qué?
+        \item Calcula la velocidad del coche.
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item Los puntos \((0,3)\), \((1,5)\), \((2,7)\), \((3,9)\), \((4,11)\) y \((5,13)\) se unen con una recta.
+                \begin{center}
+                    \begin{tikzpicture}
+                        \begin{axis}[width=8.5cm, height=5.5cm, grid=both, grid style={line width=.1pt, draw=gray!30}, axis lines=left, xlabel={\(t\) (s)}, ylabel={\(x\) (m)}, xmin=0, xmax=5, ymin=0, ymax=15, xtick={0,1,...,5}, ytick={0,3,...,15}]
+                            \addplot[very thick, blue, mark=*] coordinates {(0,3) (1,5) (2,7) (3,9) (4,11) (5,13)};
+                        \end{axis}
+                    \end{tikzpicture}
+                \end{center}
+            \item Una recta ascendente que \textbf{no} pasa por el origen, porque el coche parte de \(x = \qty{3}{\m}\). Recorre la misma distancia (\qty{2}{\m}) cada segundo: su velocidad es constante.
+            \item \(v = \dfrac{\qty{13}{\m} - \qty{3}{\m}}{\qty{5}{\s} - \qty{0}{\s}} = \textcolor{red}{\qty{2}{\mps}}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+\subsection{Velocidad de un MRU a partir de una tabla o de una gráfica}
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Un punto \(A\) está en \(x = \qty{90}{\m}\) cuando \(t = \qty{3}{\s}\); un punto \(B\) está en \(x = \qty{30}{\m}\) cuando \(t = \qty{18}{\s}\).
+    \begin{enumerate}[label=\letraminuscula]
+        \item Calcula la velocidad.
+        \item ¿Qué te dice el signo de la velocidad sobre el sentido del movimiento?
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \(v = \dfrac{\qty{30}{\m} - \qty{90}{\m}}{\qty{18}{\s} - \qty{3}{\s}} = \textcolor{red}{\qty{-4}{\mps}}\).
+            \item La velocidad es \textbf{negativa}, así que el objeto se está acercando al origen (su posición disminuye con el tiempo).
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    La tabla muestra la posición de un tren de juguete cada \qty{5}{\s}:
+    \begin{center}
+        \begin{tabular}{lcccc}
+            \toprule
+            Tiempo (s) & 0 & 5 & 10 & 15 \\
+            \midrule
+            Posición (m) & 10 & 35 & 60 & 85 \\
+            \bottomrule
+        \end{tabular}
+    \end{center}
+    \begin{enumerate}[label=\letraminuscula]
+        \item Calcula la velocidad usando los dos primeros puntos de la tabla.
+        \item Comprueba, usando otro par de puntos, que el movimiento es realmente un MRU.
+        \item Predice la posición del tren en \(t=\qty{20}{\s}\).
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \(v = \dfrac{\qty{35}{\m} - \qty{10}{\m}}{\qty{5}{\s} - \qty{0}{\s}} = \textcolor{red}{\qty{5}{\mps}}\).
+            \item Entre \(t=10\) s y \(t=15\) s: \(v = \dfrac{85-60}{15-10} = \qty{5}{\mps}\), el mismo valor: es un MRU.
+            \item \(x(20) = \qty{10}{\m} + \qty{5}{\mps} \cdot \qty{20}{\s} = \textcolor{red}{\qty{110}{\m}}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+\subsection{Gráficas velocidad-tiempo del MRU}
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    La tabla muestra la posición de un coche teledirigido cada \qty{10}{\s}:
+    \begin{center}
+        \begin{tabular}{lcccc}
+            \toprule
+            Tiempo (s) & 0 & 10 & 20 & 30 \\
+            \midrule
+            Posición (m) & 10 & 30 & 70 & 70 \\
+            \bottomrule
+        \end{tabular}
+    \end{center}
+    \begin{enumerate}[label=\letraminuscula]
+        \item Calcula la velocidad en cada tramo de su recorrido.
+        \item Calcula la velocidad media de todo el recorrido.
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item Tramo 1: \(v_1 = \dfrac{30-10}{10-0} = \textcolor{red}{\qty{2}{\mps}}\). \\ Tramo 2: \(v_2 = \dfrac{70-30}{20-10} = \textcolor{red}{\qty{4}{\mps}}\). \\ Tramo 3: la posición no cambia, así que \(v_3 = \textcolor{red}{\qty{0}{\mps}}\).
+            \item Distancia total \(= 20 + 40 + 0 = \qty{60}{\m}\); tiempo total \(= \qty{30}{\s}\). \\ \(v_{\text{average}} = \dfrac{60}{30} = \textcolor{red}{\qty{2}{\mps}}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Una ciclista pasa por la marca de \qty{5}{\km} cuando se pone en marcha el cronómetro, moviéndose a velocidad constante. Llega a la marca de \qty{20}{\km} después de \qty{10}{\minute}, se detiene a descansar durante \qty{5}{\minute} y luego recorre los siguientes \qty{25}{\km} en \qty{10}{\minute}, de nuevo a velocidad constante.
+    \begin{enumerate}[label=\letraminuscula]
+        \item Calcula su velocidad en cada uno de los tres tramos.
+        \item Calcula su velocidad media en todo el recorrido.
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item Tramo 1: \(v_1 = \dfrac{\qty{20}{\km} - \qty{5}{\km}}{\qty{10}{\minute}} = \textcolor{red}{\qty{1.5}{\km\per\minute}}\). \\ Tramo 2 (descansando): \(v_2 = \textcolor{red}{\qty{0}{\km\per\minute}}\). \\ Tramo 3: \(v_3 = \dfrac{\qty{25}{\km}}{\qty{10}{\minute}} = \textcolor{red}{\qty{2.5}{\km\per\minute}}\).
+            \item Distancia total \(= 15 + 25 = \qty{40}{\km}\); tiempo total \(= 10 + 5 + 10 = \qty{25}{\minute}\). \\ \(v_{\text{average}} = \dfrac{40}{25} = \textcolor{red}{\qty{1.6}{\km\per\minute}}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Dos trenes, \(A\) y \(B\), viajan el uno hacia el otro por la misma vía recta. El tren \(A\) parte de la posición \(x=\qty{0}{\km}\) y se mueve a \(\qty{50}{\kmph}\). El tren \(B\) parte, en el mismo instante, de la posición \(x=\qty{450}{\km}\) y se mueve a \(\qty{100}{\kmph}\) hacia \(A\).
+    \begin{enumerate}[label=\letraminuscula]
+        \item Escribe la posición de cada tren en función del tiempo, \(x_A(t)\) y \(x_B(t)\).
+        \item Halla el instante y la posición en que se encuentran los dos trenes.
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \(x_A(t) = 50 \cdot t\). \\ \(x_B(t) = 450 - 100 \cdot t\).
+            \item \(50t = 450 - 100t \;\Rightarrow\; 150t = 450 \;\Rightarrow\; t = \textcolor{red}{\qty{3}{\hour}}\). \\ Posición: \(x_A(3) = 50 \cdot 3 = \textcolor{red}{\qty{150}{\km}}\) (comprobación: \(x_B(3) = 450 - 300 = \qty{150}{\km}\)).
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Un patinete se mueve a \qty{2}{\mps} constantes durante \qty{30}{\s}, luego se detiene durante \qty{10}{\s} y, por último, se mueve a \qty{5}{\mps} constantes durante \qty{20}{\s}.
+    \begin{enumerate}[label=\letraminuscula]
+        \item Describe la forma de la gráfica velocidad-tiempo en cada una de las tres etapas.
+        \item Calcula la distancia recorrida en cada etapa usando el área bajo la gráfica.
+        \item Calcula la velocidad media de todo el recorrido.
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item Etapa 1: recta horizontal en \(v=\qty{2}{\mps}\). Etapa 2: recta horizontal en \(v=\qty{0}{\mps}\). Etapa 3: recta horizontal en \(v=\qty{5}{\mps}\).
+            \item \(d_1 = \qty{2}{\mps} \cdot \qty{30}{\s} = \qty{60}{\m}\); \(d_2 = \qty{0}{\m}\); \(d_3 = \qty{5}{\mps} \cdot \qty{20}{\s} = \qty{100}{\m}\).
+            \item Distancia total \(= 160\ \unit{\m}\); tiempo total \(= 30+10+20 = \qty{60}{\s}\). \\ \(v_{\text{average}} = \dfrac{160}{60} \approx \textcolor{red}{\qty{2.67}{\mps}}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+\section{La aceleración}
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Una patinadora que se desliza a \qty{20}{\mps} decelera uniformemente y se detiene después de \qty{8}{\s}.
+    \begin{enumerate}[label=\letraminuscula]
+        \item Calcula su aceleración.
+        \item ¿Es el signo de la aceleración el que esperabas? Explícalo.
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \(a = \dfrac{0 - \qty{20}{\mps}}{\qty{8}{\s}} = \textcolor{red}{\qty{-2.5}{\mpss}}\).
+            \item Sí: es \textbf{negativa} porque está frenando (su velocidad disminuye con el tiempo).
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    La velocidad de un objeto cambia de \(\qty{-10}{\mps}\) a \(\qty{-2}{\mps}\) en \qty{4}{\s} (una velocidad negativa significa que se mueve hacia el origen).
+    \begin{enumerate}[label=\letraminuscula]
+        \item Calcula la aceleración.
+        \item ¿El objeto está acelerando o frenando? ¿Coincide con el signo de la aceleración que obtuviste en el apartado (a)?
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \(a = \dfrac{\qty{-2}{\mps} - (\qty{-10}{\mps})}{\qty{4}{\s}} = \textcolor{red}{\qty{2}{\mpss}}\).
+            \item El objeto está \textbf{frenando} (de \qty{10}{\mps} a \qty{2}{\mps} en valor absoluto), aunque la aceleración es positiva: la aceleración tiene sentido \textbf{contrario} al movimiento, así que reduce la velocidad.
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+\subsection{Movimiento rectilíneo uniformemente acelerado (MRUA)}
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Un coche parte de \qty{2}{\mps} y acelera uniformemente hasta \qty{14}{\mps} en \qty{4}{\s}.
+    \begin{enumerate}[label=\letraminuscula]
+        \item Calcula su aceleración.
+        \item El área bajo su gráfica velocidad-tiempo es un trapecio: un rectángulo de altura \(v_0\) más un triángulo de altura \(v_{\text{final}} - v_0\), ambos con base \(t\). Calcula la distancia recorrida.
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \(a = \dfrac{\qty{14}{\mps} - \qty{2}{\mps}}{\qty{4}{\s}} = \textcolor{red}{\qty{3}{\mpss}}\).
+            \item Rectángulo: \(\qty{2}{\mps} \cdot \qty{4}{\s} = \qty{8}{\m}\). \\ Triángulo: \(\dfrac{\qty{12}{\mps} \cdot \qty{4}{\s}}{2} = \qty{24}{\m}\). \\ Distancia total \(= 8 + 24 = \textcolor{red}{\qty{32}{\m}}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+% ---- Variante B ----
+\begin{exercisemyblue}
+    Un carro parte del reposo con una aceleración constante de \qty{1.5}{\mpss}.
+    \begin{enumerate}[label=\letraminuscula]
+        \item Completa una tabla con la velocidad cada segundo, desde \(t=0\) hasta \(t=4\) s.
+        \item Calcula la distancia recorrida en esos \qty{4}{\s} usando la fórmula del triángulo.
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item Como \(v = a \cdot t\):
+                \begin{center}
+                    \begin{tabular}{lccccc}
+                        \toprule
+                        \(t\) (s) & 0 & 1 & 2 & 3 & 4 \\
+                        \midrule
+                        \(v\) (m/s) & 0 & 1.5 & 3 & 4.5 & 6 \\
+                        \bottomrule
+                    \end{tabular}
+                \end{center}
+            \item \(\text{distance} = \dfrac{\qty{6}{\mps} \cdot \qty{4}{\s}}{2} = \textcolor{red}{\qty{12}{\m}}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercisemyblue}
+
+
+%----------------------------------------------------------------------------------------
+%	SOLUTIONS
+%----------------------------------------------------------------------------------------
+
+
+    \section{Soluciones}
+
+    \part{Soluciones de los ejercicios}
+%
+%
+    \Closesolutionfile{ans}
+%
+    \input{ans1}
+
+\end{document}
