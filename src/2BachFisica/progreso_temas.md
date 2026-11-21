@@ -22,3 +22,13 @@ unidad nueva, añadir una escena en `ESCENAS` de `dibujos.js` y una línea en la
 | 8 | Física nuclear | Hecha | Fuente `Tema_8.pdf`. `Fisica2Bach_UD8_Nuclear_Libro.tex` + `_Ejercicios.tex`. 8 actividades resueltas en la teoría, 22 ejercicios, 2 prácticas (simulación de la desintegración con dados; radiactividad ambiental con contador Geiger), 7 figuras en `images/UD8/` + 3 gráficas pgfplots (E_e/A con la fórmula semiempírica, banda de estabilidad, ley de desintegración). El principal carga `\usepgfplotslibrary{fillbetween}`. Misma parte «Física moderna». Cabecera `cabecera_UD8` (escena `nuclear`). |
 
 Antes de empezar cada tema nuevo, preguntar al usuario (orden, numeración, alcance).
+
+## Ejercicios PAU CLM y referencias desde la teoría (noviembre 2026)
+
+- Cada `*_Ejercicios.tex` termina con la sección **«Ejercicios PAU CLM»** (`exerciseEVAU` + `soluEVAU`, rótulo «Ejercicio PAU»):
+  385 preguntas de las PAU de Castilla-La Mancha 2010-2026 y modelo 2027, sacadas de WebFyQ con los scripts de `pau_clm/`
+  (ver `pau_clm/README.md`). UD1 29, UD2 44, UD3 48, UD4 64, UD5 57, UD6 66, UD7 37, UD8 44. Figuras en `images/PAU/` (PDF + `svg/`).
+- Los ejercicios del final de cada unidad tienen `\ejlabel{ej:UDn-NN}`; los PAU, `\ejlabel{pau:2024o-3}`.
+- Al final de cada sección de teoría hay un cuadro **«Ejercicios que ya puedes hacer»** (`ejerciciosHasta` con `\ejref`), como en
+  2.º Bach Química. Lo genera `pau_clm/referencias.mjs` (asignación por palabras clave; revisar `pau_clm/informe_secciones.tsv`).
+- Esas partes van entre marcas `% >>> … >>>` / `% <<< … <<<`: no editarlas a mano, se regeneran.

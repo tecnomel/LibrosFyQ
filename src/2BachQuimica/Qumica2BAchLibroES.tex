@@ -10,7 +10,7 @@
 
 \usepackage[spanish,es-noquoting,es-noshorthands,es-tabla]{babel}
 
-\usepackage{estilocrispropioLibro}
+\usepackage[soluconenunciado,sineuler]{estilocrispropioLibro} % texmf; soluconenunciado: soluciones con enunciado; sineuler: sin la fuente matemática Euler (como la antigua copia local)
 \usepackage{longtable} % tablas largas con formato booktabs
 \usepackage{tikz}
 \usetikzlibrary{positioning,trees,arrows.meta,shadows.blur}
@@ -27,6 +27,11 @@
 %\definecolor{ocre}{RGB}{243, 102, 25} % Define the color used for highlighting throughout the book % --- color antiguo (naranja) ---
 % Color principal del libro: rojo (2.º Bachillerato Química). La clase y estilocrispropioLibro lo usan con el nombre «ocre».
 \definecolor{ocre}{RGB}{173, 31, 47}
+
+% Origen de cada ejercicio PAU (año y convocatoria; opcional: otras convocatorias en que salió la misma pregunta).
+% Los ejercicios PAU se organizan con pau_clm/organizar.mjs (ver pau_clm/README.md).
+\newcommand{\pauorigen}[3][]{\noindent{\small\sffamily\bfseries\color{ocre}PAU Castilla-La Mancha #2 (#3)}%
+    \if\relax\detokenize{#1}\relax\else{\small\sffamily\color{ocre}\ (#1)}\fi\par\smallskip}
 
 \chapterimage{orange1.jpg} % Chapter heading image
 \chapterspaceabove{6.5cm} % Default whitespace from the top of the page to the chapter title on chapter pages
@@ -106,6 +111,7 @@
 %------------------------------------------------
 
 
+    \setcounter{chapter}{-1} % Unidad 0: el siguiente \chapter pasa a numerarse 0 y Estructura Atómica es la 1
     \chapter{Conocimientos básicos}
 
     \input{Quimica2Bach_Conocimientos_Basicos_claude}
@@ -153,7 +159,7 @@
     \chapter{Enlace Químico}
 
     \input{Quimica2Bach_UD3_Enlace_Quimico_Libro_claude}
-%
+
     \newpage
 
     \input{Quimica2Bach_UD3_Enlace_Quimica_Ejercicios}
@@ -221,6 +227,7 @@
 %	SECTIONING EXAMPLES CHAPTER
 %----------------------------------------------------------------------------------------
 
+
     \chapterimage{orange5b.png} % Chapter heading image
     \chapterspaceabove{6.75cm} % Whitespace from the top of the page to the chapter title on chapter pages
     \chapterspacebelow{7.25cm} % Amount of vertical whitespace from the top margin to the start of the text on chapter pages
@@ -240,7 +247,7 @@
     \input{Quimica2Bach_UD6_Equilibrio_Quimico_Ejercicios}
 
 
-    \input{Quimica2Bach_UD6_Equilibrio_Quimico_Ejercicios_V3_Por_Claude}
+%    \input{Quimica2Bach_UD6_Equilibrio_Quimico_Ejercicios_V3_Por_Claude} % fusionado en Quimica2Bach_UD6_Equilibrio_Quimico_Ejercicios
 
 
     \chapter{Equilibrio Ácido-Base}
@@ -310,7 +317,7 @@
 
     \input{Quimica2Bach_UD_10_Polimeros_Libro_nuevo}
 
-    \input{Quimica2Bach_UD_10_Polimeros_Libro}
+%    \input{Quimica2Bach_UD_10_Polimeros_Libro}
 
 
 %----------------------------------------------------------------------------------------

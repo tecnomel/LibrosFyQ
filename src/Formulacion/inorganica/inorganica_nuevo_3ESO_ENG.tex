@@ -1,0 +1,963 @@
+%! Author = crist
+%! Date = 21/11/2026
+%
+% Nomenclatura de Química Inorgánica — 3.º ESO, VERSIÓN EN INGLÉS.
+% Adaptación de inorganica_nuevo_3ESO.tex con las reglas propias del inglés:
+%   · el nombre se lee en el orden de la fórmula (sodium chloride, diiron trioxide) y no hay "de"/"of";
+%   · la raíz sale del nombre inglés del elemento + -ide (el oxígeno no es excepción: oxide);
+%   · el número de oxidación o de carga va detrás del nombre del elemento que se nombra primero:
+%     iron(III) chloride, iron(3+) oxide;
+%   · nombres ingleses de los elementos (iron, lead, tin, sulfur, aluminium…).
+% Fuente: IUPAC 2005 (Red Book). Figuras en inglés: sufijo -en en images/html/figuras_inorganica.html
+%   (exportar con images/html/exportar_figuras.py).
+
+% Preamble
+\documentclass[12pt]{article}
+% Packages
+\usepackage[spanish,english]{babel}
+\usepackage[top=0.5cm, left=1.5cm, right=1.5cm, bottom=1.5cm]{geometry}
+\usepackage{estilocrispropio}
+\usepackage{longtable} % tablas largas con formato booktabs
+% Tipos de columna de párrafo (los mismos que LegrandOrangeBookES) para las tablas booktabs
+\newcolumntype{R}[1]{>{\raggedleft\arraybackslash}p{#1}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+
+
+% CARGA DE NEWPX CON SUS OPCIONES PRINCIPALES
+\usepackage[
+    scale=.98,        % Escala de la fuente (por defecto 1) [2, 5]
+    osf,              % Cifras de estilo antiguo (Old-style figures) en texto [2, 6]
+    p,                % Cifras proporcionales en texto [2, 6]
+    theoremfont,      % Fuente especial para teoremas (itálicas con puntuación recta) [3, 7]
+    trueslanted,      % \textsl produce texto inclinado real en lugar de itálicas [3, 7]
+    largesc,          % Aumenta el tamaño de las versalitas un 5.33% [3, 8]
+    tighter,          % Ajusta el espaciado entre palabras para que sea más compacto [3, 9]
+    vvarbb,           % Usa el estilo STIX para la negrita de pizarra (\mathbb) [10-12]
+    varg,             % Usa una 'g' itálica matemática de un solo lazo [13, 14]
+    boldermath,       % Hace que las itálicas romanas en matemáticas sean más gruesas [15]
+    amsthm            % Carga soporte para amsthm automáticamente [10]
+]{newpx}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Ejercicios y soluciones (paquete answers, cargado en estilocrispropio)
+%   \begin{exercise} ... \begin{solu} ... \end{solu} \end{exercise}
+%   Las soluciones se escriben en ans3esoeng.tex y se imprimen al final.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\theoremstyle{mygreennumbox}
+\newtheorem{ejercicioT}{Exercise}[section]
+\newenvironment{exercise}{\begin{eBoxmygreen}\begin{ejercicioT}}{\hfill{\color{mygreen}\tiny\ensuremath{\blacksquare}}\end{ejercicioT}\end{eBoxmygreen}}
+\renewenvironment{Solution}[1]{%
+    \begin{eBoxmyBlue}%
+    \noindent{\small\sffamily\bfseries\color{myBlue}Exercise~#1}\par\smallskip%
+}{%
+    \end{eBoxmyBlue}%
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Numeraciones dentro de las cajas de color: las bolas numeradas toman el
+% color del borde de la caja.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\numeracioncolor}[1]{%
+    \colorlet{colornumeracion}{#1}%
+    \renewcommand*{\numberballgreen}{\protect\cnumero{\arabic*}{colornumeracion}}%
+    \renewcommand*{\numberballblue}{\protect\cnumero{\arabic*}{colornumeracion}}%
+    \renewcommand*{\numberballred}{\protect\cnumero{\arabic*}{colornumeracion}}%
+    \renewcommand*{\itembolascolor}[2]{\protect\cnumero{##1}{colornumeracion}}%
+}
+\AtBeginEnvironment{consejos}{\numeracioncolor{yellow!75!black}}
+\AtBeginEnvironment{ejemplo}{\numeracioncolor{green!65!black}}
+\AtBeginEnvironment{ejercicios}{\numeracioncolor{green!65!black}}
+\AtBeginEnvironment{definition}{\numeracioncolor{red!75!black}}
+\AtBeginEnvironment{solucion}{\numeracioncolor{blue!90}}
+\AtBeginEnvironment{marker}{\numeracioncolor{yellow!50!black}}
+\AtBeginEnvironment{exercise}{\numeracioncolor{mygreen}}
+\AtBeginEnvironment{Solution}{\numeracioncolor{myBlue}}
+
+\sisetup{%
+    detect-family,%
+    per-mode = fraction,
+    display-per-mode = fraction,
+    inter-unit-product = \cdot,
+    exponent-product = \cdot,
+    retain-explicit-plus
+}
+
+% --- Comandos propios de este documento ---
+% Esquema de una regla de nomenclatura (figura vectorial generada desde HTML)
+\newcommand{\esquemafig}[2][0.85]{\begin{center}\includegraphics[width=#1\textwidth]{images/pdf/#2.pdf}\end{center}}
+% Cabecera de los apartados "From name to formula / How are they named?"
+\newcommand{\formulan}{\vspace*{2mm}\noindent\xmybox{\bfseries How do we write the formula?}\par\smallskip}
+\newcommand{\nombran}{\vspace*{2mm}\noindent\xmybox{\bfseries How are they named?}\par\smallskip}
+\newcommand{\ejemplos}{\par\noindent\textbf{\uline{Examples}}:\par}
+% Nombre incorrecto (tachado en rojo)
+\newcommand{\mal}[1]{\textcolor{red}{\sout{#1}}}
+% Marca de contenido de ampliación (icono + etiqueta); \ampliacionicono solo el icono
+\newcommand{\ampliacionicono}{\texorpdfstring{\textcolor{myOrange3}{\faRocket}}{}}
+\newcommand{\ampliacion}{\texorpdfstring{\tcbox[on line, colback=myOrange3!12, colframe=myOrange3, boxrule=0.6pt, arc=2pt, boxsep=0pt, left=3pt, right=3pt, top=1pt, bottom=1pt]{\footnotesize\sffamily\bfseries\textcolor{myOrange3}{\faRocket\ Extension}}}{(Extension)}}
+% Etiquetas que indican con qué se nombra (teoría, enunciados y soluciones)
+\definecolor{colornumox}{HTML}{7A2BB5}
+\newcommand{\etiquetanom}[2]{\tcbox[on line, colback=#1!10, colframe=#1, boxrule=0.5pt, arc=2pt, boxsep=0pt, left=2pt, right=2pt, top=0.5pt, bottom=0.5pt]{\scriptsize\sffamily\bfseries\textcolor{#1}{#2}}}
+\newcommand{\conpref}{\etiquetanom{myBlue}{prefixes}}
+\newcommand{\conox}{\etiquetanom{colornumox}{oxidation no.}}
+\newcommand{\concarga}{\etiquetanom{myOrange3}{charge no.}}
+% Figura generada desde HTML (PDF vectorial; la versión SVG está en images/svg)
+\newcommand{\figura}[2][0.95]{\begin{figure}[H]\centering\includegraphics[width=#1\textwidth]{images/pdf/#2.pdf}\end{figure}}
+
+% Document
+\begin{document}
+\begin{titlepage}
+    \vspace*{5cm}
+    \begin{center}
+        {\Huge{ \bfseries Inorganic Nomenclature}}
+    \end{center}
+    \vspace*{2cm}
+    \begin{center}
+        {\huge  3.º ESO}\par\bigskip
+        {\huge  IUPAC 2005}\par\medskip
+        {\Large Binary compounds and hydroxides}
+    \end{center}
+    \vspace*{5cm}
+    \begin{center}
+        {\Large IES José Conde García (Almansa)}
+    \end{center}
+\end{titlepage}
+
+\tableofcontents
+
+\setstretch{1.3}
+\newpage
+
+% Abrimos el fichero en el que se guardan las soluciones de los ejercicios
+\Opensolutionfile{ans}[ans3esoeng]
+
+%=====================================================================
+\section{Introduction}
+%=====================================================================
+
+\negrita{Chemical nomenclature} is the set of rules used to give \negrita{descriptors} (names and formulas) to chemical substances, so that anybody in the world knows which substance we are talking about. Naming (from the formula to the name) and writing formulas (from the name to the formula) are two sides of the same coin: nomenclature.
+
+Here are some ideas that are worth knowing:
+\begin{enumerate}[label=\numberballred]
+    \item \negrita{Periodic table}: arrangement of the chemical elements in order of increasing atomic number, in columns (\negrita{groups}) and rows (\negrita{periods}). The elements in the same group have similar properties.
+    \item \negrita{Formula}: combination of chemical symbols and subscripts that shows the composition of a substance, that is, \negrita{which} elements it contains and in \negrita{what proportion}. For example, \ch{H2O} means that there are two hydrogen atoms for every oxygen atom.
+    \item \negrita{Oxidation number (or state)}: the charge that an atom would have if all its bonds were ionic. It can be positive, negative or zero and the sign is written \negrita{in front}: \(+1\), \(+2\), \(0\), \(-1\), \(-2\)\dots
+    \item \negrita{Charge number}: the real charge of an ion. The sign is written \negrita{after} the number: \ch{Fe^3+} has charge number \(3+\).
+    \item \negrita{Valence}: the number of bonds that an atom forms. It is not the same as the oxidation number and we will \negrita{not} use it to name compounds.
+\end{enumerate}
+
+Before starting, it is a good idea to have an overview of the types of compounds we are going to study. The first question you should always ask yourself when you see a formula is: \emph{how many elements does it have and which ones are they?}
+
+\begin{marker}
+    The sections marked with \ampliacion{} (or with the icon \ampliacionicono{} in the table of contents) are \negrita{extension} material: they go beyond the basics and you do not need to study them the first time you see the unit.
+\end{marker}
+
+\figura{fig-mapa-en}
+
+\begin{marker}
+    \negrita{English is not Spanish.} The rules for writing formulas are the same in every language, but the \negrita{names} are built differently. Keep these four differences in mind throughout the unit:
+    \begin{enumerate}[label=\numberballred]
+        \item \negrita{Order}: in English the name is read in the \negrita{same order as the formula}, from left to right: \ch{NaCl} \(\to\) \negrita{sodium chloride} (Spanish: cloruro de sodio).
+        \item \negrita{No linking word}: there is no \mal{of} between the two parts: \mal{chloride of sodium}.
+        \item \negrita{Ending -ide} (Spanish \emph{-uro}), and \negrita{oxygen is not an exception}: ox + ide = \negrita{oxide}.
+        \item \negrita{Oxidation and charge numbers} go right after the name of the element named first: \negrita{iron(III) chloride} (Spanish: cloruro de hierro(III)).
+    \end{enumerate}
+\end{marker}
+
+%=====================================================================
+\section{Basic tools}
+%=====================================================================
+
+\subsection{Which element is written on the right? The element sequence}\label{sec:secuencia}
+
+In a binary compound there is always one constituent written on the left and another on the right. IUPAC sets the order with an \negrita{element sequence} (Table VI of the Red Book). This table is \negrita{not} an order of electronegativities: for example, oxygen is more electronegative than chlorine, but in the sequence chlorine comes after oxygen. That is why it is better to talk simply about the \negrita{order of citation}.
+
+\figura{fig-secuencia-en}
+
+\begin{marker}
+    An important consequence (IUPAC 2005): the halogens (F, Cl, Br, I) are to the right of oxygen in the sequence. So their compounds with oxygen are \negrita{not oxides}, but oxygen halides: \ch{OCl2} is oxygen dichloride (and not \mal{\ch{Cl2O}}, \mal{dichlorine oxide}) and \ch{OF2} is oxygen difluoride.
+\end{marker}
+
+\subsection{Oxidation numbers you need to know}\label{sec:eo}
+
+There is no need to memorise long tables of oxidation numbers. It is enough to know a few of them, using the periodic table; the rest are worked out with the zero-sum rule (section~\ref{sec:sumacero}).
+
+\figura{fig-tabla-eo-en}
+
+\subsubsection{General rules by group}\label{sec:eo_grupos}
+
+For the elements of the \negrita{main groups} (1, 2 and 13 to 17) you do not need to memorise the oxidation numbers: they come from their \negrita{position in the periodic table}.
+
+\figura{fig-eo-grupos-en}
+
+\begin{enumerate}[label=\numberballblue]
+    \item \negrita{Uncombined element}: its oxidation number is \(0\) (\ch{Na}, \ch{Fe}, \ch{O2}, \ch{Cl2}\dots).
+    \item \negrita{Metals of groups 1, 2 and 13}: they have only one number, positive and equal to the \negrita{last digit of the group}. Group 1 \(\to +1\); group 2 \(\to +2\); Al (group 13) \(\to +3\).
+    \item \negrita{Highest positive number}: it is the \negrita{last digit of the group}. C (14) \(\to +4\); N (15) \(\to +5\); S (16) \(\to +6\); Cl (17) \(\to +7\). Non-metals use it mainly with oxygen (\ch{CO2}, \ch{SO3}).
+    \item \negrita{Negative number of the non-metals}: it is \negrita{group \(-\) 18}. C \(\to -4\); N \(\to -3\); S \(\to -2\); Cl \(\to -1\). They use it when they are written on the \negrita{right} of the formula, with metals or with hydrogen: \ch{NaCl} (Cl \(-1\)), \ch{H2S} (S \(-2\)), \ch{NH3} (N \(-3\)), \ch{CH4} (C \(-4\)).
+    \item \negrita{The other positive numbers}: subtract \negrita{2 at a time} from the highest one. So \negrita{odd} groups have \negrita{odd} numbers and \negrita{even} groups, \negrita{even} numbers:
+          \begin{center}
+              Cl: \(+7,\ +5,\ +3,\ +1\) \qquad S: \(+6,\ +4,\ +2\) \qquad N: \(+5,\ +3,\ +1\) \qquad C: \(+4,\ +2\)
+          \end{center}
+\end{enumerate}
+
+\begin{marker}
+    \negrita{Exceptions to remember}:
+    \begin{itemize}
+        \item \negrita{Hydrogen}: \(+1\) with non-metals and \(-1\) with metals (hydrides).
+        \item \negrita{Oxygen}: almost always \(-2\); in peroxides \(-1\) and, with the halogens, positive (\ch{OF2}: O \(+2\)).
+        \item \negrita{Fluorine}: only \(-1\), because it is the most electronegative element.
+        \item \negrita{Nitrogen} can also have \(+2\) and \(+4\) (\ch{NO}, \ch{NO2}).
+    \end{itemize}
+\end{marker}
+
+\negrita{Transition metals}. There is no simple rule for them. The most common ones are:
+
+\begin{center}
+    \begin{tabular}{@{}lclc@{}}
+        \toprule
+        \textbf{Element} & \textbf{Oxidation no.} & \textbf{Element} & \textbf{Oxidation no.} \\
+        \midrule
+        Ag & \(+1\) & Zn, Cd & \(+2\) \\[3pt]
+        Cu, Hg & \(+1,\ +2\) & Au & \(+1,\ +3\) \\[3pt]
+        Fe, Co, Ni & \(+2,\ +3\) & Sn, Pb (group 14) & \(+2,\ +4\) \\[3pt]
+        Cr & \(+2,\ +3,\ +6\) & Mn & \(+2,\ +3,\ +4,\ +6,\ +7\) \\
+        \bottomrule
+    \end{tabular}
+\end{center}
+
+In the exercises you do not need to know them by heart: the oxidation number of the metal is worked out from the formula with the zero-sum rule (section~\ref{sec:sumacero}).
+
+\begin{exercise}
+    \textbf{1.} Using the group rules, give the highest positive oxidation number and the negative one of: \textbf{a)} P; \textbf{b)} Se; \textbf{c)} Br; \textbf{d)} Si; \textbf{e)} Ba; \textbf{f)} Al.\\
+    \textbf{2.} Which positive oxidation numbers can iodine and sulfur have?
+    \begin{solu}
+        \textcolor{blue}{Highest positive = last digit of the group; negative = group \(-\) 18 (non-metals only).}\\
+        \textbf{1. a)} P (group 15): \textcolor{red}{\(+5\) and \(-3\)}; \textbf{b)} Se (16): \textcolor{red}{\(+6\) and \(-2\)}; \textbf{c)} Br (17): \textcolor{red}{\(+7\) and \(-1\)}; \textbf{d)} Si (14): \textcolor{red}{\(+4\) and \(-4\)}; \textbf{e)} Ba (2): \textcolor{red}{\(+2\)}, no negative number (it is a metal); \textbf{f)} Al (13): \textcolor{red}{\(+3\)}, no negative number\\
+        \textbf{2.} \textcolor{blue}{Subtract 2 at a time from the highest.} Iodine (17): \textcolor{red}{\(+7,\ +5,\ +3,\ +1\)}; sulfur (16): \textcolor{red}{\(+6,\ +4,\ +2\)}
+    \end{solu}
+\end{exercise}
+
+\subsection{Oxidation number and charge number are not the same}\label{sec:noxcarga}
+
+These are two different ideas that are often confused. Both are used to show the proportion of the elements in a name, but they are not used in the same compounds and they are not written in the same way.
+
+\begin{definition}{oxidation number \conox}
+    \begin{itemize}
+        \item \negrita{What it is}: the charge that an atom \emph{would have} if all its bonds were ionic. It is a number given to each \negrita{atom}, not to groups of atoms.
+        \item \negrita{Where it is used}: in \negrita{all} compounds, both ionic (\ch{Fe2O3}) and covalent (\ch{SO3}, \ch{PCl5}).
+        \item \negrita{In calculations and on the formula}: the sign goes \negrita{in front of} the number: \ox{+3,Fe}, \ox{-2,O}.
+        \item \negrita{In the name}: in \negrita{Roman numerals}, in brackets, with no sign and no space, right after the name of the element: iron(III) oxide, sulfur(VI) oxide.
+    \end{itemize}
+\end{definition}
+
+\begin{definition}{charge number \concarga}
+    \begin{itemize}
+        \item \negrita{What it is}: the \emph{real} charge of an \negrita{ion}, either one atom (\ch{Fe^3+}) or a group of atoms (\ch{SO4^2-}).
+        \item \negrita{Where it is used}: \negrita{only} in ions and ionic compounds (metal + non-metal, hydroxides, oxosalts). \negrita{Never} in covalent compounds such as \ch{SO3}, \ch{CO2} or \ch{PCl5}, because they have no ions.
+        \item \negrita{In the formula}: top right, the sign goes \negrita{after} the number: \ch{Fe^3+}, \ch{SO4^2-}. The 1 is not written: \ch{Na+}, \ch{Cl-}.
+        \item \negrita{In the name}: in \negrita{Arabic numerals} followed by the sign, in brackets and with no space: iron(3+) oxide, iron(3+).
+        \item Charged groups of atoms, such as hydroxide \ch{OH-}, have a \negrita{charge number} (\(1-\)), not an oxidation number.
+    \end{itemize}
+\end{definition}
+
+\begin{center}
+    \begin{longtable}{@{}L{3.2cm} L{0.38\linewidth} L{0.38\linewidth}@{}}
+        \caption{Oxidation number versus charge number} \\
+        \toprule
+         & \textbf{Oxidation number \conox} & \textbf{Charge number \concarga} \\
+        \midrule
+        \endfirsthead
+        \toprule
+         & \textbf{Oxidation number \conox} & \textbf{Charge number \concarga} \\
+        \midrule
+        \endhead
+        \bottomrule
+        \endlastfoot
+        What does it show? & Charge the atom would have if the bonds were ionic & Real charge of the ion \\[3pt]
+        Where is it used? & In all compounds & Only in ions and ionic compounds \\[3pt]
+        In the formula & Sign in front: \(+3\) & Sign after: \ch{Fe^3+} \\[3pt]
+        In the name & Roman numerals: iron(III) & Arabic numerals and sign: iron(3+) \\[3pt]
+        \ch{Fe2O3} (ionic) & iron(III) oxide & iron(3+) oxide \\[3pt]
+        \ch{SO3} (covalent) & sulfur(VI) oxide & \mal{sulfur(6+) oxide}: not possible \\
+    \end{longtable}
+\end{center}
+
+\begin{marker}
+    \negrita{Read the question carefully.} In the exercises a label tells you how to name: \conpref{} with multiplying prefixes, \conox{} with the oxidation number (Roman numerals) or \concarga{} with the charge number (Arabic numerals and sign, ionic compounds only). The solutions use the same labels.
+\end{marker}
+
+\begin{exercise}
+    For each substance, give the \conox{} of the element shown and, if it is an ionic compound, the \concarga{} of its ion: \textbf{a)} Fe in \ch{FeCl3}; \textbf{b)} S in \ch{SO2}; \textbf{c)} Cu in \ch{CuO}; \textbf{d)} P in \ch{PCl3}; \textbf{e)} Ca in \ch{CaF2}; \textbf{f)} the \ch{OH} group in \ch{NaOH}.
+    \begin{solu}
+        \textcolor{blue}{The charge number only exists if the compound is ionic (metal + non-metal).}\\
+        \textbf{a)} \conox{} \textcolor{red}{\(+3\)} \quad \concarga{} \textcolor{red}{\(3+\)} (ion \ch{Fe^3+})\\
+        \textbf{b)} \conox{} \textcolor{red}{\(+4\)} \quad \concarga{} \textcolor{red}{none}: \ch{SO2} is covalent\\
+        \textbf{c)} \conox{} \textcolor{red}{\(+2\)} \quad \concarga{} \textcolor{red}{\(2+\)} (ion \ch{Cu^2+})\\
+        \textbf{d)} \conox{} \textcolor{red}{\(+3\)} \quad \concarga{} \textcolor{red}{none}: \ch{PCl3} is covalent\\
+        \textbf{e)} \conox{} \textcolor{red}{\(+2\)} \quad \concarga{} \textcolor{red}{\(2+\)} (ion \ch{Ca^2+})\\
+        \textbf{f)} \conox{} \textcolor{red}{not given to a group} (it is given to each atom: O \(-2\), H \(+1\)) \quad \concarga{} \textcolor{red}{\(1-\)} (ion \ch{OH-})
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Correct the mistakes: \textbf{a)} iron(+3) chloride; \textbf{b)} \ch{Ca^{+2}}; \textbf{c)} sulfur(6+) oxide; \textbf{d)} iron (III) chloride; \textbf{e)} iron(3); \textbf{f)} chloride of iron(III); \textbf{g)} iron chloride(III).
+    \begin{solu}
+        \textbf{a)} \textcolor{red}{iron(3+) chloride} \concarga{} or \textcolor{red}{iron(III) chloride} \conox\\
+        \textbf{b)} \textcolor{red}{\ch{Ca^2+}}: in the charge the sign goes after the number\\
+        \textbf{c)} \textcolor{red}{sulfur(VI) oxide} \conox: \ch{SO3} is covalent and cannot have a charge number\\
+        \textbf{d)} \textcolor{red}{iron(III) chloride}: no space before the bracket\\
+        \textbf{e)} \textcolor{red}{iron(3+)} \concarga: the charge number always has a sign\\
+        \textbf{f)} \textcolor{red}{iron(III) chloride}: in English there is no \emph{of} and the metal is named first\\
+        \textbf{g)} \textcolor{red}{iron(III) chloride}: the number goes right after the name of the element it belongs to
+    \end{solu}
+\end{exercise}
+
+\subsection{The zero-sum rule}\label{sec:sumacero}
+
+\begin{impt}
+    \centering In a neutral compound, the sum of the oxidation numbers of all its atoms is \textbf{zero}.\\ In an ion, the sum is equal to the charge of the ion.
+\end{impt}
+
+This rule is used for two things: writing the formula from the name and finding the oxidation number of an element from the formula. It is safer than the ``swap the numbers and simplify'' method, which leads to mistakes in many cases (for example, dinitrogen tetraoxide, \ch{N2O4}, is not simplified).
+
+\figura{fig-suma-cero-en}
+
+\begin{exercise}
+    Use the zero-sum rule to work out the \conox{} of the element shown: \textbf{a)} Cr in \ch{Cr2O3}; \textbf{b)} S in \ch{SO3}; \textbf{c)} N in \ch{N2O5}; \textbf{d)} Mn in \ch{MnO2}; \textbf{e)} Cl in \ch{HClO4}.
+    \begin{solu}
+        \textcolor{blue}{O is \(-2\) and H is \(+1\); the sum must be zero.}\\
+        \textbf{a)} \(2x + 3\cdot(-2) = 0 \Rightarrow\) \textcolor{red}{\(x = +3\)}\\
+        \textbf{b)} \(x + 3\cdot(-2) = 0 \Rightarrow\) \textcolor{red}{\(x = +6\)}\\
+        \textbf{c)} \(2x + 5\cdot(-2) = 0 \Rightarrow\) \textcolor{red}{\(x = +5\)}\\
+        \textbf{d)} \(x + 2\cdot(-2) = 0 \Rightarrow\) \textcolor{red}{\(x = +4\)}\\
+        \textbf{e)} \((+1) + x + 4\cdot(-2) = 0 \Rightarrow\) \textcolor{red}{\(x = +7\)}
+    \end{solu}
+\end{exercise}
+
+\subsection{Multiplying prefixes}\label{sec:prefijos}
+
+\figura[0.85]{fig-prefijos-en}
+
+\begin{marker}
+    \begin{itemize}
+        \item The prefix \blueremark{mono} is only used when we need to tell apart several compounds of the same elements: \ch{CO} carbon \negrita{monoxide} (because \ch{CO2} exists), \ch{FeO} iron monoxide. On the other hand, \ch{Na2O} is \negrita{disodium oxide} (not \mal{disodium monoxide}).
+        \item In English \negrita{mono is never written on the element named first}: \ch{CO} is carbon monoxide, not \mal{monocarbon monoxide}.
+        \item \negrita{mono + oxide = monoxide}: one o is lost. IUPAC keeps the vowel with the other prefixes: tetra\negrita{o}xide, penta\negrita{o}xide. Many English books write \negrita{tetroxide} or \negrita{pentoxide}: they mean the same.
+    \end{itemize}
+\end{marker}
+
+\subsection{Types of nomenclature}
+
+According to IUPAC, the nomenclature systems for inorganic chemistry are:
+\begin{enumerate}[label=\numberballblue]
+    \item \negrita{Compositional (or stoichiometric) nomenclature}. It only tells us which elements there are and in what proportion. We will use it for binary compounds and hydroxides. The proportion can be shown in three ways:
+          \begin{enumerate}[label=\itembolascolor{\arabic*}{blue}]
+              \item With \negrita{multiplying prefixes}: \ch{Fe2O3} diiron trioxide. \textcolor{red}{This is the preferred way and the first one you learn.}
+              \item With the \negrita{oxidation number} in Roman numerals: \ch{Fe2O3} iron(III) oxide.
+              \item With the \negrita{charge number} in Arabic numerals (ionic compounds only): \ch{Fe2O3} iron(3+) oxide.
+          \end{enumerate}
+    \item \negrita{Substitutive nomenclature}. It is based on \negrita{parent hydrides} (\ch{CH4} methane, \ch{NH3} azane, \ch{PH3} phosphane\dots); other compounds are named from them by replacing hydrogen atoms. It is the basis of organic nomenclature.
+    \item \negrita{Additive nomenclature}. The compound is seen as a central atom with other atoms or groups (ligands) joined to it. It is useful for oxoacids, oxoanions and coordination compounds: \ch{H2SO4} = \ch{[SO2(OH)2]} dihydroxidodioxidosulfur.
+    \item \negrita{Accepted common names}. Traditional names that IUPAC still accepts: water, ammonia, methane, sulfuric acid, nitrate\dots \textbf{Only} the names on the official IUPAC list are accepted; the old traditional names (\mal{sulfuric anhydride}, \mal{ferric oxide}, \mal{ferrous oxide}\dots) are \negrita{no longer} valid.
+\end{enumerate}
+
+%=====================================================================
+\section{Binary compounds}\label{sec:binarios}
+%=====================================================================
+
+Binary compounds are made of \negrita{two elements}. They are all named with the same recipe.
+
+\subsection{The general recipe}
+
+\esquemafig{esq-binario-en}
+
+In English the name is read in the \negrita{same order as the formula}, from left to right:
+\begin{enumerate}[label=\numberballgreen]
+    \item Write the \negrita{prefix} for the number of atoms of the element on the \negrita{left} (if there is only 1, write nothing) and its name, as it is.
+    \item Write the \negrita{prefix} for the number of atoms of the element on the \negrita{right}, the \negrita{root} of its name and \negrita{-ide}. The next section explains how to get the root.
+    \item There is \negrita{no word} between the two parts: never write \mal{of}.
+\end{enumerate}
+
+\figura{fig-receta-en}
+
+\subsection{How to get the root of an element name}\label{sec:raiz}
+
+To name the element on the right we use the \negrita{root} of its English name followed by \blueremark{-ide}. The root is what is left when we \negrita{remove the ending} of the element name (\blueremark{-ine}, \blueremark{-ogen}, \blueremark{-ygen}, \blueremark{-on}, \blueremark{-orus}, \blueremark{-ur}, \blueremark{-ium}, \blueremark{-ic}\dots).
+
+\figura{fig-raiz-en}
+
+\begin{center}
+    \begin{longtable}{@{}lccl@{}}
+        \caption{Root of the names of the most common non-metals} \\
+        \toprule
+        \textbf{Element} & \textbf{We remove} & \textbf{Root} & \textbf{Name with \blueremark{-ide}} \\
+        \midrule
+        \endfirsthead
+        \toprule
+        \textbf{Element} & \textbf{We remove} & \textbf{Root} & \textbf{Name with \blueremark{-ide}} \\
+        \midrule
+        \endhead
+        \bottomrule
+        \endlastfoot
+        fluorine & -ine & fluor & \negrita{fluor}ide \\[3pt]
+        chlorine & -ine & chlor & \negrita{chlor}ide \\[3pt]
+        bromine & -ine & brom & \negrita{brom}ide \\[3pt]
+        iodine & -ine & iod & \negrita{iod}ide \\[3pt]
+        oxygen & -ygen & ox & \negrita{ox}ide \\[3pt]
+        hydrogen & -ogen & hydr & \negrita{hydr}ide \\[3pt]
+        nitrogen & -ogen & nitr & \negrita{nitr}ide \\[3pt]
+        carbon & -on & carb & \negrita{carb}ide \\[3pt]
+        boron & -on & bor & \negrita{bor}ide \\[3pt]
+        silicon & -on & silic & \negrita{silic}ide \\[3pt]
+        phosphorus & -orus & phosph & \negrita{phosph}ide \\[3pt]
+        sulfur (UK: sulphur) & -ur & sulf & \negrita{sulf}ide (UK: sulphide) \\[3pt]
+        selenium & -ium & selen & \negrita{selen}ide \\[3pt]
+        tellurium & -ium & tellur & \negrita{tellur}ide \\[3pt]
+        arsenic & -ic & arsen & \negrita{arsen}ide \\[3pt]
+        antimony & (nothing) & antimon & \negrita{antimon}ide \\
+    \end{longtable}
+\end{center}
+
+\begin{consejos}[title={Tips: the root of the name}]{}
+    \begin{enumerate}[label=\numberballgreen]
+        \item Write the name of the element and \negrita{cross out the ending}: chlor\mal{ine}, nitr\mal{ogen}, carb\mal{on}, phosph\mal{orus}.
+        \item Add \negrita{-ide} to what is left: chlor + ide = \negrita{chloride}.
+        \item \negrita{Oxygen follows the rule}: ox + ide = \negrita{oxide}. In Spanish it is an exception (\emph{óxido}, not \emph{oxigenuro}), but not in English.
+        \item \negrita{Sulfur} uses its own English root: sulf + ide = \negrita{sulfide} (in Spanish the root is Latin: \emph{sulfuro}, from \emph{azufre}).
+        \item Be careful with \negrita{selenium} and \negrita{tellurium}: the whole \emph{-ium} goes: \negrita{selenide}, \negrita{telluride} (Spanish keeps the i: \emph{seleniuro}).
+    \end{enumerate}
+\end{consejos}
+
+\begin{exercise}
+    Write the root and the name ending in -ide of: \textbf{a)} chlorine; \textbf{b)} iodine; \textbf{c)} nitrogen; \textbf{d)} carbon; \textbf{e)} phosphorus; \textbf{f)} sulfur; \textbf{g)} hydrogen; \textbf{h)} oxygen; \textbf{i)} selenium.
+    \begin{solu}
+        \textbf{a)} chlor \(\to\) \textcolor{red}{chloride}; \textbf{b)} iod \(\to\) \textcolor{red}{iodide}; \textbf{c)} nitr \(\to\) \textcolor{red}{nitride}; \textbf{d)} carb \(\to\) \textcolor{red}{carbide}; \textbf{e)} phosph \(\to\) \textcolor{red}{phosphide}; \textbf{f)} sulf \(\to\) \textcolor{red}{sulfide}; \textbf{g)} hydr \(\to\) \textcolor{red}{hydride}; \textbf{h)} ox \(\to\) \textcolor{red}{oxide} (in English it follows the rule); \textbf{i)} selen \(\to\) \textcolor{red}{selenide}
+    \end{solu}
+\end{exercise}
+
+\subsection{Element names}
+
+To name compounds you need the English names of the elements. Some of them are very different from Spanish: \negrita{Fe} is \negrita{iron}, \negrita{Pb} is \negrita{lead}, \negrita{Sn} is \negrita{tin}, \negrita{Cu} is \negrita{copper}, \negrita{Ag} is \negrita{silver}, \negrita{Au} is \negrita{gold} and \negrita{Hg} is \negrita{mercury}.
+
+\begin{table}[H]
+    \centering
+    \caption{Names of the metals}
+    \vspace{-5pt}
+    \begin{tabular}{@{}cl@{\hspace{1cm}}cl@{\hspace{1cm}}cl@{}}
+        \toprule
+        \textbf{Symbol} & \textbf{Name} & \textbf{Symbol} & \textbf{Name} & \textbf{Symbol} & \textbf{Name} \\
+        \midrule
+        Li & lithium & Ba & barium & Cu & copper \\[3pt]
+        Na & sodium & Al & aluminium (US: aluminum) & Ag & silver \\[3pt]
+        K & potassium & Cr & chromium & Au & gold \\[3pt]
+        Cs & caesium (US: cesium) & Mn & manganese & Zn & zinc \\[3pt]
+        Be & beryllium & Fe & iron & Cd & cadmium \\[3pt]
+        Mg & magnesium & Co & cobalt & Hg & mercury \\[3pt]
+        Ca & calcium & Ni & nickel & Sn & tin \\[3pt]
+        Sr & strontium & Pt & platinum & Pb & lead \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:metals}
+\end{table}
+
+\subsection{Tips for naming and writing formulas}
+
+\begin{consejos}[title={Tips: binary compounds}]{}
+    \begin{enumerate}[label=\numberballgreen]
+        \item \negrita{From the formula to the name}: read the formula from \negrita{left to right} and turn each subscript into a prefix. \ch{Ca3P2} \(\to\) \negrita{tri}calcium \negrita{di}phosphide.
+        \item \negrita{From the name to the formula}: the name already gives you the subscripts, in the same order. \negrita{tri}calcium \negrita{di}phosphide \(\to\) \ch{Ca3P2}.
+        \item \negrita{Without prefixes} (aluminium oxide, zinc chloride\dots): use the oxidation numbers in the figure of section~\ref{sec:eo} and the zero-sum rule.
+    \end{enumerate}
+\end{consejos}
+
+\subsection{Oxides}\label{sec:oxidos}
+
+Oxides are compounds of \negrita{oxygen} and another element (metal or non-metal). Oxygen has oxidation number \azul{\(-2\)} and is written on the right. The compounds of oxygen with the halogens are \negrita{not} oxides (section~\ref{sec:halogenuros_oxigeno}).
+
+\formulan
+\begin{enumerate}[label=\itembolascolor{\arabic*}{green!50!black}]
+    \item Write the element on the left and oxygen on the right.
+    \item If the name has prefixes, turn them directly into subscripts.
+    \item If the name has an oxidation number or nothing at all, find the smallest number of atoms that makes the sum zero.
+\end{enumerate}
+
+\ejemplos
+\ballnumber{1} : Sodium oxide: \ox{+1,Na} \ox{-2,O} \(\to\) \(2\cdot(+1) + (-2) = 0\) \(\to\) \ch{Na2O}
+
+\ballnumber{2} : Calcium oxide: \ox{+2,Ca} \ox{-2,O} \(\to\) \((+2) + (-2) = 0\) \(\to\) \ch{CaO}
+
+\ballnumber{3} : Iron(III) oxide: \ox{+3,Fe} \ox{-2,O} \(\to\) \(2\cdot(+3) + 3\cdot(-2) = 0\) \(\to\) \ch{Fe2O3}
+
+\ballnumber{4} : Diphosphorus pentaoxide \(\to\) \ch{P2O5}
+
+\nombran
+\begin{enumerate}[label=\itembolascolor{\arabic*}{blue}]
+    \item \textbf{\uline{With multiplying prefixes}} (preferred way):
+          \esquemafig{esq-oxido-pref-en}
+          \begin{enumerate}[label=\textcolor{red}{\(\bullet\)}]
+              \item Prefix\subin{1}: number of atoms of the other element (never mono).
+              \item Prefix\subin{2}: number of oxygen atoms.
+          \end{enumerate}
+
+          \ejemplos
+          \begin{center}
+              \begin{tabular}{@{}cl@{}}
+                  \toprule
+                  \textbf{Formula} & \textbf{Name} \\
+                  \midrule
+                  \ch{CO} & carbon monoxide \\[3pt]
+                  \ch{CO2} & carbon dioxide \\[3pt]
+                  \ch{Na2O} & disodium oxide \\[3pt]
+                  \ch{Fe2O3} & diiron trioxide \\[3pt]
+                  \ch{Ni2O3} & dinickel trioxide \\[3pt]
+                  \ch{SO3} & sulfur trioxide \\[3pt]
+                  \ch{N2O5} & dinitrogen pentaoxide \\[3pt]
+                  \ch{CaO} & calcium oxide \\[3pt]
+                  \ch{P4O10} & tetraphosphorus decaoxide \\
+                  \bottomrule
+              \end{tabular}
+          \end{center}
+
+    \item \textbf{\uline{With the oxidation number}} \conox:
+          \esquemafig{esq-oxido-eo-en}
+          The oxidation number goes right after the name of the element, with no space: iron(III) oxide. If the element has only one oxidation number (alkali metals, alkaline earth metals, Zn, Ag, Al) it is left out.
+
+          \ejemplos
+          \ballnumber{1} : \ch{Ni2O3}: nickel(III) oxide
+
+          \ballnumber{2} : \ch{SO3}: sulfur(VI) oxide
+
+          \ballnumber{3} : \ch{Na2O}: \mal{sodium(I) oxide} \(\to\) \textcolor{blue}{sodium oxide}, because sodium only has \(+1\).
+
+    \item \textbf{\uline{With the charge number}} \concarga{} \ampliacion: only for metal oxides, which are ionic. \ch{Fe2O3}: iron(3+) oxide; \ch{Cu2O}: copper(1+) oxide. Non-metal oxides (\ch{SO3}, \ch{CO2}\dots) are covalent and \negrita{cannot} be named in this way.
+\end{enumerate}
+
+\begin{marker}
+    Do \negrita{not} use the old nomenclature: \mal{sulfuric anhydride}, \mal{ferric oxide}, \mal{ferrous oxide}, \mal{cupric oxide}. \ch{SO3} is sulfur trioxide or sulfur(VI) oxide; \ch{Fe2O3} is diiron trioxide or iron(III) oxide.
+\end{marker}
+
+\begin{exercise}
+    \textbf{1.} Name each oxide in two ways, \conpref{} and \conox: \textbf{a)} \ch{CO}; \textbf{b)} \ch{SO2}; \textbf{c)} \ch{N2O3}; \textbf{d)} \ch{P2O5}; \textbf{e)} \ch{PbO2}; \textbf{f)} \ch{CaO}; \textbf{g)} \ch{Cu2O}.\\
+    \textbf{2.} \ampliacion{} Name with \concarga{} the oxides in question 1 that allow it. Why don't the others allow it?
+    \begin{solu}
+        \textbf{1. a)} \conpref{} \textcolor{red}{carbon monoxide} \quad \conox{} \textcolor{red}{carbon(II) oxide}\\
+        \textbf{b)} \conpref{} \textcolor{red}{sulfur dioxide} \quad \conox{} \textcolor{red}{sulfur(IV) oxide}\\
+        \textbf{c)} \conpref{} \textcolor{red}{dinitrogen trioxide} \quad \conox{} \textcolor{red}{nitrogen(III) oxide}\\
+        \textbf{d)} \conpref{} \textcolor{red}{diphosphorus pentaoxide} \quad \conox{} \textcolor{red}{phosphorus(V) oxide}\\
+        \textbf{e)} \conpref{} \textcolor{red}{lead dioxide} \quad \conox{} \textcolor{red}{lead(IV) oxide}\\
+        \textbf{f)} \conpref{} \textcolor{red}{calcium oxide} \quad \conox{} \textcolor{red}{calcium oxide} (left out because calcium only has \(+2\))\\
+        \textbf{g)} \conpref{} \textcolor{red}{dicopper oxide} \quad \conox{} \textcolor{red}{copper(I) oxide}\\
+        \textbf{2.} \concarga{} \textbf{e)} \textcolor{red}{lead(4+) oxide}; \textbf{f)} \textcolor{red}{calcium oxide}; \textbf{g)} \textcolor{red}{copper(1+) oxide}.\\
+        \textcolor{blue}{\ch{CO}, \ch{SO2}, \ch{N2O3} and \ch{P2O5} are non-metal oxides: they are covalent, they have no ions and so they have no charge number.}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Write the formula: \textbf{a)} nitrogen dioxide; \textbf{b)} aluminium oxide; \textbf{c)} diphosphorus pentaoxide; \textbf{d)} iron(II) oxide; \textbf{e)} silicon dioxide; \textbf{f)} sulfur trioxide; \textbf{g)} copper(2+) oxide.
+    \begin{solu}
+        \textbf{a)} \textcolor{red}{\ch{NO2}}\\
+        \textbf{b)} \textcolor{blue}{Al \(+3\), O \(-2\): \(2\cdot(+3)+3\cdot(-2)=0\)} \(\to\) \textcolor{red}{\ch{Al2O3}}\\
+        \textbf{c)} \textcolor{red}{\ch{P2O5}}\\
+        \textbf{d)} \conox{} \textcolor{blue}{Fe \(+2\), O \(-2\)} \(\to\) \textcolor{red}{\ch{FeO}}\\
+        \textbf{e)} \textcolor{red}{\ch{SiO2}}\\
+        \textbf{f)} \textcolor{red}{\ch{SO3}}\\
+        \textbf{g)} \concarga{} \textcolor{blue}{ions \ch{Cu^2+} and \ch{O^2-}} \(\to\) \textcolor{red}{\ch{CuO}}
+    \end{solu}
+\end{exercise}
+
+\subsection{Oxygen with halogens: oxygen halides}\label{sec:halogenuros_oxigeno}
+
+In the element sequence the halogens (F, Cl, Br, I) are to the \negrita{right} of oxygen. So in their compounds with oxygen, oxygen is written on the \negrita{left} and named first, and the halogen is named with \negrita{root + ide}: they are \negrita{not oxides}, but \negrita{oxygen halides}.
+
+\esquemafig{esq-halogenuro-oxigeno-en}
+
+\ejemplos
+\begin{center}
+    \begin{tabular}{@{}cl@{}}
+        \toprule
+        \textbf{Formula} & \textbf{Name} \\
+        \midrule
+        \ch{OF2} & oxygen difluoride \\[3pt]
+        \ch{OCl2} & oxygen dichloride \\[3pt]
+        \ch{O3Cl2} & trioxygen dichloride \\[3pt]
+        \ch{O5Br2} & pentaoxygen dibromide \\[3pt]
+        \ch{O7I2} & heptaoxygen diiodide \\
+        \bottomrule
+    \end{tabular}
+\end{center}
+
+\begin{marker}
+    A common mistake is to write \mal{\ch{Cl2O}} and call it \mal{dichlorine oxide} (or \mal{dichlorine monoxide}). According to IUPAC (2005) it is \ch{OCl2}, \negrita{oxygen dichloride}.
+\end{marker}
+
+\begin{exercise}
+    \textbf{1.} Name with prefixes: \textbf{a)} \ch{OF2}; \textbf{b)} \ch{OBr2}; \textbf{c)} \ch{O3Cl2}; \textbf{d)} \ch{O7Cl2}.\\
+    \textbf{2.} Write the formula: \textbf{a)} oxygen dichloride; \textbf{b)} trioxygen dibromide; \textbf{c)} pentaoxygen diiodide.
+    \begin{solu}
+        \textcolor{blue}{Oxygen is written on the left and named first; the halogen is named last (root + ide).}\\
+        \textbf{1. a)} \textcolor{red}{oxygen difluoride}; \textbf{b)} \textcolor{red}{oxygen dibromide}; \textbf{c)} \textcolor{red}{trioxygen dichloride}; \textbf{d)} \textcolor{red}{heptaoxygen dichloride}\\
+        \textbf{2. a)} \textcolor{red}{\ch{OCl2}}; \textbf{b)} \textcolor{red}{\ch{O3Br2}}; \textbf{c)} \textcolor{red}{\ch{O5I2}}
+    \end{solu}
+\end{exercise}
+
+\subsection[Peroxides \ampliacionicono]{Peroxides \ampliacion}\label{sec:peroxidos}
+
+Peroxides are made of a cation (usually an alkali or alkaline earth metal, or hydrogen) and the \negrita{peroxide ion} \ch{O2^2-}, in which the two oxygen atoms are bonded to each other. In peroxides oxygen has oxidation number \(-1\).
+
+\begin{marker}
+    Oxide or peroxide? Use the zero-sum rule: if oxygen comes out as \(-2\) it is an oxide; if it comes out as \(-1\), it is a peroxide. The \ch{O2} group is \negrita{never simplified}: \ch{Na2O2} and not \mal{\ch{NaO}}.
+\end{marker}
+
+\formulan
+\begin{enumerate}[label=\itembolascolor{\arabic*}{green!40!black}]
+    \item Write the metal on the left and the peroxide group \ch{O2^2-} on the right.
+    \item Add the metal atoms needed to cancel the \(2-\) charge of the group.
+\end{enumerate}
+
+\ejemplos
+\ballnumber{1} : Sodium peroxide: \ch{Na+} and \ch{O2^2-} \(\to\) \(2\cdot(+1) + (-2) = 0\) \(\to\) \ch{Na2O2}
+
+\ballnumber{2} : Barium peroxide: \ch{Ba^2+} and \ch{O2^2-} \(\to\) \ch{BaO2} (the 2 belongs to the peroxide group and cannot be removed).
+
+\nombran
+\begin{enumerate}[label=\itembolascolor{\arabic*}{blue}]
+    \item \textbf{\uline{With multiplying prefixes}}: like the oxides. \ch{Na2O2}: disodium dioxide; \ch{Li2O2}: dilithium dioxide.
+    \item \textbf{\uline{Peroxide name}}:
+          \esquemafig{esq-peroxido-en}
+          \ch{Na2O2}: sodium peroxide; \ch{CaO2}: calcium peroxide; \ch{H2O2}: hydrogen peroxide (accepted common name in Spanish: \emph{agua oxigenada}).
+\end{enumerate}
+
+\begin{exercise}
+    \textbf{1.} Say whether they are oxides or peroxides, using the zero-sum rule: \textbf{a)} \ch{K2O2}; \textbf{b)} \ch{BaO}; \textbf{c)} \ch{BaO2}; \textbf{d)} \ch{Li2O}.\\
+    \textbf{2.} Write the formula: \textbf{a)} lithium peroxide; \textbf{b)} calcium peroxide; \textbf{c)} hydrogen peroxide.
+    \begin{solu}
+        \textbf{1. a)} \(2\cdot(+1) + 2x = 0 \Rightarrow x = -1\): potassium \textcolor{red}{peroxide}\\
+        \textbf{b)} \((+2) + x = 0 \Rightarrow x = -2\): barium \textcolor{red}{oxide}\\
+        \textbf{c)} \((+2) + 2x = 0 \Rightarrow x = -1\): barium \textcolor{red}{peroxide}\\
+        \textbf{d)} \(2\cdot(+1) + x = 0 \Rightarrow x = -2\): lithium \textcolor{red}{oxide}\\
+        \textbf{2. a)} \textcolor{red}{\ch{Li2O2}}; \textbf{b)} \textcolor{red}{\ch{CaO2}} (the \ch{O2} group is not simplified); \textbf{c)} \textcolor{red}{\ch{H2O2}}
+    \end{solu}
+\end{exercise}
+
+\subsection{Metal hydrides (metal + hydrogen)}\label{sec:hidruros}
+
+These are compounds of a \negrita{metal} with hydrogen. With metals, hydrogen has oxidation number \azul{\(-1\)} and is written on the right.
+
+\formulan
+\begin{enumerate}[label=\itembolascolor{\arabic*}{mygreen}]
+    \item Write the metal on the left and hydrogen on the right.
+    \item Since hydrogen is \(-1\), the number of hydrogen atoms is the same as the oxidation number of the metal.
+\end{enumerate}
+
+\ejemplos
+\ballnumber{1} : Sodium hydride: \ox{+1,Na} \ox{-1,H} \(\to\) \ch{NaH}
+
+\ballnumber{2} : Calcium hydride: \ox{+2,Ca} \ox{-1,H} \(\to\) \ch{CaH2}
+
+\nombran
+\begin{enumerate}[label=\itembolascolor{\arabic*}{blue}]
+    \item \textbf{\uline{With multiplying prefixes}}:
+          \esquemafig{esq-hidruro-pref-en}
+          The prefix gives the number of hydrogen atoms. As there is always only one metal atom in the formula, the metal has no prefix.
+
+          \ejemplos
+          \ballnumber{1} : \ch{AlH3}: aluminium trihydride \quad \ballnumber{2} : \ch{FeH2}: iron dihydride \quad \ballnumber{3} : \ch{CoH3}: cobalt trihydride
+
+    \item \textbf{\uline{With the oxidation number}} \conox:
+          \esquemafig{esq-hidruro-eo-en}
+
+          \ejemplos
+          \ballnumber{1} : \ch{NiH2}: nickel(II) hydride \quad \ballnumber{2} : \ch{PbH4}: lead(IV) hydride \quad \ballnumber{3} : \ch{ZnH2}: zinc hydride
+
+    \item \textbf{\uline{With the charge number}} \concarga{} \ampliacion: \ch{NiH2}: nickel(2+) hydride; \ch{FeH3}: iron(3+) hydride.
+\end{enumerate}
+
+\begin{exercise}
+    \textbf{1.} Name each hydride in two ways, \conpref{} and \conox: \textbf{a)} \ch{LiH}; \textbf{b)} \ch{CaH2}; \textbf{c)} \ch{FeH3}; \textbf{d)} \ch{PbH4}; \textbf{e)} \ch{CuH}.\\
+    \textbf{2.} Write the formula: \textbf{a)} magnesium dihydride; \textbf{b)} aluminium hydride; \textbf{c)} tin(IV) hydride; \textbf{d)} cobalt trihydride; \textbf{e)} nickel(3+) hydride.\\
+    \textbf{3.} \ampliacion{} Name with \concarga: \textbf{a)} \ch{FeH3}; \textbf{b)} \ch{CuH}.
+    \begin{solu}
+        \textbf{1. a)} \conpref{} \textcolor{red}{lithium hydride} \quad \conox{} \textcolor{red}{lithium hydride} (left out: lithium only has \(+1\))\\
+        \textbf{b)} \conpref{} \textcolor{red}{calcium dihydride} \quad \conox{} \textcolor{red}{calcium hydride}\\
+        \textbf{c)} \conpref{} \textcolor{red}{iron trihydride} \quad \conox{} \textcolor{red}{iron(III) hydride}\\
+        \textbf{d)} \conpref{} \textcolor{red}{lead tetrahydride} \quad \conox{} \textcolor{red}{lead(IV) hydride}\\
+        \textbf{e)} \conpref{} \textcolor{red}{copper hydride} \quad \conox{} \textcolor{red}{copper(I) hydride}\\
+        \textbf{2.} \textcolor{blue}{No. of H = oxidation number (or charge) of the metal:} \textbf{a)} \textcolor{red}{\ch{MgH2}}; \textbf{b)} \textcolor{red}{\ch{AlH3}}; \textbf{c)} \textcolor{red}{\ch{SnH4}}; \textbf{d)} \textcolor{red}{\ch{CoH3}}; \textbf{e)} \textcolor{red}{\ch{NiH3}}\\
+        \textbf{3.} \concarga{} \textbf{a)} \textcolor{red}{iron(3+) hydride}; \textbf{b)} \textcolor{red}{copper(1+) hydride}
+    \end{solu}
+\end{exercise}
+
+\subsection{Hydrogen with non-metals}\label{sec:hidruros_nm}
+
+With non-metals hydrogen has oxidation number \azul{\(+1\)}. There are two cases, depending on the group of the non-metal.
+
+\figura{fig-hidruros-en}
+
+\subsubsection{With groups 16 and 17: hydrogen halides and chalcogenides}\label{sec:hidruros_16_17}
+
+Hydrogen is written on the \negrita{left} (because in the sequence it comes before S, Se, Te, F, Cl, Br, I) and, in English, it is also \negrita{named first}. The non-metal has its negative oxidation number: \(-2\) for group 16 and \(-1\) for group 17.
+
+\esquemafig{esq-hidrogeno-nm-en}
+
+\ejemplos
+\ballnumber{1} : \ch{HF}: hydrogen fluoride \quad \ballnumber{2} : \ch{HCl}: hydrogen chloride \quad \ballnumber{3} : \ch{H2S}: dihydrogen sulfide \quad \ballnumber{4} : \ch{H2Se}: dihydrogen selenide
+
+As there is no ambiguity, the prefix of hydrogen may also be left out: \ch{H2S} hydrogen sulfide.
+
+\begin{marker}
+    \negrita{What about ``hydrochloric acid''?} When these substances dissolve in water, the solution has traditionally been named like this:
+    \esquemafig{esq-hidracido-en}
+    \ch{HCl_{(aq)}} ``hydrochloric acid'', \ch{H2S_{(aq)}} ``hydrosulfuric acid''\dots
+
+    Watch out! These names refer to \negrita{solutions} (mixtures with a variable composition), not to chemical compounds, and that is why \negrita{IUPAC does not accept them} as names of the compounds. The compound \ch{HCl} is always called \negrita{hydrogen chloride}.
+\end{marker}
+
+\begin{exercise}
+    \textbf{1.} Name: \textbf{a)} \ch{HBr}; \textbf{b)} \ch{H2Se}; \textbf{c)} \ch{HI}; \textbf{d)} \ch{H2Te}; \textbf{e)} \ch{HF}.\\
+    \textbf{2.} Write the formula: \textbf{a)} hydrogen iodide; \textbf{b)} hydrogen bromide; \textbf{c)} dihydrogen sulfide.\\
+    \textbf{3.} Why is it not correct to say that the compound \ch{HCl} is called hydrochloric acid?
+    \begin{solu}
+        \textbf{1. a)} \textcolor{red}{hydrogen bromide}; \textbf{b)} \textcolor{red}{dihydrogen selenide}; \textbf{c)} \textcolor{red}{hydrogen iodide}; \textbf{d)} \textcolor{red}{dihydrogen telluride}; \textbf{e)} \textcolor{red}{hydrogen fluoride}\\
+        \textbf{2. a)} \textcolor{red}{\ch{HI}}; \textbf{b)} \textcolor{red}{\ch{HBr}}; \textbf{c)} \textcolor{red}{\ch{H2S}}\\
+        \textbf{3.} \textcolor{blue}{Because ``hydrochloric acid'' is the traditional name of the solution of \ch{HCl} in water, which is a mixture with a variable composition; IUPAC does not accept it.} The compound \ch{HCl} is called \textcolor{red}{hydrogen chloride}.
+    \end{solu}
+\end{exercise}
+
+\subsubsection{With groups 13, 14 and 15: parent hydrides}
+
+With B, C, Si, N, P, As, Sb\dots hydrogen is written on the \negrita{right}. These compounds are preferably named with their \negrita{parent hydride name} (substitutive nomenclature), which ends in \blueremark{-ane}; they can also be named with multiplying prefixes.
+
+\begin{longtable}{@{}ccc@{}}
+    \caption{Hydrides of the non-metals} \\
+    \toprule
+    \textbf{Compound} & \textbf{Multiplying prefixes \textsuperscript{a}} & \textbf{Parent hydride / common name \textsuperscript{b}} \\
+    \midrule
+    \endfirsthead
+    \toprule
+    \textbf{Compound} & \textbf{Multiplying prefixes \textsuperscript{a}} & \textbf{Parent hydride / common name \textsuperscript{b}} \\
+    \midrule
+    \endhead
+    \bottomrule
+    \endlastfoot
+    \multicolumn{3}{c}{The ones you must know} \\[3pt]
+    \ch{CH4} & carbon tetrahydride & \negrita{methane} \\[3pt]
+    \ch{SiH4} & silicon tetrahydride & silane \\[3pt]
+    \ch{NH3} & nitrogen trihydride & \negrita{ammonia}, azane \\[3pt]
+    \ch{PH3} & phosphorus trihydride & phosphane (\mal{phosphine}) \\[3pt]
+    \ch{AsH3} & arsenic trihydride & arsane (\mal{arsine}) \\[3pt]
+    \ch{SbH3} & antimony trihydride & stibane (\mal{stibine}) \\[3pt]
+    \ch{H2O} & --- & \negrita{water}, oxidane \\[3pt]
+    \multicolumn{3}{c}{\textcolor{myOrange3}{\faRocket} Extension} \\[3pt]
+    \ch{BH3} & boron trihydride & borane \\[3pt]
+    \ch{AlH3} & aluminium trihydride & alumane \\[3pt]
+    \ch{GaH3} & gallium trihydride & gallane \\[3pt]
+    \ch{InH3} & indium trihydride & indigane \\[3pt]
+    \ch{TlH3} & thallium trihydride & thallane \\[3pt]
+    \ch{GeH4} & germanium tetrahydride & germane \\[3pt]
+    \ch{SnH4} & tin tetrahydride & stannane \\[3pt]
+    \ch{PbH4} & lead tetrahydride & plumbane \\[3pt]
+    \ch{BiH3} & bismuth trihydride & bismuthane \\[3pt]
+    \ch{H2S} & dihydrogen sulfide & sulfane \\[3pt]
+    \ch{H2Se} & dihydrogen selenide & selane \\[3pt]
+    \ch{H2Te} & dihydrogen telluride & tellane \\[3pt]
+    \ch{H2Po} & dihydrogen polonide & polane \\[3pt]
+    \ch{HF} & hydrogen fluoride & fluorane \\[3pt]
+    \ch{HCl} & hydrogen chloride & chlorane \\[3pt]
+    \ch{HBr} & hydrogen bromide & bromane \\[3pt]
+    \ch{HI} & hydrogen iodide & iodane \\[3pt]
+    \ch{HAt} & hydrogen astatide & astatane \\
+\end{longtable}
+{\footnotesize
+    \textsuperscript{a}\,Compositional nomenclature with multiplying prefixes\par
+    \textsuperscript{b}\,Parent hydride name (substitutive nomenclature) or accepted common name\par
+}
+
+\begin{marker}
+    Notice that with groups 13, 14 and 15 hydrogen is on the \negrita{right}, so with prefixes it is named \negrita{last}: \ch{PH3} phosphorus tri\negrita{hydride}. With groups 16 and 17 it is on the \negrita{left} and is named \negrita{first}: \ch{HCl} \negrita{hydrogen} chloride.
+\end{marker}
+
+\begin{exercise}
+    \textbf{1.} Write the preferred name of: \textbf{a)} \ch{CH4}; \textbf{b)} \ch{NH3}; \textbf{c)} \ch{PH3}; \textbf{d)} \ch{SiH4}; \textbf{e)} \ch{AsH3}.\\
+    \textbf{2.} Write the formula: \textbf{a)} stibane; \textbf{b)} borane; \textbf{c)} azane.
+    \begin{solu}
+        \textbf{1. a)} \textcolor{red}{methane}; \textbf{b)} \textcolor{red}{ammonia} or azane; \textbf{c)} \textcolor{red}{phosphane} (not phosphine); \textbf{d)} \textcolor{red}{silane}; \textbf{e)} \textcolor{red}{arsane} (not arsine)\\
+        \textbf{2. a)} \textcolor{red}{\ch{SbH3}}; \textbf{b)} \textcolor{red}{\ch{BH3}}; \textbf{c)} \textcolor{red}{\ch{NH3}}
+    \end{solu}
+\end{exercise}
+
+\subsection{Binary salts: metal + non-metal}\label{sec:sales_binarias}
+
+These are compounds of a metal (on the left) and a non-metal other than oxygen and hydrogen (on the right). The non-metal has its negative oxidation number (see the figure in section~\ref{sec:eo}): F, Cl, Br, I \(\to -1\); S, Se, Te \(\to -2\); N, P \(\to -3\); C \(\to -4\).
+
+\formulan
+\begin{enumerate}[label=\itembolascolor{\arabic*}{green!40!black}]
+    \item Write the metal on the left and the non-metal on the right.
+    \item With prefixes: the prefixes are the subscripts.
+    Without prefixes or with the oxidation number: use the zero-sum rule.
+\end{enumerate}
+
+\ejemplos
+\ballnumber{1} : Sodium chloride: \ox{+1,Na} \ox{-1,Cl} \(\to\) \ch{NaCl}
+
+\ballnumber{2} : Tin(II) sulfide: \ox{+2,Sn} \ox{-2,S} \(\to\) \((+2)+(-2)=0\) \(\to\) \ch{SnS}
+
+\ballnumber{3} : Zinc chloride: \ox{+2,Zn} \ox{-1,Cl} \(\to\) \((+2)+2\cdot(-1)=0\) \(\to\) \ch{ZnCl2}
+
+\nombran
+\begin{enumerate}[label=\itembolascolor{\arabic*}{blue}]
+    \item \textbf{\uline{With multiplying prefixes}}:
+          \esquemafig{esq-sal-pref-en}
+
+          \ejemplos
+          \ballnumber{1} : \ch{Al4C3}: tetraaluminium tricarbide \quad \ballnumber{2} : \ch{SnTe2}: tin ditelluride
+
+          \ballnumber{3} : \ch{Ca3P2}: tricalcium diphosphide \quad \ballnumber{4} : \ch{AgBr}: silver bromide
+
+    \item \textbf{\uline{With the oxidation number}} \conox:
+          \esquemafig{esq-sal-eo-en}
+
+          \ejemplos
+          \ballnumber{1} : \ch{Al4C3}: aluminium carbide \quad \ballnumber{2} : \ch{SnTe2}: tin(IV) telluride \quad \ballnumber{3} : \ch{FeCl3}: iron(III) chloride
+
+    \item \textbf{\uline{With the charge number}} \concarga{} \ampliacion{} (ionic compounds only): \ch{FeCl2}: iron(2+) chloride; \ch{CuS}: copper(2+) sulfide.
+\end{enumerate}
+
+\begin{exercise}
+    \textbf{1.} Name each salt in two ways, \conpref{} and \conox: \textbf{a)} \ch{NaBr}; \textbf{b)} \ch{CaF2}; \textbf{c)} \ch{FeS}; \textbf{d)} \ch{Al2S3}; \textbf{e)} \ch{CuCl2}; \textbf{f)} \ch{Mg3N2}; \textbf{g)} \ch{AgI}.\\
+    \textbf{2.} Write the formula: \textbf{a)} zinc chloride; \textbf{b)} dipotassium sulfide; \textbf{c)} lead(II) iodide; \textbf{d)} lithium nitride; \textbf{e)} iron trichloride; \textbf{f)} copper(1+) bromide.\\
+    \textbf{3.} \ampliacion{} Name with \concarga: \textbf{a)} \ch{FeS}; \textbf{b)} \ch{CuCl2}.
+    \begin{solu}
+        \textbf{1. a)} \conpref{} \textcolor{red}{sodium bromide} \quad \conox{} \textcolor{red}{sodium bromide}\\
+        \textbf{b)} \conpref{} \textcolor{red}{calcium difluoride} \quad \conox{} \textcolor{red}{calcium fluoride}\\
+        \textbf{c)} \conpref{} \textcolor{red}{iron monosulfide} \quad \conox{} \textcolor{red}{iron(II) sulfide}\\
+        \textbf{d)} \conpref{} \textcolor{red}{dialuminium trisulfide} \quad \conox{} \textcolor{red}{aluminium sulfide}\\
+        \textbf{e)} \conpref{} \textcolor{red}{copper dichloride} \quad \conox{} \textcolor{red}{copper(II) chloride}\\
+        \textbf{f)} \conpref{} \textcolor{red}{trimagnesium dinitride} \quad \conox{} \textcolor{red}{magnesium nitride}\\
+        \textbf{g)} \conpref{} \textcolor{red}{silver iodide} \quad \conox{} \textcolor{red}{silver iodide}\\
+        \textcolor{blue}{With \conox{} the number is left out when the metal has only one (Na, Ca, Al, Mg, Ag).}\\
+        \textbf{2. a)} \textcolor{blue}{Zn \(+2\), Cl \(-1\)} \(\to\) \textcolor{red}{\ch{ZnCl2}}; \textbf{b)} \textcolor{red}{\ch{K2S}}; \textbf{c)} \textcolor{red}{\ch{PbI2}}; \textbf{d)} \textcolor{blue}{Li \(+1\), N \(-3\)} \(\to\) \textcolor{red}{\ch{Li3N}}; \textbf{e)} \textcolor{red}{\ch{FeCl3}}; \textbf{f)} \textcolor{blue}{ions \ch{Cu+} and \ch{Br-}} \(\to\) \textcolor{red}{\ch{CuBr}}\\
+        \textbf{3.} \concarga{} \textbf{a)} \textcolor{red}{iron(2+) sulfide}; \textbf{b)} \textcolor{red}{copper(2+) chloride}
+    \end{solu}
+\end{exercise}
+
+\subsection{Binary salts: non-metal + non-metal}\label{sec:nometal_nometal}
+
+These are covalent compounds of two non-metals (other than oxygen and hydrogen). The one further to the right in the element sequence is written on the right and is named last with the root of its name + \blueremark{-ide}. They are \negrita{always named with prefixes} (the oxidation number can also be used, but never the charge number, because they are not ionic).
+
+\ejemplos
+\ballnumber{1} : \ch{PCl3}: phosphorus trichloride \quad \ballnumber{2} : \ch{PCl5}: phosphorus pentachloride \quad \ballnumber{3} : \ch{SF6}: sulfur hexafluoride
+
+\ballnumber{4} : \ch{SF4}: sulfur tetrafluoride or sulfur(IV) fluoride \quad \ballnumber{5} : \ch{CS2}: carbon disulfide \quad \ballnumber{6} : \ch{BrF3}: bromine trifluoride
+
+\begin{exercise}
+    \textbf{1.} Name \conpref: \textbf{a)} \ch{PBr3}; \textbf{b)} \ch{CCl4}; \textbf{c)} \ch{NCl3}; \textbf{d)} \ch{BF3}; \textbf{e)} \ch{IF7}.\\
+    \textbf{2.} Write the formula: \textbf{a)} phosphorus pentafluoride; \textbf{b)} carbon disulfide; \textbf{c)} silicon tetrafluoride.\\
+    \textbf{3.} Name \ch{SF4} and \ch{PCl3} \conox. Could they be named \concarga?
+    \begin{solu}
+        \textbf{1. a)} \textcolor{red}{phosphorus tribromide}; \textbf{b)} \textcolor{red}{carbon tetrachloride}; \textbf{c)} \textcolor{red}{nitrogen trichloride}; \textbf{d)} \textcolor{red}{boron trifluoride}; \textbf{e)} \textcolor{red}{iodine heptafluoride}\\
+        \textbf{2. a)} \textcolor{red}{\ch{PF5}}; \textbf{b)} \textcolor{red}{\ch{CS2}}; \textbf{c)} \textcolor{red}{\ch{SiF4}}\\
+        \textbf{3.} \conox{} \textcolor{red}{sulfur(IV) fluoride}; \textcolor{red}{phosphorus(III) chloride}. \textcolor{blue}{They cannot be named \concarga{} because they are covalent compounds: they have no ions.}
+    \end{solu}
+\end{exercise}
+
+%=====================================================================
+\section{Hydroxides}\label{sec:hidroxidos}
+%=====================================================================
+
+Hydroxides are ternary compounds (three elements), although they are named like binary ones. They are basic, so they are also called bases (although not all bases are hydroxides).
+
+They are made of a metal cation and the \negrita{hydroxide ion} \ch{OH-}, a group that cannot be split, with \negrita{charge number} \(1-\). Their general formula is \ch{M(OH)_n}, where \(n\) is the oxidation number of the metal.
+
+\formulan
+\begin{enumerate}[label=\itembolascolor{\arabic*}{mygreen}]
+    \item Write the metal on the left and the \ch{OH} group on the right.
+    \item Write as many \ch{OH} groups as the oxidation number of the metal (zero sum).
+    \item If there is more than one group, \ch{OH} goes in brackets: \ch{Ca(OH)2}. If there is only one, no brackets: \ch{NaOH}.
+\end{enumerate}
+
+\ejemplos
+\ballnumber{1}: Sodium hydroxide: \ch{Na+} and \ch{OH-} \(\to\) \ch{NaOH}
+
+\ballnumber{2}: Calcium dihydroxide: \ch{Ca^2+} and \ch{OH-} \(\to\) \((+2)+2\cdot(-1)=0\) \(\to\) \ch{Ca(OH)2}
+
+\nombran
+\begin{enumerate}[label=\itembolascolor{\arabic*}{blue}]
+    \item \textbf{\uline{With multiplying prefixes}}:
+          \esquemafig{esq-hidroxido-pref-en}
+          The prefix gives the number of \ch{OH} groups.
+
+          \ejemplos
+          \ballnumber{1} : \ch{LiOH}: lithium hydroxide \quad \ballnumber{2} : \ch{Mg(OH)2}: magnesium dihydroxide \quad \ballnumber{3} : \ch{Al(OH)3}: aluminium trihydroxide
+
+    \item \textbf{\uline{With the oxidation number}} \conox:
+          \esquemafig{esq-hidroxido-eo-en}
+
+          \ejemplos
+          \ballnumber{1} : \ch{Fe(OH)2}: iron(II) hydroxide \quad \ballnumber{2} : \ch{CuOH}: copper(I) hydroxide
+
+    \item \textbf{\uline{With the charge number}} \concarga{} \ampliacion: hydroxides are ionic, so the charge of the metal cation can also be given.
+
+          \ejemplos
+          \ballnumber{1} : \ch{Fe(OH)2}: iron(2+) hydroxide \quad \ballnumber{2} : \ch{CuOH}: copper(1+) hydroxide
+\end{enumerate}
+
+\begin{exercise}
+    \textbf{1.} Name each hydroxide in two ways, \conpref{} and \conox: \textbf{a)} \ch{KOH}; \textbf{b)} \ch{Ba(OH)2}; \textbf{c)} \ch{Fe(OH)3}; \textbf{d)} \ch{Pb(OH)4}; \textbf{e)} \ch{CuOH}.\\
+    \textbf{2.} Write the formula: \textbf{a)} lithium hydroxide; \textbf{b)} zinc dihydroxide; \textbf{c)} cobalt(II) hydroxide; \textbf{d)} nickel(3+) hydroxide.\\
+    \textbf{3.} \ampliacion{} Name with \concarga: \textbf{a)} \ch{Fe(OH)3}; \textbf{b)} \ch{Pb(OH)4}; \textbf{c)} \ch{CuOH}.
+    \begin{solu}
+        \textbf{1. a)} \conpref{} \textcolor{red}{potassium hydroxide} \quad \conox{} \textcolor{red}{potassium hydroxide}\\
+        \textbf{b)} \conpref{} \textcolor{red}{barium dihydroxide} \quad \conox{} \textcolor{red}{barium hydroxide}\\
+        \textbf{c)} \conpref{} \textcolor{red}{iron trihydroxide} \quad \conox{} \textcolor{red}{iron(III) hydroxide}\\
+        \textbf{d)} \conpref{} \textcolor{red}{lead tetrahydroxide} \quad \conox{} \textcolor{red}{lead(IV) hydroxide}\\
+        \textbf{e)} \conpref{} \textcolor{red}{copper hydroxide} \quad \conox{} \textcolor{red}{copper(I) hydroxide}\\
+        \textbf{2.} \textcolor{blue}{As many \ch{OH} as the oxidation number (or charge) of the metal:} \textbf{a)} \textcolor{red}{\ch{LiOH}}; \textbf{b)} \textcolor{red}{\ch{Zn(OH)2}}; \textbf{c)} \conox{} \textcolor{red}{\ch{Co(OH)2}}; \textbf{d)} \concarga{} \textcolor{red}{\ch{Ni(OH)3}}\\
+        \textbf{3.} \concarga{} \textbf{a)} \textcolor{red}{iron(3+) hydroxide}; \textbf{b)} \textcolor{red}{lead(4+) hydroxide}; \textbf{c)} \textcolor{red}{copper(1+) hydroxide}
+    \end{solu}
+\end{exercise}
+
+%=====================================================================
+\section{Spanish and English side by side}
+%=====================================================================
+
+The formulas are the same in both languages, but the names are not. This table summarises the differences.
+
+\begin{center}
+    \begin{longtable}{@{}cL{0.36\linewidth}L{0.36\linewidth}@{}}
+        \caption{The same compounds in Spanish and in English} \\
+        \toprule
+        \textbf{Formula} & \textbf{Spanish} & \textbf{English} \\
+        \midrule
+        \endfirsthead
+        \toprule
+        \textbf{Formula} & \textbf{Spanish} & \textbf{English} \\
+        \midrule
+        \endhead
+        \bottomrule
+        \endlastfoot
+        \ch{Fe2O3} & trióxido de dihierro; óxido de hierro(III) & diiron trioxide; iron(III) oxide \\[3pt]
+        \ch{CO} & monóxido de carbono & carbon monoxide \\[3pt]
+        \ch{OCl2} & dicloruro de oxígeno & oxygen dichloride \\[3pt]
+        \ch{Na2O2} & peróxido de sodio & sodium peroxide \\[3pt]
+        \ch{CaH2} & dihidruro de calcio & calcium dihydride \\[3pt]
+        \ch{H2S} & sulfuro de dihidrógeno & dihydrogen sulfide \\[3pt]
+        \ch{NH3} & amoniaco, azano & ammonia, azane \\[3pt]
+        \ch{PH3} & fosfano & phosphane \\[3pt]
+        \ch{Ca3P2} & difosfuro de tricalcio & tricalcium diphosphide \\[3pt]
+        \ch{FeCl3} & cloruro de hierro(III) & iron(III) chloride \\[3pt]
+        \ch{H2Se} & seleniuro de dihidrógeno & dihydrogen selenide \\[3pt]
+        \ch{Fe(OH)2} & dihidróxido de hierro; hidróxido de hierro(II) & iron dihydroxide; iron(II) hydroxide \\
+    \end{longtable}
+\end{center}
+
+% ---------------------------------------------------------------------
+% Soluciones de todos los ejercicios
+% ---------------------------------------------------------------------
+\Closesolutionfile{ans}
+\newpage
+\section*{Solutions to the exercises}
+\addcontentsline{toc}{section}{Solutions to the exercises}
+\input{ans3esoeng}
+
+\end{document}

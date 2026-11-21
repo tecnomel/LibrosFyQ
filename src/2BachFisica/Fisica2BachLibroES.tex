@@ -24,6 +24,29 @@
 
 \usepgfplotslibrary{fillbetween} % zonas sombreadas entre curvas (banda de estabilidad, UD8)
 
+%----------------------------------------------------------------------------------------
+%	EJERCICIOS PAU Y REFERENCIAS A LOS EJERCICIOS DESDE LA TEORÍA (como en 2.º Bach Química)
+%   En los ficheros de ejercicios, primera línea del enunciado:  \ejlabel{ej:UD2-07}  o  \ejlabel{pau:2024o-3}
+%   Al final de cada sección de teoría:
+%       \begin{ejerciciosHasta}
+%           \ejgrupo{Ejercicios} \ejref{ej:UD2-07} \ejref{ej:UD2-08}
+%           \ejgrupo{PAU} \ejref{pau:2024o-3}
+%       \end{ejerciciosHasta}
+%   \ejref escribe «Ej. 2.30» o «PAU 2.5» con enlace (el tipo lo pone \ejlabel).
+%   Los ejercicios PAU (exerciseEVAU + soluEVAU) los genera pau_clm/convertir.mjs.
+%   \ejlabel, \ejref, \ejgrupo y ejerciciosHasta están ahora en estilocrispropioLibro.sty (texmf).
+%----------------------------------------------------------------------------------------
+% Origen de cada ejercicio PAU (año y convocatoria)
+\newcommand{\pauorigen}[2]{{\small\sffamily\bfseries\color{ocre}PAU Castilla-La Mancha #1 (#2)}\par\smallskip}
+% Rótulo de las soluciones de los ejercicios PAU (el estilo del texmf pone «Ejercicio EVAU»)
+\renewenvironment{SolutionEVAU}[1]{%
+    \begin{solBox}%
+    \noindent{\small\sffamily\bfseries\color{ocre}Ejercicio PAU~#1}%
+    \par\vspace{3pt}%
+}{%
+    \end{solBox}%
+}
+
 % Estilo de las gráficas de pgfplots del libro
 \pgfplotsset{
     fisica/.style={
