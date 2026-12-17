@@ -403,24 +403,39 @@ The Figure \ref{fig:curva_solubilidad}, shows the solubility curves of different
             \item At what temperature does potassium nitrate have a solubility of 20 g per 100 g of water?
     \end{enumerate}
     \begin{solu}
-        Aquí va la solución sería otra solución y mejor hacerlo todo.
+        The values are read from the graph, so they are approximate.
+        \begin{enumerate}[label=\letraminuscula]
+            \item \textcolor{red}{\qty{38}{\g}} at \qty{25}{\celsius} and \textcolor{red}{\qty{74}{\g}} at \qty{45}{\celsius}, in \qty{100}{\g} of water.
+            \item \textcolor{blue}{The mass of crystals is the difference between the two solubilities.} From \qty{45}{\celsius} to \qty{25}{\celsius}: \(74 - 38 = \textcolor{red}{\qty{36}{\g}}\). From \qty{50}{\celsius} to \qty{20}{\celsius}: \(85 - 32 = \textcolor{red}{\qty{53}{\g}}\).
+            \item \textcolor{blue}{At \qty{50}{\celsius}, \qty{85}{\g} dissolve in \qty{100}{\g} of water. In \qty{1}{\kg} of water:} \(\dfrac{85}{100} \cdot 1000 = \textcolor{red}{\qty{850}{\g}}\).
+            \item \(\qty{100}{\g} \text{ of \ch{KNO3}} \cdot \dfrac{\qty{100}{\g} \text{ of water}}{\qty{74}{\g} \text{ of \ch{KNO3}}} = \textcolor{red}{\qty{135}{\g}}\) of water.
+            \item At about \textcolor{red}{\qty{8}{\celsius}}.
+        \end{enumerate}
     \end{solu}
 \end{exercise}
 
 \begin{exercise}
-    Use the solubility curves of \ch{KCl} and \ch{NaOH} on the last page to answer the questions.
+    Use the solubility curves of \ch{KCl} and \ch{KClO3} on the last page to answer the questions.
     \begin{enumerate}[label=\letraminuscula]
             \item The solubility of which of these two substances varies less with temperature?
             \item What are their solubilities at \qty{10}{\celsius}?
-            \item What’s the solubility of \ch{KCl} at \qty{30}{\celsius}? And of \ch{NaOH} at 80 °C?
+            \item What’s the solubility of \ch{KCl} at \qty{30}{\celsius}? And of \ch{KClO3} at 80 °C?
             \item What mass of \ch{KCl} will form if a solution saturated in 100 g of water is cooled from
             30 °C to 10 °C?
-            \item What mass of \ch{NaOH} crystals will form if a solution saturated in 100 g of water is cooled
+            \item What mass of \ch{KClO3} crystals will form if a solution saturated in 100 g of water is cooled
             from 80 °C to 10 °C?
-            \item At what temperature does sodium chlorate have solubility of 90 g in 100 g of water?
+            \item At what temperature does ammonium chloride (\ch{NH4Cl}) have a solubility of 55 g in 100 g of water?
     \end{enumerate}
     \begin{solu}
-        Aquí va la solución
+        The values are read from the graph, so they are approximate and refer to \qty{100}{\g} of water.
+        \begin{enumerate}[label=\letraminuscula]
+            \item \textcolor{red}{\ch{KCl}}: from 0 to \qty{100}{\celsius} it goes from 28 to \qty{57}{\g} (\qty{29}{\g} more), while \ch{KClO3} goes from 3 to \qty{56}{\g} (\qty{53}{\g} more).
+            \item \ch{KCl}: \textcolor{red}{\qty{31}{\g}}; \ch{KClO3}: \textcolor{red}{\qty{5}{\g}}.
+            \item \ch{KCl} at \qty{30}{\celsius}: \textcolor{red}{\qty{37}{\g}}; \ch{KClO3} at \qty{80}{\celsius}: \textcolor{red}{\qty{38}{\g}}.
+            \item \(37 - 31 = \textcolor{red}{\qty{6}{\g}}\) of \ch{KCl}.
+            \item \(38 - 5 = \textcolor{red}{\qty{33}{\g}}\) of \ch{KClO3}.
+            \item At \textcolor{red}{\qty{60}{\celsius}}.
+        \end{enumerate}
     \end{solu}
 \end{exercise}
 
@@ -542,8 +557,8 @@ One of the distinct forms that matter can exist in, such as solid, liquid, gas, 
             xtick={0,20,40,60,80,100, 120, 140, 160},
             ytick={0,20,40,60,80,100,120,140,160},
             minor tick num=3, % Esto crea las líneas pequeñas del grid
-            xlabel={Temperatura ( \unit{\celsius})},
-            ylabel={Solubilidad\vspace*{5pt}\\ \( \left(  \dfrac{\unit{g} \text{of solute}}{\qty{100}{\g} \text{ de agua}} \right) \)},
+            xlabel={Temperature (\unit{\celsius})},
+            ylabel={Solubility\vspace*{5pt}\\ \( \left(  \dfrac{\unit{\g} \text{ of solute}}{\qty{100}{\g} \text{ of water}} \right) \)},
             ylabel style={
                 at={(axis description cs:0.1,1.09)},
                 anchor=south east,
@@ -555,9 +570,9 @@ One of the distinct forms that matter can exist in, such as solid, liquid, gas, 
             xlabel near ticks,
             ]
 
-% NaOH
-            \addplot[draw, black, smooth, thick] coordinates {(0,15) (25,25) (60,40) (100,50) (160,71)};
-            \node[font=\footnotesize, anchor=west] at (axis cs:140,60) {\ch{NaOH}};
+% KClO3
+            \addplot[draw, black, smooth, thick] coordinates {(0,3.3) (10,5.2) (20,7.3) (30,10.1) (40,13.9) (60,23.8) (80,37.5) (100,56.3)};
+            \node[font=\footnotesize, anchor=north west] at (axis cs:70,28) {\ch{KClO3}};
 
 % NaCl
             \addplot[blue, smooth, thick] coordinates {(0,35.7) (20,35.9) (40,36.2) (60,36.5) (80,36.8) (100,37) (160,38)};
