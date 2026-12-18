@@ -1,0 +1,746 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-noquoting]{babel}
+\usepackage[top=2.5cm, left=2.5cm, right=2.5cm, bottom=2.8cm]{geometry}
+\input{paquetes.tex}
+\input{siunix.tex}
+\input{tcolorbox.tex}
+\input{comandos.tex}
+\input{comandos_quimica.tex}
+\usepackage{microtype}
+\usepackage{upgreek}
+
+
+\graphicspath{{images/}}
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Mis colores
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{xcolor} % es necesario cargar el paquete este de color. 
+\input{miscolores.tex}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Cambiar Encabezado
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{lastpage} %Se necesita para la última página.
+\usepackage{fancyhdr}
+    \setlength{\headheight}{43.00pt}
+    \pagestyle{fancy}
+    \fancyhf{}
+    \chead{\negrita{UD 2: Campo Eléctrico}\vspace*{0.3pt}}
+    \rhead{\includegraphics[scale=0.15]{logojoseconde_b.jpg}}
+    \lhead{Dpto. Física y Química\vspace*{0.3pt}}
+    %\cfoot{Página \azuln{\thepage}\ de \azuln{\pageref{LastPage}}}
+    \rfoot{\azuln{\thepage}\ de \azuln{\pageref{LastPage}}}
+    
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Para poner el título
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\title{\textbf{\Huge{UD 2: Campo Eléctrico}}}
+\author{IES José Conde García}
+\date{}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Cambiar los estilos de las secciones
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\usepackage{caption}
+
+
+\DeclareCaptionFont{blue}{\color{blue}}
+\captionsetup{labelformat=parens, labelfont={bf,blue}}
+
+
+\usepackage{titlesec}
+
+
+\titleformat{\section}
+    {\normalfont\Large\sffamily\bfseries\color{darkblue}}
+    {\tcbox[colback=darkblue, colframe=darkblue, coltext=blue!1, on line, boxsep=0pt, left=4pt, right=4pt, top=4pt, bottom=4pt]{\thesection}}{0.5em}{}
+
+
+
+\titleformat{\subsection}
+    {\normalfont\large\sffamily\bfseries\color{darkblue!80}}
+    {\hspace{2mm}\tcbox[colback=darkblue!70, colframe=darkblue, coltext=blue!1, on line, boxsep=0pt, left=4pt, right=4pt, top=4pt, bottom=4pt]{\thesubsection}}{0.5em}{}
+
+\sisetup{%
+    %alsoload = synchem,
+    detect-family,%
+    per-mode = fraction,
+    %per-mode = symbol-or-fraction,
+    output-decimal-marker = {,},
+    inter-unit-product = \cdot,
+    exponent-product = \cdot    
+}
+
+
+
+ \includecomment{anaya}
+% \includecomment{soluciones}
+% \excludecomment{soluciones}
+ \includecomment{enunciados}
+% \excludecomment{enunciados}
+
+\begin{document}
+
+\maketitle
+
+\spacing{1.2}
+
+\tableofcontents
+
+\spacing{1.3}
+
+
+
+\section{Fuerza eléctrica}
+
+\caja{\negrita{Ley de Coulomb: Fuerza eléctrica}: la fuerza de atracción o repulsión ejercida mutuamente por dos cuerpos puntuales cargados es directamente proporcional al producto de sus cargas e inversamente proporcional al cuadrado de la distancia que los separa.
+    \begin{gather*}
+        F = K\; \dfrac{|Q|\;|Q^{\prime}|}{r^2}\separ
+        Siendo:\\
+        K = \text{Constante de Coulomb} = \SI{9.0e9}{\newton\square\metre\per\coulomb^2}\\
+        \text{La constante de Coulomb también la podemos poner como:}\\
+        K = \dfrac{1}{4\pi\varepsilon_0}\\
+        |Q|\text{ y }|Q\prima|\text{ cargas en valor absoluto}\\
+    \end{gather*}
+    En forma vectorial la expresión de la fuerza quedaría:
+    \begin{equation}
+        \vec{F} = K\;\dfrac{Q\;Q\prime}{r^2}\;\vec{u_r}
+    \end{equation}
+}
+
+El \negrita{culombio} es la unidad en el SI de la carga y es la cantidad de carga que pasa, por segundo a través de un conductor por el que circula una intensidad de corriente de un amperio.
+
+Las principales propiedades de las cargas son:
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item La carga se conserva, es decir, no se crea ni se destruye, simplemente pasa de un cuerpo a otro con los electrones.
+    \item La carga está cuantizada, es decir, la cantidad de carga de cualquier cuerpo cargado se siempre múltiplo de la carga del electrón:
+          \begin{equation}
+              |Q| = n|e|
+          \end{equation}
+          Donde:\\
+          $e$, es la carga del electrón y $n$ es un número natural. La carga del electrón es $e=\SI{-1,602e-19}{\coulomb}$
+\end{enumerate}
+
+La constante de Coulomb $K = \SI{9e9}{\newton\square\metre\per\square\coulomb}$ se puede expresar en función de otras magnitudes que caracterizan mejor las propiedades de los medios materiales como \azuln{permitividad dieléctrica del vacío $\varepsilon_0$} y la \azuln{permitividad dieléctrica relativa ($\varepsilon_r$)} siendo $\varepsilon_r = 1$ en el vacío.
+
+Al igual que en el campo gravitatorio, la fuerza eléctrica sigue el principio de superposición
+
+\section{Campo eléctrico}
+
+Análogamente a como se estableció en el campo gravitatorio, el campo eléctrico es indetectable a no ser que se coloque una carga testigo a su alrededor y observemos la fuerza con la que interacciona.
+
+Definimos $\vec{E}$ como la \azuln{intensidad del campo eléctrico}, que se define como la fuerza eléctrica por unidad de carga. Es decir:
+
+\begin{equation}
+    \vec{E} = \dfrac{\vec{F}}{q\prime}\rightarrow \vec{E} = K\; \dfrac{q}{r^2}\vec{u}
+\end{equation}
+
+Al campo eléctrico creado por cargas en reposo se le denomina \azuln{campo electrostático} y será el campo que estudiaremos aquí.
+
+\subsection{Líneas de fuerza del campo eléctrico}
+
+Las líneas de fuerza son aquellas que son tangentes en todo punto al vector del campo electrostático y con el mismo sentido. Estas líneas de fuerza nos dan una imagen gráfica de cómo es el campo vectorial.
+
+Para una carga positiva, las líneas de fuerza son radiales hacia afuera, mientras que si la carga es negativa, son radiales hacia adentro. Por eso las cargas positivas se les llama fuentes del campo eléctrico mientras que las negativas son sumideros.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.5]{lineasfuerzaelectrico.png}
+    \caption{Líneas de fuerza del campo eléctrico}
+    \label{fig:lineasfuerzaselectrico}
+\end{figure}
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.35]{actividadeselectrico1.png}
+    \caption{}
+    \label{fig:actividades1}
+\end{figure}
+
+
+\subsection[Campo eléctrico por varias cargas]{Campo eléctrico creado por una distribución de  discreta de cargas}
+
+El campo eléctrico también sigue el principio de superposición y si por tanto queremos calcular el campo eléctrico creado por varias cargas en un punto determinado, tendremos que calcular el campo eléctrico creado por cada carga y luego sumar los campos eléctricos obtenidos para obtener el campo eléctrico total según:
+
+\begin{equation}
+    \vec{E} = E_1 + E_2 + E_3 + E_3 + \dots = \sum_{i=1}^{i=n} E_i
+\end{equation}
+
+\section{Campo eléctrico como campo conservativo}
+
+Ya sabemos que un campo es conservativo cuando \itblue{el trabajo por las fuerzas del campo al desplazarse desde un punto A hasta un punto B no depende del camino seguido}.
+
+¿Cómo podemos demostrar que el campo eléctrico es un campo conservativo?. Consideremos una carga puntual $Q$, situada en el origen de coordenadas de un sistema cartesiano. Colocamos a continuación una carga $q$ móvil en un punto $P$ definido por el vector de posición $\vec{r}$. Supongamos que la partícula se desplaza desde el punto $A$ hasta el punto $B$. El trabajo realizado por las fuerzas del campo será:
+\begin{gather}
+    W_{A\rightarrow B} = \int_{r_{A}}^{r_{B}} \vec{F}\cdot dr = \int_{r_{A}}^{r_{B}} K\;\dfrac{Qq}{r^3}\; \vec{r}\cdot dr \notag \\
+    W_{A\rightarrow B} = KQq\int_{r_{A}}^{r_{B}} \dfrac{dr}{r^2} = KQq\left[-\dfrac{1}{r}\right]_{r_{A}}^{r_{B}}\notag\separ
+    W_{A\rightarrow B} =KQq\left[\dfrac{1}{r_A}-\dfrac{1}{r_B}\right]
+\end{gather}
+
+\section{Energía potencial eléctrica}
+
+La energía potencial de interacción entre dos cargas eléctricas $Q$ y $q$ situadas a una distancia $r$ la podemos expresar como:
+
+\begin{equation}
+    E_{ep} = K\; \dfrac{Q\;q}{r}
+\end{equation}
+
+En muchas ocasiones, la energía potencial eléctrica se da en $eV$ siendo su equivalencia con los julios la siguiente:
+
+\begin{equation*}
+    \SI{1}{\joule} = \num{1,6e-19}\; \text{eV}
+\end{equation*}
+
+\section{Potencial eléctrico}
+\caja{El \rojon{potencial eléctrico, V} es la energía potencial por unidad de carga eléctrica}
+
+El potencial eléctrico se trata de una magnitud escalar siendo su expresión:
+\begin{gather}
+    V =\dfrac{E_p}{q}\notag\separ
+    \tcboxmath[opteqA]{V = \dfrac{K\;Q}{r} }
+\end{gather}
+Su unidad en el SI es el \azuln{voltio} que corresponde a:
+\begin{equation*}
+    1\; V = \dfrac{1\; \text{J}}{1\; \text{C}}
+\end{equation*}
+
+El potencial eléctrico también sigue el principio de superposición
+
+Si conocemos el potencial en dos puntos A y B, se puede calcular fácilmente el trabajo realizado por el \azuln{campo eléctrico} al desplazar una carga $q$ de uno a otro punto según:
+\begin{gather}
+    W_{A \rightarrow B} = - \Delta E_p = E_p (A) - E_p (B) \notag \separ
+    W_{A \rightarrow B} = q\;V_A - q\;V_B = q\; (V_A-V_B)\notag \separ
+    \tcboxmath[opteqA]{W_{A \rightarrow B} = q\; (V_A-V_B)}
+\end{gather}
+
+Si el trabajo es positivo ($W>0$) entonces el trabajo lo realiza el campo eléctrico y no es necesaria la presencia de fuerzas externas.
+
+Cuando dos partículas cargadas entran en contacto, los potenciales eléctricos de dichas partículas tienen a igualarse.
+
+\subsection{Superficies equipotenciales}
+Se considera otro modo de representar gráficamente el campo eléctrico a partir del concepto de potencial. Basta con definir \azuln{superficie equipotencial}.
+\caja{\rojon{Superficie equipotencial}: lugar geométrico de los puntos en los que el potencial toma el mismo valor}
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{superficies_equipotenciales.png}
+    \caption{Superficies equipotenciales de un campo creado por: a) una carga puntual y b) una distribución lineal infinita y homogénea de carga}
+    \label{fig:superficies_equipotenciales}
+\end{figure}
+
+\subsection{Relación entre V -- E}
+
+En muchas ocasiones es muy útil relación el potencial eléctrico con la intensidad del campo eléctrico. Siendo esta relación:
+
+\begin{gather*}
+    V_A - V_B = \dfrac{W_{A \rightarrow B}}{q}=\int_{r_{A}}^{r_{B}}\dfrac{F}{q}\; dr = \int_{r_{A}}^{r_{B}} E\cdot dr
+\end{gather*}
+Pero teniendo en cuenta que:
+\begin{equation*}
+    \int_{r_{A}}^{r_{B}} dV = V_B - V_A
+\end{equation*}
+resulta que:
+\begin{equation}
+    \tcboxmath[opteqA]{dV = - E\cdot dr}
+\end{equation}
+
+\subsection{Potencial creado por una distribución discreta de cargas}
+Supongamos un conjunto discreto de cargas puntuales $q_1, q_2,\; \dots\;, q_n$ situadas por los vectores de posición $\vec{r}_1, \vec{r}_2,\; \dots\;, \vec{r}_n $ que crean en la posición definida por el vector posición los campos $\vec{E}_1, \vec{E}_2,\; \dots\;, \vec{E}_n $, respectivamente. Si $V_1, V_2,\; \dots\;, V_n $ son los potenciales respectivos el potencial resultante será.
+\begin{equation}
+    V = V_1 + V_2 +\;\dots\; V_n \label{eq:superposicion_potencial}
+\end{equation}
+
+Como podemos ver en la ecuación \eqref{eq:superposicion_potencial} el potencial cumple el principio de superposición.
+
+\section{Flujo del campo eléctrico a través de una superficie. Teorema de Gauss}
+\subsection{Conceptos previos}
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item \negsubro{Vector que caracteriza una superficie elemental}. Toda superficie elemental $ds$ se caracteriza, para su empleo en el cálculo vectorial por el vector $d\vec{s}$ cuyas características son:
+          \begin{enumerate}
+              \item \negrita{Módulo}. Es el área de la superficie. El área de una superficie finita se calcula sumando las áreas de todas las superficies elementales:
+                    \begin{equation}
+                        s = \int_s ds
+                    \end{equation}
+                    Si la superficie es cerrada, se indica como:
+                    \begin{equation}
+                        s = \oint_s ds
+                    \end{equation}
+                    \begin{figure}[H]
+                        \centering
+                        \includegraphics[scale=0.5]{flujoE.png}
+                        \caption{flujo elemental}
+                        \label{fig:flujoelemental}
+                    \end{figure}
+              \item \negrita{Dirección}. Perpendicular a la superficie.
+              \item \negrita{Sentido}. Que puede ser:
+                    \begin{enumerate}
+                        \item Si la superficie es plana, arbitrario pero fijo.
+                        \item Si la superficie no es plana, va dirigido en el sentido de la zona cóncava a la convexa.
+                    \end{enumerate}
+              \item \negsubro{Flujo de un vector a través de una superficie}. Podemos definir el \azuln{flujo elemental ($d\phi$)} del campo a través de dicha superficie al producto escalar:
+                    \begin{equation}
+                        d\phi = \vec{E}\cdot d\vec{s} = E\;ds\; cos\alpha = E\;ds
+                    \end{equation}
+                    quedando por tanto que :
+                    \begin{equation}
+                        d\phi = E\;ds
+                        \label{eq:flujoelemental}
+                    \end{equation}
+                    El \negrita{flujo elemental} representa el número de líneas de campo que atraviesan $ds$
+
+                    Integrando la expresión \eqref{eq:flujoelemental} tendremos que:
+                    \begin{gather}
+                        \phi = E\;s
+                        \text{Si es una esfera tendremos que:}\notag\separ
+                        \phi = E\;4\pi r^2
+                    \end{gather}
+          \end{enumerate}
+\end{enumerate}
+
+\subsubsection{Teorema de Gauss par el campo eléctrico}
+Supongamos una carga puntual $q$ en el origen de coordenadas rodeada de una esfera imaginaria, de radio $r$. El flujo del campo eléctrico a través de la misma es:
+\begin{gather}
+    \phi = \oint_s \vec{E}\cdot d\vec{s} = \oint_s K\;\dfrac{q}{r^2}\vec{u_r}\cdot d\vec{s}\notag\separ
+    \phi = K\;\dfrac{q}{r^2}\; \oint_s d\vec{s} = K\;\dfrac{q}{r^2}\;s_{esfera} = \dfrac{1}{4\pi\varepsilon_0\varepsilon_r}\;\dfrac{q}{r^2}\;4\pi r^2\notag\separ
+    \tcboxmath[opteqA]{\phi = \dfrac{Q}{\varepsilon_0\; \varepsilon_r}}
+\end{gather}
+\section{Aplicaciones del teorema de Gauss}
+\subsection{Calculo del potencial y campo eléctrico creado por una distribución esférica uniforme de carga}
+Sea una esfera de radio $R$, uniformemente cargada con una densidad de carga $\rho$ donde $q$ es la carga total y $V$ es el volumen de la esfera.
+
+Se define densidad cúbica de carga como la carga por unidad de volumen:
+\begin{equation}
+    \rho = \dfrac{dq}{dV}
+\end{equation}
+Siendo su unidad en el SI \si{\coulomb\per\cubic\metre}
+
+Podemos distinguir dos casos: campo y potencial en un punto exterior y campo y potencial en un punto interior.
+
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item \negsubro{Campo y potencial creado en un punto exterior}. Consideremos un punto P situado en el exterior de la distribución de caga a una distancia $r>R$ de su centro. Para calcular la intensidad de su campo eléctrico aplicamos Gauss. 
+    \begin{equation}
+        \phi =\oint_s \vec{E}\cdot d\vec{s} = \dfrac{Q}{\varepsilon_r\varepsilon_0}\label{eq:gauss1}
+    \end{equation}
+    Por simétrica, el módulo de la intensidad del campo toma el mismo valor en todos los puntos de la superficie de Gauss. Ademas, $\vec{E}$ y $d\vec{s}$ son paralelos, ya que el vector intensidad dde campo es perpendicular a la superficie. Tendremos por tanto que:
+    \begin{equation}
+        \oint_s \vec{E} \cdot d \vec{s} = E\; s = E \cdot 4 \pi r^2\label{eq:gauss2}
+    \end{equation}
+    Si igualamos las ecuaciones \eqref{eq:gauss1} y \eqref{eq:gauss2} tendremos que:
+    \begin{equation}
+        \dfrac{Q}{\varepsilon_r\varepsilon_0} = E \cdot 4 \pi r^2
+    \end{equation}
+    Despejamos $E$ y obtendremos que:
+    \begin{equation}
+        E = \dfrac{1}{4\pi\varepsilon_0\varepsilon_r}\;\dfrac{Q}{r^2}\label{eq:gauss_final}
+    \end{equation}
+    Si establecemos que estamos en el vacío, la ecuación \eqref{eq:gauss_final} quedaría como:
+    \begin{equation}
+        E = K\; \dfrac{Q}{r^2}
+    \end{equation}
+
+    \begin{figure}[H]
+        \centering
+        \includegraphics[scale=.5]{campo_electrico_exterior.png}
+        \caption{Campo eléctrico en el exterior de una distribución esférica y homogénea de carga.}
+        \label{fig:campo_electrico_exterior}
+    \end{figure}
+    \item \negsubro{Campo y potencial en un punto interior}. Sea el punto P de la Figura \eqref{fig:gauss_radio_mayorf} situado en el interior de la distribución de carga a una distancia $r<R$ del centro. Para calcular la intensidad del campo eléctrico aplicamos Gauss pero en este caso la superficie de Gauss solo contiene la cantidad de carga $Q_G$ correspondiente a su propio volumen ($V_G$):
+    \begin{equation}
+        Q_G = \rho\; V_G = \rho\; \dfrac{4}{3}\pi r^3\label{eq:densidad_carga}
+    \end{equation}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[scale=0.5]{gauss_radio_mayorf.png}
+        \caption{Campo eléctrico en el interior de una distribución esférica uniforme de carga}
+        \label{fig:gauss_radio_mayorf}
+    \end{figure}
+    Al aplicar Gauss, tendremos la ecuación 
+    $$\phi =\oint_s \vec{E}\cdot d\vec{s} = \dfrac{Q_G}{\varepsilon_r\varepsilon_0} $$ y la ecuación 
+    $$ \oint_s \vec{E} \cdot d \vec{s} = E\; s = E \cdot 4 \pi r^2$$, quedando el resultado de la ecuación:
+    \begin{equation}
+        E = \dfrac{1}{4\pi\varepsilon_r \varepsilon_0}\;\dfrac{Q_G}{r^2}
+    \end{equation} 
+    y teniendo en cuenta Si ahora tenemos en cuenta la ecuación \eqref{eq:densidad_carga} tendremos la expresión:
+    \begin{equation}
+        E = \dfrac{1}{3}\; \dfrac{\rho}{\varepsilon_r \varepsilon_0}\; r
+    \end{equation}
+    Para calcular el potencial tendremos que sustituir la ecuación del campo en eléctrico en la expresión:
+    \begin{equation*}
+        dV = -E\cdot dr
+    \end{equation*}
+    integrando tendremos que:
+    \begin{gather}
+        V = - \int_r^R E\; dr = -\dfrac{1}{3}\;\dfrac{\rho}{\varepsilon_r \varepsilon_0}\;\int_r^R r\; dr \notag \separ 
+        V = -\dfrac{1}{3}\;\dfrac{\rho}{\varepsilon_r \varepsilon_0}\;\left[\dfrac{r^2}{2}\right]_r^R
+    \end{gather}
+    Si operamos y sustituimos $\rho$ por la expresión de la ecuación \eqref{eq:densidad_carga} (en este caso la $r$ que aparece en dicha ecuación es $R$) tendremos que:
+    \begin{equation}
+        V = \dfrac{1}{3}\;\dfrac{\rho}{\varepsilon_r \varepsilon_0}\left(r^2-R^2\right) 
+    \end{equation}
+\end{enumerate}
+
+\newpage
+
+\section{Ejercicios}
+\subsection{Ejercicios fuerza, campo y potencial eléctrico}
+\subsubsection*{Ejercicios Anaya}
+\mybox{} Determina el campo eléctrico en el punto P = (1,4) cm debido a las cargas $q_1 = -5 nC$, situada en A = (1,0) cm, y $q_2 = 2 nC$, situada en B = (-2,2) cm. % Ejercicio anaya pagina 72 ejercicio resuelto
+%ejercicios Anaya últimos
+
+\vspace{6pt}
+\mybox{} Determina la expresión vectorial de la fuerza que se ejerce sobre una carga de \SI{-2}{\micro\coulomb} colocada en el punto A = (–70, 20) cm, debido a una carga de \carga[mc]{-6} en B = (30, 40) cm.
+
+\vspace{6pt}
+\mybox{} Encuentra el campo eléctrico que hay en el punto P = (100, 50) cm debido a una carga de \carga[microc]{-3} colocada en el punto A = (–50, 20) cm. ¿Qué fuerza se ejercerá sobre una carga de \carga[pc]{5} colocada en el punto A?
+
+\vspace{6pt}
+\mybox{} En el punto P = (2, 3) m hay una carga q. ¿De qué valor será esta carga si la componente $x$ del campo eléctrico que crea en el punto (–1, 4) m es 100 N/C?
+
+\vspace{6pt}
+\mybox{} Una carga puntual de  \carga[microc]{2} se encuentra en el punto A (–1, 2), y otra, de \carga[microc]{-2}, en B (2, 2). Calcula el vector campo eléctrico total, E, en el origen si los valores de todas las coordenadas están expresados en metros.
+
+\vspace{6pt}
+\mybox{} Seis cargas se encuentran en los vértices de un hexágono regular de 10 cm de lado como se muestra en la figura ¿Cuánto vale el módulo del campo eléctrico en el punto P si q1 = q2 = q3 = Q, q4 = $2\cdot$ Q y q5 = q6 = –Q, siendo Q = \carga[nc]{2}?
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{ejercicioelectrostatica1.png}
+    \caption{}
+    \label{fig:ejercicioelectrostatica1}
+\end{figure}
+
+\vspace{6pt}
+\mybox{} Sabiendo que la intensidad del campo eléctrico en el punto P es nula, determina razonadamente la relación entre las cargas, $\dfrac{q_1}{q_2}$.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.5]{ejercicioanaya.png}
+    \caption{}
+    \label{fig:ejercicioanaya}
+\end{figure}
+\subsubsection*{Ejercicios Bruño}
+\vspace{6pt}
+\mybox{Página 76 Ejercicio 8}. Se tienen dos esferas cargadas con sendas cargas de valor Q y Q’, de modo que sus centros están separados
+por una distancia r. Debido a que se encuentran en el aire y al hecho de que éste se halla parcialmente ionizado, las esferas se van descargando lentamente. Supongamos que sus cargas se han reducido a la tercera parte
+de las iniciales. ¿A qué distancia deberán colocarse las esferas para que la fuerza de repulsión entre ellas no varíe?
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.5]{08_bruno_fisica.png}
+    \caption{}
+    \label{fig:08_bruno_fisica}
+\end{figure}
+
+\vspace{6pt}
+\mybox{Página 76 Ejercicio 9} Dos cargas se repelen la una a la otra con una fuerza de 10,0 N cuando están separadas 10,0 cm. ¿Cuánto valdrá la fuerza de repulsión entre ellas cuando estén separadas 2,0 cm?
+
+\vspace{6pt}
+\mybox{Página 76 Ejercicio 10} Dos cargas eléctricas, A y B, que se encuentran separadas 3,0 cm, se atraen con una fuerza de \fuerza{4.0e-5}. ¿Cuál sería la fuerza de atracción entre las cargas A y B si se separan una distancia de 9,0 cm?
+
+\vspace{6pt}
+\mybox{Página 76 Ejercicio 11} Dos esferas puntuales iguales están suspendidas de un mismo punto, mediante hilos inextensibles y de masas despreciables de un metro de longitud cada uno. Determina la carga eléctrica que ha de poseer cada una de ellas para que cada hilo forme un ángulo de 30º con la vertical. ¿Cuál es la tensión del hilo?
+
+\negrita{Datos:} masa de cada esfera, 10 g; $\ctecoulomb$ $g = \aceleracion{10}$; $\cos \ang{30} = 0,866$
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.5]{11_bruno_fisica.png}
+    \caption{}
+    \label{fig:11_bruno_fisica}
+\end{figure}
+
+\vspace{6pt}
+\mybox{Página 76 Ejercicio 12} Colocada y fija sobre las paredes interiores de un tubo muy largo, en una región del espacio donde no existe influencia de ningún otro campo gravitatorio ni eléctrico y aislada del tubo, se tiene una esfera uniformemente cargada con carga positiva. Se dispone de otra esfera idéntica a la anterior e igualmente cargada, que se introduce por el otro extremo del tubo y se observa que la segunda esfera permanece en equilibrio en todas las posiciones. ¿Qué relación hay entre la carga y la masa de las esferas? (No existe rozamiento).
+
+\negrita{Datos:} $\ctecoulomb$; $G = \gravitacion $
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.5]{12_bruno_fisica.png}
+    \caption{}
+    \label{fig:12_bruno_fisica}
+\end{figure}
+
+
+\vspace{6pt}
+\mybox{Página 76 Ejercicio 13} Dos cargas eléctricas en reposo de valores $q_1 = \carga[microc]{2.0}$ y $q_2 = \carga[microc]{-2.0}$ están situadas en los puntos (0, 2,0) y (2,0, 0), respectivamente, estando las distancias en metros: Determina:
+\begin{enumerate}[label=\letraminuscula]
+    \item La intensidad del campo eléctrico creado por esta distribución de cargas en el punto A de coordenadas (3,0, 0).
+    \item El potencial en el citado punto A y el trabajo necesario para llevar una carga de \carga[microc]{3.0} desde dicho punto hasta el origen de coordenadas.
+\end{enumerate}
+
+\negrita{Datos:} $\ctecoulomb$
+
+\newpage
+\subsection{Ejercicios EvAU CLM}
+\setcounter{ejercicio}{0}
+\vspace{6pt}
+\mybox{Año 2022} Tres cargas están situadas en los vértices de un triángulo rectángulo como indica la figura.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.5]{evau2022.png}
+    \caption{}
+    \label{fig:evau2022}
+\end{figure}
+\begin{enumerate}[label=\letraminuscula]
+    \item Determina la energía potencial electrostática de la carga $q_3$.
+    \item Calcula la fuerza que siente la carga $q_2$ y su módulo $|\vec{F}|$.
+    \item ¿Cuánto trabajo costaría llevar la carga $q_3$ desde su ubicación inicial (A) a la ubicación alternativa (B)? Indica si sería necesaria una fuerza externa para ello.
+\end{enumerate}
+\negrita{Datos}: $q_1 = \carga[mc]{2}$; $q_2 = \carga[mc]{-1}$; $q_3 = \carga[mc]{-5}$; $\ctecoulomb$
+
+\vspace{6pt}
+\mybox{Año 2022} Los centros de dos esferas metálicas de radios R\subin{1} = \distancia[cm]{2.5} y R\subin{2} = \distancia[cm]{4} están separados una distancia d = \distancia[m]{0.2}. La primera tiene una carga de \carga[c]{3e-6} y la segunda de \carga[c]{-6e-6}.
+\begin{enumerate}[label=\letraminuscula]
+    \item Determina el potencial eléctrico de cada una y la fuerza con que interaccionan, aclarando si es atractiva o repulsiva. A continuación, realizamos una conexión eléctrica entre ellas haciendo que se toquen y llevándolas de nuevo tras el contacto a sus posiciones originales.
+    \item Explica qué ocurre cuando se tocan y determina el potencial final de cada una.
+    \item Determinar la carga final de cada una.
+\end{enumerate}
+\negrita{Dato:} $\ctecoulomb$.
+
+\vspace{6pt}
+\mybox{Año 2021} Tenemos una carga $q_1$ = \carga[mc]{1} en el punto (5,0) \si{\metre} y otra $q_2=$ \carga[mc]{4} en el punto (0,2) m como indica el esquema.  
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.5]{3_evau_campo_electrico.png}
+    \caption{}
+    \label{fig:3_evau_campo_electrico}
+\end{figure}
+\begin{enumerate}[label=\letraminuscula]
+    \item Determinar la fuerza total que experimentará la carga $q_3= \carga[mc]{-8}$ situada en el origen de coordenadas. 
+    \item Calcular la energía potencial del conjunto.
+    \item Si añadimos un campo eléctrico externo de módulo E = \num{5e7} V/m dirigido en la dirección negativa del eje $X$, determinar el nuevo valor de la fuerza que siente $q_3$.
+\end{enumerate}
+\negrita{Datos:} \ctecoulomb.
+
+\vspace{6pt}
+\mybox{Año 2021} Un electrón se introduce en un campo eléctrico uniforme y pasa de estar en reposo a adquirir una velocidad de \velocidad[ms]{3e5}. Calcula la diferencia de potencial que ha provocado dicho incremento de velocidad. \negrita{Datos:} $m_e= \masa[kg]{9.1e-31}$; $q_e =\carga[c]{1.6e-19}$.
+
+
+\vspace{6pt}
+\mybox{Año 2021} Una esfera de \masa[g]{200} de masa cargada con una carga de módulo \carga[microc]{40}, cuelga de un hilo ideal de masa despreciable. Se conecta en la región un campo eléctrico horizontal $E = \num{2e5} \si{\volt\per\metre}$ como muestra el esquema y la esfera se mueve a la izquierda hasta topar con una pared, que ejercerá sobre la esfera una fuerza normal N. El ángulo que forma la cuerda con la horizontal es $\theta$ = \ang{30}. a) Realiza un esquema razonado con las fuerzas presentes en el sistema y determina razonadamente el signo de la carga de la esfera. b) Escribe las ecuaciones de la  estática para este problema y obtén el valor de la tensión y de la reacción normal de la pared. c) ¿Para qué valor del campo eléctrico la esfera deja de tocar la pared?
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.65]{evau2021electrico.png}
+    \caption{}
+    \label{fig:evau2021electrico}
+\end{figure}
+
+\vspace{6pt}
+\mybox{Año 2021} Dadas las cargas de la figura, de valores $q_ 1 = q_2 = q_3= 2$ mC y las superficies $SA$ y $SB$, calcular razonadamente: a) El flujo del campo eléctrico creado por las tres cargas a través de la superficie SA. b) El flujo del campo eléctrico creado por la carga $q_1$ a través de $S_A$. c) El flujo del campo eléctrico creado por la carga $q_1$ a través de $S_B$. \negrita{Datos:} $\varepsilon_0 = \SI{8,85e-12}{\square\coulomb\per\newton\square\metre}$
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.65]{evau2021electricob.png}
+    \caption{}
+    \label{fig:evau2021electrico2}
+\end{figure}
+\vspace{6pt}
+\mybox{Año 2020} Tres cargas puntuales de valores $+q$, $+2q$ y $-4q$ están fijas en los vértices de un triángulo isósceles de lado d = \distancia[cm]{10} tal como se muestra en la figura. La energía potencial electrostática del conjunto de las tres cargas es igual a $U = \energia[j]{-9e-3}$. La constante de la ley de Coulomb es $\ctecoulomb$ . Calcular: a) El valor de la carga q. b) El potencial en el punto medio del segmento que une las dos cargas positivas. c) El módulo y dirección del campo eléctrico en el punto medio del segmento que une las dos cargas positivas. Indicar la dirección y sentido mediante un diagrama apropiado.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{campoelectrico7evau.png}
+    \caption{}
+    \label{fig:campoelectrico7evau}
+\end{figure}
+
+\vspace{6pt}
+\mybox{Año 2020} Las líneas equipotenciales de un campo eléctrico estático presentadas en el esquema están rotuladas en voltios. a) Dibujar el vector campo eléctrico en los puntos a y b. Explicar su dirección y sentido. b) ¿En cuál de los dos puntos a o b debe ser mayor el valor del campo eléctrico? ¿Por qué?
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.95]{campoelectrico8evau.png}
+    \caption{}
+    \label{fig:campoelectrico8evau.png}
+\end{figure}
+
+\vspace{6pt}
+\mybox{Año 2020} Tenemos dos esferas metálicas aisladas y muy alejadas entre sí, de radios R (esfera 1) y 2R (esfera 2). La esfera 1 está inicialmente cargada con 20 nC y la esfera 2 está inicialmente descargada. Sabemos que el campo eléctrico en la superficie de la esfera 1, mientras que está aislada, es de 18000 V /m. En cierto momento se rompe el aislamiento de las dos esferas conectándolas mediante un conductor muy fino (puede suponerse que este conductor no almacena ninguna carga). Se pide
+\begin{enumerate}[label=\letraminuscula]
+    \item Calcular el potencial de la esfera 1 cuando se encontraba aislada.
+    \item Calcular la carga en cada esfera después de conectarlas.
+    \item Calcular el campo eléctrico en la superficie de la esfera 2 después de conectarlas.
+\end{enumerate}
+\negrita{Datos:} Constante de la ley de Coulomb $\ctecoulomb$; $\carga[nc]{1} = \carga[c]{1e-9}$
+
+\vspace{6pt}
+\mybox{Año 2019} Una pequeña bolita cargada de masa 0.50 g, situada dentro de un campo eléctrico uniforme vertical que apunta hacia arriba, se mantiene en equilibrio mediante un hilo tenso muy ligero que la sujeta desde abajo (ver esquema).
+\begin{enumerate}[label=\letraminuscula]
+    \item Explicar razonadamente si la carga de la bolita es positiva o negativa.
+    \item Cuando el campo eléctrico aplicado es 2500 V /m, se mide tensión del hilo y el valor es \fuerza{4.51e-2}. ¿Cuál es la carga de la bolita?
+    \item ¿Hasta qué valor puede reducirse el campo eléctrico sin que la bolita caiga? Explicar razonadamente.
+\end{enumerate}
+Se valorará el uso de esquemas adecuados para ilustrar las explicaciones. \negrita{Datos}Aceleración de la gravedad $g=\aceleracion{9.8}$
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{16_campo_electrico_campillo.png}
+    \caption{}
+    \label{fig:16_campo_electrico_campillo}
+\end{figure}
+
+\vspace{6pt}
+\mybox{Año 2019} Tenemos tres cargas positivas fijas, cada una de ellas de \carga[microc]{1}, colocadas tal y como se indica en la figura y donde $a = \distancia[m]{3}$.
+\begin{enumerate}[label=\letraminuscula]
+    \item ¿Cuánto vale el potencial eléctrico en el punto (a, 0)?
+    \item ¿Qué carga negativa tendríamos que fijar en el punto (a, 0), para que manteniendo todas las cargas en sus posiciones, el campo eléctrico en el origen de coordenadas (0,0) fuese el doble que cuando no estaba la carga negativa?
+    \item Una vez que las cuatro cargas están en su posición, calcular la fuerza que las otras tres ejercen sobre la carga positiva situada en ( a, 0).
+\end{enumerate}
+\negrita{Datos:} (En todos los cálculos que involucren magnitudes vectoriales hay que indicar módulo, dirección y sentido) $\ctecoulomb$
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{19_campo_electrico_campillo.png}
+    \caption{}
+    \label{fig:19_campo_electrico_campillo}
+\end{figure}
+
+
+\vspace{6pt}
+\mybox{Año 2018} A la vista del mapa de líneas equipotenciales de la figura, explicar razonadamente a cuál de los puntos a, b, c corresponde el mayor valor del campo eléctrico (no se pide ningún cálculo cuantitativo, solo cualitativo). Indicar cuál será su sentido en aquel punto donde el valor del campo sea mayor.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.65]{10_campo_electrico_campillo.png}
+    \caption{}
+    \label{fig:10_campo_electrico_campillo}
+\end{figure}
+
+\vspace{6pt}
+\mybox{Año 2018} Tres cargas puntuales están dispuestas en forma de T alrededor del origen de coordenadas. Las posiciones de las tres se indican en la figura (distancias en metros). Los valores de las cargas $1$ y $2$ son respectivamente $q_1=\carga[microc]{10}$ y $q_2 = \carga[microc]{-12} $.
+\begin{enumerate}[label=\letraminuscula]
+    \item Si el potencial eléctrico en el origen de coordenadas es igual a cero, calcular el valor y signo de $q_3$.
+    \item Calcular el campo eléctrico en el origen de coordenadas (módulo, dirección y sentido).
+    \item Calcular el trabajo para trasladar una carga de prueba de \carga[microc]{0.01} desde el punto (0,0) hasta el punto $(0,+\dfrac{1}{2})$
+\end{enumerate}.
+\negrita{Datos}: $\ctecoulomb$
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{11_campo_electrico_campillo.png}
+    \caption{}
+    \label{fig:11_campo_electrico_campillo}
+\end{figure}
+
+\vspace{6pt}
+\mybox{Año 2018} Una pequeña bola de masa m = 20 g se ha situado colgando de un hilo dentro de un campo eléctrico uniforme E = 2450 V/m, horizontal y dirigido de izquierda a derecha (véase esquema). La bola se mantiene en la posición indicada, y tiene una carga eléctrica neta que debemos determinar. El ángulo que formación la vertical el hilo que la sostiene es de \ang{26.1}. a) Observando la disposición de la figura, explicar razonadamente cuál es el signo de la carga. Se valorará un esquema de fuerzas adecuado. b) Calcular el valor de la carga y la tensión del hilo que la sostiene. Aceleración de la gravedad g = \aceleracion{9.8}. c) ¿Qué valor debería tener el campo eléctrico para que el ángulo del hilo con la vertical fuese \ang{45}? En este aso, ¿Cuál sería la tensión del hilo?
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{13_campo_electrico_campillo.png}
+    \caption{}
+    \label{fig:13_campo_electrico_campillo}
+\end{figure}
+
+
+
+\vspace{6pt}
+\mybox{Año 2017} Dos cargas negativas $-q$ y dos cargas positivas $+q$ están alineadas manteniendo posiciones fijas (véase esquema adjunto). Las distancias entre cargas adyacentes son iguales. Explicar razonadamente en cuál de los tres puntos señalados A, B o C será mayor el potencial eléctrico. Cada uno de los puntos A, B, C está situado a igual distancia de sus dos
+cargas vecinas.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{02_campo_electrico_campillo.png}
+    \caption{}
+    \label{fig:02_campo_electrico_campillo}
+\end{figure}
+
+\vspace{6pt}
+\mybox{Año 2017} En el laboratorio de física tenemos dos pequeñas esferas cargadas,cuyos radios respectivos son 2 m y 8 m, que tienen igual carga q0 = +2 mC. Las esferas están colocadas en posiciones fijas, siendo la distancia de centro a centro entre ellas igual a 5 m.  a) Las dos esferas se conectan usando un hilo conductor muy fino. Calcular la carga y el potencial de cada esfera después de conectarlas. b) Calcular el campo eléctrico en el punto medio del segmento que las separa después desconectarlas. c) Calcular la fuerza repulsiva entre ellas después de conectarlas.
+\negrita{Datos}: $\ctecoulomb$
+
+\vspace{6pt}
+\mybox{Año 2017} Tres cargas están colocadas en fila, siendo negativa la situada a la izquierda y positiva la de la derecha. Ambas son de igual valor $q_0$. La tercera carga es $q$ y está situada entre las otras dos (véase esquema). Sabiendo que el potencial eléctrico en el punto P es igual a cero: a) Determinar el signo de la carga q y su valor en función de $q_0$. b) Explicar qué sentido tiene el campo eléctrico en el punto P.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.5]{06_campo_electrico_campillo.png}
+    \caption{}
+    \label{fig:06_campo_electrico_campillo}
+\end{figure}
+
+\vspace{6pt}
+\mybox{Año 2017} En el laboratorio de física tenemos una pequeña bola de 50 g de masa que está cargada eléctricamente con una carga q y se encuentra suspendida del techo mediante un hilo aislante. En este laboratorio se dispone de un sistema que permite establecer un campo eléctrico en la dirección que se prefiera, horizontal o vertical.
+\begin{enumerate}
+    \item Cuando establecemos un campo eléctrico de 200 V/m en la dirección del eje X positivo, el ángulo del hilo con la vertical es \ang{9.1} (véase figura). Hallar la carga q de la bola y su signo.
+    \item Cuando se anula el campo en la dirección horizontal y en su lugar se establece un campo eléctrico en la dirección vertical, la tensión del hilo es igual a la mitad del peso de la bola. Calcular el valor de este campo vertical y su sentido.
+    \item ¿Qué campo hay que establecer, y en qué sentido, para que la tensión del hilo sea igual a cero? Tómese la aceleración de la gravedad $g = \aceleracion{10}$
+\end{enumerate}
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{07_campo_electrico_campillo.png}
+    \caption{}
+    \label{fig:07_campo_electrico_campillo}
+\end{figure}
+
+\newpage
+\section*{Ejercicios EvAU. No resueltos}
+
+\vspace{6pt}
+\mybox{Año 2016} La figura representa las líneas de un campo eléctrico creado por dos cargas fijas en sus posiciones respectivas. Explíquese razonadamente si las siguientes afirmaciones son verdaderas o falsas:
+\begin{enumerate}[label=\letramayuscula]
+    \item Si una tercera carga se mueve a lo largo de la trayectoria cerrada indicada por el óvalo de la figura, con salida y llegada en el mismo punto, el trabajo total será positivo, ya que dicha trayectoria se encuentra más cerca de la carga positiva.
+    \item Si una tercera carga se mueve a lo largo de la trayectoria cerrada indicada por el rectángulo de la figura, con salida y llegada en el mismo punto, el trabajo total será negativo, ya que dicha trayectoria se encuentra más cerca de la carga negativa.
+\end{enumerate}
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{20_campo_electrico.png}
+    \caption{}
+    \label{fig:20_campo_electrico}
+\end{figure}
+
+\vspace{6pt}
+\mybox{Año 2016} Dos cargas puntuales del mismo valor y signos opuestos están separadas por una distancia de \distancia[cm]{100}. En el punto intermedio situado a 40 cm de la carga de la izquierda el campo eléctrico tiene la orientación mostrada en la figura y su valor es 4680 N/C. Se pide:
+\begin{enumerate}[label=\letraminuscula]
+    \item Explicar razonadamente cuál es el signo de cada carga y calcular el valor de dicha carga. Se valorará un esquema apropiado.
+    \item Calcular la diferencia de potencial entre el punto intermedio situado a 40 cm de la carga de la izquierda y otro punto intermedio situado a 40 cm de la carga de la derecha.
+    \item Calcular la energía potencial electrostática de estas dos cargas. ¿Cómo interpretamos su signo?
+\end{enumerate}
+\negrita{Datos}. $\ctecoulomb$
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{21_campo_electrico.png}
+    \caption{}
+    \label{fig:21_campo_electrico}
+\end{figure}
+
+\vspace{6pt}
+\mybox{Año 2015} Dos pequeñas esferas de la misma carga $q$ y \masa[g]{5} de masa cada una se cuelgan suspendidas del mismo punto mediante hilos iguales de masa despreciable e igual longitud L = \distancia[cm]{75}. Calcula cuál debe ser el valor de la carga para que los hilos formen entre sí \ang{60} al alcanzar el equilibrio. ¿Cuál es entonces el valor de la fuerza de repulsión entre las bolitas y la tensión de cada hilo?
+\negrita{Datos:} $\ctecoulomb$, $g = \aceleracion{9.8}$
+
+\vspace{6pt}
+\mybox{Año 2015} Tenemos tres partículas cargadas $q_1 = \carga[microc]{-20}$, $q_2 = \carga[microc]{40}$ y $q_3 = \carga[microc]{-15}$, situadas en los puntos de coordenadas A (2,0), B (4,0) y C (0,3), respectivamente. Calcula, sabiendo que las coordenadas están expresadas en metros:
+\begin{enumerate}[label=\letraminuscula]
+    \item El valor del campo eléctrico en el origen de coordenadas
+    \item El potencial eléctrico en el punto D (4,3)
+    \item El trabajo realizado por el campo para llevar una carga de \carga[microc]{10} desde el origen de coordenadas al punto D
+\end{enumerate}
+\negrita{Datos}: $\ctecoulomb$
+
+\vspace{6pt}
+\mybox{Año 2015} Tres puntos alineados A, B y C tienen un potencial de 20 V, 25 V y 30 V respectivamente. Si se coloca una carga negativa en el punto intermedio B y se la deja evolucionar libremente, deduce hacia dónde se moverá espontáneamente dicha carga, hacia el punto A o hacia el punto C.
+
+\vspace{6pt}
+\mybox{Año 2015} Se tienen dos esferas conductoras de radios 4.5 cm y 9 cm, aisladas entre sí y separadas una distancia de 100 m entre sus centros. Las dos esferas tienen inicialmente la misma carga $q0$.
+\begin{enumerate}[label=\letraminuscula]
+    \item Sabiendo que el potencial en el punto medio de la distancia que las separa es 3.6 V, calcular la carga q0 y el
+          potencial de cada esfera.
+    \item Si las dos esferas se ponen en contacto mediante un hilo conductor muy fino cuya capacidad de almacenar carga puede despreciarse, calcular el potencial final al que quedan ambas esferas y la carga de cada una de ellas. Explicar cuál es el fundamento físico en que nos basamos para hacer los cálculos correspondientes.
+\end{enumerate}
+\negrita{Datos:} $\ctecoulomb$
+
+\vspace{6pt}
+\mybox{Año 2014} El campo eléctrico originado por una configuración estática de carga eléctrica es conservativo. ¿Qué quiere decir esta afirmación? ¿Qué relación tiene con el potencial eléctrico.
+
+\vspace{6pt}
+\mybox{Año 2014} Consideremos los puntos 1 y 2 de la figura, situados sobre la mediatriz del eje de un dipolo eléctrico (dos cargas puntuales del mismo valor y distinto signo). Explicar razonadamente qué dirección y sentido tendrá el campo eléctrico en cada uno de esos puntos y en cuál de los dos será mayor su módulo (acompañar la explicación de un diagrama indicando dirección y sentido en cada caso).
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{27_campo_electrico.png}
+    \caption{}
+    \label{fig:27_campo_electrico}
+\end{figure}
+
+\vspace{6pt}
+\mybox{Año 2013} Una carga eléctrica $q_1 =\carga[c]{2e-5}$ se encuentra a 6 m de otra carga $q_2$ que ejerce sobre ella una fuerza repulsiva de \fuerza{0.025}. Ambas cargas se encuentran fijas en sus posiciones de modo que no pueden moverse. $\ctecoulomb$
+\begin{enumerate}[label=\letraminuscula]
+    \item Calcular el campo eléctrico en el punto medio del segmento que une las dos cargas. Indicar mediante un esquema su dirección y su sentido.
+    \item Calcular la energía potencial electrostática del sistema formado por las dos cargas y el potencial en el  punto medio del segmento que las une.
+    \item Determinar el trabajo necesario para llevar hasta el punto medio del segmento que une a $q_1$ y $q_2$ una tercera carga $q_3 =\carga[c]{1e-8}$ procedente del infinito. ¿Qué signo tiene este trabajo y cómo se interpreta?
+\end{enumerate}
+
+
+\end{document}

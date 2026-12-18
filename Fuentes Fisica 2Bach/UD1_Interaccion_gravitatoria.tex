@@ -1,0 +1,886 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-noquoting]{babel}
+\usepackage[top=2.5cm, left=2.5cm, right=2.5cm, bottom=2.8cm]{geometry}
+\input{paquetes.tex}
+\input{siunix.tex}
+\input{tcolorbox.tex}
+\input{comandos.tex}
+\input{comandos_quimica.tex}
+\usepackage{microtype}
+\usepackage{upgreek}
+
+
+\graphicspath{{images/}}
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Mis colores
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{xcolor} % es necesario cargar el paquete este de color. 
+\input{miscolores.tex}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Cambiar Encabezado
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{lastpage} %Se necesita para la última página.
+\usepackage{fancyhdr}
+    \setlength{\headheight}{43.00pt}
+    \pagestyle{fancy}
+    \fancyhf{}
+    \chead{\negrita{UD 1: Interacción Gravitatoria}\vspace*{0.3pt}}
+    \rhead{\includegraphics[scale=0.15]{logojoseconde_b.jpg}}
+    \lhead{Dpto. Física y Química\vspace*{0.3pt}}
+    %\cfoot{Página \azuln{\thepage}\ de \azuln{\pageref{LastPage}}}
+    \rfoot{\azuln{\thepage}\ de \azuln{\pageref{LastPage}}}
+    
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Para poner el título
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\title{\textbf{\Huge{UD 1: Interacción Gravitatoria}}}
+\author{IES José Conde García}
+\date{}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Cambiar los estilos de las secciones
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\usepackage{caption}
+
+
+\DeclareCaptionFont{blue}{\color{blue}}
+\captionsetup{labelformat=parens, labelfont={bf,blue}}
+
+
+\usepackage{titlesec}
+
+
+\titleformat{\section}
+    {\normalfont\Large\sffamily\bfseries\color{darkblue}}
+    {\tcbox[colback=darkblue, colframe=darkblue, coltext=blue!1, on line, boxsep=0pt, left=4pt, right=4pt, top=4pt, bottom=4pt]{\thesection}}{0.5em}{}
+
+
+
+\titleformat{\subsection}
+    {\normalfont\large\sffamily\bfseries\color{darkblue!80}}
+    {\hspace{2mm}\tcbox[colback=darkblue!70, colframe=darkblue, coltext=blue!1, on line, boxsep=0pt, left=4pt, right=4pt, top=4pt, bottom=4pt]{\thesubsection}}{0.5em}{}
+
+\sisetup{%
+    %alsoload = synchem,
+    detect-family,%
+    per-mode = fraction,
+    %per-mode = symbol-or-fraction,
+    output-decimal-marker = {,},
+    inter-unit-product = \cdot,
+    exponent-product = \cdot    
+}
+
+
+
+
+ \includecomment{soluciones}
+% \excludecomment{soluciones}
+
+
+\begin{document}
+
+\maketitle
+
+\spacing{1.2}
+
+\tableofcontents
+
+\spacing{1.3}
+
+
+\section{Leyes de Kepler}
+
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item \textbf{1º Ley de Kepler} (ley de las órbitas): Los planetas se mueven en órbitas elípticas alrededor del Sol, que está situado en uno de los fotos de la elipse.
+          \begin{figure}[H]
+              \centering
+              \includegraphics[scale=0.5]{1leykepler.png}
+              \caption{1º Ley de Kepler}
+              \label{fig:1leykepler}
+          \end{figure}
+    \item \textbf{2º Ley de Kepler} (ley de las áreas): En su movimiento (planeta), el radio vector de los planetas con respecto al sol barre áreas iguales en tiempos iguales.
+          \begin{figure}[H]
+              \centering
+              \includegraphics[scale=0.5]{2leykepler.png}
+              \caption{2º Ley de Kepler}
+              \label{fig:2leykepler}
+          \end{figure}
+    \item \textbf{3º Ley de Kepler} (ley de los periodos) : Los cuadrados de los periodos orbitales de los planetas son proporcionales a los cubos de sus distancias medidas al sol:
+          \begin{equation}
+              T^2=k r^3
+          \end{equation}
+          
+          Demostración del valor de $K$:
+
+              \begin{gather*}
+                  F_G = m\;a_c\\[2mm]
+                  F_G = m\frac{v^2}{r}\notag\\[2mm]
+                  G\; \frac{M m}{r^2} = m\; \omega^2 r\notag\\[2mm]
+                  \text{si } \omega = \frac{2\pi}{T}\notag\\[2mm]
+                  G\; \frac{M m}{r^2} = m\; \frac{4\pi^2}{T^2}r\notag\\[2mm]
+                  \text{Reorganizando}\notag\\[2mm]
+                  \frac{T^2}{r^3} = \frac{4\pi^2}{GM}\label{eq:3kepler}\\[2mm]
+                  k = \frac{4\pi^2}{GM}\notag
+              \end{gather*}
+\end{enumerate}
+
+\section{Ley de Gravitación Universal}
+
+\caja{Dos cuerpos materiales experimentan una fuerza de interación gravitatoria de atracción mutua directamente proporcial al producto de sus masas e inversamente proporcional al cuadrado de la distancia que los separa.
+    \begin{equation}
+        \overrightarrow{F_g} = - G \dfrac{M\cdot m}{r^2}\cdot \vec{u_r}
+    \end{equation}
+    Siendo $G$ la constante de gravitación universal que tiene como valor $G = \num{6.673e-11}\; \dfrac{N\; m^2}{kg^2}$\\
+    $\vec{u_r}$ = vector unitario (módulo la unidad) con la dirección y sentido de r, es decir la distancia entre ambas masas.
+}
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.5]{fuerza_gravitatoria.png}
+    \caption{Fuerza gravitatoria entre M y m}
+\end{figure}
+
+\section{Campo Gravitatorio}
+
+\subsection{Concepto de Campo}
+
+\caja{\textbf{Definición de Campo}: región en el espacio donde se aprecia los efectos de una perturbación producida por un cuerpo que afecta a otros cuerpos que tienen la misma propiedad}
+
+Dependiendo del tipo de magnitud tendremos:
+
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item Campos escalares. Magnitud escalar como por ejemplo presión, temperatura \dots
+    \item Campos vectoriales. Magnitud vectorial, campo gravitatorio, electromagnético \dots
+\end{enumerate}
+
+\subsection{Campo gravitatorio creado por masas puntuales}
+El campo gravitatorio es la región en el espacio que es perturbado por la presencia de una masa.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.5
+    ]{campo_gravitatori_2o.png}
+    \caption{Campo gravitatorio creado por una masa}
+    \label{fig:campo_graviatorio_2}
+\end{figure}
+\subsection{Intensidad del campo gravitatorio}
+Consideremos una masa $M$ que perturba las propiedades del espacio creando así un campo gravitatorio. Este campo gravitatorio se manifiesta cuando una partícula testigo $m$ se sitúa en él a una distancia $r$ del centro de $M$ y sobre ella actúa una fuera gravitatoria dada por la expresión:
+
+\begin{equation*}
+    \overrightarrow{F_g} = - G \dfrac{M\cdot m}{r^2}\cdot \vec{u_r}
+\end{equation*}
+
+Definición de intensidad de campo gravitatorio ($\vec{g}$)
+
+    Se define la intensidad del campo gravitatorio $\vec{g}$ en un punto, como la fuerza que actúa sobre la unidad de masa colocada en dicho punto.
+
+    \begin{gather*}
+        \vec{g} = \dfrac{\vec{F_g}}{m} = \dfrac{-G\cdot \dfrac{M\cdot \cancelred{m}}{r^2}}{\cancelred{m}}  = -G\cdot\dfrac{M}{r^2}\cdot \vec{u_r}= -G\cdot\dfrac{M}{r^2}\cdot \vec{u_r}
+    \end{gather*}
+
+    Quedando por tanto la expresión de $\vec{g}$ como:
+
+    \begin{equation*}
+        \vec{g} = -G\cdot\dfrac{M}{r^2}\cdot \vec{u_r}
+    \end{equation*}
+
+
+A la fuerza de atracción gravitatoria también se le puede llamar \blueremark{peso}
+
+\begin{equation}
+    \overrightarrow{F_g} = m\cdot \vec{g}
+\end{equation}
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.5]{campo_gravitatorio.png}
+    \caption{Campo gravitatorio}
+    \label{fig:campo_gravitatorio}
+\end{figure}
+\subsubsection{Características del campo gravitatorio}
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item $\vec{g}$ es una magnitud vectorial.
+    \item Todos los puntos que estén a una misma distancia de la masa central tendrán el mismo valor de $\vec{g}$
+    \item La distancia se toma siempre desde el centro de la masa. Se considera como masa puntual.
+    \item $\vec{g}$ decrece con la distancia ya que es inversamente proporcional a su cuadrado.
+    \item El signo negativo indica que el campo se dirige hace la masa que crea el campo.
+    \item Si sobre una partícula actúan simultáneamente varios campos gravitatorios, el campo total es igual a la suma vectorial de los campos individuales (\textbf{principio de superposición})
+          \begin{equation*}
+              \vec{g_T} = \sum\vec{g_i}
+          \end{equation*}
+\end{enumerate}
+\subsection{Campo gravitatorio terrestre}
+El campo gravitatorio que ejerce la Tierra sobre cualquier cuerpo tendrá por tanto la expresión:
+\begin{equation*}
+    \vec{g} = -G\; \dfrac{M_T}{r^2}
+\end{equation*}
+por lo tanto la expresión del campo gravitatorio en la superficie de la tierra será:
+\begin{equation*}
+    \vec{g_0} = -G\; \dfrac{M_t}{R_T^2}
+\end{equation*}
+\subsubsection{Variación del campo gravitatorio terreste con la altura}
+
+Para determinar el valor del campo gravitatorio variando la altura. Calcularemos el valor del campo gravitatorio para distancias mayores al radio de la tierra y a distancias menores del radio de la tierra y para ello usaremos el teorema que Gauss que dice:
+
+Teorema de Gauss
+
+    El flujo ($\Phi$) del campo gravitatorio a través de una superficie cerrada es proporcional a la masa que crea el campo contenida en el volumen encerrado por la superficie.
+    \begin{gather*}
+        \Phi = \underbrace{\int_s \vec{g}\cdot d\vec{s} = g\cdot s\cdot \cancelto{-1}{\cos{\ang{180}}}}_{\text{producto escalar}} = - g\cdot s = -g\cdot 4\cdot\pi\cdot r^2\\[2mm]
+        \Phi = - g\cdot 4 \cdot \pi\cdot r^2
+    \end{gather*}
+
+    También sabemos que:
+
+    \begin{equation*}
+        \Phi = -4\cdot\pi\cdot G\cdot M_{int}
+    \end{equation*}
+
+    Si cambiamos ambas expresiones tendremos:
+    
+    \begin{gather}
+        -g\cdot 4\cdot\pi\cdot r^2 = -4\cdot\pi\cdot G\cdot M_{int}\\[2mm]
+        \text{Reorganizando términos tendremos que}\\[2mm]
+        g = G \cdot \dfrac{M_{int}}{r^2}\label{eq:gauss_gravedad}
+    \end{gather}
+
+    \begin{enumerate}[label=\numberballmDarkTeal]
+        \item Si $r>R_T$ entonces la masa interna será la masa total de la tierra quedando la expresión:
+              \begin{equation}
+                  g = G \cdot \dfrac{M_{T}}{r^2}
+              \end{equation}
+        \item Si $r<R_T$ entonces la masa interna no es la masa total de la tierra y por tanto tenemos que calcularla sabiendo que:
+              \begin{gather}
+                  M_{int} = \rho_{Tierra} \cdot V_{int} = \rho_{Tierra} \cdot \dfrac{4}{3}\cdot \pi \cdot r^3 \separ
+                  \text{sabemos que la densidad de la tierra sería}\separ
+                  \rho_{Tierra} = \dfrac{M_T}{V_T} = \dfrac{M_T}{\dfrac{4}{3}\cdot \pi\cdot R_T^3}\separ
+                  \text{Sustituimos}\separ
+                  M_{int} = \dfrac{M_T}{\cancelred{\dfrac{4}{3}\cdot \pi} \cdot R_T^3}\cdot \cancelred{\dfrac{4}{3}\cdot \pi} \cdot r^3 = \dfrac{M_T \cdot r^3}{R_T^3}\separ
+                  \text{Si ahora lo sustituimos en \eqref{eq:gauss_gravedad}}\separ
+                  g = G\cdot \dfrac{\dfrac{M_T\cdot r^3}{R_T^3}}{r^2} = G\cdot \dfrac{M_T}{R_T^3}\cdot r\separ
+                  g =  G\cdot \dfrac{M_T}{R_T^3}\cdot r
+              \end{gather}
+    \end{enumerate}
+
+
+\subsection{Líneas de Campo}
+Es un concepto muy útil para las representaciones de los campos vectoriales. Las líneas de campo o líneas de fuerza son líneas tangentes en cada punto al vector intensidad del campo.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.5]{linea_de_campo.png}
+    \caption{Líneas de campo}
+    \label{fig:lineas_de_campo}
+\end{figure}
+
+\section{Campo gravitatorio como campo conservativo. Energía potencial}
+
+Se dice que un campo de fuerzas es \blueremark{conservativo} cuando el trabajo realizado por las fuerzas del campo para ir de un punto A a un punto B no depende del camino seguido.
+
+Podemos definir la \blueremark{Energía potencial} como aquella que posee una masa por encontrarse dentro de un campo creado por otras masas. Siendo su expresión:
+
+\begin{equation}
+    \tcboxmath[opteqA]{E_p = -G\cdot\dfrac{M\cdot m}{r}}
+\end{equation}
+
+\begin{comment}
+\begin{proof}[Obtención de la energía potencial gravitatoria]
+    \begin{gather}
+        W = F_g\cdot dr\separ
+        \text{Integrando}
+        W = -G\cdot M\cdot m \int \dfrac{1}{r^2}\; dr\separ
+        W = -G\cdot M\cdot m\; \left[-\dfrac{1}{r}\right]\separ
+        W = G\cdot \dfrac{M\cdot m}{r}\separ
+        E_p = -G\cdot \dfrac{M\cdot m}{r^2} dr
+        \separ
+        \text{Integrando desde el punto A hasta el infinito}\separ
+        E_{pA} = \int_A^\infty -G\cdot \dfrac{M\cdot m}{r^2} dr = -G\cdot M\cdot m\left[-\dfrac{1}{r}\right]_A^\infty\separ
+        E_{pA} = -G\cdot M\cdot m\left[-\dfrac{1}{\infty} - \left(-\dfrac{1}{r_A}\right)\right]\separ
+        E_{pA} = - G\cdot \dfrac{M\cdot m}{r_A}
+    \end{gather}
+\end{proof}
+\end{comment}
+
+La energía potencial coincide con el que trabajo que tiene que realizar las fuerzas del campo para llevar una masa desde un punto a otro fuera del campo. \textbf{Siempre será negativa}. Siendo su diferencia de energía potencial:
+
+\begin{equation}
+    \tcboxmath[opteqA]{W_{i\rightarrow f} = -\Delta E_p}
+\end{equation}
+
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item Cuando $m$ se acerca a $M$ el trabajo de las fuerzas del campo es $+$ y por lo tanto la $E_p$ del sistema $\downarrow$.
+    \item Cuando $m$ se aleja a $M$ el trabajo de las fuerzas del campo es $-$ y por lo tanto la $E_p$ del sistema $\uparrow$
+\end{enumerate}
+
+Sabemos también que $\Delta E_{pA\rightarrow B} = E_{pB} - E_{pA}$, quedando finalmente la expresión tras sustituir como:
+\begin{gather}
+    \Delta E_{pA\rightarrow B} = -G\cdot \dfrac{M\cdot m}{r_B} -\left( -G\cdot \dfrac{M\cdot m}{r_A}\right)\separ
+    \tcboxmath[opteqA]{\Delta E_{pA\rightarrow B} = G\cdot \dfrac{M\cdot m}{r_A} - G\cdot \dfrac{M\cdot m}{r_B}}\separ
+    \text{Agrupando términos también podríamos obtener:}\notag \separ
+    \tcboxmath[opteqA]{\Delta E_{pA\rightarrow B} = G\cdot M\cdot m\left[ \dfrac{1}{r_A}-\dfrac{1}{r_B}\right]}
+\end{gather}
+
+\subsection{Conservación de la Energía mecánica}
+
+Sabemos que la energía mecánica es la suma de la energía potencial y energía cinética de modo que $E_m = E_c + E_p$. Si en un sistema solo intervienen fuerzas conservativas, entonces la energía mecánica se conserva, quedando por tanto:
+
+\begin{equation}
+    E_{c1} + E_{p1} = E_{c2} + E_{p1}
+\end{equation}
+
+\subsection{Potencial gravitatorio en un punto}
+
+\caja{\textbf{Potencial gravitatorio}. Energía potencial por unidad de masa en un punto. Su unidad es el \si{\joule\per\kilo\g}}
+
+¿Cuál su interpretación física? es el trabajo que tiene que realizar las fuerzas del campo para llevar la unidad de masa desde un punto a otro fuera del campo. Siempre es $-$ (campo atractivo) y cero en el infinito. Es una magnitud \blueremark{escalar}. Siendo su expresión matemática:
+\begin{equation}
+    V = \dfrac{E_p}{m}
+\end{equation}
+Si la masa creadora del campo es $M$, el potencial en un punto exterior a la misma es:
+\begin{gather}
+    V = \dfrac{\epgravitatoria}{m} = \potencialgravitatorio\separ
+    \tcboxmath[opteqA]{V= \potencialgravitatorio}
+\end{gather}
+Si tenemos varias masas, el potencial gravitatorio seguirá el principio de superposición, quedando la expresión como:
+
+\begin{equation}
+    \tcboxmath[opteqA]{V_T = \sum_i V_i }
+\end{equation}
+Siendo el trabajo necesario para llevar una partícula de masa $m$ desde un punto A a otro punto B lo podemos poner en función del potencial gravitatorio según:
+\begin{gather}
+    W_{A\rightarrow B} = E_{p(A)} - E_{p(B)}\notag\separ
+    W_{A\rightarrow B} =m\cdot V_A - m\cdot V_B \notag \separ
+    \tcboxmath[opteqA]{W_{A\rightarrow B} = m\cdot (V_A-V_B)}
+\end{gather}
+
+Mientras que la diferencia de potencial entre el punto A y B quedaría como:
+
+\begin{gather}
+    \Delta V = V_B - V_A = \potencialgravitatorio[B]-\left( \potencialgravitatorio[A] \right)
+\end{gather}
+
+\section{Movimiento en el seno de un campo gravitatorio: movimiento de los cuerpos celestes}
+
+\subsection{Velocidad orbital}
+
+Cuando un objeto se encuentra girando alrededor de otro objeto a una distancia $r$, la única fuerza que actúa es la fuerza gravitatoria siendo esta la que actúa como fuerza centrípeta quedando por tanto que:
+\begin{equation}
+    F_c=F_g=-G\cdot \dfrac{M\cdot m}{r^2}
+\end{equation}
+
+Para obtener la velocidad lineal con la que orbita, tendremos que aplicar la 2º Ley de Newton:
+
+\begin{gather}
+    F_c = m \cdot a_c\notag \separ
+    G\cdot\dfrac{M\cdot m}{r^2} = m\cdot \dfrac{v^2}{r}\notag\separ
+    \text{si despejamos la velocidad tendremos la velocidad orbital}\notag\separ
+    v^2 = G\dfrac{M}{r}\notag \separ
+    \tcboxmath[opteqA]{v = \sqrt{\dfrac{G\cdot M}{r}}}\label{eq:velocidad_orbital}
+\end{gather}
+
+Algunas veces es interesante conocer el periodo de revolución de un cuerpo. Este periodo ($T$) se puede obtener a partir de su velocidad orbital de la siguiente manera:
+
+\begin{gather}
+    T = \dfrac{2\cdot\pi}{\omega} = \dfrac{2\cdot\pi}{\dfrac{v}{r}} = \dfrac{2\cdot\pi r}{v}\notag\separ
+    \text{Ahora sustituimos el valor de la velocidad orbital obteniendo}\notag\separ
+    T = \dfrac{2\cdot\pi r}{\sqrt{\dfrac{G\cdot M}{r}}} = 2\cdot\pi r\cdot\sqrt{\dfrac{r}{G\cdot M}}\notag\separ
+    \tcboxmath[opteqA]{T = \sqrt{\dfrac{4 \cdot \pi^2\cdot r^3}{G\cdot M}}}
+\end{gather}
+
+Por satélites estacionarios entendemos como aquellos que se encuentran sobre el mismo punto de la superficie. Para ellos recorren su órbita en el mismo tiempo en que la Tierra efectúa una rotación completa: su periodo es de 24 h.
+
+\begin{gather}
+    T^2 = \dfrac{4\cdot \pi^2}{G \cdot M }\cdot r^3\notag\separ
+    r = \sqrt[3]{\dfrac{G\cdot M\cdot T^2}{4\cdot \pi^2}}
+\end{gather}
+
+\subsection{Energía mecánica de un cuerpo que gira}
+
+La energía mecánica vendría dada por la suma de la energía potencial gravitatoria y cinética según $E_m = E_{pg} + E_c$
+
+La energía potencial gravitatoria tendría la expresión:
+\begin{equation}
+    E_{pg} = \epgravitatoria
+\end{equation}
+
+Mientras que la energía cinética tendrá la siguiendo expresión, siendo $v$ la velocidad orbital.
+
+\begin{gather}
+    E_{c} = \dfrac{1}{2}\cdot m\cdot v^2\notag\separ
+    \text{Sustituyendo el valor de la velocidad obtenido  en la expresión \eqref{eq:velocidad_orbital}}\notag\separ
+    E_{c} = \dfrac{1}{2}\cdot m\cdot G\cdot \dfrac{M}{r}
+\end{gather}
+
+Si sustituimos las expresiones de la energía potencial y la energía cinética en la expresión de la energía mecánica tendremos:
+
+\begin{gather}
+    E_m = \epgravitatoria +  \dfrac{1}{2}\cdot m\cdot G\cdot \dfrac{M}{r}\notag\separ
+    \tcboxmath[opteqA]{E_m = -\dfrac{1}{2}\cdot G\cdot\dfrac{M\cdot m}{r}}
+\end{gather}
+
+\subsection{Velocidad de escape}
+
+Es la velocidad mínima a la que debe ser lanzado un objeto desde la superficie de un planeta para escapar de la atracción gravitatoria.
+
+Al conservarse la energía mecánica podemos escribir que:
+
+
+\begin{equation}
+    E_{c1} + E_{p1} = E_{c2} + E_{p2}
+\end{equation}
+
+Para la velocidad de escape, en el estado dos, el radio debe ser $\infty$ y la velocidad en el estado dos nula, por lo que la expresión anterior la podemos escribir desarrollada de la siguiente manera:
+
+\begin{gather}
+    \dfrac{1}{2}\cdot m\cdot v_e^2 + \left( -G\cdot\dfrac{M_T\cdot m}{r}\right) = \dfrac{1}{2}\cdot m\cdot \cancelto{0}{v_f^2} + \left( -G\cdot\dfrac{M\cdot m}{\infty}\right)\notag\separ
+    \dfrac{1}{2}\cdot m\cdot v_e^2 + \left( -G\cdot\dfrac{M\cdot m}{r}\right) \geq 0 \notag\separ
+    \dfrac{1}{2}\cdot v_e^2 + \left( -G\dfrac{M}{r}\right) \geq 0\notag\separ
+    \dfrac{1}{2}\cdot v_e^2 \geq G\cdot\dfrac{M}{r}\notag\separ
+    \tcboxmath[opteqA]{v_e \geq \sqrt{\dfrac{2\cdot G\cdot M}{r}}}
+\end{gather}
+
+\subsection{Energía orbital de un satélite}
+
+La energía orbital de un satélite, la podemos definir como la energía cinética y potencial cuando se encuentra orbitando. Si la órbita es circular tendremos:
+
+\begin{gather}
+    E_o = \dfrac{1}{2}\; m v_0^2 + \left( -G\; \dfrac{M m}{r}\right) = \dfrac{1}{2}\; m\;\dfrac{G M}{r} - G\; \dfrac{M m}{r}\notag\separ
+    \tcboxmath[opteqA]{E_o = -\dfrac{1}{2}\; G\; \dfrac{M m}{r}}
+\end{gather}
+
+
+\newpage
+
+\section{Ejercicios}
+
+\mybox{} Determina razonadamente la relación $g_{M}/g_{T}$ , donde $g_{M}$ es la intensidad del campo gravitatorio en la superficie de Marte y $g_{T}$ la de la Tierra, sabiendo que la masa de Marte es 0,11 veces la de la Tierra y que su radio es 0,53 veces el terrestre. Un cuerpo que en la Tierra pesa 2,6 N, ¿Cuánto pesará en Marte?
+
+\vspace{6pt}
+\mybox{} Tau Ceti es una estrella que, como nuestro Sol, tiene un sistema planetario. La masa de ese sistema solar es 0,7 veces la masa del nuestro. Considerando ambos sistemas como dos masas puntuales separadas una distancia d, calcula el punto donde se anula el campo gravitatorio originado exclusivamente por dichas masas. Calcula primero la posición del punto en función de d
+
+\vspace{6pt}
+\mybox{} Se sitúan dos masas puntuales de 1 kg en las posiciones (-3,0) m y (3,0) m de un sistema de coordenadas cartesiano. Calcula para el punto (0,4) m : a) Los vectores campo gravitatorio que generan cada una de ellas y el vector campo gravitatorio total. Razona si existe algún punto de esta configuración donde se anula el campo gravitatorio y en caso afirmativo identifícala. Razona si existe algún punto donde el potencial gravitatorio se anula. Dato: Constante de gravitación universal: \gravitacion
+
+
+\begin{comment}
+\vspace{6pt}
+\mybox{4} (año desconocido) Un satélite artificial se coloca en órbita circular de radio 2500 km alrededor del planeta Mercurio, invirtiendo 88 minutos y 26 segundos en describir una órbita completa. Calcular la masa de Mercurio. Constante de gravitación: $\gravitacion$.
+
+\vspace{6pt}
+\mybox{5} Un equipo de astrónomos ha detectado un planeta extrasolar que gira en torno a una estrella cuya masa es 6\% mayor que la masa del Sol. La velocidad orbital del planeta, muy próximo a su estrella, es de 136 km/s. (a) Calcular la distancia desde el centro del planeta al centro de la estrella. (b) ¿Cuánto tiempo tarda el planeta en describir una órbita completa alrededor de su estrella (en días)? (c) Suponiendo que una sonda espacial en órbita alrededor de esta estrella a una distancia de 100 millones de km realiza una maniobra para alejarse a una nueva órbita a 110 millones de km, calcular la variación de su energía potencial. ¿Aumenta o disminuye? Explicar. Masa de la sonda m = 250 kg. Constante de gravitación $\gravitacion$. Masa del Sol: $\masdelsol$
+\end{comment}
+
+
+
+\begin{comment}
+1.- campillo comunidad valenciana
+2.- campillo comunidad valenciana
+3.- campillo comunidad valenciana
+4.-
+5.-
+\end{comment}
+
+\section{Ejercicios EvAU CLM}
+
+\vspace{6pt}
+\mybox{} Un asteroide de 1013 kg viaja directamente en rumbo de colisión hacia un planeta de masa \SI{6.39e23}{\kilo\g}. Cuando se encuentra a una distancia de 20000 km del centro, su velocidad respecto al planeta es de \velocidad[kms]{4}. a) Calcular la energía mecánica del asteroide. b) Si el radio del planeta es \distancia[km]{3390}, calcular la velocidad del asteroide en el momento del impacto contra la superficie planetaria y, suponiendo que toda la energía cinética se convierte en calor, calcular la energía desprendida en el choque. c) Este planeta tiene un pequeño satélite que describe una órbita circular con una velocidad de \velocidad[kms]{2.69}. ¿A qué altura sobre la superficie se encuentra dicho satélite? Dato: constante de gravitación G = \gravitacion. \rojo{(Sol: a) \SI{5.94e9}{\joule} b) \velocidad[ms]{6072} c) $r = \distancia[m]{1.99e6}$)}
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=0.5]{images/Gravitatorio_EvAU_04.png}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+\vspace{6pt}
+\mybox{} Un bloque de hielo que forma parte de los anillos de Saturno tiene una masa de \masa[kg]{80} y describe una órbita circular a \distancia[km]{125000}  del centro del planeta. a) Si la masa de Saturno es \masa[kg]{5,685e26}, calcular la velocidad del bloque de hielo en su órbita. b) ¿Cuánto tiempo tardará este bloque en completar una órbita alrededor del planeta c) Suponiendo que el bloque de hielo sufre un choque con otro de los componentes del anillo, calcular la energía mínima que deberá aportarle ese choque para que resulte expulsado del anillo, liberándose de la atracción del planeta. Se valorará ilustrar la explicación con una representación gráfica adecuada. Dato: constante de gravitación G = \gravitacion. \rojo{(Sol: a) \velocidad[ms]{17417} b) T = \SI{45094}{\s} c) $E = \SI{1.21e10}{\joule}$)}
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=0.5]{images/Gravitatorio_EvAU_05.png}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+\vspace{6pt}
+\mybox{}El valor de la aceleración de la gravedad en la superficie terrestre es \aceleracion{9.8}. ¿Cuál será la aceleración de la gravedad a \distancia[km]{350} de altura? Radio terrestre R = \distancia[km]{6370}. \rojo{(Sol: g = \SI{8.81}{\m\per\square\s})}
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=0.5]{images/Gravitatorio_EvAU_06.png}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+\vspace{6pt}
+\mybox{} Un satélite de comunicaciones describe una órbita ecuatorial de modo que su velocidad angular es igual a la velocidad angular de la Tierra, por lo que visto desde la superficie siempre mantiene su posición fija sobre el mismo punto del ecuador (órbita geoestacionaria). a) Calcular en km el radio de la órbita del satélite y su altura sobre la superficie. b) La masa del satélite es m = \masa[kg]{2500}. Calcular su energía cinética. c) Consideremos un satélite geoestacionario en órbita alrededor de otro planeta de la misma masa que la Tierra, pero cuyo periodo de rotación fuese 48 horas en lugar de 24. Explicar razonadamente si el radio de la órbita geoestacionaria alrededor de ese planeta sería mayor o menor. Datos. Constante gravitación G = \gravitacion. Tierra: masa = \masa[kg]{5,98e24}; radio = \distancia[km]{6370}. \rojo{(Sol: a) r  = \distancia[km]{4.22e4} y h = \distancia[km]{3.58e4} b) $E_c = \SI{1.18e10}{\joule}$ c) El periodo también aumenta con el radio de la órbita al ser ambos directamente proporcionales )}
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=0.5]{images/Gravitatorio_EvAU_07.png}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+\vspace{6pt}
+\mybox{} Un satélite artificial se coloca en órbita circular de radio \distancia[km]{2500} alrededor del planeta Mercurio, invirtiendo 88 minutos y 26 segundos en describir una órbita completa. Calcular la masa de Mercurio. Constante de gravitación G = \gravitacion. \rojo{(Sol: \masa[kg]{3.69e23} )}
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=0.5]{images/Gravitatorio_EvAU_08.png}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+\vspace{6pt}
+\mybox{} Un equipo de astrónomos ha detectado un planeta extrasolar que gira en torno a una estrella cuya masa es 6\% mayor que la masa del Sol. La velocidad orbital del planeta, muy próximo a su estrella, es de 136 km/s. a) Calcular la distancia desde el centro del planeta al
+entro de la estrella. b) ¿Cuánto tiempo tarda el planeta en describir una órbita completa alrededor de su estrella (en días)? c) Suponiendo que una sonda espacial en órbita alrededor de esta estrella a una distancia de 100 millones de km realiza una maniobra para alejarse a una nueva órbita a 110 millones de km, calcular la variación de su energía potencial. ¿Aumenta o disminuye? Explicar. Masa de la sonda m = \masa[kg]{250}. Constante de gravitación. G = \gravitacion. Masa del Sol $M_S$ = \masa[kg]{1,99e30}. \rojo{(Sol: a) r = \distancia[m]{7.61e9} b) $T = \SI{351653}{\s}$ c) $E = \SI{3.20e10}{\joule} $ )}
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=0.5]{images/Gravitatorio_EvAU_09.png}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+\vspace{6pt}
+\mybox{} Un satélite de comunicaciones de \masa[kg]{500}  se coloca en órbita geoestacionaria (visto desde la superficie de la Tierra siempre se encuentra situado en la vertical del mismo punto del ecuador). a) ¿Cuál es la altura de este satélite geoestacionario sobre la superficie terrestre? b) Calcular las energías cinética y potencial del satélite geoestacionario. c) Un satélite espía de la misma masa (500 kg) orbita la Tierra a una altura de 350 km sobre la superficie. Comparar su velocidad y su energía potencial con las del satélite geoestacionario. Datos Tierra: masa M = \masa[kg]{5,97e24}; radio R = 6370 km. Constante de gravitación G = \gravitacion. \rojo{(Sol:a) $h = \distancia[m]{3.59e7}$ b) $E_p = \SI{-4.72e9}{\joule}$ $E_c = \SI{2.36e9}{\joule}$ c) $ \frac{v_e}{v_g} = 2.51$ y $\frac{E_{pe}}{E_{pg}} = 6.28$ )}
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=0.5]{images/Gravitatorio_EvAU_10.png}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+\vspace{6pt}
+\mybox{} Una sonda espacial de 500 kg órbita un planeta enano de 2370 km de diámetro empleando 3 horas y 10 minutos en completar cada vuelta. La lectura del radar de la sonda indica que la altura del vehículo sobre la superficie es 215 km. a) Calcular la masa del planeta enano. b) Calcular la velocidad y la energía mecánica de la sonda. c) Suponiendo que la sonda maniobra modificando su distancia a la superficie y alcanzando una altura mayor, ¿se incrementará o disminuirá su velocidad orbital? Justificar razonadamente. Constante de gravitación G = \gravitacion. \rojo{(Sol: a) $M = \masa[kg]{8.97e26}$  b) $ v= \velocidad[ms]{1.52134e5}$ y $E_T = \SI{-5.78e12}{\joule}$ c) La velocidad orbital se hace menor )}
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=0.5]{images/Gravitatorio_EvAU_11.png}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+
+
+\vspace{6pt}
+\mybox{} Considerando el conjunto Tierra y Luna como sistema aislado de toda influencia exterior, ¡a qué distancia entre la Tierra y la Luna debemos situar un cuerpo de forma que se mantenga en equilibrio entre los dos astros sin caer hacia ninguno de ellos? La masa de la Tierra es 81 veces mayor que la de la Luna, y la distancia entre ambas es igual a \distancia[km]{3.8e5}.\rojo{(Sol: distancia = \distancia[m]{3.32e8})}
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=0.5]{images/Gravitatorio_EvAU_12.png}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+\vspace{6pt}
+\mybox{} Un planeta gigante de radio R tiene dos satélites S1 y S2 que giran a su alrededor en órbitas ir circulares de radios 10R y 20R respectivamente. La masa del planeta es M =\masa[kg]{1e27}1027 kg, y el tiempo invertido por el satélite S1 en cada órbita es 4 días 13 horas y 25 minutos. a) Calcular el radio R del planeta en km. b) Calcular la velocidad orbital de S1 en km/s. c) Calcular el periodo orbital de S2. Constante de gravitación G = \gravitacion. \rojo{ (Sol: a) r = \distancia[km]{6.4e4} b) \velocidad[kms]{10,209} c) \SI{1.11e6}{\s})}
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=0.5]{images/Gravitatorio_EvAU_21.png}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+\vspace{6pt}
+\mybox{} Supongamos que el radio del Sol aumenta aunque sin variar su masa. a) ¿Cambiaría la velocidad de escape desde el Sol? b) ¿Cambiaría la órbita de la Tierra? Explicar razonadamente (esta situación de cambio en el radio del Sol ocurrirá en un futuro lejano,cuando se agote la provisión de hidrógeno de su núcleo. \rojo{(Sol: a) $v_e = \sqrt{\frac{2GM}{r}}$ b) $T = \sqrt{\frac{4\pi^2r^3}{GM}}$)}
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=0.5]{images/Gravitatorio_EvAU_13.png}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+\vspace{6pt}
+\mybox{} En el año 2017 se anunció el descubrimiento de un sistema extrasolar formado por siete planetas alrededor de una estrella enana roja de masa M = \masa[kg]{1.77e29}. Uno de estos planetas, que tiene una masa estimada m = \masa[kg]{5.58e24} y un radio $R = \distancia[km]{6660}$, completa una órbita circular alrededor de su estrella cada 9 días terrestres y 4,8 horas. Se pide: a) Calcular la distancia del planeta a su estrella. b) Calcular la velocidad orbital del planeta. c) ¿Cuál sería el periodo de un péndulo simple de 85 m de longitud situado en la superficie de ese planeta? Constante de gravitación G = \gravitacion. \rojo{ (Sol: a) r= \distancia[m]{5.66e9} b) \velocidad[ms]{45637} c) $T=\SI{2}{\s}$)}
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=0.5]{images/Gravitatorio_EvAU_14.png}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+
+\vspace{6pt}
+\mybox{} Se dice que un satélite está en órbita geoestacionaria cuando mantiene su posición sobre el mismo punto del ecuador terrestre. Calcular la altura de la órbita geoestacionaria sobre la superficie en función de la constante de gravitación, de la masa, del radio y de la velocidad angular de la Tierra. \rojo{(Sol: $h=\sqrt[3]{\frac{GM}{\omega^2}}-R_T$)}
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=0.5]{images/Gravitatorio_EvAU_15.png}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+
+\vspace{6pt}
+\mybox{} Lanzamos desde el polo una nave  con una velocidad de 2.5 km/s. a) Determina la masa de la Tierra sabiendo que su radio es 6370 km y que la aceleración de la gravedad en su superficie es 9.8 m/s2. b)Determina hasta qué altura máxima sube antes de caer de nuevo sobre la Tierra. c) Calcula el valor de la aceleración de la gravedad en ese punto de máximo alejamiento a la Tierra. Datos: \gravitacion
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=0.5]{images/Gravitatorio_EvAU_16.png}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+
+
+
+\vspace{6pt}
+\mybox{}Teniendo en cuenta que la masa del Sol es \masa[kg]{2e30} y su radio \distancia[m]{7e8}, contesta a lo siguiente: a) Explica qué se conoce como velocidad de escape y deduce su expresión para el Sol. b) Cuando el Sol colapse como enana blanca retendrá un 60\% de su masa (el resto se lanza al espacio en una explosión
+previa) y reducirá su radio al 1\% de su valor original. Determina cómo variará su velocidad de escape. c) Calcula el valor original de la gravedad en la superficie del Sol y el valor final tras el colapso. Datos: G= \gravitacion.
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=0.5]{images/Gravitatorio_EvAU_17.png}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+
+\vspace{6pt}
+\mybox{} Dos satélites artificiales idénticos están en órbita circular alrededor de la Tierra, siendo $r_1$ y $r_2$ los respectivos radios de sus órbitas ($r_1 > r_2$). Razona cuál de los dos tiene mayor energía mecánica.
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=0.5]{images/Gravitatorio_EvAU_18.png}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+\vspace{6pt}
+\mybox{} El primer exoplaneta detectado en 1995, Dimidio, presenta una órbita circular alrededor de su estrella con una velocidad de 136 km/s y a una distancia de 7.78 millones de km (de centro a centro). Su radio es de 132800 km y su masa \masa[kg]{9e28}. a) Calcula la masa que tiene la estrella en torno a la que
+orbita, deduciendo la expresión necesaria b) ¿Durante cuántos días tenemos que observar la estrella para registrar 5 tránsitos completos del planeta (es decir 5 vueltas completas alrededor de su estrella) y confirmar su existencia? ¿Qué velocidad mínima deberíamos proporcionar a una sonda que se hubiera posado en el planeta para que pudiese escapar de la atracción del planeta? Deduce razonadamente la expresión. Dato: G = \gravitacion. \rojo{Sol: a) \masa[kg]{2,16e30} b) \num{20,8} días c) \velocidad[ms]{3e5}}
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=0.5]{images/Gravitatorio_EvAU_19_a.png}
+         \end{figure}
+
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=0.5]{images/Gravitatorio_EvAU_19_b.png}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+\vspace{6pt}
+\mybox{} Dos satélites de igual masa: A y B, describen órbitas circulares de diferentes radios alrededor de la Tierra: $r_A > r_B$.  Contesta razonadamente a las siguientes preguntas: a) ¿Cuál de los dos tiene mayor energía cinética? b) Si los dos satélites estuvieran en la misma órbita $r_A = r_B$ y tuviesen distinta masa $m_A < m_B$ , ¿Cuál de los dos tendría más energía cinética?
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=0.5]{images/Gravitatorio_EvAU_20.png}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+
+\vspace{6pt}
+\mybox{} Desde una base científica establecida en Urano, queremos lanzar un satélite de comunicaciones que orbite alrededor de este planeta, pero manteniéndose siempre en la vertical de nuestra base. Teniendo en cuenta que el periodo de rotación de Urano es de 17 horas, y la masa del satélite 250 kg.  Determina: a) La altura sobre la superficie del planeta a que debe orbitar el satélite b) La energía cinética y potencial que posee en esa órbita c) Velocidad con que impactaría con la superficie del planeta si por alguna razón se desestabilizase su órbita y cayera sobre él. Datos: $M_{Urano}=\masa[kg]{8,7e25}$; $R_{Urano}=\distancia[km]{25300}$; \gravitacion. \rojo{(Sol: a) h = \distancia[m]{5.67e7} b) $E_{pg} = - \SI{1.77e10}{\joule}$ $E:c = \SI{8.85e9}{\joule}$ c) \velocidad[ms]{19696})}
+
+
+\vspace{6pt}
+\mybox{} Deduce razonadamente a qué altura de la superficie terrestre el valor de la gravedad se reduce a la cuarta parte del valor que tiene en la superficie, teniendo en cuenta que RT = 6370 km. \rojo{(Sol: $h = R_{T}$)}
+
+% \newpage
+% \section{Ejercicios resueltos}
+
+% \setcounter{ejercicio}{0}
+
+% \vspace{6pt}
+% \mybox{} Determina razonadamente la relación $g_{M}/g_{T}$ , donde $g_{M}$ es la intensidad del campo gravitatorio en la superficie de Marte y $g_{T}$ la de la Tierra, sabiendo que la masa de Marte es 0,11 veces la de la Tierra y que su radio es 0,53 veces el terrestre. Un cuerpo que en la Tierra pesa 2,6 N, ¿Cuánto pesará en Marte?
+
+% \begin{solucion}
+% \end{solucion}
+
+
+% \vspace{6pt}
+% \mybox{} Tau Ceti es una estrella que, como nuestro Sol, tiene un sistema planetario. La masa de ese sistema solar es 0,7 veces la masa del nuestro. Considerando ambos sistemas como dos masas puntuales separadas una distancia d, calcula el punto donde se anula el campo gravitatorio originado exclusivamente por dichas masas. Calcula primero la posición del punto en función de d
+
+% \begin{solucion}
+% \end{solucion}
+
+% \vspace{6pt}
+% \mybox{} Se sitúan dos masas puntuales de 1 kg en las posiciones (-3,0) m y (3,0) m de un sistema de coordenadas cartesiano. Calcula para el punto (0,4) m : a) Los vectores campo gravitatorio que generan cada una de ellas y el vector campo gravitatorio total. Razona si existe algún punto de esta configuración donde se anula el campo gravitatorio y en caso afirmativo identifícala. Razona si existe algún punto donde el potencial gravitatorio se anula. Dato: Constante de gravitación universal: \gravitacion
+
+% \begin{solucion}
+% \end{solucion}
+
+% \vspace{6pt}
+% \mybox{} Un asteroide de 1013 kg viaja directamente en rumbo de colisión hacia un planeta de masa \SI{6.39e23}{\kilo\g}. Cuando se encuentra a una distancia de 20000 km del centro, su velocidad respecto al planeta es de \velocidad[kms]{4}. a) Calcular la energía mecánica del asteroide. b) Si el radio del planeta es \distancia[km]{3390}, calcular la velocidad del asteroide en el momento del impacto contra la superficie planetaria y, suponiendo que toda la energía cinética se convierte en calor, calcular la energía desprendida en el choque. c) Este planeta tiene un pequeño satélite que describe una órbita circular con una velocidad de \velocidad[kms]{2.69}. ¿A qué altura sobre la superficie se encuentra dicho satélite? Dato: constante de gravitación G = \gravitacion. \rojo{(Sol: a) \SI{5.87e19}{\joule} b) \velocidad[ms]{6066} c) $r = \distancia[m]{5.89e6}$)}
+
+% \begin{solucion}
+% \end{solucion}
+
+% \vspace{6pt}
+% \mybox{} Un bloque de hielo que forma parte de los anillos de Saturno tiene una masa de \masa[kg]{80} y describe una órbita circular a \distancia[km]{125000}  del centro del planeta. a) Si la masa de Saturno es \masa[kg]{5,685e26}, calcular la velocidad del bloque de hielo en su órbita. b) ¿Cuánto tiempo tardará este bloque en completar una órbita alrededor del planeta c) Suponiendo que el bloque de hielo sufre un choque con otro de los componentes del anillo, calcular la energía mínima que deberá aportarle ese choque para que resulte expulsado del anillo, liberándose de la atracción del planeta. Se valorará ilustrar la explicación con una representación gráfica adecuada. Dato: constante de gravitación G = \gravitacion. \rojo{(Sol: a) \velocidad[ms]{17417} b) T = \SI{45094}{\s} c) $E = \SI{1.21e10}{\joule}$)}
+
+% \begin{solucion}
+% \end{solucion}
+
+% \vspace{6pt}
+% \mybox{}El valor de la aceleración de la gravedad en la superficie terrestre es \aceleracion{9.8}. ¿Cuál será la aceleración de la gravedad a \distancia[km]{350} de altura? Radio terrestre R = \distancia[km]{6370}. \rojo{(Sol: g = \SI{8.81}{\m\per\square\s})}
+
+% \begin{solucion}
+% \end{solucion}
+
+% \vspace{6pt}
+% \mybox{} Un satélite de comunicaciones describe una órbita ecuatorial de modo que su velocidad angular es igual
+% a la velocidad angular de la Tierra, por lo que visto desde la superficie siempre mantiene su posición fija sobre el mismo punto del ecuador (órbita geoestacionaria). a) Calcular en km el radio de la órbita del satélite y su altura sobre la superficie. b) La masa del satélite es m = \masa[kg]{2500}. Calcular su energía cinética. c) Consideremos un satélite geoestacionario en órbita alrededor de otro planeta de la misma masa que la Tierra, pero cuyo periodo de rotación fuese 48 horas en lugar de 24. Explicar razonadamente si el radio de la órbita geoestacionaria alrededor de ese planeta sería mayor o menor. Datos. Constante gravitación G = \gravitacion. Tierra: masa = \masa[kg]{5,98e24}; radio = \distancia[km]{6370}. \rojo{(Sol: a) r  = \distancia[km]{4.22e4} y h = \distancia[km]{3.58e4} b) $E_c = \SI{1.18e10}{\joule}$ c) El periodo también aumenta con el radio de la órbita al ser ambos directamente proporcionales )}
+
+% \begin{solucion}
+% \end{solucion}
+
+% \vspace{6pt}
+% \mybox{} Un satélite artificial se colo ca en órbita circular de radio \distancia[km]{2500} alrededor del planeta Mercurio, invirtiendo 88 minutos y 26 segundos en describir una órbita completa. Calcular la masa de Mercurio. Constante de gravitación G = \gravitacion. \rojo{(Sol: \masa[kg]{3.28e23} )}
+
+% \begin{solucion}
+% \end{solucion}
+
+% \vspace{6pt}
+% \mybox{} Un equipo de astrónomos ha detectado un planeta extrasolar que gira en torno a una estrella cuya masa es 6\% mayor que la masa del Sol. La velocidad orbital del planeta, muy próximo a su estrella, es de 136 km/s. a) Calcular la distancia desde el centro del planeta al centro de la estrella. b) ¿Cuánto tiempo tarda el planeta en describir una órbita completa alrededor de su estrella (en días)? c) Suponiendo que una sonda espacial en órbita alrededor de esta estrella a una distancia de 100 millones de km realiza una maniobra para alejarse a una nueva órbita a 110 millones de km, calcular la variación de su energía potencial. ¿Aumenta o disminuye? Explicar. Masa de la sonda m = \masa[kg]{250}. Constante de gravitación. G = \gravitacion. Masa del Sol $M_S$ = \masa[kg]{1,99e30}. \rojo{(Sol: a) r = \distancia[m]{7.61e9} b) $T = \SI{351648}{\s}$ c) $E = \SI{3.20e10}{\joule} $ )}
+
+% \begin{solucion}
+% \end{solucion}
+
+% \vspace{6pt}
+% \mybox{} Un satélite de comunicaciones de \masa[kg]{500}  se coloca en órbita geoestacionaria (visto desde la superficie de la Tierra siempre se encuentra situado en la vertical del mismo punto del ecuador). a) ¿Cuál es la altura de este satélite geoestacionario sobre la superficie terrestre? b) Calcular las energías cinética y potencial del satélite geoestacionario. c) Un satélite espía de la misma masa (500 kg) orbita la Tierra a una altura de 350 km sobre la superficie. Comparar su velocidad y su energía potencial con las del satélite geoestacionario. Datos Tierra: masa M = \masa[kg]{5,97e24}; radio R = 6370 km. Constante de gravitación G = \gravitacion. \rojo{(Sol:a) $h = \distancia[m]{3.59e7}$ b) $E_p = \SI{-4.72e9}{\joule}$ $E_c = \SI{2.36e9}{\joule}$ c) $ \frac{v_e}{v_g} = 2.51$ y $\frac{E_{pe}}{E_{pg}} = 6.28$ )}
+
+% \begin{solucion}
+% \end{solucion}
+
+% \vspace{6pt}
+% \mybox{} Una sonda espacial de 500 kg orbita un planeta enano de 2370 km de diámetro empleando 3 horas y 10 minutos en completar cada vuelta. La lectura del radar de la sonda indica que la altura del vehículo sobre la superficie es 215 km. a) Calcular la masa del planeta enano. b) Calcular la velocidad y la energía mecánica de la sonda. c) Suponiendo que la sonda maniobra modificando su distancia a la superficie y alcanzando una altura mayor, ¿se incrementará o disminuirá su velocidad orbital? Justificar razonadamente. Constante de gravitación G = \gravitacion. \rojo{(Sol: a) $M = \masa[kg]{1.10e20}$  b) $ v= \velocidad[ms]{53.28}$ y $E_T = \SI{7.09e5}{\joule}$ c) La velocidad orbital se hace menor )}
+
+% \begin{solucion}
+% \end{solucion}
+
+% \vspace{6pt}
+% \mybox{} Considerando el conjunto Tierra y Luna como sistema aislado de toda influencia exterior, ¡a qué distancia entre la Tierra y la Luna debemos situar un cuerpo de forma que se mantenga en equilibrio entre los dos astros sin caer hacia ninguno de ellos? La masa de la Tierra es 81 veces mayor que la de la Luna, y la distancia entre ambas es igual a \distancia[km]{3.8e5}. \rojo{(Sol: distancia = \distancia[m]{3.32e8})}
+
+% \begin{solucion}
+% \end{solucion}
+
+% \vspace{6pt}
+% \mybox{} Un planeta gigante de radio R tiene dos satélites S1 y S2 que giran a su alrededor en órbitas ir circulares de radios 10R y 20R respectivamente. La masa del planeta es M =1027 kg, y el tiempo invertido por el satélite S1 en cada órbita es 4 días 13 horas y 25 minutos. a) Calcular el radio R del planeta en km. b) Calcular la velocidad orbital de S1 en km/s. c) Calcular el periodo orbital de S2. Constante de gravitación G = \gravitacion. \rojo{ (Sol: a) r = \distancia[km]{6.4e7} b) \velocidad[kms]{102.09} c) \SI{3.52e7}{\s})}
+
+% \begin{solucion}
+% \end{solucion}
+
+% \vspace{6pt}
+% \mybox{} Supongamos que el radio del Sol aumenta aunque sin variar su masa. a) ¿Cambiaría la velocidad de escape desde el Sol? b) ¿Cambiaría la órbita de la Tierra? Explicar razonadamente (esta situación de cambio en el radio del Sol ocurrirá en un futuro lejano,cuando se agote la provisión de hidrógeno de su núcleo. \rojo{(Sol: a) $v_e = \sqrt{\frac{2GM}{r}}$ b) $T = \sqrt{\frac{4\pi^2r^3}{GM}}$)}
+
+% \begin{solucion}
+% \end{solucion}
+
+% \vspace{6pt}
+% \mybox{}En el año 2017 se anunció el descubrimiento de un sistema extrasolar formado por siete planetas alrededor de una estrella enana roja de masa M = \masa[kg]{1.77e29} kg. Uno de estos planetas, que tiene una masa estimada m = \masa[kg]{5.58e24} y un radio R = 6660 km,
+% completa una órbita circular alrededor de su estrella cada 9 días terrestres y 4,8 horas. Se pide: a) Calcular la distancia del planeta a su estrella. b) Calcular la velocidad orbital del planeta. c) ¿Cuál sería el periodo de un péndulo simple de 85 m de longitud situado en la superficie de ese planeta? Constante de gravitación G = \gravitacion. \rojo{ (Sol: a) r= \distancia[m]{5.66e9} b) \velocidad[ms]{45000} c) $g=\SI{8.54}{\m\per\square\s}$)}
+
+% \begin{solucion}
+% \end{solucion}
+
+
+% \vspace{6pt}
+% \mybox{} Se dice que un satélite está en órbita geoestacionaria cuando mantiene su posición sobre el mismo punto del ecuador terrestre. Calcular la altura de la órbita geoestacionaria sobre la superficie en función de la constante de gravitación, de la masa, del radio y de la velocidad angular de la Tierra. \rojo{(Sol: $h=\sqrt[3]{\frac{GM}{\omega^2}}-R_T$)}
+
+% \begin{solucion}
+% \end{solucion}
+
+
+% \vspace{6pt}
+% \mybox{} Lanzamos desde el polo una nave  con una velocidad de 2.5 km/s. a) Determina la masa de la Tierra sabiendo que su radio es 6370 km y que la aceleración de la gravedad en su superficie es 9.8 m/s2. b)Determina hasta qué altura máxima sube antes de caer de nuevo sobre la Tierra. c) Calcula el valor de la aceleración de la gravedad en ese punto de máximo alejamiento a la Tierra. Datos: \gravitacion
+
+% \begin{solucion}
+% \end{solucion}
+
+
+% \vspace{6pt}
+% \mybox{}Teniendo en cuenta que la masa del Sol es \masa[kg]{2e30} y su radio \distancia[m]{7e8}, contesta a lo siguiente: a) Explica qué se conoce como velocidad de escape y deduce su expresión para el Sol. b) Cuando el Sol colapse como enana blanca retendrá un 60\% de su masa (el resto se lanza al espacio en una explosión
+% previa) y reducirá su radio al 1\% de su valor original. Determina cómo variará su velocidad de escape. c) Calcula el valor original de la gravedad en la superficie del Sol y el valor final tras el colapso. Datos: G= \gravitacion.
+
+% \begin{solucion}
+% \end{solucion}
+
+
+% \vspace{6pt}
+% \mybox{} Dos satélites artificiales idénticos están en órbita circular alrededor de la Tierra, siendo r1 y r2 los respectivos radios de sus órbitas (r1 > r2). Razona cuál de los dos tiene mayor energía mecánica.
+
+% \begin{solucion}
+% \end{solucion}
+
+
+% \vspace{6pt}
+% \mybox{} El primer exoplaneta detectado en 1995, Dimidio, presenta una órbita circular alrededor de su estrella con una velocidad de 136 km/s y a una distancia de 7.78 millones de km (de centro a centro). Su radio es de 132800 km y su masa \masa[kg]{9e28}. a) Calcula la masa que tiene la estrella en torno a la que
+% orbita, deduciendo la expresión necesaria b) ¿Durante cuántos días tenemos que observar la estrella para registrar 5 tránsitos completos del planeta (es decir 5 vueltas completas alrededor de su estrella) y confirmar su existencia? ¿Qué velocidad mínima deberíamos proporcionar a una sonda que se hubiera posado en el planeta para que pudiese escapar de la atracción del planeta? Deduce razonadamente la expresión. Dato: G = \gravitacion.
+
+% \begin{solucion}
+% \end{solucion}
+
+% \vspace{6pt}
+% \mybox{} Dos satélites de igual masa: A y B, describen órbitas circulares de diferentes radios alrededor de la Tierra: rA > rB.  Contesta razonadamente a las siguientes preguntas: a) ¿Cuál de los dos tiene mayor energía cinética? b) Si los dos satélites estuvieran en la misma órbita rA = rB y tuviesen distinta masa mA < mB , ¿Cuál de los dos tendría más energía cinética?
+
+% \begin{solucion}
+% \end{solucion}
+
+
+% \vspace{6pt}
+% \mybox{} Desde una base científica establecida en Urano, queremos lanzar un satélite de comunicaciones que orbite alrededor de este planeta, pero manteniéndose siempre en la vertical de nuestra base. Teniendo en cuenta que el periodo de rotación de Urano es de 17 horas, y la masa del satélite 250 kg.  Determina: a) La altura sobre la superficie del planeta a que debe orbitar el satélite b) La energía cinética y potencial que posee en esa órbita c) Velocidad con que impactaría con la superficie del planeta si por alguna razón se desestabilizase su órbita y cayera sobre él. Datos: MUrano=8.7·1025 kg; RUrano=25300 km; \gravitacion. \rojo{(Sol: a) h = \distancia[m]{5.67e7} b) $E_{pg} = - \SI{1.77e10}{\joule}$ $E:c = \SI{8.85e9}{\joule}$ c) \velocidad[ms]{19696})}
+
+% \begin{solucion}
+% \end{solucion}
+
+
+% \vspace{6pt}
+% \mybox{} Deduce razonadamente a qué altura de la superficie terrestre el valor de la gravedad se reduce a la cuarta parte del valor que tiene en la superficie, teniendo en cuenta que RT = 6370 km. \rojo{(Sol: $h = R_{T}$)}
+
+
+\end{document}
+
+

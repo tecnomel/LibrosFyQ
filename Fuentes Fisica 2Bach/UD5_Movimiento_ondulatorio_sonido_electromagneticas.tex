@@ -1,0 +1,1152 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-noquoting]{babel}
+\usepackage[top=2.5cm, left=2.5cm, right=2.5cm, bottom=2.8cm]{geometry}
+\input{paquetes.tex}
+\input{siunix.tex}
+\input{tcolorbox.tex}
+\input{comandos.tex}
+\input{comandos_quimica.tex}
+
+
+\graphicspath{{images/}}
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Mis colores
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{xcolor} % es necesario cargar el paquete este de color. 
+\input{miscolores.tex}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Cambiar Encabezado
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{lastpage} %Se necesita para la última página.
+\usepackage{fancyhdr}
+    \setlength{\headheight}{43.00pt}
+    \pagestyle{fancy}
+    \fancyhf{}
+    \chead{\negrita{UD 5: Movimiento Ondulatorio}\vspace*{0.3pt}}
+    \rhead{\includegraphics[scale=0.15]{logojoseconde_b.jpg}}
+    \lhead{Dpto. Física y Química\vspace*{0.3pt}}
+    %\cfoot{Página \azuln{\thepage}\ de \azuln{\pageref{LastPage}}}
+    \rfoot{\azuln{\thepage}\ de \azuln{\pageref{LastPage}}}
+    
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Para poner el título
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\title{\textbf{\Huge{UD 5: Movimiento Ondulatorio, Sonido y Ondas Electromagnéticas}}}
+\author{IES José Conde García}
+\date{}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Cambiar los estilos de las secciones
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\usepackage{caption}
+
+
+\DeclareCaptionFont{blue}{\color{blue}}
+\captionsetup{labelformat=parens, labelfont={bf,blue}}
+
+
+\usepackage{titlesec}
+
+
+\titleformat{\section}
+    {\normalfont\Large\sffamily\bfseries\color{darkblue}}
+    {\tcbox[colback=darkblue, colframe=darkblue, coltext=blue!1, on line, boxsep=0pt, left=4pt, right=4pt, top=4pt, bottom=4pt]{\thesection}}{0.5em}{}
+
+
+
+\titleformat{\subsection}
+    {\normalfont\large\sffamily\bfseries\color{darkblue!80}}
+    {\hspace{2mm}\tcbox[colback=darkblue!70, colframe=darkblue, coltext=blue!1, on line, boxsep=0pt, left=4pt, right=4pt, top=4pt, bottom=4pt]{\thesubsection}}{0.5em}{}
+
+\sisetup{%
+    %alsoload = synchem,
+    detect-family,%
+    per-mode = fraction,
+    %per-mode = symbol-or-fraction,
+    output-decimal-marker = {,},
+    inter-unit-product = \cdot,
+    exponent-product = \cdot    
+}
+
+
+
+%\includecomment{anaya}
+\includecomment{soluciones}
+%\excludecomment{soluciones}
+%\includecomment{enunciados}
+%\excludecomment{enunciados}
+
+
+
+\begin{document}
+\maketitle
+\spacing{1.2}
+
+\tableofcontents
+
+\spacing{1.3}
+
+\newpage
+
+\section{Movimiento armónico simple (m.a.s)}
+
+\subsection{Cinemática del m.a.s}
+
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item \negsubro{Elongación}:
+          \begin{equation}
+              y(t) = A\ \sen (\omega\ t + \theta_0).
+          \end{equation}
+
+    \item \negsubro{Velocidad}:
+          \begin{equation*}
+              v(t) = \dfrac{dy(t)}{dt} = A\ \omega\ \cos (\omega\ t + \theta_0)
+          \end{equation*}
+    \item \negsubro{Aceleración}:
+          \begin{equation*}
+              a(t) = \dfrac{dv(t)}{dt} = - A\ \omega^2\ \sen (\omega\ t + \theta_0) = -\omega^2\ y(t)
+          \end{equation*}
+          \begin{figure}[H]
+              \centering
+              \includegraphics[scale=0.62]{mas.png}
+              \caption{}
+              \label{fig:mas.png}
+          \end{figure}
+\end{enumerate}
+
+\begin{problemas}
+    \problema{} Un cuerpo de 2 kg que se encuentra sobre una mesa plana y horizontal sujeto a un muelle, de constante elástica \(K = \SI{13}{\newton\per\metre}\), se desplaza 2 cm de la posición de equilibrio y se libera. Calcula la máxima velocidad y la máxima aceleración que alcanza.
+    
+    \vspace{8pt}
+    \problema{} Un muelle oscila con m.a.s. La velocidad en el centro de oscilación, cuando ha pasado 1 s desde el comienzo del movimiento, es \(0.1 \pi\ \si{\metre\per\s} \) y la velocidad vuelve a tomar el mismo valor pero en sentido contrario cuando han pasado 2 s. Halla las ecuaciones de  la elongación, la velocidad y la aceleración.
+
+    \vspace{8pt}
+    \problema{} Un cuerpo de 200 g unido a un muelle experimenta un m.a.s. entre dos puntos separados 20 cm con una frecuencia de 600 r.p.m. Comienza el movimiento cuando está situado a 5 cm del centro de vibración. Halla las  ecuaciones de la elongación, la velocidad
+    y la aceleración.
+
+    \vspace{8pt}
+    \problema{} Una partícula de 3 kg que describe un m.a.s. a lo largo del eje X entre \(x= \distancia[m]{-1}\)  y \(\distancia[m]{2}\)tarda 0,5 s en recorrer la distancia que separa a ambos puntos. Escribe la  ecuación del movimiento sabiendo que en  \(t = 0\)  la partícula se encuentra en la posición \(x = 0\).
+
+    \vspace{8pt}
+    \problema{} Una partícula de 100 g oscila a lo largo del eje X, alejándose como máximo 20 cm a un lado y a otro de la posición de equilibrio (x = 0). Se comprueba que la relación entre la
+    aceleración y la posición que ocupa en cada instante es \(a = -9\ \pi^2\ x\).
+
+    Escribe las expresiones de la posición y de la velocidad de la partícula en función del tiempo, sabiendo que este último se comenzó a medir cuando la partícula pasaba por la posición \(x = \distancia[cm]{5}\).
+
+    \vspace{8pt}
+    \problema{} Una partícula se mueve con un movimiento armónico simple en el que la elongación viene dada por:
+    \begin{equation*}
+        x = 0.3\ \sen(6\pi\ t + \frac{\pi}{2})
+    \end{equation*}
+    Si todas las magnitudes están expresadas en el S.I, calcula el valor de la elongación, velocidad y la aceleración en el instante \(t=\SI{5}{\s}\).
+\end{problemas}
+
+\subsection{Dinámica del m.a.s}
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item \negsubro{Fuerza}:
+          \begin{gather}
+              F = m\ a = -m\ \omega^2\ y \notag \\
+              F = -k\ y
+          \end{gather}
+          De esta expresión podemos decir que:
+          \begin{equation}
+              k = m\ \omega^2
+          \end{equation}
+    \item \negsubro{Energía potencial}:
+          \begin{equation}
+              E_p(x) = W_{\text{ext}} = \dfrac{1}{2}\ k\ y^2\separ
+          \end{equation}
+          Si sustituimos ahora la elongación por su ecuación en función del tiempo:
+          \begin{equation}
+              E_p = \dfrac{1}{2}\ k\ A^2\ \sen^2 (\omega\ t + \theta_0)
+          \end{equation}
+          Como \(K = m\ \omega^2\) queda que:
+          \begin{equation}
+              E_p = \dfrac{1}{2}\ m\ A^2\ \omega^2 \sen^2 (\omega\ t + \theta_0)
+          \end{equation}
+    \item \negsubro{Energía cinética}:
+          \begin{equation}
+              E_c = \dfrac{1}{2}\ m\ v^2
+          \end{equation}
+          Teniendo en cuenta la ecuación de la velocidad, la energía cinética quedaría como:
+          \begin{equation}
+              E_c = \dfrac{1}{2}\ m\ A^2\ \omega^2\ \cos^2(\omega\ t+ \theta_0)
+          \end{equation}
+    \item \negsubro{Energía mecánica}:
+          \begin{gather}
+              E_m = \dfrac{1}{2}\ m\ v^2 + \dfrac{1}{2}\ k\ x^2\separ
+              E_m = \dfrac{1}{2}\ m\ A^2\ \omega^2 [\sen^2(\omega\ t +\theta_0) + [\cos^2(\omega\ t +\theta_0)]
+          \end{gather}
+          Si tenemos en cuenta la relación trigonométrica:
+          \begin{equation}
+              \sen^2\alpha + \cos^2\alpha = 1
+          \end{equation}
+          La expresión quedaría como:
+          \begin{gather}
+              E_m = \dfrac{1}{2}\ m\ A^2\ \omega^2\separ
+              E_m = \dfrac{1}{2}\ k\ A^2
+          \end{gather}
+\end{enumerate}
+\begin{problemas}
+    \problema{} Un cuerpo de 0,1 kg, unido al extremo de un resorte de constante elástica \SI{10}{\newton\per\metre}, se desliza sobre una superficie horizontal y lisa, de modo que su energía mecánica es de \energia[j]{1.2}.
+    \begin{enumerate}[label=\letraminuscula]
+        \item Obtén la amplitud y el período de oscilación.
+        \item Escribe la ecuación del movimiento, sabiendo que en el instante t = 0 el cuerpo tiene aceleración máxima, y calcula la velocidad del cuerpo en el instante t = 5 s.
+    \end{enumerate}
+
+    \problema{} La energía mecánica de una partícula que realiza un movimiento armónico simple a lo largo del eje X y en torno al origen vale \energia[j]{3e-5}, y la fuerza máxima que actúa sobre ella es de \fuerza{1.5e-3}.  Si el período de la oscilación es de 2 s y en el instante inicial la partícula se encuentra en la posición \(x_0 = \distancia[cm]{2}\), escribe la ecuación de movimiento.
+\end{problemas}
+
+\section{Movimiento ondulatorio}
+\vspace*{-8pt}
+\caja{El movimiento ondulatorio es la propagación de una perturbación en la que \negrita{transporta energía} pero \negrita{no transporta materia}}
+Un ejemplo muy claro es cuando lanzamos una piedra a un lago, vemos que se produce una onda que se propaga por todo el lago. Si hay  algún objeto en el lago, veremos como ese objeto sube y baja pero al final ese objeto quedará en el mismo punto, es decir transportamos energía pero no materia.
+
+\caja{Definimos \negrita{onda} como la propagación de la perturbación de una propiedad física descrita por un cierto campo a través del espacio.}
+
+\caja{Definimos \negrita{pulso} como una onda elemental y, por tanto, una perturbación limitada en el espacio y en el tiempo que se propaga transmitiendo energía.}
+
+
+\subsection{Tipos de ondas}
+
+Las ondas las podemos clasificar según:
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item \negsubro{Dimensiones de la propagación}
+          \begin{enumerate}
+              \item Unidimensionales. Ondas que se propagan en una sola dirección \(x\), \(y\) o \(z\), por ejemplo la onda que se propaga a través de un cable.
+              \item Bidimensionales. Ondas que se propagan en en plano. Por ejemplo la onda provocada al golpear una lámina.
+              \item Tridimensionales. Ondas que se propagan en las tres direcciones. Por ejemplo la propagación de la onda del sonido.
+          \end{enumerate}
+    \item \negsubro{Según la vibración de las partículas con respecto a la dirección de progragación de la onda}:
+          \begin{enumerate}
+              \item \negrita{\ul{Ondas longitudinales}}: la dirección de la propagación y de la vibración se lleva a cabo en la misma dirección.
+              \item \negrita{\ul{Ondas transversales}}: las direcciones de propagación y vibración son perpendiculares entre sí.
+          \end{enumerate}
+          \begin{figure}[H]
+              \centering
+              \includegraphics[scale=0.7]{propagacion_vibracion.PNG}
+              \caption{}
+              \label{fig:propagacion_vibracion.PNG}
+          \end{figure}
+    \item \negsubro{Según el medio por el que se propagan}:
+          \begin{enumerate}
+              \item \negrita{Ondas mecánicas}: necesitan un medio para propagarse como el sonido.
+              \item \negrita{Ondas electromagnéticas}: no necesitan un medio para propagarse  como por ejemplo la luz.
+          \end{enumerate}
+\end{enumerate}
+
+\subsection{Magnitudes características de una onda}
+
+Las ondas las podemos caracterizar a través de las siguientes magnitudes:
+
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item \negsubro{Foco}: es donde se origina la onda.
+    \item \negsubro{Amplitud (A)}: distancia que existe entre el máximo de la onda y el punto de equilibrio. La amplitud es por tanto el valor máximo de la perturbación.
+    \item \negsubro{Longitud de onda (\(\lambda\))}: es la distancia entre dos máximo o dos mínimos.
+          \begin{figure}[H]
+              \centering
+              \includegraphics[scale=1]{longitud_de_onda.PNG}
+              \caption{}
+              \label{fig:longitud_de_onda.PNG}
+          \end{figure}
+    \item \negsubro{Elongación (\( x,y\))}: la distancia a la que se encuentra una partícula de su posición de equilibrio.
+    \item \negsubro{Periodo (\(T\))}: tiempo que tarda un punto del medio en completar una vibración o el tiempo que tarda una onda en recorrer una longitud de onda.
+          \begin{figure}[H]
+              \centering
+              \includegraphics[scale=1]{periodo_onda.PNG}
+              \caption{}
+              \label{fig:periodo_onda.PNG}
+          \end{figure}
+    \item \negsubro{Frecuencia (\(f\))}: número de vibraciones por segundo:
+          \begin{equation*}
+              f = \frac{1}{T}
+          \end{equation*}
+    \item \negsubro{Velocidad de propagación \(\bm{v}\)}: velocidad a la que se propaga una onda. Si el medio es homogéneo se mantiene constante e igual a:
+          \begin{equation*}
+              v = \dfrac{\lambda}{T} = \lambda\ f
+          \end{equation*}
+    \item \negsubro{Frecuencia angular \(\bm{\omega}\)}:
+          \begin{equation*}
+              \omega = \dfrac{2\pi}{T} = 2\pi\ f
+          \end{equation*}
+    \item \negsubro{Periocidad espacial}: está determinada por el número de ciclos (o longitudes de onda) que caben en la unidad de distancia según:
+          \begin{equation}
+              \tilde\nu\ = \dfrac{1}{\lambda}
+          \end{equation}
+    \item \negsubro{Número de onda (\(k\))}: representa el número de longitudes de onda o ondas completas contenidas en una longitud de \(2\pi\) \si{\m}
+          \begin{equation*}
+              k = \dfrac{2\pi}{\lambda}
+          \end{equation*}
+          \begin{figure}[H]
+              \centering
+              \includegraphics[scale=1]{numero_de_onda.png}
+              \caption{}
+              \label{fig:numero_de_onda}
+          \end{figure}
+\end{enumerate}
+
+\section{Ecuación de las ondas armónicas}
+
+\caja{Llamamos \negrita{onda armónica} a aquella que permanece invariable con el tiempo}
+
+Consideremos un movimiento ondulatorio transversal unidimensional, que es la composición de dos movimientos perpendiculares, uno vibratorio y otro uniforme. La perturbación tiene como origen un punto del medio que oscila siguiendo un movimiento armónico simple, descrito por tanto por la ecuación:
+\begin{equation*}
+    y(t) = A\ \sen (\omega\ t + \theta_0)
+\end{equation*}
+Puesto que esta perturbación se desplaza en el eje \(x\) con velocidad uniforme \(v\), al cabo de cierto tiempo \(t\prima\), la perturbación habrá recorrido una distancia:
+\begin{equation}
+    x= v\ t\prima \rightarrow t\prima = \dfrac{x}{v}
+\end{equation}
+En ese instante, el punto \(x\) adquiere el estado de vibración que tenía el foco en el instante inicial por lo que:
+\begin{equation}
+    y(x, t) = A\ \sen (\omega\ (t-t\prima) + \theta_0)
+\end{equation}
+sustituyendo \(t\prima\) por su expresión, nos queda:
+\begin{equation}
+    y(x, t) = A\ \sen \biggl[\omega\ \biggl( t-\dfrac{x}{v} \biggr)+ \theta_0)\biggr]
+\end{equation}
+siendo \(v\) es la velocidad de propagación de la onda:
+\begin{equation}
+    v= \dfrac{\lambda}{T}=\dfrac{\omega}{k}
+\end{equation}
+Lo que llegaremos finalmente a la ecuación ecuación:
+\begin{equation}
+    \tcboxmath[opteqA]{y(x,t) = A\ \sen (\omega\ t \pm K\ x + \theta_0)} \label{eq:ecuacion_onda}
+\end{equation}
+La ecuación \eqref{eq:ecuacion_onda} también la podemos escribir como:
+\begin{equation}
+    y(x,t) = A\ \sen \left[ 2\pi \left(\dfrac{t}{T}\pm\dfrac{x}{\lambda} \right) + \theta_0 \right]
+\end{equation}
+
+El \rojon{signo \(-\)} indica que la onda se desplaza hacia la derecha, valores positivos de \(x\) mientras que el \rojon{signo \(+\)} indica que se desplaza hacia la izquierda.
+\begin{enumerate}[label={\color{myOrange3} \(\bullet\) }]
+    \item \(y\), es la elongación, posición de la partícula en este caso en el eje \(y\), o separación de la misma con respecto a su posición de equilibrio en un determinado instante \(t\). Su unidad es el metro.
+    \item \(A\), amplitud, es decir la elongación máxima y se expresa en metros (\si{m}).
+    \item \(\omega\), frecuencia angular y su unidad en el sistema internacional es \si{\radian\per\s}.
+    \item \(K\), número de onda, siendo su unidad el \si{\radian\per\m}.
+    \item \(\theta\), es la fase y se mide en radianes (\si{\radian}) siendo \(\theta = (\omega\ t\ \pm\ k\ x + \theta_0)\)
+    \item \(\theta_0\), es la fase inicial y nos da por tanto la posición de donde comienza el movimiento y se mide también en radianes.
+    \item \(\lambda\), es la longitud de onda y es la distancia mínima entre dos puntos del medio con el mismo estado de vibración, su unidad es el metro.
+    \item \(T\), periodo, es decir el tiempo que tarda la perturbación en recorrer una longitud de onda. Su unidad es el segundo (\si{\s}).
+\end{enumerate}
+
+
+
+\subsection{Velocidad y aceleración de una onda armónica}
+
+Aplicando la propia definición de velocidad (variación de la distancia con el tiempo) y aceleración (variación de la velocidad con el tiempo) podemos obtener las correspondientes expresiones para tanto la velocidad como aceleración según:
+
+\begin{gather}
+    v = \dfrac{dy}{dt} = \omega\ A\ \cos (\omega\ t \pm k\ x + \theta_0) \notag \separ
+    \tcboxmath[opteqA]{v =  \omega\ A\ \cos (\omega\ t \pm k\ x + \theta_0)} \separ
+    a = \dfrac{dv}{dt} = - \omega^2\ A\ \sen (\omega\ t \pm k\ x + \theta_0) = -\omega^2\ y \notag \separ
+    \tcboxmath[opteqA]{a = - \omega^2\ A\ \sen (\omega\ t \pm k\ x + \theta_0)} \separ
+    \tcboxmath[opteqA]{a = -\omega^2\ y}
+\end{gather}
+
+Aquí debemos tener claro y no confundir la \negrita{velocidad de vibración en un punto medio alcanzando por la onda} (ecuación de la velocidad expresada anteriormente) con \negrita{velocidad de propagación} que es precisamente constante y tiene como expresión \(v_p = \dfrac{\lambda}{T}\).
+
+\begin{problemas}
+    \problema{. 5 bruñó} Una onda está representada por la ecuación:
+    \begin{equation*}
+        y = 10\sen\ 2\pi (500t-0.05x)
+    \end{equation*}
+    donde \(x\) e \(y\) están en metros y \(t\) en segundos. Calcula la longitud de onda y la velocidad de propagación.
+
+    \problema{. 8 Bruñó} Una onda transversal sinusoidal tiene una frecuencia de 40,0 Hz y se desplaza en el eje de las x en el sentido de valores decrecientes con una rapidez de \velocidad[ms]{0.288}. En el instante inicial, la partícula situada en el origen de coordenadas tiene un desplazamiento \(y = \distancia[cm]{2.00} cm\)  y su velocidad es de \velocidad[ms]{-3.77}. Establece la ecuación de la
+    onda.
+
+    \problema{. 9 Bruñó} La ecuación de onda es \(y = 8\ \sen \pi(6x-0.5t)\). Establece
+    \begin{enumerate}[label=\letraminuscula]
+        \item La frecuencia.
+        \item La longitud de onda.
+        \item La amplitud.
+        \item La ecuación de una onda igual, pero que se propaga en sentido opuesto.
+    \end{enumerate}
+
+
+    \problema{. 11 Bruñó} En una cuerda colocada a lo largo del eje \(X\) se propaga una onda determinada por la función:
+    \begin{equation*}
+        y(x,t) = 0.02\ \sen (4x-8t)
+    \end{equation*}
+    ¿Cuánto tiempo tarda la perturbación en recorrer una distancia de \(\distancia[m]{8}\). Las unidades están expresadas en el S.I
+\end{problemas}
+
+
+
+\section{Propagación de la energía en el movimiento ondulatorio}
+
+Si suponemos que no existe rozamiento, la energía de la onda armónica vendrá dada por:
+\begin{equation*}
+    E_m = \dfrac{1}{2}\ K\ A^2
+\end{equation*}
+Si sabemos que \(K = m\ \omega^2\) tendremos que:
+\begin{equation}
+    E_m = \dfrac{1}{2} m\ \omega^2 \ A^2
+\end{equation}
+La potencia de una onda será la energía por unidad de tiempo
+\begin{equation*}
+    P = \dfrac{E}{t}
+\end{equation*}
+Sabemos que la unidad de la potencia es el vatio (\si{\watt}) y equivale por tanto a \SI{1}{\joule\per\s}
+
+Definimos \negrita{frente de una onda} como el conjunto de todos los puntos del medio que se encuentra en el mismo estado de vibración. Este frente de onda será distinto si la onda es unidimensional, bidimensional o tridimensional y llamaremos \negrita{rayo} a la línea perpendicular al frente de ondas.
+
+\subsection{Intensidad de la onda}
+
+\caja{La \negrita{intensidad (I)} de un movimiento ondulatorio en un punto, es la energía (\(E_m\)) que se propaga por unidad de tiempo y por unidad de superficie (\(S_N\) ) normal a su dirección de propagación}
+
+La expresión de la intensidad en función de la energía total, quedaría como:
+\begin{equation}
+    I = \dfrac{E_m}{t\ S_N}
+\end{equation}
+\subsection{Atenuación de las ondas}
+
+Otro concepto importante es la \negrita{atenuación de las ondas} y consiste en la disminución de la amplitud a medida qeu nos alejamos del foco.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{disminucion_amplitud.png}
+    \caption{}
+    \label{fig:disminucion_amplitud.png}
+\end{figure}
+\subsection{Absorción de las ondas}
+
+Cuando una onda armónica atraviesa cualquier medio, se produce un rozamiento que provoca por tanto una pérdida de energía, que a su vez provoca una pérdida de potencia y por tanto una pérdida en la intensidad de la misma. A este fenómeno lo llamamos \negrita{absorción}.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{disminucion_intensidad.png}
+\end{figure}
+
+\begin{problemas}
+    \problema{. 15 Bruñó} La potencia lumínica de una bombilla es de \SI{62.5}{\watt}. Calcula la intensidad luminosa que produce en un punto del suelo situado perpendicularmente a la bombilla, si la distancia desde esta hasta el suelo es de \distancia[m]{2.50}.
+
+    \problema{. 16 Bruño}. La intensidad de una onda armónica esférica es de \SI{6.0e-8}{\watt\per\square\centi\metre} a \distancia[m]{20} del foco emisor. Si no hay absorción calcula:
+    \begin{enumerate}[label=\letraminuscula]
+        \item La energía emitida por el foco emisor en un minuto.
+        \item La amplitud de la onda a los \distancia[m]{40}, si a los \distancia[m]{20} es de \distancia[mm]{40}
+    \end{enumerate}
+\end{problemas}
+
+\section{Principio de Huygens}
+
+Para poder explicar correctamente como se compartan ciertas ondas, es necesario tener en cuenta que las ondas se propagan de manera diferente a como lo haría una partícula.
+
+Veamos la siguiente figura, en la que una bombilla produce las ondas de la luz, cuando estas ondas llegan a una ranura, en esta ranura se produce una onda nueva, es decir es como si en esa ranura hubiera una pequeña bombilla que llevará la luz al otro lado de la pantalla. A este fenómeno se le llama \rojon{difracción}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.5]{hugens.png}
+\end{figure}
+
+\negrita{Christiaan Huygens} expuso su principio en el año \num{1678}
+
+\caja{Las ondas avanzan de tal forma que cada punto de un frente de ondas se convierte en un foto emisor de ondas idénticas. La envolvente de las ondas resultantes en los distintos puntos del frente formarán el nuevo frente de ondas}
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.7]{propagacion_onda.png}
+    \caption{Propagación de una onda esférica originada en el foto \(\bm{F}\)}
+    \label{fig:propagacion_onda}
+\end{figure}
+\section{Propiedades de las ondas}
+
+Cuando una onda se encuentra con una superficie que separa dos medios de propagación el movimiento puede experimentar \negrita{reflexión} y/o \negrita{refracción}. Para estudiar más correctamente estas propiedades tenemos que tener en cuenta los siguientes conceptos:
+\begin{itemize}
+    \item Rayo incidente. Rayo inicial que tenemos antes de llegar a la superficie de separación de los medios.
+    \item La normal. Es la normal a la superficie de separación.
+    \item Rayo reflejado/refractado. Rayo obtenido tras superar la superficie de separación.
+    \item Ángulo de incidencia. Ángulo que forma el rayo incidente con la normal.
+    \item Ángulo de reflexión/refracción. Ángulo que forma el rayo reflejado/refractado con la normal.
+\end{itemize}
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.7]{reflexion_refraccion.png}
+\end{figure}
+\subsection{Reflexión}
+
+\caja{Cuando la onda llega a la superficie que separa ambos medios y sigue propagándose por el medio de incidencida (medio inicial)}
+
+Las leyes de la reflexión son:
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item El rayo incidente, la normal y el rayo reflejado están en el mismo plano.
+    \item El ángulo de incidencia es igual al ángulo de reflexión.
+\end{enumerate}
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.7]{reflexion.png}
+\end{figure}
+
+\subsection{Refracción}
+\caja{Cuando la onda llega a la superficie que separa ambos medios y se propaga por el nuevo medio}
+
+Aquí, debemos recordar que la onda se propaga con una velocidad distinta en el nuevo medio provocando el cambio de dirección.
+
+Las leyes de la refracción pueden ser:
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item El rayo incidente, la normal y el rayo refractado están en el mismo plano.
+    \item Si un rayo incide oblicuamente sobre la superficie de separación, la relación entre las velocidades de propagación en los medios de incidencia y refracción viene dada por:
+          \begin{equation}
+              \dfrac{\sen \hat{i}}{v_i} = \dfrac{\sen \hat{r}}{v_r} \label{eq:relacion_angulos}
+          \end{equation}
+          siendo \(\hat{i}\) el ángulo de incidencia y \(\hat{r}\) el ángulo de refracción.
+\end{enumerate}
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.7]{refraccion.png}
+\end{figure}
+La ecuación \eqref{eq:relacion_angulos} la podemos escribir también como:
+\begin{equation}
+    \dfrac{\sen \hat{i}}{\sen \hat{r}} = \dfrac{v_i}{v_r} = \text{cte}
+\end{equation}.
+Si al segundo medio que aparece lo llamo medio \(2\) la ecuación la podemos escribir como:
+\begin{equation}
+    \tcboxmath[opteqA]{\dfrac{\sen \hat{i}}{\sen \hat{r}} = \dfrac{v_i}{v_2} = \text{cte}}
+\end{equation}
+
+A esta constante que aparece, se le denomina \negrita{índice de refracción (n)} del segundo medio con respecto del primero. En el caso de ondas electromagnéticas, tomamos el vacío como referencia para expresar el índice de refracción en cualquier medio (\(n = \frac{c}{v}\)) siendo en este caso \(c\) la velocidad de la luz en el vacío.
+
+\caja{El \negrita{índice de refracción} (respecto del vacío), \(\bm{n}\) de un medio trasparente a la luz, en el que esta se propaga a una velocidad \(v_m\), es una magnitud adimensional:
+    \begin{equation}
+        n=\dfrac{c}{v_m}
+    \end{equation}}
+
+Con esta expresión, llegamos a la la \negrita{ley de Snell},
+
+\caja{\negrita{Ley de Snell:
+        \begin{equation}
+            n_1\ \sen \hat{i} = n_2\ \sen \hat{r}
+        \end{equation}
+    }}
+
+Cuanto mayor sea el índice de refracción de un medio, menor es la velocidad de la luz en dicho medio.
+
+
+\subsection{Ángulo límite. Reflexión total}
+
+Si un rayo de luz pasa de un medio a otro, en el que se propaga con mayor velocidad, el rayo refractado se aleja de la normal.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.7]{reflexion_total.png}
+\end{figure}
+
+Si ángulo de incidencia se hace mayor, también crece el ángulo de refracción.
+\begin{itemize}
+    \item Para un ángulo de incidencia determinado, el ángulo límite, el rayo refractado presenta un ángulo de refracción de \ang{90}.
+    \item Para ángulos de incidencia mayores al ángulo límite, la luz ya no pasa al otro medio. No se produce refracción y toda la luz se refleja en la superficie de separación: \azuln{reflexión total}. A este ángulo, llamado ángulo límite  se puede calcular usando la ley de Snell:
+          \begin{gather}
+              n_1\ \sen \hat{i}_{\text{lim}} = n_2\ \sen \ang{90}\notag \separ
+              \tcboxmath[opteqA]{\hat{i}_{\text{lim}} = \arcsen \dfrac{n_2}{n_1}}
+          \end{gather}
+\end{itemize}
+
+Un ejemplo muy característico es el de la fibra óptica. Se tratan de dos cilindros coaxiales. El exterior tiene un índice de refacción menor para asegurar la reflexión total. Así, en las de vidrio el núcleo es de \(n=1.6\) mientras que la funda que lo recubre tiene \(n=1.5\)
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.7]{fibra_optica.png}
+\end{figure}
+
+\subsection{Reflexión + Refracción}
+Puede darse el caso en el que tengamos ambos fenómenos a la vez, de forma que la energía del rayo incidente se parta entre los rayos reflejados y refractados.\footnote{Interesante hacer el ejercicio resuelto en el libro de Bruñó de la página 154}
+
+% \marcador{Ejercicio resuelto bruño pagina  154.}
+
+\begin{problemas}
+    \problema{. 20 Bruño} Un experimento consiste en hacer penetrar un rayo láser de luz roja desde el aire hasta el interior de un material
+    que tiene un índice de refracción desconocido. Se ha medido el ángulo de incidencia, que es de \ang{20,0} respecto de la normal, y el ángulo de refracción, que es de \ang{14.9}. Determina el índice de refracción de este material.
+    Determina el índice de refracción de este material.
+
+    \problema{. 23 Bruño}  Si el ángulo de incidencia de la luz sobre una sustancia transparente es de \ang{45} y el de refracción que le corresponde de \ang{30}, establece:
+    a) El índice de refracción del material respecto del aire.
+    b) El ángulo límite de dicha sustancia (con relación al aire).
+
+    \problema{. 27 Bruño} Un buceador enciende una linterna debajo del agua (índice de refracción 1,33) y dirige el haz luminoso hacia arriba
+    formando un ángulo de \ang{40} con la vertical:
+    a) ¿Con qué ángulo emergerá la luz del agua?
+    b) ¿Cuál es el ángulo de incidencia a partir del cual la luz no saldrá del agua?.
+
+    \problema{. 30 Bruñó} En el fondo de un recipiente que contiene agua (n = 1,33) y aceite (n = 1,50) hay una fuente de luz. Establece para qué valores del ángulo de incidencia la luz no pasará al aire.
+\end{problemas}
+
+\subsection{Difracción}
+
+La difracción se produce cuando una onda se encuentra en su camino con una apertura u obstáculo con un tamaño similar a su longitud de onda.
+
+\caja{La \negrita{difracción} es el cambio de dirección que experimenta una onda en su propagación cuando se encuentra con obstáculos o aberturas.}
+
+En virtud de la difracción, las ondas pueden bordear obstáculos. Su magnitud depende de la relación existente entre la longitud de onda y las dimensiones del obstáculo.
+
+La difracción puede explicarse a partir del principio de Huygens: los puntos del frente de onda incidente, al llegar al orificio, se transforman en emisores de ondas elementales; la relación que exista entre la longitud de onda y el obstáculo determina la forma del nuevo frente de onda (la envolvente de las ondas secundarias)
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{difraccion.png}
+    \caption{Explicación de la difracción según el principio de Huygens}
+\end{figure}
+
+\section{Principio de superposición. Interferencias}
+
+\caja{Una \azuln{interferencia} se produce cuando dos o más ondas coinciden en un punto en un medio determinado.}
+
+Cuando dos o mas ondas coinciden simultáneamente en un punto del medio en el que se propagan, la perturbación producida en dicho punto es igual a la suma de las perturbaciones que, individual e independientemente, originaría en dicho lugar cada una de ellas. A esto se le conoce como \azuln{principio de superposición de ondas}.
+
+En los puntos donde la perturbación es máxima se le conoce como \azuln{interferencia constructiva} y en otros en los que sea mínima se le conoce como \azuln{interferncia destructiva}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{superposicion_ondas.png}
+    \caption{Superposición de ondas}
+\end{figure}
+
+\subsection{Condiciones de interferencia}
+
+Consideremos el punto \(\bm{P}\) sometido a la acción de dos movimientos ondulatorios cuyos focos emisores los tenemos en \(A\) y \(B\) a unas distancias respectivas de \(x_1\) y \(x_2\). De acuerdo con el principio de superposición visto anteriormente, la perturbación en el punto \(P\) es la suma de las perturbaciones que originan en ese punto cada onda.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.7]{interferencia_movimientos_ondulatorios.png}
+    \caption{Interferencia de dos movimientos ondulatorios iguales}
+\end{figure}
+\begin{gather}
+    y = y_A + y_B \separ
+    \text{Si:}\separ
+    y_A = A\ \sen (\omega\ t - k\ x_1)\separ
+    y_B = A\ \sen (\omega\ t - k\ x_2)\separ
+    \text{Sumando ambas ecuaciones}\separ
+    y= A\ \sen (\omega\ t - k\ x_1) + A\ \sen (\omega\ t - k\ x_2)
+\end{gather}
+Sacando factor común \(A\) y tendiendo en cuenta la siguiente relación trigonométrica:
+\begin{equation}
+    \sen \alpha + \sen \beta = 2\ \sen \dfrac{\alpha + \beta}{2}\ \cos \dfrac{\alpha - \beta}{2}
+\end{equation}
+nos quedará que:
+\begin{align}
+    y & = A\ 2 \sen \Bigl((\omega\ t - k\ x_1)\Bigr) + \sen \Bigl((\omega\ t - k\ x_2)\Bigr)\notag\separ
+      & = A\ 2\ \sen \dfrac{\Bigl((\omega\ t - k\ x_1)\Bigr) + \Bigl((\omega\ t - k\ x_2)\Bigr)}{2}\ \cos \dfrac{\Bigl((\omega\ t - k\ x_1)\Bigr) - \Bigl((\omega\ t - k\ x_2)\Bigr)}{2}\notag\separ
+      & = 2\ \sen \dfrac{2\ \omega\ t - k\ (x_1 + x_2)}{2}\ \cos \dfrac{k\ (x_2-x_1)}{2}\notag\separ
+      & =  {\color{red}2\ A\ \cos k\ \dfrac{(x_2-x_1)}{2}}\ {\color{blue}\sen\Biggl(\omega\ t - \dfrac{k\ (x_1+x_2)}{2} \Biggr)}
+\end{align}
+En rojo hemos resaltado la amplitud de la nueva onda armónica creada que ahora dependerá de la diferencia de caminos desde los focos al punto \(P\) que recorre cada una de las ondas iniciales es decir \(x_2-x_1\)
+Si llamamos \(A\prima\) a:
+\begin{equation}
+    A\prima = 2\ A\ \cos k\ \dfrac{(x_2-x_1)}{2}
+\end{equation}
+y a \(d\):
+\begin{equation}
+    d = \dfrac{x_2+x_1}{2}
+\end{equation}
+La expresión de la nueva armónica la podemos escribir como:
+\begin{equation}
+    y= A\prima\ \sen (\omega\ t - k\ d)
+\end{equation}
+Es decir como se ha dicho anteriormente \(A\prima\) es la amplitud en el punto \(P\).
+\vspace*{-8pt}
+
+\begin{itemize}
+    \item Si \(A\prima = \pm 1\) entonces la amplitud será máxima y decimos que se produce una \negrita{interferencia construcitva} es decir \(A\prima = 2\ A\).
+
+          Al presentarse un máximo entonces:
+          \begin{equation}
+              \cos k\ \dfrac{x_2-x_1}{2} = \pm 1
+          \end{equation}
+          Esta situación se da para los ángulos \(0, \pi, 2\pi, 3\pi\dots\) es decir para \(n\pi\) radianes por lo que escribir que:
+          \begin{equation}
+              k\ \dfrac{x_2-x_1}{2} = n\pi
+          \end{equation}
+          Si sabemos que \(k=\dfrac{2\pi}{\lambda}\) entonces:
+          \begin{equation}
+              \dfrac{2\pi}{\lambda}\dfrac{(x_2-x_1)}{2} =n\pi\longrightarrow x_2-x_1 = n\lambda
+          \end{equation}
+          Por lo tanto, en el máximo de interferencia tendremos que:
+          \begin{equation}
+              \tcboxmath[opteqA]{x_2-x_1 = n\lambda}\label{eq:maximo_interferencia}
+          \end{equation}
+          Según la ecuación \eqref{eq:maximo_interferencia} se producirá un \azuln{máximo de interferencia} cuando la diferencia de caminos es un múltiplo de la longitud de onda.
+
+          En los puntos donde se produce una interferencia constructiva se dice que las ondas interfieren en \negrita{concordancia de fase}.
+
+    \item Si \(A\prima = 0\) entonces la amplitud será mínima y decimos que se produce una \negrita{interferencia destructiva}. Al presentarse un mínimo entonces:
+          \begin{equation}
+              \cos k\ \dfrac{x_2-x_1}{2} = 0
+          \end{equation}
+          esto sucede para los ángulos de \(\dfrac{\pi}{2}, \dfrac{3\pi}{2}, \dfrac{5\pi}{2} \dots \) es decir para \((2n+1)\dfrac{\pi}{2}\) radianes donde (\(n=0, 1, 2, 3 \dots\)) por lo que podemos escribir que:
+          \begin{equation}
+              k\ \dfrac{x_2-x_1}{2} = (2n+1)\dfrac{\pi}{2}
+          \end{equation}
+          Si sabemos que \(k=\dfrac{2\pi}{\lambda}\) entonces:
+          \begin{equation}
+              \dfrac{2\pi}{\lambda}\dfrac{(x_2-x_1)}{2} =(2n+1)\dfrac{\pi}{2}\longrightarrow x_2-x_1 = (2n+1)\dfrac{\lambda}{2}
+          \end{equation}
+          Por lo tanto, en el mínimo de interferencia tendremos que:
+          \begin{equation}
+              \tcboxmath[opteqA]{x_2-x_1 = (2n+1)\dfrac{\lambda}{2}}\label{eq:minimo_interferencia}
+          \end{equation}
+          Según la ecuación \eqref{eq:minimo_interferencia} se producirá un \azuln{mínimo de interferencia} cuando la diferencia de caminos es un múltiplo impar de la \negrita{semilongitud de onda}.
+\end{itemize}
+El conjunto de puntos cuya amplitud es cero constituye una \azuln{línea nodal}. Para una longitud de onda determinada, dando valores a \(n\) en la ecuación \eqref{eq:minimo_interferencia} se obtienen las distintas líneas nodales.
+
+Así por ejemplo para \(n=2, x_2-x_1=\dfrac{5}{2}\ \lambda\) tiene una línea nodal formada por todos los puntos cuya diferencia de distancias entre los dos puntos fijos (los focos) es de \(\dfrac{5}{2}\ \lambda\)
+
+\marcador{Ejercicios EvAU: 4, 17}
+
+\begin{problemas}
+
+    \problema{. 40 Bruñó}
+
+    \vspace{8pt}
+    \problema{. 41 Bruñó}
+
+    
+    \vspace{8pt}
+    \problema{. 42 Bruño} Dos ondas de ecuaciones:
+    \begin{equation*}
+        y_1 = 6\sen (1500t+250x) \qquad y_2= 6\sen (1500t-250x)
+    \end{equation*}
+    En las unidades del sistema internacional. Calcula.
+    \begin{enumerate}[label=\letraminuscula]
+        \item La ecuación de la onda estacionaria.
+        \item La amplitud de los nodos.
+        \item La distancia entre dos vientres consecutivos.
+    \end{enumerate}
+    
+    \vspace{8pt}
+    \problema{. 48
+     Bruñó}
+
+\end{problemas}
+
+\section{Ondas estacionarias}
+Las ondas estacionarias se producen cuando se superponen dos ondas idénticas que se propagan por el mismo medio con sentidos opuestos y con oposición de fase.
+
+Para obtener la ecuación de onda resultante, la obtenemos sumando las ecuaciones de ondas que interfieren.
+\begin{gather}
+    y = y_A + y_B = A\ \sen (\omega\ t - k\ x) + A\ \sen (\omega\ t + k\ x)\separ
+    y = A\ \left[\sen (\omega\ - k\ x) + \sen (\omega\ + k\ x) \right]
+\end{gather}
+sabiendo que:
+\begin{equation}
+    \sen \alpha + \sen \beta = 2\ \sen \frac{\alpha + \beta}{2}\ \cos \dfrac{\alpha - \beta}{2}
+\end{equation}
+Aplicándolo a la ecuación anterior tendremos que:
+\begin{equation}
+    \tcboxmath[opteqA]{y = 2\ A\ \cos(kx)\ \sen(\omega\ t)}\label{eq:onda_estacionaria}
+\end{equation}
+Analizando la ecuación \eqref{eq:onda_estacionaria} vemos que  cada punto del medio está sometido a un movimiento vibratorio cuya amplitud depende de su distancia al origen y por tanto, también lo es \(A\prima = 2\ A\ \cos (k\ x)\); por lo consiguiente, la ecuación anterior queda como:
+\begin{equation}
+    y = A\prima\ \sen (\omega\ t)
+\end{equation}
+\begin{itemize}
+    \item Si \(\cos (k\ x)=\pm 1\) entonces tendremos la amplitud máxima, \(A\prima = 2\ A\) y tendremos un \azuln{vientre}.
+
+          En este caso, tendremos que \(k\ x = 0, \pi, 2\pi, 3\pi \dots\) es decir que \(k\ x =n\ \pi \si{\radian}\):
+
+          \begin{equation}
+              k\ x =n\ \pi \longrightarrow \dfrac{2\ \pi}{\lambda}\ x = n\ \pi \longrightarrow {\color{red} x = n\ \dfrac{\lambda}{2}}
+          \end{equation}
+          Para estos valores de \(n\) tendremos siempre un vientre.
+    \item Si \(\cos (k\ x)= 0\) entonces tendremos la amplitud mínima \(A\prima = 0\) y tendremos por tanto un \azuln{nodo}
+          \begin{equation}
+              k\ x =(2\ n\ + 1) \dfrac{\pi}{2} \longrightarrow \dfrac{2\ \pi}{\lambda}\ x = (2\ n\ + 1)\ \dfrac{\pi}{2} \longrightarrow {\color{red} x = (2\ n\ + 1) \dfrac{\lambda}{4}}.
+          \end{equation}
+          \begin{figure}[H]
+              \centering
+              \includegraphics[scale=.5]{nodo_vientre.png}
+              %\caption{}
+              %\label{fig:}
+          \end{figure}
+\end{itemize}
+Resumiendo podemos decir que:
+\begin{itemize}
+    \item Se genera una onda estacionaria cuando interfieren dos ondas armónicas con igual amplitud, frecuencia y longitud de onda, que se propagan en sentidos opuestos y presentan una oposición de fase.
+    \item Cada punto del medio vibra con respecto a la posición de equilibrio con una amplitud que depende de \(x\).
+    \item La onda va a presentar vientres y nodos. Dos nodos o dos vientres van a estar separados entre sí por una media de longitud de onda y la distancia entre vientre y nodo srá un cuarto de longitud de onda.
+\end{itemize}
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{distancia_nodo_vientre.png}
+    %\caption{}
+    %\label{fig:}
+\end{figure}
+
+Cuando se hace vibrar una cuerda tensa con sus extremos fijos (por ejemplo una guitarra), dichos extremos son nodos; por tanto, como el primero se encuentra en \(x=0\), los siguientes estarán en \(\frac{\lambda}{2},\lambda \dots\) como podemos observar en la siguiente figura.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.7]{onda_estacionaria_cuerda.png}
+    \caption{Ondas estacionarias en una cuerda con sus extremos fijos}
+\end{figure}
+
+Para una cuerda de longitud \(L\) no es posible obtener una onda estacionaria para cualquier valor de \(\lambda\), solo es posible aquellas ondas en las que:
+\begin{equation*}
+    L = n\ \dfrac{\lambda}{2} \longrightarrow \lambda = \dfrac{2L}{n} (n=1,2,3\dots)
+\end{equation*}
+Como \(f = \frac{v_p}{\lambda}\) las frecuencias que pueden dar lugar a ondas estacionarias en una cuerda de longitud \(L\) son:
+\begin{equation}
+    f_0 = \dfrac{v_p}{2L};f_1 \dfrac{v_p}{L}; f_2 \dfrac{3v_p}{2L}; f_3 \dfrac{2v_p}{L} = 4f_0 \dots f = nf_0
+\end{equation}
+
+
+\subsection{Onda estacionaria sonora}
+
+Para que se produzca una onda sonora estacionaria, la longitud de onda \(\bm{\lambda}\) de la primera onda debe ser tal que desde el foco hasta el lugar de reflexión de la misma debe entrar un número entero de semi longitudes de onda.
+
+La condición anterior nos dice que solo algunas longitudes de onda darán lugar a ondas estacionarias, luego en instrumentos musicales como la guitarra o una flauta, que tienen una longitud fija \(\bm{L}\), se cumplirá que:
+\begin{equation*}
+    L = n\ \dfrac{\lambda}{2} \longrightarrow \lambda = \dfrac{2L}{n}
+\end{equation*}
+
+como sabemos que:
+\begin{equation*}
+    v_p = \dfrac{\lambda}{T} \longrightarrow \lambda = v_p\ T = \dfrac{v_p}{f}
+\end{equation*}
+Quedando finalmente que:
+\begin{equation*}
+    \lambda = \dfrac{v_p}{f}= \dfrac{2L}{n} -> {\color{red} f = \dfrac{n\ v_p}{2L}}
+\end{equation*}
+Dándole valores a \(n (1, 2, 3 \dots)\) obtenemos las distintas frecuencias de las ondas estacionarias que se pueden formar, los armónicos \(n=1\), primer armónico, \(n=2\), segundo armónico.
+
+\begin{itemize}
+    \item 1º armónico, \(n=1, \lambda_1 = 2\ L, f= \dfrac{v_p}{2L} = f_0\)
+    \item 2º armónico, \(n=2, \lambda_2 = \dfrac{2\ L}{2} = L, f= \dfrac{2 v_p}{2L} = 2 f_0\)
+    \item 3º armónico, \(n=3, \lambda_3 = \dfrac{2\ L}{3}, f= \dfrac{3 v_p}{2 L} = 3 f_0\)
+\end{itemize}
+
+Si tenemos un instrumento de viento de longitud L, con un extremo abierto y otro cerrado tendremos que:
+
+\begin{gather*}
+    L = (2n+1)\cdot \dfrac{\lambda}{4} \longrightarrow \lambda = \dfrac{4L}{2n+1}\separ 
+    f = \dfrac{(2n+1)\cdot v_p}{4L}
+\end{gather*}
+
+Donde \(n = 0, 1, 2 \dots\) y por tanto dando valores a \(n\) en la ecuación de la frecuencia \(f\) obtendríamos los armónicos correspondientes.
+
+\begin{problemas}
+    \problema{. 43 Bruñó } La longitud de una cuerda de guitarra es 75,0 cm y su frecuencia fundamental es 440 Hz. Se pide:a) La velocidad de propagación de las ondas en la cuerda. b) Si se acorta su longitud (presionando en un punto) y la frecuencia fundamental es 660 Hz, ¿cuál es la longitud de cuerda que vibra ahora?
+    
+    \vspace*{8pt}
+    \problema{. 46 Bruñó}
+
+    \vspace{8pt}
+    \problema{. 45 Bruñó} Las cuerdas de una guitarra tienen una longitud de 78,0 cm. Sabemos que una de las cuerdas, cuando vibra en su armónico fundamental, emite un la, que corresponde a una frecuencia de 220 Hz.
+    \begin{enumerate}[label=\letraminuscula]
+        \item Dibuja el perfil de la onda cuando la cuerda vibra en el armónico fundamental. ¿Cuál es la longitud de onda del sonido producido? ¿Cuál es la velocidad de propagación de las ondas que, por superposición, han formado la
+              onda estacionaria de la cuerda?
+        \item Dibuja la cuerda cuando vibra y emite un sonido correspondiente al tercer armónico. Indica, en este caso, los
+              nodos y los vientres de la onda y establece sus posiciones.
+    \end{enumerate}
+
+    \vspace*{8pt}
+    \problema{. 46 Bruñó}
+
+    \vspace*{8pt}
+    \problema{. 47 Bruñó}
+\end{problemas}
+
+\section{El Sonido}
+
+\caja{El \negrita{sonido} es una perturbación que aparece cuando se hacen vibrar las partículas de un medio elástico de forma que se produzcan variaciones en su densidad o presión, propagándose por el medio en forma de ondas}
+
+El sonido por tanto sera:
+
+\begin{itemize}[label={\color{myOrange3} \(\blacksquare\) }]
+    \item Una onda mecánica.
+    \item Una onda longitudinal.
+    \item Una onda tridimensional
+\end{itemize}
+
+En tre las partes del sonido podemos distinguir entre:
+
+\begin{itemize}[label={\color{myOrange3} \(\blacksquare\) }]
+    \item Fuente.
+    \item Medio.
+    \item Receptor.
+\end{itemize}
+
+\subsection{Intensidad del Sonido. Sonoridad}
+
+\caja{La \negrita{sensación sonora o sonoridad (\(\bm{\beta}\))} de un sonido de intensidad \(\bm{I}\), viene dada por la expresión:
+\begin{equation}
+    \beta = 10\ \log \dfrac{I}{I_0}
+\end{equation}
+donde \(\bm{I_0}\) es la \negrita{Intensidad umbral de audición para el oído humano}, siendo \(I_0 = \SI{e-12}{\watt\metre^{-2}}\) es decir la intensidad mínima por debajo de la cual el oído no percibe el sonido.
+}
+
+Si queremos obtener la intensidad en función de la sonoridad tendremos que:
+\begin{equation}
+    I = I_0\cdot 10^{\dfrac{\beta}{10}}
+\end{equation}
+
+\subsection{Efecto Doppler}
+
+\caja{El \negrita{Efecto Doppler} es el cambio que se observa en la frecuencia de una onda cuando el emisor y el receptor se desplazan con movimiento relativo.}
+
+Nos podemos encontrar los siguientes casos:
+
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item \negsubro{Emisor y receptor en reposo}. Al no existir movimiento relativo entre ambos, las velocidades del emisor y el receptor son cero y por tanto la velocidad de propagación de la onda tendrá la expresión:
+    \begin{equation*}
+        v = \lambda \cdot f
+    \end{equation*}
+    siendo \(f\) la frecuencia que percibe tanto el recepto como el emisor.
+    \item \negsubro{Emisor en movimiento y receptor en reposo}. Supongamos que el foco emisor se acerca o se aleja con una velocidad \(V_F\) al observador.
+    
+    En un instante t, el foco emite un frente de una onda esférica que se propaga a una velocidad \(v=\lambda\cdot f\). Transcurrido un período, el frente de la onda habrá avanzado una distancia igual a su longitud de onda, es decir \(\lambda = v\cdot T\), mientras que el foco emisor se habrá desplazado una distancia \(d_F = v_F\cdot T\). 
+
+    La distancia entre los frentes de onda es la longitud de onda aparente \(\lambda\prima\) que percibe el observador y está dada por:
+    \begin{gather}
+        \lambda\prima = \lambda \pm d_F\separ 
+        \lambda\prima = v\dot T \pm v_F \cdot T = (v \pm v_F)\cdot T
+    \end{gather}
+    Como la velocidad de propagación de la onda no varía, el observador percibe la onda con una frecuencia aparente \(f\prima\).
+    \begin{gather*}
+        f\prima = \dfrac{v}{\lambda\prima} = \dfrac{v}{(v \pm v_F)\cdot T} \separ 
+        f\prima = f\cdot \dfrac{v}{v \pm v_F}
+    \end{gather*}
+    \begin{itemize}[label={\color{myOrange3} \(\blacksquare\)}]
+        \item Utilizaremos el signo \rojon{\(+\)} cuando el foco se aleja del observador. El foco se desplaza en sentido opuesto por lo que la frecuencia es menor. En este caso percibiremos un sonido más grave que el emitido por el foco.
+        \item Utilizaremos el signo \rojon{\(-\)} cuando el foso se acerca al observador. Los frentes se juntan por lo que la frecuencia aparente será mayor que la del foco. En este caso el receptor percibirá un sonido más agudo que el emisor.
+    \end{itemize}
+    \item \negsubro{Emisor en reposo y receptor en movimiento}. En este caso la longitud de onda es constante, pero como el observador se desplaza, percibe que la onda se propaga a una velocidad relativa:
+    \begin{equation*}
+        v\prima = v \pm v_R
+    \end{equation*}
+    Donde el signo \azuln{\(+\)} corresponde al observador \azuln{acercándose} al foco y el signo  \azuln{\(-\)} corresponde al observador \azuln{alejándose}. Quedando la frecuencia aparente como:
+    \begin{gather*}
+        v\prima = \lambda\dot f\prima \longrightarrow f\prima = \dfrac{v\pm v_R}{\lambda}\separ 
+        f\prima = f \dfrac{v\pm v_R}{v}
+    \end{gather*}
+    \item \negsubro{Emisor y receptor en movimiento}. Combinando los efectos anteriores, se obtiene la frecuencia cuando el foco y el receptor se encuentran en movimiento:
+    \begin{gather*}
+        f\prima = f\ \dfrac{v\pm v_R}{v}\cdot \dfrac{v}{v \pm v_F}\separ 
+        f\prima = f\ \dfrac{v\pm v_R}{v \pm v_F}
+    \end{gather*}
+
+    Tomaremos el singo \azuln{\(+\)} de \(v_R\) para un observador que se mueve hacia el foco y el \azuln{\(-\)} si se aleja. Para el foco, tomaremos signo \azuln{\(+\)} para \(v_F\) si se aleja del observador y \azuln{\(-\)} si se acerca.
+
+\end{enumerate}
+
+\begin{problemas}
+    \problema{} Se coloca un altavoz sobre un vehículo un día soleado a una temperatura del aire de unos \temperatura[c]{25}. El altavoz emite una nota de frecuencia \SI{260.5}{\hertz}.
+    \begin{enumerate}[label=\letraminuscula]
+        \item Calcula la velocidad con la que se mueve el vehículo si un micrófono colocado en el suelo del trayecto seguido por el vehículo capta una nota de  \SI{285.5}{\hertz}.
+        \item Determina si el coche se aleja o se aproxima del micrófono. Justifica la respuesta.
+        \item ¿Cómo es el sonido que recibe el micrófono, más grave o más agudo que el emitido por el altavoz?
+    \end{enumerate}
+        \datos{}. \(v_\text{sonido, 25ºC} = \velocidad[ms]{346.4}\)
+        
+        \vspace*{8pt}
+        \problema{} La frecuencia del silbato de una locomotora de tren es de \SI{350}{\hertz}. El tren viaja con una velocidad de \velocidad[ms]{20}. ¿que frecuencia percibe un observador en reposo cuando el tren se acerca? ¿ y cuando se aleja?
+
+        \datos{}. \(v_\text{sonido, 25ºC} = \velocidad[ms]{346.4}\).
+
+        \solution{}: Sacado de \enquote{profesor10demates} y su solución la podéis encontrar en el siguiente enlace a su vídeo de YouTube: \href{https://www.youtube.com/watch?v=NuMRfOPS-Xo}{\faYoutube}
+
+        \vspace*{8pt}
+        \problema{} La sirena de un camión de bomberos en reposo emite con una frecuencia de \SI{400}{\hertz}, calcula la frecuencia que percibe un ciclista con una velocidad de \velocidad[ms]{10}.
+
+        \begin{enumerate}[label=\letraminuscula]
+            \item Cuando el ciclista se acerca al camión.
+            \item Cuando se aleja
+        \end{enumerate}
+
+        \datos{}. \(v_\text{sonido, 25ºC} = \velocidad[ms]{346.4}\).
+
+        \vspace*{8pt}
+        \solution{}: Sacado de \enquote{profesor10demates} y su solución la podéis encontrar en el siguiente enlace a su vídeo de YouTube: \href{https://www.youtube.com/watch?v=WSbLHtPJK6k}{\faYoutube}
+
+        \vspace*{8pt}
+        \problema{} Una ambulancia que lleva una velocidad de \velocidad[ms]{40}, y su sirena emite un sonido con una  frecuencia de \SI{400}{\hertz}, se cruza con un automóvil que transita en sentido contrario con una  velocidad de \velocidad[ms]{25}. ¿Qué frecuencia percibirá el conductor del automóvil cuando se  aproximan los vehículos y cuando se alejan? 
+
+        \datos{}. \(v_\text{sonido, 25ºC} = \velocidad[ms]{346.4}\).
+
+        \vspace*{8pt}
+        \solution{}: Sacado de \enquote{profesor10demates} y su solución la podéis encontrar en el siguiente enlace a su vídeo de YouTube: \href{https://www.youtube.com/watch?v=Tbr9wEKqfKA}{\faYoutube}
+
+        \vspace*{8pt}
+        \problema{} El conductor de un vehículo, que lleva una velocidad de \velocidad[ms]{30}, hace sonar el claxon que  emite en una frecuencia de \SI{300}{\hertz}. Si frente al vehículo hay una montaña, calcula la frecuencia del eco que percibe el conductor.
+
+        
+
+        \datos{}. \(v_\text{sonido, 25ºC} = \velocidad[ms]{346.4}\).
+
+        \vspace*{8pt}
+        \solution{}: Sacado de \enquote{profesor10demates} y su solución la podéis encontrar en el siguiente enlace a su vídeo de YouTube: \href{https://www.youtube.com/watch?v=xMPr-gJGvvY}{\faYoutube}
+\end{problemas}
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=0.5]{doppler_santillana_1.png}
+            %\caption{}
+            %\label{fig:}
+         \end{figure}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=0.5]{doppler_santillana_1b.png}
+            %\caption{}
+            %\label{fig:}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+\section{Ondas electromagnéticas}
+
+\subsection{Concepto de onda electromagnética}
+
+\caja{Una onda electromagnética consiste en la vibración de un campo eléctrico y un campo magnético perpendiculares entre si.}
+
+Las ondas electromagnéticas tienen la características:
+
+\begin{itemize}
+    \item Son \negrita{ondas transversales}, es decir, las intensidad des de los campos eléctrico y magnético que se propagan son perpendiculares a la dirección de propagación.
+    \item Las intensidades de los campos eléctrico y magnético que se propagan y la dirección de propagación forman in triedro trirrectángulo, como los ejes \((x, y, z)\) se un sistema cartesiano.
+    \item Las ondas electromagnéticas se propagan a la \negrita{velocidad de la luz}. 
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.45]{onda_electromagnetica.png}
+    \caption{Onda electromagnética}
+    %\label{fig:}
+\end{figure}
+
+\subsection{Expresión de las intensidades de los campos eléctrico y magnético asociados a una onda electromagnética}
+
+Si consideramos que la propagación de la onda fuera  en el sentido positivo del eje \(OX\) habría que escribir las  ecuaciones como:
+
+\begin{gather}
+    \tcboxmath[opteqA]{E = E_0 \sen (\omega\ t - k\ x)} \separ
+    \tcboxmath[opteqA]{B = B_0 \sen (\omega\ t - k\ x)}
+\end{gather}
+
+Siendo \(E_0\) y \(B_0\) los valores máximos tanto del campo eléctrico y magnético respectivamente.
+
+Ambas expresiones hacen referencia al módulo del campo eléctrico y magnético, y además se cumple que:
+
+\begin{equation}
+    \tcboxmath[opteqA]{c = \dfrac{E}{B}}
+\end{equation}
+
+
+Podemos ver que existe una semejanza a las ecuaciones de onda pero necesitamos adaptar el lenguaje:
+
+\begin{itemize}
+    \item Al ser una onda transversal, la onda se propaga según el producto vectorial de \(E \times B\).
+    \item \negrita{Amplitud (\(E_0, B_0\))}. Es el valor máximo de las intensidades de los campos eléctrico y magnético.
+    \item \negrita{Fase (\(\phi\))}. ES el argumento de la función armónica que define la solución de la ecuación de ondas, es decir en este caso sería \(\omega\ t - k\ x\).
+    \item \negrita{Periodo (\(T\))}. Es el tiempo para que la fase varíe \(2\pi\) (es una de las posibles definiciones).
+    \item \negrita{Frecuencia (\(f\))}. Es el número de máximos de las intensidades de los campos eléctrico y magnético que pasa por un punto en ula unidad de tiempo. La frecuencia es la inversa del periodo.
+    \begin{equation*}
+        f = \dfrac{1}{T}
+    \end{equation*}
+    \item \negrita{frecuencia angular (\(\omega\))}. Es el cambio de fase por unidad de tiempo en un punto dado, es decir:
+    \begin{equation*}
+        \omega = \dfrac{d\phi}{dt} = \dfrac{2\pi}{T} = 2\pi\ f
+    \end{equation*}
+    \item \negrita{Longitud de onda (\(\lambda\))}. Es la distancia entre dos máximos consecutivos de las intensidades de los campos eléctrico y/o magnético.
+    \item \negrita{Número de onda (\(k\))}. Es el cambio de fase por unidad de longitud en un instante dado, es decir, es el cambio de fase que se observaría en una foto instantánea de una onda al desplazarse a una distancia unidad:
+    \begin{equation*}
+        k = \dfrac{d\phi}{dt} = \dfrac{2\pi}{\lambda}
+    \end{equation*}
+\end{itemize}
+
+\subsection{Electromagnetismo y la luz}
+
+La primera en generar una onda electromagnética y detectarla fue \negrita{Heinrich Rudolf Hertz} en \num{1887}. También fue capaz de medir la velocidad a la que la luz se propagaba determinando que se propagaba a una velocidad de \velocidad[ms]{3e8} en el vacío.
+
+Para ello, se determinó que la fuerza generada por el campo magnético es igual a la fuerza generada por el campo eléctrico.
+
+\begin{gather*}
+    F_E = F_B \longrightarrow q\ E = q\ v\ B \longrightarrow v = \dfrac{E}{B} = \dfrac{\dfrac{1}{4\pi\varepsilon}\ \dfrac{q}{r^2}}{\dfrac{\mu}{4\pi}\ \dfrac{q\ v}{r^2}}\separ 
+    v^2 = \dfrac{1}{\varepsilon\ \mu} \longrightarrow v = \sqrt{\dfrac{1}{\varepsilon_0 \ \mu_0}} \separ 
+    v = \SI{3e8}{\metre\per\s} 
+\end{gather*}
+
+\subsubsection{Relación entre la intensidad de una onda y la energía}
+
+La intensidad de una onda electromagnética y su energía la podemos relacionar con la siguiente expresión:
+
+\begin{equation}
+    \tcboxmath[opteqA]{I = c\ \varepsilon\ E^2}
+\end{equation}
+
+\subsection{Espectro electromagnético}
+
+\caja{Definimos el espectro electromagnético como el conjunto de todas las radiaciones electromagnéticas existentes}
+
+\begin{equation*}
+    c = \dfrac{\lambda}{T} = \lambda\cdot f \longrightarrow \lambda = \dfrac{c}{f} \longrightarrow \tcboxmath[opteqA]{E = h\ f}
+\end{equation*}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.8]{espectro_luz.png}
+    %\caption{}
+    %\label{fig:}
+\end{figure}
+
+\newpage
+
+\input{UD5_Movimiento_ondulatorio_sonido_electromagneticas_EvAU.tex}
+
+%! He comentado el solucionario. Debo añadirlo luego
+% \newpage
+
+% \section*{Solucionario}
+
+% \subsection*{Solucionario de los problemas del tema}
+
+% \problema{} Un cuerpo de 2 kg que se encuentra sobre una mesa plana y horizontal sujeto a un muelle, de constante elástica \(K = \SI{13}{\newton\per\metre}\), se desplaza 2 cm de la posición de equilibrio y se libera. Calcula la máxima velocidad y la máxima aceleración que alcanza.
+    
+%     \vspace{8pt}
+%     \problema{} Un muelle oscila con m.a.s. La velocidad en el centro de oscilación, cuando ha pasado 1 s desde el comienzo del movimiento, es \(0.1 \pi\ \si{\metre\per\s} \) y la velocidad vuelve a tomar el mismo valor pero en sentido contrario cuando han pasado 2 s. Halla las ecuaciones de  la elongación, la velocidad y la aceleración.
+
+%     \begin{solucion}
+       
+%     \end{solucion}
+
+
+%     \vspace{8pt}
+%     \problema{} Un cuerpo de 200 g unido a un muelle experimenta un m.a.s. entre dos puntos separados 20 cm con una frecuencia de 600 r.p.m. Comienza el movimiento cuando está situado a 5 cm del centro de vibración. Halla las  ecuaciones de la elongación, la velocidad
+%     y la aceleración.
+
+%     \begin{solucion}
+       
+%     \end{solucion}
+
+%     \vspace{8pt}
+%     \problema{} Una partícula de 3 kg que describe un m.a.s. a lo largo del eje X entre \(x= \distancia[m]{-1}\)  y \(\distancia[m]{2}\)tarda 0,5 s en recorrer la distancia que separa a ambos puntos. Escribe la  ecuación del movimiento sabiendo que en  \(t = 0\)  la partícula se encuentra en la posición \(x = 0\).
+
+%     \begin{solucion}
+       
+%     \end{solucion}
+
+%     \vspace{8pt}
+%     \problema{} Una partícula de 100 g oscila a lo largo del eje X, alejándose como máximo 20 cm a un lado y a otro de la posición de equilibrio (x = 0). Se comprueba que la relación entre la
+%     aceleración y la posición que ocupa en cada instante es \(a = -9\ \pi^2\ x\).
+
+%     Escribe las expresiones de la posición y de la velocidad de la partícula en función del tiempo, sabiendo que este último se comenzó a medir cuando la partícula pasaba por la posición \(x = \distancia[cm]{5}\).
+
+%     \begin{solucion}
+       
+%     \end{solucion}
+
+%     \vspace{8pt}
+%     \problema{} Una partícula se mueve con un movimiento armónico simple en el que la elongación viene dada por:
+%     \begin{equation*}
+%         x = 0.3\ \sen(6\pi\ t + \frac{\pi}{2})
+%     \end{equation*}
+%     Si todas las magnitudes están expresadas en el S.I, calcula el valor de la elongación, velocidad y la aceleración en el instante \(t=\SI{5}{\s}\).
+
+% \subsection*{Solucionario problemas de EvAU}
+
+
+\end{document}

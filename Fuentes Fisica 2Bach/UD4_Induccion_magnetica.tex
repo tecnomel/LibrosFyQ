@@ -1,0 +1,464 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-noquoting]{babel}
+\usepackage[top=2.5cm, left=2.5cm, right=2.5cm, bottom=2.8cm]{geometry}
+\input{paquetes.tex}
+\input{siunix.tex}
+\input{tcolorbox.tex}
+\input{comandos.tex}
+\input{comandos_quimica.tex}
+
+
+\graphicspath{{images/}}
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Mis colores
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{xcolor} % es necesario cargar el paquete este de color. 
+\input{miscolores.tex}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Cambiar Encabezado
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{lastpage} %Se necesita para la última página.
+\usepackage{fancyhdr}
+    \setlength{\headheight}{43.00pt}
+    \pagestyle{fancy}
+    \fancyhf{}
+    \chead{\negrita{UD 4: Inducción Electromagnética}\vspace*{0.3pt}}
+    \rhead{\includegraphics[scale=0.15]{logojoseconde_b.jpg}}
+    \lhead{Dpto. Física y Química\vspace*{0.3pt}}
+    %\cfoot{Página \azuln{\thepage}\ de \azuln{\pageref{LastPage}}}
+    \rfoot{\azuln{\thepage}\ de \azuln{\pageref{LastPage}}}
+    
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Para poner el título
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\title{\textbf{\Huge{UD 4: Inducción Electromagnética}}}
+\author{IES José Conde García}
+\date{}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Cambiar los estilos de las secciones
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\usepackage{caption}
+
+
+\DeclareCaptionFont{blue}{\color{blue}}
+\captionsetup{labelformat=parens, labelfont={bf,blue}}
+
+
+\usepackage{titlesec}
+
+
+\titleformat{\section}
+    {\normalfont\Large\sffamily\bfseries\color{darkblue}}
+    {\tcbox[colback=darkblue, colframe=darkblue, coltext=blue!1, on line, boxsep=0pt, left=4pt, right=4pt, top=4pt, bottom=4pt]{\thesection}}{0.5em}{}
+
+
+
+\titleformat{\subsection}
+    {\normalfont\large\sffamily\bfseries\color{darkblue!80}}
+    {\hspace{2mm}\tcbox[colback=darkblue!70, colframe=darkblue, coltext=blue!1, on line, boxsep=0pt, left=4pt, right=4pt, top=4pt, bottom=4pt]{\thesubsection}}{0.5em}{}
+
+\sisetup{%
+    %alsoload = synchem,
+    detect-family,%
+    per-mode = fraction,
+    %per-mode = symbol-or-fraction,
+    output-decimal-marker = {,},
+    inter-unit-product = \cdot,
+    exponent-product = \cdot    
+}
+
+
+
+\includecomment{anaya}
+%\includecomment{soluciones}
+\excludecomment{soluciones}
+\includecomment{enunciados}
+\excludecomment{enunciados}
+
+
+
+\begin{document}
+\maketitle
+\spacing{1.2}
+
+\tableofcontents
+
+\spacing{1.3}
+
+\newpage
+
+
+\section{Concepto de inducción magnética}
+
+La inducción electromagnética fué descubierta por  \negrita{Michael Faraday} en 1831 y consiste en la generación de electricidad por la creación de corrientes eléctricas mediante los \negrita{campos magnéticos} que \negrita{cambian con el tiempo}. 
+
+
+
+\section{Flujo del campo magnético}
+
+Ya sabemos que el flujo mide al número de líneas de campo de una determinada magnitud vectorial que atraviesan por unidad de superficie.
+
+\caja{Definimos el \negrita{flujo magnétido elemental} como:
+    \begin{equation}
+        d\phi_B = \vec{B}\cdot d\vec{s}\label{eq:flujo_magnetico_elemental}
+    \end{equation}}
+Ya sabemos que \(d\vec{s}\) es el vector superficie infinitesimal, es decir, tan pequeña que podamos considerarla plana y con \(\vec{B}\) constante en todo punto de ella.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.4]{flujo_magnetico_elemental.png}
+    \caption{Flujo magnético elemental}
+    \label{fig:flujo_magnetico_elemental}
+\end{figure}
+
+Si queremos obtener por tanto el flujo magnético total de una superficie general curva, sería la suma continua de los flujos elementales:
+\begin{equation}
+    \phi_B = \int d\phi_B = \int \vec{B}\cdot d\vec{s}
+\end{equation}
+La unidad en el sistema internacional del flujo magnético (\(\phi_B\)) es el \negrita{Weber (Wb)}. Siendo por tanto \(1\ Web = 1\ T\cdot m^2\)
+
+Como las líneas de campo en un campo magnético siempre salen del polo norte y entran por el polo sur, es decir son líneas cerradas, el campo magnético en una superficie cerrada siempre es cero. Este resultado es el equivalente al teorema de Gauss para el campo magnético.
+\begin{equation*}
+    \phi_B = \oint \vec{B}\cdot d\vec{s} = 0
+\end{equation*}
+
+Si tenemos ahora una espira, para obtener el flujo magnético deberemos usar la expresión:
+\begin{equation}
+    \phi_B = N\ B\ S \label{eq:flujo_espira}
+\end{equation}
+
+En la ecuación \eqref{eq:flujo_espira}, \(N\) es el número de espiras.
+
+\begin{problemas}
+    \problema{} En una región en el espacio donde existen un campo magnético \(\vec(B) = (0.25\ \ui  + 0.15\ \uj - 0.35\ \uk)\ \unit{\tesla}\), determina el flujo magnético a través de una espira cuadrada de un centímetro de lado colocada en las orientaciones como se indica en la siguiente figura:
+    \begin{figure}[H]
+        \centering
+        \includegraphics[scale=0.3]{01_induccion_magnetica}
+        \caption{}
+        \label{fig:01_induccion_magnetica}
+    \end{figure}
+
+    \problema{} Disponemos de una superficie cuadrada de \distancia[cm]{6} de lado colocada perpendicularmente al eje \(X\). En esta región del espacio hay un campo magnético \(\vec{B} = (0.25\ \ui - 0.58\ \uj)\ \unit{\tesla}\). Determina el flujo magnético de este campo a través de esta superficie.
+
+    \solution{\(\phi_B = \SI{9e-4}{\weber}\)}
+    \vspace{6pt}
+
+    \problema{}Tenemos una superficie circular de \distancia[cm]{8} de radio en el interior de un campo magnético uniforme de \magnetico[g]{650}. ¿Con qué ángulo debemos colocar la superficie para que el flujo magnético sea de \SI{1}{\milli\weber}?
+
+    \solution{\(\theta = \ang{40.1}\)}
+    \vspace{6pt}
+
+    \problema{} Determina el campo magnético uniforme y estacionario que existe en una región del espacio si su flujo en una superficie cuadrada de \distancia[cm]{2} de lado es cero cuando se coloca paralela al plano XY y también al plano XZ. Sin embargo, \SI{5e-4}{\weber} cuando se coloca
+    paralela al plano YZ.
+
+    \solution{\(\vec{B} = 1,25\ \ui \si{\tesla}\)}
+\end{problemas}
+
+\begin{soluciones}
+    \begin{solucion}
+        \includegraphics[scale=1]{01_induccion_magnetica_solucion.png}
+    \end{solucion}
+\end{soluciones}
+
+\section{Inducción de una fuerza electromotriz}
+
+\subsection{Movimiento de una barra conductora en un campo magnético}
+
+Consideremos una barra metálica, de longitud \(\bm{l}\), que se encuentra en una región en la que existe un campo magnético uniforme y que se mueve hacia la derecha con una velocidad \(\bm{\vec{v}}\) según la siguiente figura:
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.5]{barra_movimiento_induccion_magnetica.png}
+    \caption{Barra metálica en movimiento}
+    \label{fig:barra_movimiento_induccion_magnetica.png}
+\end{figure}
+
+Todo metal tiene en su interior una \negrita{nube de electrones libres} con libertad de movimiento. La fuerza magnética actúa sobre ellos hacia abajo según la siguiente figura.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.5]{desplazamiento_electrones_induccion_magnetica.png}
+    \caption{Desplazamiento de los electrones}
+    \label{fig:desplazamiento_electrones_induccion_magnetica.png}
+\end{figure}
+Debido a esta fuerza, estos electrones se desplazan hacia abajo.
+Rápidamente, se produce una acumulación de carga negativa en la parta inferior de la barra y un defecto de carga eléctrica negativa (carga positiva) en la parte superior  de la barra produciéndose una separación de cargas y se crea un \negrita{campo eléctrico} hacia \negrita{abajo}. Debido a este campo eléctrico, sobre los electrones que aún quedan sin desplazar, aparece una \negrita{fuerza eléctrica} hacia arriba junto con la fuerza magnética que ya existía hacia abajo. La fuerza eléctrica va creciendo a medida que se acumulan más cargas en los extremos de la barra hasta que se iguala a la fuerza magnética y la cancela. En este momento se alcanza el equilibrio y aunque la barra siga moviéndose no se acumulan más cargas en los extremos de la barra.
+
+En este nuevo equilibrio se tiene que:
+
+\begin{equation*}
+    F_e = F_B \rightarrow q\ E = q\ v\ B
+\end{equation*}
+Quedando finalmente que:
+\begin{equation}
+    \tcboxmath[opteqA]{E = v\ B}
+\end{equation}
+
+De esta manera, aparece una \negrita{diferencia de potencial} entre los extremos de la barra que es igual a:
+\begin{equation}
+    \tcboxmath[opteqA]{V = E\ l = v\ B\ l}
+\end{equation}
+
+
+
+\subsection{Experimento de la horquilla}
+
+Imaginemos ahora, que la barra conductora se desliza sobre una horquilla conductora formando un circuito cerrado, tal y como se muestra en la siguiente figura
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.5]{circuito_horquilla_induccion_magnetica.png}
+    \caption{Circuito con una horquilla}
+\end{figure}
+
+La barra se comporta como un generador de corriente cuya \negrita{fuerza electromotriz (f.e.m)} es, precisamente, el voltaje entre los extremos de la barra.
+\begin{equation*}
+   \text{f.e.m} = \varepsilon = V \rightarrow \varepsilon = v\ B\ l
+\end{equation*}
+
+Esta f.m.e genera por tanto una \negrita{corriente eléctrica} en el circuito formando por la horquilla y la barra. 
+
+Una vez conocida la diferencia de potencial o f.e.m, podemos calcular la intensidad de corriente conociendo la resistencia del conductor utilizando la Ley de Ohm:
+\begin{equation*}
+    \varepsilon = I\ R \rightarrow I = \dfrac{\varepsilon}{R} = \dfrac{v\ B\ l}{R}
+\end{equation*}
+ 
+
+\subsection{Ley de inducción de Faraday-Henry. Ley de Lenz}
+
+Mediante la utilización de fuerzas magnéticas y eléctricas sobre electrones, se puede justificar la aparición de una f.e.m sobre una barra metálica, pero Faraday, se dió cuenta que no siempre se podía utilizar este razonamiento para explicar la aparición de esta f.e.m en un circuito.
+
+Faraday por un a lado y Henry por otro, observaron que en todo fenómeno de inducción siempre se produce una variación del flujo magnético a través de la superficie que delimita la espira conductora encontrando que:
+
+\caja{La \negrita{f.e.m inducida} es igual y de sentido contrario a la variación del flujo magnético por unidad de tiempo en la superficie definida por la espira
+\begin{equation}
+    \varepsilon = -\dfrac{d\phi_B}{dt}
+\end{equation}
+}
+
+El signo menos de esta ley, no indica el sentido en que se genera la f.e.m inducida según con él:
+
+\caja{La f.e.m inducida se opone a la causa que lo produce, es decir, la variación del flujo magnético}
+
+Por ejemplo, en la siguiente figura vemos como una espira se acerca al polo norte de un campo magnético, en la espira aparece una corriente eléctrica en sentido horario, si lo vemos desde arriba cuyo campo magnético es hacia abajo para oponerse a dicha variación. Análogamente ocurriría lo mismo si se aleja el imán de la espira, pero en este caso se generaría la corriente en sentido contrario.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.75]{ley_lenz_induccion_magnetica.png}
+    \caption{}
+    \label{fig:ley_lenz_induccion_magnetica.png}
+\end{figure}
+\begin{problemas}
+    \problema{} Imaginemos una espira conductora cuadrada de longitud \distancia[cm]{10} colocada en al plano \(YZ\) tal y como se muestra en la figura. Además, existe un campo magnético uniforme que varía con el tiempo según: \(\vec{B} = (-2 + 0.02\ t)\ \ui \unit{\tesla}\). Determina la f.e.m inducida y en el sentido de la corriente eléctrica.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[scale=.7]{4_resuelto_induccion_magnetica.png}
+        \caption{}
+        \label{fig:4_resuelto_induccion_magnetica.png}
+    \end{figure}
+
+    \problema{} Disponemos de una espira cuadrada de \(6\times 6\) \unit{\square\centi\m} colocada en el plano \(XZ\). Determina   la f.e.m. inducida y el sentido de la corriente eléctrica cuando se somete a cada uno de los siguientes campos magnéticos (medidos en teslas):
+    \begin{enumerate}[label=\letraminuscula]
+        \item \(\vec{B}_1 = (1- 0.3\ t)\ \uj\).
+        \item \(\vec{B}_2 = (-0.5+ 0.3\ t)\ \uj + (0.1\ t)\ uk\).
+        \item \(\vec{B}_3 = 3.5 t \uj\)
+        \item \(\vec{B}_4 = 0.2\ t\ \ui\)
+    \end{enumerate}
+
+    \problema{} Una espira circular de radio 3 cm se coloca en un campo magnético cuyo módulo va incrementándose 0,1 T cada segundo y formando \ang{60} con el vector superficie. Determina la f.e.m. que se induce en la espira y el sentido de la corriente.
+
+    \problema{} Una espira circular de radio 2,5 cm está colocada en el plano XZ. Un campo magnético uniforme pero no estacionario atraviesa dicha espira. El campo magnético varía con el tiempo según la ecuación:
+    \begin{equation*}
+        B = (2,5 - 0.4\ t)\ \unit{\tesla}
+    \end{equation*}
+    Determina la f.e.m. inducida y el sentido de la corriente eléctrica.
+\end{problemas}
+
+
+\subsection{Experimento de la horquilla bajo la ley de inducción de Faraday}
+
+Sea la horquilla que se muestra en la siguiente figura:
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{experimento_horquilla.png}
+    %\caption{}
+    %\label{fig:}
+\end{figure}
+
+Utilizaremos la ley de inducción de Faraday para encontrar la expresión matemática de la f.e.m inducida en una horquilla.
+
+Si el ancho de la horquilla es \(l\), y el largo va cambiando conforme la barra se desliza sobre ella una velocidad \(v\). La superficie de la espira va cambiando según la expresión:
+\begin{equation*}
+    S = l\ (a + v\ t)
+\end{equation*}
+donde \(a\) es la longitud inicial del lado de la horquilla. 
+
+En este caso el flujo magnético será:
+
+\begin{equation*}
+    \phi_B = B\ S = B\ l\ (a + v\ t)
+\end{equation*}
+
+En el que hemos supuesto que \(\vec{S}\) y \(\vec{B}\) tienen el mismo sentido. Si aplicamos ahora la ley de inducción de Faraday tendremos que:
+
+\begin{equation}
+    \varepsilon = -\dfrac{d\phi_B}{dt} = - B\ v\ l
+\end{equation}
+
+\subsection{Unidad de f.e.m}
+
+Sabemos que el voltio (\unit{\volt}) es energía por unidad de carga, es decir:
+\begin{equation*}
+    \SI{1}{\volt} = 1\dfrac{\si{\joule}}{\si{\coulomb}}
+\end{equation*}
+Podemos comprobar fácilmente  aplicando la ley de Faraday que la unidad de esa fuerza electromotriz es el voltio.
+\begin{equation*}
+    1\dfrac{\si{\weber}}{\si{\s}} = 1\dfrac{\si{\tesla\square\metre}}{\si{\s}} = 1\dfrac{\si{\newton\s\square\metre}}{\si{\coulomb\metre\s}} = 1\dfrac{\si{\newton\metre}}{\si{\coulomb}} = 1\dfrac{\si{\joule}}{\si{\coulomb}} = 1 \si{\volt}
+\end{equation*}
+\section{Aplicaciones de la inducción electromagnética: Dispositivos de corriente alterna}
+
+\subsection{Espira girando en un campo magnético}
+
+Consideremos ahora una espira circular que gira en un campo magnético uniforme a velocidad constante \(\omega\) en torno a un eje diametral.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{espiera_giratoria.png}
+    \caption{Espira giratoria}
+    %\label{fig:}
+\end{figure}
+
+Como el ángulo \(\theta\) que forma \(\vec{S}\) y \(\vec{B}\) va cambiando según la expresión:
+\begin{equation*}
+    \theta = \omega\ t + \theta_0 
+\end{equation*}
+siendo \(\theta_0\) el ángulo inicial.
+
+El flujo magnético será por tanto:
+\begin{equation*}
+    \phi_B = \vec{B}\cdot \vec{S} = B\ S\ \cos (\omega\ t + \theta_0) 
+\end{equation*}
+Y la f.e.m según la ley de Faraday:
+\begin{equation*}
+    \varepsilon = -\dfrac{d\phi_B}{dt} = B\ S\ \sen (\omega\ t + \theta_0)
+\end{equation*}
+
+Ahora sobre la espira aparece una f.e.m que varía con la función seno
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{fem_inducida.png}
+    \caption{f.e.m alterna inducida cuando \(\theta_0=0\)}
+    %\label{fig:}
+\end{figure}
+
+Esta \(\varepsilon\) puede hacerse o positiva o negativa obteniendo su valor máximo cuando \(\sen (\omega\ t + \theta_0) = 1\) quedando por tanto:
+\begin{gather*}
+    \varepsilon_{\text{máximo}} = B\ S\ \omega \separ 
+    \varepsilon_{\text{max}} = B\ S\ \omega
+\end{gather*}
+
+Como vemos en esta expresión, \(\varepsilon\) dependerá de \(\omega\), es decir la rapidez con la que gira la espira pudiendo escribir por tanto que:
+\begin{equation*}
+    \varepsilon = \varepsilon_{\text{máximo}}\ \sen (\omega\ t + \theta_0)
+\end{equation*}
+A este tipo de corriente se le llama \negrita{corriente alterna}.
+
+Si la resistencia de la espira es \(R\), y aplicamos la ley de Ohm podemos expresar la expresión de la corriente eléctrica de la espira donde:
+
+\begin{equation*}
+    I = \dfrac{\varepsilon}{R} = \dfrac{\varepsilon_{\text{max}}}{R}\ \sen (\omega\ t + \theta_0) \equiv I_{\text{max}}\ \sen (\omega\ t + \theta_0)
+\end{equation*}
+siendo \(I_0\) la intensidad máxima de corriente según:
+\begin{equation*}
+    I_{\text{max}} = \dfrac{\varepsilon_{\text{max}}}{R}
+\end{equation*}
+\begin{problemas}
+    \problema{} Una espira circular de 10 cm de radio gira en un campo magnético de 600 G perpendicular al eje de giro. El tiempo que tarda la espira en dar una vuelta des de \SI{0.1}{\s}. Determina la expresión de la f.e.m inducida.
+
+    \solution{\(\varepsilon = 118\ \sen\ (20\ \pi\ t + \omega_0)\ \si{\milli\volt}\)}
+    
+    \vspace*{8pt}
+    \problema{} Una espira de 2 cm de radio se encuentra en el seno de un campo magnético uniforme de módulo \(B = \magnetico[t]{3.6}\) paralelo al eje \(Z\). Inicialmente, la espira se encuentra contenida en el plano \(XY\). En el instante \(t=0\), la espira empieza a rotar en torno a un eje diametral con una velocidad angular constante de valor \(\omega = \SI{6}{\radian\per\s}\):
+    \begin{enumerate}[label=\letraminuscula]
+        \item Obtén el valor de la f.e.m inducida en la espira de \SI{3}{\ohm}, determina la máxima corriente eléctrica inducida en la espira e indica qué orientación de la espira se alcanza
+    \end{enumerate}
+    \solution{a) \(\varepsilon(t=3) = \SI{-20}{\milli\volt}\); b) \(I_0 = \SI{9}{\milli\ampere}\)}
+\end{problemas}
+
+\subsection{El alternador}
+Un alternador consiste en una bobina (solenoide) girando en presencia de un campo magnético por lo que las expresiones de la f.e.m de la espira moviéndose en un campo magnético quedará como:
+\begin{equation*}
+    \varepsilon = N\ \varepsilon_{\text{max}}\ \sen (\omega\ t + \theta_0)
+\end{equation*}
+siendo \(N\) el número de espiras de la bobina
+
+
+\section{Autoinducción e inducción mutua}
+
+\subsection{Autoinducción}
+Todo circuito eléctrico es cerrado y por tanto siempre forma una espira. La corriente eléctrica que circula por el circuito crea un campo magnético, cuyas líneas de fuerza atraviesan la superficie delimitada por las espiras del circuito. Así que el flujo magnético creado por la corriente eléctrica del propio circuito. Si la corriente eléctrica no es constante entonces el flujo magnético será variable y en consecuencia según la ley de inducción de Faraday inducirá una f.e.m en dicho circuito. A este fenómeno se le conoce como \negrita{autoinducción}.
+
+\vspace*{-12pt}
+\caja{En un circuito eléctrico se induce así mismo una f.e.m que normalmente es muy pequeña}
+
+Ya sabemos que el campo magnético producido por una bobina de \(\) espiras por unidad de longitud es:
+\begin{equation*}
+    B = \mu\ n\ I
+\end{equation*}
+
+Así, el flujo magnético en una espira de la bobina es:
+\begin{gather*}
+    \phi_B\prima = B\ S\ = \mu\ n\ I\ S \separ 
+    \phi_B\prima = B\ S\ = \mu\ \dfrac{N}{L}\ I\ S
+\end{gather*}
+Entre las \(N\) espiras que forman la bobina, el flujo total será:
+\begin{equation*}
+    \phi_B = N\ \phi_B\prima = \mu\ n\ l\ S\ N = \dfrac{\mu_0\ N^2\ S}{l}\ I
+\end{equation*}
+siendo \(l\) la longitud de la bobina.
+
+El flujo magnético total de una bobina es directamente proporcional a la intensidad de corriente que la recorre. La constante de proporcionalidad recibe el nombre de \negrita{coeficiente de autoinducción, L}:
+\begin{equation*}
+    L = \dfrac{\mu\ N^2\ S}{l}
+\end{equation*}
+
+\caja{\negrita{IMPORTANTE}: recordad que \(\mu = \mu_r\ \mu_0\) siendo \(\mu_r = 1\) en el vacío.}
+
+El valor de \(L\) depende de la geometría de la bobina y del material del núcleo. Su unidad en el sistema internacional es el \negrita{henrio, \si{\henry}}.
+
+El \(\phi_B\) en una bobina la podemos escribir como:
+\begin{equation*}
+    \phi_B = L\ I
+\end{equation*}
+
+Y la f.e.m inducida será:
+
+\begin{equation*}
+    \varepsilon = -\dfrac{d\phi_B}{dt} = -\ L\dfrac{dI}{t}
+\end{equation*}
+\begin{problemas}
+    \problema{} ¿Cómo está relacionado el henrio (\si{\henry}) con las unidades básicas del SI de unidades?
+
+    \solution{\SI{1}{\henry} = \SI{1}{\kilo\g\square\metre\per\square\s\per\ampere}}
+    
+    \vspace*{8pt}
+    \problema{} Determina el valor del coeficiente de autoinducción de una bobina de \distancia[cm]{8} de largo, \distancia[cm]{2} de diámetro y con \num{50} espiras por centímetro. Además tiene un núcleo de \(\mu_r =  \num{4000}\).
+
+    \solution{L = \SI{3.16}{\henry}}
+
+    \vspace*{8pt}
+    \problema{} El coeficiente de autoinducción de una bobina de \SI{50}{\milli\henry}. ¿Qué flujo magnético la atraviesa cuando es recorrida por una corriente de \intensidad[ma]{1}? ¿Y cuando es de \intensidad[a]{1}? Si el cambio anterior ocurre linealmente en una décima de segundo, ¿qué f.e.m medida se induce durante este cambio de flujo magnético?
+
+    \solution{\(\phi_1 = \SI{5e-5}{\weber}\); \(\phi_2 = \SI{5e-2}{\weber}\); \(\varepsilon = \SI{-0.5}{\volt}\)}
+\end{problemas}
+
+\end{document}

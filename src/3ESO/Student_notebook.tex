@@ -1,0 +1,2767 @@
+% Student notebook (3º ESO, English): all the exercises of Libro_3_ESO_ENG.tex, same chapters and
+% same numbering, with room to solve each one.
+% Generado con cuaderno/generar_cuaderno.py (si se vuelve a ejecutar, sobrescribe este fichero).
+%
+%   \answerspace{6cm}   espacio para responder; se puede cambiar en cada ejercicio
+%   \cuadriculafalse    espacio en blanco en lugar de cuadrícula
+\documentclass[
+    11pt,
+    fleqn,
+    a4paper,
+]{LegrandOrangeBook}
+
+\usepackage{estilocrispropioLibro}
+\usepackage{longtable}
+\usepackage{needspace}
+\newcommand{\LibroENG}{}
+
+\hypersetup{
+    pdftitle={Physics and Chemistry 3º ESO - Student notebook},
+    pdfauthor={Cristóbal Melero},
+}
+
+% Márgenes estrechos. El ancho de texto (18,5 cm) es múltiplo de 5 mm para que la cuadrícula salga entera
+\geometry{top=1.8cm, bottom=1.2cm, inner=1.5cm, outer=1cm, headsep=8pt, headheight=0.5cm, footskip=0.6cm}
+\setlength{\headwidth}{\textwidth}
+
+\chapterimage{Images/portada_cabeceras/cabecera_general}
+\chapterspaceabove{6.75cm}
+\chapterspacebelow{8.6cm}
+
+% Formulación (igual que en el libro)
+\usepackage{pdflscape}
+\usepackage{rotating}
+\usepackage{tabularray}
+\UseTblrLibrary{siunitx}
+\newcommand{\acu}{{(aq)}}
+\newcounter{numeroformula}
+\newcommand{\myorder}{\textbf{\addtocounter{numeroformula}{1}\arabic{numeroformula}}}
+\newcommand{\filafina}{\specialrule{0.2pt}{6pt}{6pt}} % línea entre filas de las tablas para completar
+
+%----------------------------------------------------------------------
+%   ESPACIO PARA RESPONDER
+%----------------------------------------------------------------------
+\newif\ifcuadricula
+\cuadriculatrue     % \cuadriculafalse: espacio en blanco
+\colorlet{colorcuadricula}{black!22}
+
+\makeatletter
+% Una fila de cuadros de 5 mm (las filas se apilan, así el espacio puede pasar de página)
+\newcommand{\nb@fila}{\hbox to\textwidth{%
+    \ifcuadricula\color{colorcuadricula}%
+        \rlap{\vrule width\textwidth height5.1mm depth-5mm}%
+        \rlap{\vrule width\textwidth height.1mm depth0pt}%
+        \rlap{\hbox to\textwidth{\leaders\hbox to5mm{\vrule width.1mm height5mm depth0pt\hss}\hfill
+            \hbox to0pt{\hss\vrule width.1mm height5mm depth0pt}}}%
+    \fi
+    \vrule width0pt height5mm depth0pt\hfil}}
+\newcount\nb@n
+\newcount\nb@i
+\newdimen\nb@libre
+\newcommand{\answerspace}[1]{%
+    \par\nobreak\vskip2mm
+    \begingroup
+    \offinterlineskip\parskip\z@
+    \nb@libre=\dimexpr\pagegoal-\pagetotal-1mm\relax
+    \nb@n=\dimexpr#1\relax
+    % si falta menos de un cuarto del espacio en la página, se ajusta a ella (evita páginas con 3-4 filas sueltas)
+    \ifdim\nb@libre<#1\relax \ifdim\nb@libre>.75\dimexpr#1\relax \nb@n=\nb@libre \fi\fi
+    \divide\nb@n by\dimexpr5mm\relax
+    \nb@i=\z@
+    \loop\ifnum\nb@i<\nb@n
+        \advance\nb@i\@ne
+        \nb@fila
+        % las cuatro primeras y las cuatro últimas filas no se separan
+        \ifnum\nb@i<4 \nobreak\else\ifnum\numexpr\nb@n-\nb@i<4 \nobreak\else\penalty\z@\fi\fi
+    \repeat
+    \endgroup
+    \penalty\z@\vskip6mm plus2mm}
+
+% El enunciado no se parte entre páginas y lleva siempre debajo unos 5 cm de espacio
+\newsavebox{\nb@caja}
+\let\nb@exercise\exercise
+\let\nb@endexercise\endexercise
+\renewenvironment{exercise}{%
+    \begin{lrbox}{\nb@caja}\begin{minipage}{\linewidth}\nb@exercise
+}{%
+    \nb@endexercise\end{minipage}\end{lrbox}%
+    \par\Needspace{\dimexpr\ht\nb@caja+\dp\nb@caja+5cm\relax}%
+    \noindent\usebox{\nb@caja}\par\nobreak}
+\makeatother
+
+\begin{document}
+    \raggedbottom
+
+%----------------------------------------------------------------------
+%   TITLE PAGE
+%----------------------------------------------------------------------
+    \begingroup\thispagestyle{empty}
+        \begin{tikzpicture}[remember picture, overlay]
+            \node[anchor=north west, inner sep=0pt] at (current page.north west)
+                {\includegraphics[width=\paperwidth]{Images/portada_cabeceras/cabecera_general}};
+        \end{tikzpicture}
+        \vspace*{9cm}
+        \begin{center}
+            \sffamily
+            {\Huge\bfseries\color{ocre} Student notebook\par}
+            \vspace{14pt}
+            {\LARGE\bfseries Physics and Chemistry\par}
+            \vspace{8pt}
+            {\Large 3º ESO\par}
+            \vspace{3.5cm}
+            \large
+            \renewcommand{\arraystretch}{2}
+            \begin{tabular}{@{}l@{\hspace{1em}}l@{}}
+                \textbf{Name:} & \rule{9cm}{0.4pt} \\
+                \textbf{Group:} & \rule{9cm}{0.4pt} \\
+                \textbf{School year:} & \rule{9cm}{0.4pt} \\
+            \end{tabular}
+            \vfill
+            {IES José Conde García\par}
+        \end{center}
+    \clearpage\endgroup
+
+    \pagestyle{empty}
+    \setcounter{tocdepth}{0}
+    \tableofcontents
+    \pagestyle{fancy}
+    \cleardoublepage
+
+%----------------------------------------------------------------------
+%   CHAPTER 1
+%----------------------------------------------------------------------
+    \chapterimage{Images/portada_cabeceras/cabecera_U1_metodo_cientifico}
+    \chapter{Scientific Work}
+
+    % --- Exercise 1.1 ---
+    \begin{exercise}
+        In your notebook, indicate which of the following quantities are fundamental and which are derived:
+        \vspace*{-12pt}
+        \begin{multicols}{3}
+            \begin{enumerate}[label=\letraminuscula]
+                \item Electric current.
+                \item Pressure.
+                \item Speed.
+                \item Mass.
+                \item Temperature.
+                \item Density.
+                \item Energy.
+                \item Length.
+                \item Amount of substance
+            \end{enumerate}
+        \end{multicols}
+    \end{exercise}
+    \answerspace{8cm}
+
+    % --- Exercise 1.2 ---
+    \begin{exercise}
+        Convert the following speeds into the indicated units using conversion factors.
+        \begin{enumerate}[label=\letraminuscula]
+            \item Convert the following speeds into \unit{\mps}:
+            \begin{multicols}{4}
+                \begin{itemize}
+                    \item \qty{90}{\kmph}
+                    \item \qty{100}{\kmph}
+                    \item \qty{120}{\kmph}
+                    \item \qty{50}{\kmph}
+                \end{itemize}
+            \end{multicols}
+            \item Convert the following speeds into \unit{\kmph}:
+            \begin{multicols}{4}
+                \begin{itemize}
+                    \item \qty{12}{\mps}
+                    \item \qty{340}{\mps}
+                    \item \qty{0.36}{\mps}
+                    \item \qty{3e8}{\mps}
+                \end{itemize}
+            \end{multicols}
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{17.5cm}
+
+    % --- Exercise 1.3 ---
+    \begin{exercise}
+        Convert the following units into the corresponding SI units using conversion factors.
+        \begin{multicols}{4}
+            \begin{enumerate}[label=\letraminuscula]
+                \item \qty{200}{\square\centi\metre}
+                \item \qty{125}{\cubic\centi\metre}
+                \item \qty{1800}{\g}
+                \item \qty{45}{\min}
+            \end{enumerate}
+        \end{multicols}
+    \end{exercise}
+    \answerspace{14cm}
+
+    % --- Exercise 1.4 ---
+    \begin{exercise}
+            Perform the following unit conversions into SI units using conversion factors
+            \begin{multicols}{4}
+                \begin{enumerate}[label=\letraminuscula]
+        \item \qty{300}{\mmHg}
+        \item \qty{25000}{\cal}
+        \item \qty{21}{\atmosphere}
+        \item \qty{258}{\kilopondio}
+                \end{enumerate}
+            \end{multicols}
+    \end{exercise}
+    \answerspace{14cm}
+
+    % --- Exercise 1.5 ---
+    \begin{exercise}
+        If 1 g of pure gold costs 31.32 €, calculate the price of 1 dg and 1 cg of this metal. Resolve the following exercise using factor conversion.
+    \end{exercise}
+    \answerspace{9cm}
+
+    % --- Exercise 1.6 ---
+    \begin{exercise}
+        If 1 kg of almonds costs 18.40 €, calculate the price of 1 hg and 1 dag of this product. Resolve the following exercise using factor conversion.
+    \end{exercise}
+    \answerspace{9cm}
+
+    % --- Exercise 1.7 ---
+    \begin{exercise}
+        If 1 L of olive oil costs 9.60 €, calculate the price of 1 dL and 1 cL of this liquid. Resolve the following exercise using factor conversion.
+    \end{exercise}
+    \answerspace{9cm}
+
+    % --- Exercise 1.8 ---
+    \begin{exercise}
+            Write the following quantities in scientific notation:
+            \begin{multicols}{3}
+                \begin{enumerate}[label=\letraminuscula]
+        \item \qty{20000000}{\m}
+        \item \qty{250000000}{\litre}
+        \item \qty{7820000000}{\g}
+        \item \qty{254830368}{\km}
+        \item \qty{0.0001}{\s}
+        \item \qty{0.000035}{\kilo\g}
+        \item \qty{0.000001}{\m}
+        \item \qty{0.000005001}{\g}
+        \item \qty{0.000000005}{\g}
+                \end{enumerate}
+            \end{multicols}
+    \end{exercise}
+    \answerspace{11cm}
+
+    % --- Exercise 1.9 ---
+    \begin{exercise}
+            Write the following quantities in scientific notation.
+            \begin{multicols}{3}
+                \begin{enumerate}[label=\letraminuscula]
+        \item \qty{0.00005}{\g}
+        \item \qty{0.000052}{\g}
+        \item \qty{2000000}{\m}
+        \item \qty{25000000}{\m}
+        \item \qty{301000}{\s}
+        \item \qty{0.000205}{\ampere}
+        \item \qty{20520000000}{\kg}
+        \item \qty{5000000000}{\kg}
+                \end{enumerate}
+            \end{multicols}
+    \end{exercise}
+    \answerspace{9cm}
+
+    % --- Exercise 1.10 ---
+    \begin{exercise}
+            Express the following measurements in SI units using conversion factors and scientific notation.
+            \begin{multicols}{4}
+                \begin{enumerate}[label=\letraminuscula]
+        \item \qty{0.5}{\g}
+        \item \qty{0.5}{\cubic\centi\metre}
+        \item \qty{200}{\square\kilo\metre}
+        \item \qty{2}{\g\per\cubic\centi\metre}
+        \item \qty{76}{\hecto\m}
+        \item \qty{3}{\milli\g}
+        \item \qty{9}{\deca\m}
+        \item \qty{25}{\nano\s}
+                \end{enumerate}
+            \end{multicols}
+    \end{exercise}
+    \answerspace{17cm}
+
+    % --- Exercise 1.11 ---
+    \begin{exercise}
+            Express the following volumes in SI units using conversion factors and scientific notation:
+            \begin{multicols}{4}
+                \begin{enumerate}[label=\letraminuscula]
+        \item \qty{0.5}{\mL}
+        \item \qty{0.001}{\mL}
+        \item \qty{33.3}{\kL}
+        \item \qty{10000}{\litre}
+                \end{enumerate}
+            \end{multicols}
+    \end{exercise}
+    \answerspace{14cm}
+
+    % --- Exercise 1.12 ---
+    \begin{exercise}
+        Make a conceptual map of the unit.
+    \end{exercise}
+    \answerspace{20cm}
+
+    \Needspace{13cm}
+    \section*{Supplementary exercises on unit conversions and scientific notation}
+
+    \subsection*{Scientific Notation}
+
+    % --- Exercise 1.13 ---
+    \begin{exercise}
+        \phantom{a}
+        \begin{enumerate}[label=\letraminuscula]
+            \item \num{4569201}
+            \item \num{0.0026}
+            \item \num{235.78}
+            \item \num{500000}
+            \item \num{4055e4}
+            \item \num{5687e-8}
+            \item \num{253e8}
+            \item \num{0.0254e-2}
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{8cm}
+
+    \Needspace{13cm}
+    \subsection*{Fundamental Units}
+
+    % --- Exercise 1.14 ---
+    \begin{exercise}
+        \phantom{a}
+        \begin{enumerate}[label=\letraminuscula]
+            \item \qty{500}{\hecto\g} to \unit{\g}
+            \item \qty{60}{\centi\metre} to \unit{\metre}
+            \item \qty{2000}{\hecto\metre} to \unit{\deca\metre}
+            \item \qty{5.7}{\kilo\g} to \unit{\g}
+            \item \qty{300}{\deci\metre} to \unit{\hecto\metre}
+            \item \qty{563}{\kilo\metre} to \unit{\hecto\metre}
+            \item \qty{3}{\deci\metre} to \unit{\deca\metre}
+            \item \qty{7}{\deci\metre} to \unit{\centi\metre}
+            \item  \qty{5}{\giga\m} to \unit{\nano\m}
+            \item \qty{26}{\micro\m} to \unit{\kilo\m}
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{15cm}
+
+    \Needspace{13cm}
+    \subsection*{Surface Units}
+
+    % --- Exercise 1.15 ---
+    \begin{exercise}
+        \phantom{a}
+        \begin{enumerate}[label=\letraminuscula]
+            \item \qty{40}{\square\centi\m} to \unit{\square\deci\m}
+            \item \qty{3}{\square\hecto\m} to \unit{\square\deci\m}
+            \item \qty{50}{\square\centi\m} to \unit{\square\m}
+            \item \qty{0.02}{\square\deci\m} to \unit{\square\deca\m}
+            \item \qty{5}{\square\centi\m} to \unit{\square\m}
+            \item \qty{300}{\square\hecto\m} to \unit{\square\deci\m}
+            \item \qty{653}{\square\centi\m} to \unit{\square\m}
+            \item \qty{3}{\square\deci\m} to \unit{\square\deca\m}
+            \item \qty{1.5}{\square\hecto\m} to \unit{\square\milli\m}
+            \item  \qty{5}{\square\giga\m} to \unit{\square\nano\m}
+            \item \qty{26}{\square\micro\m} to \unit{\square\kilo\m}
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{16cm}
+
+    \Needspace{13cm}
+    \subsection*{Volume Units}
+
+    % --- Exercise 1.16 ---
+    \begin{exercise}
+        \phantom{a}
+        \begin{enumerate}[label=\letraminuscula]
+            \item \qty{40}{\cubic\centi\m} to \unit{\cubic\deci\m}
+            \item \qty{e3}{\cubic\kilo\m} to \unit{\cubic\hecto\m}
+            \item \qty{3}{\cubic\deca\m} to \unit{\cubic\centi\m}
+            \item \qty{e2}{\cubic\centi\m} to \unit{\cubic\deci\m}
+            \item \qty{7}{\cubic\milli\m} to \unit{\deca\m}
+            \item \qty{2e-2}{\cubic\m} to \unit{\cubic\milli\m}
+            \item \qty{5e2}{\cubic\kilo\m} to \unit{\cubic\hecto\m}
+            \item \qty{4.23}{\cubic\deca\m} to \unit{\cubic\centi\m}
+            \item \qty{48}{\cubic\centi\m} to \unit{\cubic\deci\m}
+            \item \qty{0.02}{\cubic\deca\m} to \unit{\milli\litre}
+            \item \qty{100}{\milli\litre} to \unit{\cubic\metre}
+            \item \qty{300}{\litre} to \unit{\cubic\deca\metre}
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{18cm}
+
+    \Needspace{13cm}
+    \subsection*{Time Units}
+
+    % --- Exercise 1.17 ---
+    \begin{exercise}
+        \phantom{a}
+        \begin{enumerate}[label=\letraminuscula]
+            \item \qty{340}{\min} to \unit{\s}
+            \item \qty{6.2}{\hour} to \unit{\min}
+            \item \qty{10}{\hour} to \unit{\s}
+            \item \qty{28}{weeks} to \unit{\min}
+            \item \qty{22}{weeks} to \unit{\hour}
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{10cm}
+
+    \Needspace{13cm}
+    \subsection*{Derived Units}
+
+    % --- Exercise 1.18 ---
+    \begin{exercise}
+        \phantom{a}
+        \begin{enumerate}[label=\letraminuscula]
+            \item \qty{36}{\mps} to \unit{\kmph}
+            \item \qty{100}{\kmph} to \unit{\mps}
+            \item \qty{1.05}{\kilo\g\per\cubic\centi\metre} to \unit{\hecto\g\per\cubic\milli\metre}
+            \item \qty{0.25}{\g\per\milli\litre} to \unit{\kilo\g\per\cubic
+            \metre}
+            \item \qty{0.05}{\kilo\g\per\cubic\centi\metre} to \unit{\g\per\milli\litre}
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{12cm}
+
+
+%----------------------------------------------------------------------
+%   CHAPTER 2
+%----------------------------------------------------------------------
+    \chapterimage{Images/portada_cabeceras/cabecera_U2_cinematica}
+    \chapter{Kinematic}
+
+    % --- Exercise 2.1 ---
+    \begin{exercise}
+        In your notebook, identify whether the path (trajectory) of each of the following motions is straight (rectilinear) or curved (circular).
+        \begin{enumerate}[label=\letraminuscula]
+            \item a ball dropped from a height
+            \item a rock attached to a rope and swung in circles
+            \item the movement of a clock's second hand
+            \item a sprinter racing \qty{100}{\metre} on a straight track
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{6cm}
+
+    % --- Exercise 2.2 ---
+    \begin{exercise}
+        Imagine you drive completely around a circular roundabout and arrive back at your starting position. What is your total displacement?
+    \end{exercise}
+    \answerspace{4.5cm}
+
+    % --- Exercise 2.3 ---
+    \begin{exercise}
+        An athlete runs one and a half laps of a circular track with a radius of \qty{50}{\m}. What distance does she travel? What is the magnitude of her displacement?
+    \end{exercise}
+    \answerspace{7cm}
+
+    % --- Exercise 2.4 ---
+    \begin{exercise}
+        The Sun is located at an average distance of \qty{1.5e8}{\kilo\m} from Earth, and the speed of light in a vacuum is \qty{3e8}{\mps}. Assuming light travels at constant velocity (uniform rectilinear motion), calculate how long it takes for light from the Sun to reach Earth.
+    \end{exercise}
+    \answerspace{17cm}
+
+    % --- Exercise 2.5 ---
+    \begin{exercise}
+        During a Physical Education lesson, you are timing how long it takes students to run \qty{100}{\m}.
+        \begin{enumerate}[label=\letraminuscula]
+            \item If one of your classmates completes the \qty{100}{\m} in \qty{15}{\s}, what is her average speed?
+            \item On average, how many metres does she cover each second?
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{15.5cm}
+
+    % --- Exercise 2.6 ---
+    \begin{exercise}
+        During a family road trip, your car travels along a straight motorway at an average speed of \qty{90}{\kmph} for \qty{15}{min}.
+        \begin{enumerate}[label=\letraminuscula]
+            \item Calculate the distance travelled in metres during this time period.
+            \item Can you be certain that the car's speed was exactly \qty{90}{\kmph} at every moment during the journey?
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{17.5cm}
+
+    % --- Exercise 2.7 ---
+    \begin{exercise}
+        A car moving along a straight highway has been travelling for \qty{30}{min} at an average speed of \qty{100}{\kmph}. What distance, in metres, has the car covered during this time?
+    \end{exercise}
+    \answerspace{15cm}
+
+    % --- Exercise 2.8 ---
+    \begin{exercise}
+        A car is moving along a straight road, and its velocity changes as follows: After \qty{1}{\s}, its velocity is \qty{2}{\mps}. After \qty{2}{\s} from the start, its velocity is \qty{4}{\mps}. After \qty{3}{\s}, its velocity is \qty{6}{\mps}.
+        \begin{enumerate}[label=\letraminuscula]
+            \item By how much does the car's velocity change during each second?
+            \item What is the acceleration of this vehicle?
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{19cm}
+
+    % --- Exercise 2.9 ---
+    \begin{exercise}
+        A cyclist leaves Almansa on the bike lane at a speed of \qty{8}{\mps}.
+        If it takes \qty{100}{\min} to reach his destination:
+        \begin{enumerate}[label=\letraminuscula]
+        \item What distance has he travelled?
+        \item Knowing that Bonete is \qty{32}{\km} away, how long would it take him?
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{10cm}
+
+    % --- Exercise 2.10 ---
+    \begin{exercise}
+        You have gone skiing with your classmates and decide to go down a slope. Starting from rest, you accelerate to \qty{10}{\mps} in \qty{5}{\s}. What was your average acceleration?
+    \end{exercise}
+    \answerspace{15cm}
+
+    % --- Exercise 2.11 ---
+    \begin{exercise}
+        A vehicle accelerates from rest to \qty{100}{\kmph} in \qty{8}{\s}. Calculate its average acceleration, giving your answer in \unit{\mpss}.
+    \end{exercise}
+    \answerspace{16.5cm}
+
+    % --- Exercise 2.12 ---
+    \begin{exercise}
+        A car travelling at \qty{30}{\mps} applies the brakes for \qty{5}{\s}, reducing its velocity to \qty{25}{\mps}. Determine its average acceleration during braking.
+    \end{exercise}
+    \answerspace{15.5cm}
+
+    % --- Exercise 2.13 ---
+    \begin{exercise}
+        For take-off, an Airbus aircraft needs to reach a speed of \qty{300}{\kmph} in a time of \qty{23.8}{\s}. Calculate:
+        \begin{enumerate}[label=\letraminuscula]
+        \item What is its acceleration?
+        \item What is the minimum length of runway required?
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{20cm}
+
+    % --- Exercise 2.14 ---
+    \begin{exercise}
+        A motorcyclist travelling at \qty{20}{\mps} sees a traffic light turn red ahead. He begins braking and comes to a complete stop in \qty{10}{\s}.
+        \begin{enumerate}[label=\letraminuscula]
+        \item Calculate the acceleration during braking.
+        \item If the traffic light was \qty{90}{\m} away from the motorcyclist when he started braking, does he manage to stop before reaching it?
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{20cm}
+
+    % --- Exercise 2.15 ---
+    \begin{exercise}
+        In an experiment, we measure the position of a cart moving along a straight line at different times. The recorded data shows the times when the cart passes through various positions.
+        \begin{table}[H]
+            \centering
+            \renewcommand{\arraystretch}{1.5}
+            \begin{tabular}{Occcc}
+                \bottomrule
+                \textcolor{ocre}{\textbf{Position (\unit{\metre})}} & 0 & 3 & 6 & 9 \\
+                \hline
+                \textcolor{ocre}{\textbf{Time (\unit{\s})}}         & 0 & 1 & 2 & 3 \\
+                \toprule
+            \end{tabular}
+        \end{table}
+        \begin{enumerate}[label=\letraminuscula]
+        \item Draw the position-time graph.
+        \item What position does the cart occupy relative to the origin after \qty{3.5}{\s}?
+        \item At what instant is the cart \qty{7}{\m} from its initial position?
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{14cm}
+
+    % --- Exercise 2.16 ---
+    \begin{exercise}
+        A motorbike travelling at \qty{12}{\mps} speeds up for \qty{4}{\s} until it reaches \qty{20}{\mps}. What is its average acceleration? What does its sign mean?
+    \end{exercise}
+    \answerspace{6cm}
+
+    % --- Exercise 2.17 ---
+    \begin{exercise}
+        An athlete runs along a straight, horizontal track. Her progress is measured and recorded in the table shown below:
+        \begin{table}[H]
+            \centering
+            \renewcommand{\arraystretch}{1.5}
+            \begin{tabular}{Occccc}
+                \bottomrule
+                \textcolor{ocre}{\textbf{Distance (\unit{\metre})}} & 0 & 30 & 60 & 90 & 120 \\
+                \hline
+                \textcolor{ocre}{\textbf{Time (\unit{\s})}}         & 0 & 5  & 10 & 15 & 20  \\
+                \toprule
+            \end{tabular}
+        \end{table}
+        \begin{enumerate}[label=\letraminuscula]
+        \item Draw the position-time graph.
+        \item Calculate the athlete's average speed. What distance has she covered during the first eight seconds?
+        \item How long does it take her to travel \qty{66}{\m}?
+        \item Does the athlete's instantaneous velocity differ from the average speed at any of the measured time points? What type of motion does your answer suggest?
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{18cm}
+
+    % --- Exercise 2.18 ---
+    \begin{exercise}
+        In an experiment, we measure different positions of a cart over time and get the results shown in the table below.
+        \begin{table}[H]
+            \centering
+            \renewcommand{\arraystretch}{1.5}
+            \begin{tabular}{Occcc}
+                \bottomrule
+                \textcolor{ocre}{\textbf{Position (\unit{\metre})}} & 0 & 5 & 15 & 25 \\
+                \hline
+                \textcolor{ocre}{\textbf{Time (\unit{\s})}}         & 0 & 5 & 10 & 15 \\
+                \toprule
+            \end{tabular}
+        \end{table}
+        \begin{enumerate}[label=\letraminuscula]
+            \item Draw the position-time graph.
+            \item Calculate the average velocity in each \qty{5}{\s} interval. Is the motion uniform during the whole experiment?
+            \item Calculate the average velocity for the whole journey.
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{14cm}
+
+    % --- Exercise 2.19 ---
+    \begin{exercise}
+        A train leaves a station from rest and reaches \qty{90}{\kmph} in \qty{20}{\s} with constant acceleration.
+        \begin{enumerate}[label=\letraminuscula]
+            \item Calculate its acceleration in \unit{\mpss}.
+            \item What distance does it travel during those \qty{20}{\s}?
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{10.5cm}
+
+    % --- Exercise 2.20 ---
+    \begin{exercise}
+        From the position-time data table below, determine whether the motion is uniform or accelerated (explain your reasoning) and write the equation of position as a function of time:
+        \begin{table}[H]
+            \centering
+            \renewcommand{\arraystretch}{1.5}
+            \begin{tabular}{Occcc}
+                \bottomrule
+                \textcolor{ocre}{\textbf{Position (\unit{\centi\metre})}} & -45 & -10 & 60 & 77.5 \\
+                \hline
+                \textcolor{ocre}{\textbf{Time (\unit{\s})}}               & 0   & 2   & 6  & 7    \\
+                \toprule
+            \end{tabular}
+        \end{table}
+    \end{exercise}
+    \answerspace{20cm}
+
+    % --- Exercise 2.21 ---
+    \begin{exercise}
+        A car moves at a constant speed of \qty{100}{\kmph} along a straight road. If it starts accelerating for 15 seconds, its speed increases to \qty{120}{\kmph}.
+        \begin{enumerate}[label=\letraminuscula]
+        \item What was its acceleration?
+        \item Calculate the distance travelled.
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{20cm}
+
+    % --- Exercise 2.22 ---
+    \begin{exercise}
+        A car is stopped at a traffic light.
+        When the light turns green, it starts with a constant acceleration of \qty{2}{\mpss}.
+        At the moment it starts, it is overtaken by a truck moving at a constant speed of \qty{54}{\kmph}.
+        Calculate:
+        \begin{enumerate}[label=\letraminuscula]
+        \item At what distance from the traffic light will the car catch up with the truck?
+        \item What speed will the car have at that moment?
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{20cm}
+
+    % --- Exercise 2.23 ---
+    \begin{exercise}
+        An airplane begins landing at \qty{240}{\kmph}.
+        What minimum length (in metres) must the runway have if the braking acceleration is \qty{1.5}{\mpss}?
+    \end{exercise}
+    \answerspace{20cm}
+
+    % --- Exercise 2.24 ---
+    \begin{exercise}
+        A dog starts running from rest and, following a straight trajectory, reaches a speed of \qty{20}{\mps} in \qty{8}{\s}.
+        From that moment, it maintains this constant speed for \qty{15}{\s}.
+        Calculate:
+        \begin{enumerate}[label=\letraminuscula]
+        \item Write the equations of the dog’s motion.
+        \item The acceleration the dog acquires in those first \qty{8}{\s}.
+        \item The distance travelled in the \qty{23}{\s}.
+        \item The dog’s speed in the first four seconds.
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{20cm}
+
+    % --- Exercise 2.25 ---
+    \begin{exercise}
+        The graph below shows the motion of an object. Answer the following questions:
+        \begin{enumerate}[label=\letraminuscula]
+        \item What type of motion occurs in each section of the graph?
+        \item Calculate the acceleration in each section.
+        \item What is the total distance travelled by the object?
+        \end{enumerate}
+        \begin{figure}[H]
+            \centering
+            \begin{tikzpicture}[scale=0.8]
+                    \centering
+                    \begin{axis}
+                        [axis lines = left,
+                        axis x line=center,
+                        axis y line=center,
+                        mark=circle,
+                        xlabel={$t(s)$},
+                        ylabel={$x(m)$},
+                        ylabel near ticks,
+                        xlabel near ticks,
+                        xlabel style={below right},
+                        ylabel style={above left},
+                        ymax=50,
+                        ymin=-7,
+                        xmax=60,
+                        xmin=-5,
+                        xtick={0,10,20,30,40,50,60},
+                        ymajorgrids=true,
+                        xmajorgrids=true,
+                        minor tick num=3,
+                        grid style={dashed, blue},
+                        ]
+                        \addplot[red,draw,thick, mark=*, mark options={fill=red}] coordinates {(0,20) (10,20) (20,40) (30,40) (50,0)};
+                        \node at (axis cs:2,22) {A};
+                        \draw (axis cs:10,20) circle;
+                        \node at (axis cs:12,18) {B};
+                        \node at (axis cs:20,42) {C};
+                        \node at (axis cs:30,42) {D};
+                        \node at (axis cs:52,2) {E};
+                    \end{axis}
+            \end{tikzpicture}
+        \end{figure}
+    \end{exercise}
+    \answerspace{20cm}
+
+    % --- Exercise 2.26 ---
+    \begin{exercise}
+        The graph below shows the motion of an object. Answer the following questions:
+        \begin{enumerate}[label=\letraminuscula]
+        \item What type of motion occurs in each section of the graph?
+        \item Calculate the acceleration in each section.
+        \item What is the total distance travelled by the object?
+        \end{enumerate}
+        \begin{figure}[H]
+            \centering
+            \begin{tikzpicture}[scale=0.8]
+                    \centering
+                    \begin{axis}
+                        [axis lines = left,
+                        axis x line=center,
+                        axis y line=center,
+                        xlabel={$t(s)$},
+                        ylabel={$x(m)$},
+                        ylabel near ticks,
+                        xlabel near ticks,
+                        xlabel style={below right},
+                        ylabel style={above left},
+                        ymax=45,
+                        ymin=-5,
+                        xmax=60,
+                        xmin=-5,
+                        xtick={0,10,20,30,40,50,60},
+                        ymajorgrids=true,
+                        xmajorgrids=true,
+                        minor tick num=3,
+                        grid style={dashed, blue},
+                        ]
+                        \addplot[red,draw,thick, mark=*, mark options={fill=red}] coordinates {(0,10) (15,10) (25,30) (40,30) (60,20)};
+                        \node at (axis cs:2,12) {A};
+                        \node at (axis cs:15,8) {B};
+                        \node at (axis cs:25,32) {C};
+                        \node at (axis cs:40,32) {D};
+                        \node at (axis cs:60,22) {E};
+                    \end{axis}
+            \end{tikzpicture}
+        \end{figure}
+    \end{exercise}
+    \answerspace{20cm}
+
+    % --- Exercise 2.27 ---
+    \begin{exercise}
+        The graph below shows the motion of an object. Answer the following questions:
+        \begin{enumerate}[label=\letraminuscula]
+        \item What type of motion occurs in each section of the graph?
+        \item Calculate the acceleration in each section.
+        \item What is the total distance travelled by the object?
+        \end{enumerate}
+        \begin{figure}[H]
+            \centering
+            \begin{tikzpicture}[scale=0.8]
+                    \centering
+                    \begin{axis}
+                        [axis lines = left,
+                        axis x line=center,
+                        axis y line=center,
+                        xlabel={$t(s)$},
+                        ylabel={$x(m)$},
+                        ylabel near ticks,
+                        xlabel near ticks,
+                        xlabel style={below right},
+                        ylabel style={above left},
+                        ymax=50,
+                        ymin=-5,
+                        xmax=60,
+                        xmin=-5,
+                        xtick={0,10,20,30,40,50,60},
+                        ymajorgrids=true,
+                        xmajorgrids=true,
+                        minor tick num=3,
+                        grid style={dashed, blue},
+                        ]
+                        \addplot[red,draw,thick, mark=*, mark options={fill=red}] coordinates {(0,0) (10,20) (25,20) (40,40) (60,40)};
+                        \node at (axis cs:2,2) {A};
+                        \node at (axis cs:10,22) {B};
+                        \node at (axis cs:25,18) {C};
+                        \node at (axis cs:40,42) {D};
+                        \node at (axis cs:60,42) {E};
+                    \end{axis}
+            \end{tikzpicture}
+        \end{figure}
+    \end{exercise}
+    \answerspace{20cm}
+
+    % --- Exercise 2.28 ---
+    \begin{exercise}
+        The graph below shows the velocity of an object. Answer the following questions:
+        \begin{enumerate}[label=\letraminuscula]
+        \item What type of motion occurs in each section of the graph?
+        \item Calculate the acceleration in each section.
+        \item What is the total distance travelled by the object?
+        \end{enumerate}
+        \begin{figure}[H]
+            \centering
+            \begin{tikzpicture}[scale=0.8]
+                \begin{axis}
+                    [axis lines = left,
+                    axis x line=center,
+                    axis y line=center,
+                    xlabel={$t(s)$},
+                    ylabel={$v(m/s)$},
+                    ylabel near ticks,
+                    xlabel near ticks,
+                    xlabel style={below right},
+                    ylabel style={above left},
+                    ymax=12,
+                    ymin=-2,
+                    xmax=60,
+                    xmin=-5,
+                    xtick={0,10,20,30,40,50,60},
+                    ymajorgrids=true,
+                    xmajorgrids=true,
+                    minor tick num=3,
+                    grid style={dashed, blue},
+                    ]
+                    \addplot[red,draw,thick,mark=*,mark options={fill=red}]
+                    coordinates {(0,6) (20,6) (30,2) (40,2) (60,0)};
+                    \node at (axis cs:2,7) {A};
+                    \node at (axis cs:20,7) {B};
+                    \node at (axis cs:30,3) {C};
+                    \node at (axis cs:40,3) {D};
+                    \node at (axis cs:60,1) {E};
+                \end{axis}
+            \end{tikzpicture}
+        \end{figure}
+    \end{exercise}
+    \answerspace{20cm}
+
+    % --- Exercise 2.29 ---
+    \begin{exercise}
+        The graph below shows the velocity of an object. Answer the following questions:
+        \begin{enumerate}[label=\letraminuscula]
+        \item What type of motion occurs in each section of the graph?
+        \item Calculate the acceleration in each section.
+        \item What is the total distance travelled by the object?
+        \end{enumerate}
+        \begin{figure}[H]
+            \centering
+            \begin{tikzpicture}[scale=0.8]
+                \begin{axis}
+                    [axis lines = left,
+                    axis x line=center,
+                    axis y line=center,
+                    xlabel={$t(s)$},
+                    ylabel={$v(m/s)$},
+                    ylabel near ticks,
+                    xlabel near ticks,
+                    xlabel style={below right},
+                    ylabel style={above left},
+                    ymax=12,
+                    ymin=-2,
+                    xmax=50,
+                    xmin=-5,
+                    xtick={0,10,20,30,40,50},
+                    ymajorgrids=true,
+                    xmajorgrids=true,
+                    minor tick num=3,
+                    grid style={dashed, blue},
+                    ]
+                    \addplot[red,draw,thick,mark=*,mark options={fill=red}]
+                    coordinates {(0,0) (10,4) (20,4) (30,8) (50,8)};
+                    \node at (axis cs:2,1) {A};
+                    \node at (axis cs:10,5) {B};
+                    \node at (axis cs:20,5) {C};
+                    \node at (axis cs:30,9) {D};
+                    \node at (axis cs:50,9) {E};
+                \end{axis}
+            \end{tikzpicture}
+        \end{figure}
+    \end{exercise}
+    \answerspace{20cm}
+
+    % --- Exercise 2.30 ---
+    \begin{exercise}
+        Create a concept map summarising the main topics of this unit.
+    \end{exercise}
+    \answerspace{20cm}
+
+
+%----------------------------------------------------------------------
+%   CHAPTER 3
+%----------------------------------------------------------------------
+    \chapterimage{Images/portada_cabeceras/cabecera_U3_dinamica}
+    \chapter{Dynamic}
+
+    % --- Exercise 3.1 ---
+    \begin{exercise}
+        In your notebook, draw the forces below, applied at the origin of the XY coordinates:
+        \begin{enumerate}[label=\letraminuscula]
+            \item a force of 5 N, in a horizontal direction to the right.
+            \item a force equal to the previous one, but in the
+            opposite direction.
+            \item a vertical force of 10 N, pointing upwards.
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{10.5cm}
+
+    % --- Exercise 3.2 ---
+    \begin{exercise}
+        Two horses pull a cart in the same direction with a force of 300 N each.
+        Calculate the magnitude and direction of the resultant force.
+    \end{exercise}
+    \answerspace{12.5cm}
+
+    % --- Exercise 3.3 ---
+    \begin{exercise}
+        Draw the forces shown below, applied at the origin of the X- and Y-axes:
+        \begin{enumerate}[label=\letraminuscula]
+            \item a force of magnitude 6 N, downwards.
+            \item a force the same as in a., but in the opposite direction.
+            \item a force of magnitude 7 N, horizontal direction and to the left.
+            \item a force of magnitude 4 N and whose direction forms an angle of 45° with the positive X-axis.
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{12.5cm}
+
+    % --- Exercise 3.4 ---
+    \begin{exercise}
+        Two colleagues push a table in the same direction with forces of 110 N and 135 N. Find the resultant force with which they push the table.
+        Draw the force diagram.
+    \end{exercise}
+    \answerspace{11.5cm}
+
+    % --- Exercise 3.5 ---
+    \begin{exercise}
+        These two dogs pull on each end of a rubber toy.
+        The dog on the right pulls with a force of magnitude 80 N and the one on the left with a force of 95 N.
+        \begin{enumerate}[label=\letraminuscula]
+            \item Find the magnitude and direction of the resultant force.
+            \item Draw a force diagram of the two forces and
+            the resultant force.
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{13.5cm}
+
+    % --- Exercise 3.6 ---
+    \begin{exercise}
+        The result of two perpendicular forces applied to a body is 25 N.
+        If one of the forces has a magnitude of 7 N, find the magnitude of the other force.
+    \end{exercise}
+    \answerspace{13.5cm}
+
+    % --- Exercise 3.7 ---
+    \begin{exercise}
+        Two groups of students pull on an object, with the same force of 250 N, using ropes attached to opposite sides of the object.
+        \begin{enumerate}[label=\letraminuscula]
+            \item What's the resultant force?
+            \item If the group on the right now pulls with a force of 325 N, calculate the resultant force and direction.
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{13.5cm}
+
+    % --- Exercise 3.8 ---
+    \begin{exercise}
+        Two separate forces, each of 100 N, act on the same object at an angle of \ang{90}.
+        Find the magnitude of the resultant force and draw its direction on a force diagram.
+    \end{exercise}
+    \answerspace{14cm}
+
+    % --- Exercise 3.9 ---
+    \begin{exercise}
+        When a force of 20 N is applied to a certain spring, it produces an elongation of 10 cm.
+        \begin{enumerate}[label=\alph*)]
+            \item Calculate the spring constant.
+            \item Calculate the elongation of the spring when a force of 200 N is applied.
+            \item Determine the force required to produce an elongation of 5 dm.
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{14.5cm}
+
+    % --- Exercise 3.10 ---
+    \begin{exercise}
+        In an experiment to determine the spring constant, the following results were obtained:
+        \begin{table}[H]
+            \centering
+            \renewcommand{\arraystretch}{1.5}
+            \begin{tabular}{Occccc}
+                \bottomrule
+                \textcolor{ocre}{\textbf{F (\unit{\newton})}}      & 0 & 5   & 10 & 15 & 20  \\
+                \hline
+                \textcolor{ocre}{\textbf{x (\unit{\centi\metre})}} & 0 & 2.1 & 4  & 6  & 7.9 \\
+                \toprule
+            \end{tabular}
+        \end{table}
+        \begin{enumerate}[label=\alph*)]
+            \item Plot the data from the table on a graph.
+            \item What is the value of the spring constant?
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{10.5cm}
+
+    % --- Exercise 3.11 ---
+    \begin{exercise}
+        Find the force required to stretch a spring with a constant of 150 N/m by 3 cm from its initial length.
+    \end{exercise}
+    \answerspace{8.5cm}
+
+    % --- Exercise 3.12 ---
+    \begin{exercise}
+        A force of 5 N is applied to a body of mass 0.2 kg.
+        What acceleration will the body acquire?
+    \end{exercise}
+    \answerspace{9.5cm}
+
+    % --- Exercise 3.13 ---
+    \begin{exercise}
+        A man with a mass of 75 kg is sitting in a car that starts moving with an acceleration of 1.5 m/s².
+        What force does the man experience?
+    \end{exercise}
+    \answerspace{9.5cm}
+
+    % --- Exercise 3.14 ---
+    \begin{exercise}
+        Calculate the horizontal force being applied to a body of mass 25 kg moving at a constant velocity of 25 km/h on a horizontal surface.
+    \end{exercise}
+    \answerspace{14.5cm}
+
+    % --- Exercise 3.15 ---
+    \begin{exercise}
+        Calculate the force that a person must apply to a table of mass 20 kg to give it an acceleration of \qty{1.25}{\mpss}.
+        If someone is on the opposite side of the table, what force must be applied to prevent it from moving?
+    \end{exercise}
+    \answerspace{13.5cm}
+
+    % --- Exercise 3.16 ---
+    \begin{exercise}
+        Two girls are pushing a 50 kg wooden cabinet across a horizontal floor.
+        Each of them exerts a force of 25 N. Find the cabinet's acceleration.
+        What is its direction relative to the girls?
+    \end{exercise}
+    \answerspace{14cm}
+
+    % --- Exercise 3.17 ---
+    \begin{exercise}
+        European Space Agency Meteosat satellites have a mass of 2000 kg and orbit the Earth in a circular path at a radius of 36000 km.
+        Calculate the force with which the Earth attracts these satellites.
+        What is the effect of this force on the satellites?
+        \datos{} \Ggravitacion; \( M_T = \qty{5.99e24}{\kilo\g} \); \( R_T = \qty{6380}{\kilo\metre} \)
+    \end{exercise}
+    \answerspace{8cm}
+
+    % --- Exercise 3.18 ---
+    \begin{exercise}
+        On a certain planet, we measure the weight of a 9 kg mass with a dynamometer and obtain a reading of 108 N. What is the value of \( g \) on that planet?
+    \end{exercise}
+    \answerspace{9.5cm}
+
+    % --- Exercise 3.19 ---
+    \begin{exercise}
+        From astronomical observations, we know that Jupiter has a radius of \qty{6.98e7}{\metre} and a mass of \qty{1.9e27}{\kilo\g}.
+        Calculate the acceleration due to gravity on this planet.
+        \datos{}: \Ggravitacion
+    \end{exercise}
+    \answerspace{12.5cm}
+
+    % --- Exercise 3.20 ---
+    \begin{exercise}
+        We hang a 500 g mass on a dynamometer, and its scale reads 4.85 N. What is the value of \( g \)?
+    \end{exercise}
+    \answerspace{6cm}
+
+    % --- Exercise 3.21 ---
+    \begin{exercise}
+        We measure the mass of an object using a laboratory scale and find it is 0.9 kg.
+        Work with a classmate to calculate its weight.
+    \end{exercise}
+    \answerspace{6cm}
+
+    % --- Exercise 3.22 ---
+    \begin{exercise}
+            A boy weighs 441 N on Earth.
+            In your notebook, answer the following questions:
+            \begin{enumerate}[label=\alph*)]
+        \item What is the boy’s weight on Mars?
+        \item What is his mass on the Moon?
+        \item What is his weight on the Moon?
+            \end{enumerate}
+            \datos{}: \( g_{\text{Mars}} = \qty{3.7}{\mpss} \); \( g_{\text{Moon}} = \qty{1.6}{\mpss} \)
+    \end{exercise}
+    \answerspace{10cm}
+
+    % --- Exercise 3.23 ---
+    \begin{exercise}
+        Mount Chimborazo is the furthest point from the Earth’s centre of gravity, at 6268 m above sea level (which is 6 378 000 metres from the Earth’s centre of mass).
+        Find \( g \) on Chimborazo’s summit and compare it to \( g \) at sea level (\qty{9.8}{\mpss}).
+    \end{exercise}
+    \answerspace{9cm}
+
+    % --- Exercise 3.24 ---
+    \begin{exercise}
+        The Hubble is a telescope that remains in orbit around the Earth at an altitude of 600 km above its surface.
+        Determine the gravitational acceleration the Hubble is subjected to.
+        \datos{}: \Ggravitacion; \( M_T = \qty{5.99e24}{\kilo\g} \); \( R_T = \qty{6380}{\kilo\metre} \)
+    \end{exercise}
+    \answerspace{8cm}
+
+    % --- Exercise 3.25 ---
+    \begin{exercise}
+        Calculate the weight for a person of 80 kg located at the height of Mount Everest (8848 m).
+        And at an altitude of 300 km?
+        \datos{}: \Ggravitacion; \( M_T = \qty{5.99e24}{\kilo\g} \); \( R_T = \qty{6380}{\kilo\metre} \)
+    \end{exercise}
+    \answerspace{10cm}
+
+    % --- Exercise 3.26 ---
+    \begin{exercise}
+        Calculate the gravity on the Moon. What force does the Moon exert on an astronaut with a mass of 95 kg?
+        \datos{}: \Ggravitacion; \( M_L = \qty{7.36e22}{\kilo\g} \); \( R_L = \qty{1740}{\kilo\metre} \)
+    \end{exercise}
+    \answerspace{10cm}
+
+    % --- Exercise 3.27 ---
+    \begin{exercise}
+            Calculate the force between two charges:
+            \begin{enumerate}[label=\alph*)]
+        \item \qty{+5}{\micro\coulomb} and \qty{+3}{\micro\coulomb} located 10 cm apart.
+        \item \qty{+5}{\micro\coulomb} and \qty{-3}{\micro\coulomb} located 10 cm apart.
+            \end{enumerate}
+            \datos{}: \ctecoulomb
+    \end{exercise}
+    \answerspace{10cm}
+
+    % --- Exercise 3.28 ---
+    \begin{exercise}
+        What is the magnitude of the electric force exerted on a charge of +7 C by another charge of +3 C located 2 m away?
+        Is the force attractive or repulsive?
+        \datos{}: \ctecoulomb
+    \end{exercise}
+    \answerspace{7cm}
+
+    % --- Exercise 3.29 ---
+    \begin{exercise}
+        The mass of a proton is \qty{1.67e-27}{\kilo\g} and its electric charge is \qty{1.6e-19}{\coulomb}.
+        Compare the electric repulsion force between two protons in a vacuum at a distance of 1 m with the gravitational attraction between them.
+        \datos{}: \ctecoulomb; \Ggravitacion
+    \end{exercise}
+    \answerspace{12cm}
+
+    % --- Exercise 3.30 ---
+    \begin{exercise}
+        Make a conceptual map of the unit.
+    \end{exercise}
+    \answerspace{20cm}
+
+
+%----------------------------------------------------------------------
+%   CHAPTER 4
+%----------------------------------------------------------------------
+    \chapterimage{Images/portada_cabeceras/cabecera_U4_energia}
+    \chapter{Energy}
+
+    % --- Exercise 4.1 ---
+    \begin{exercise}
+        Calculate the work done by a donkey when it exerts a force of 2000 N on a cart and drags it for 400 meters.
+    \end{exercise}
+    \answerspace{11cm}
+
+    % --- Exercise 4.2 ---
+    \begin{exercise}
+        A student pushes a box with a force of 80 N and moves it \qty{5}{\metre} in the same direction as the force. Calculate the work done.
+    \end{exercise}
+    \answerspace{6.5cm}
+
+    % --- Exercise 4.3 ---
+    \begin{exercise}
+        A car is pushed by four people who exert a total force of \qty{600}{\newton}. If the car moves 8 meters, what work have they done?
+    \end{exercise}
+    \answerspace{6.5cm}
+
+    % --- Exercise 4.4 ---
+    \begin{exercise}
+        A person drags a suitcase along the floor by applying a force of \qty{45}{\newton} over a displacement of \qty{25}{\metre}. Calculate the work done.
+    \end{exercise}
+    \answerspace{6.5cm}
+
+    % --- Exercise 4.5 ---
+    \begin{exercise}
+        Find the net work required to move a \qty{10}{\kilo\gram} block when the body moves 3 meters, with forces $F_1 = \qty{80}{\newton}$ and $F_2 = \qty{15}{\newton}$ acting in the same direction.
+    \end{exercise}
+    \answerspace{9cm}
+
+    % --- Exercise 4.6 ---
+    \begin{exercise}
+        A builder uses a pulley to lift a 50 kg mass to a height of 10 m. What work has been done? (Data: $g = \qty{9.8}{\mpss}$)
+    \end{exercise}
+    \answerspace{9cm}
+
+    % --- Exercise 4.7 ---
+    \begin{exercise}
+        A 1000 kg car travels at a speed of 20 m/s. Calculate its kinetic energy.
+    \end{exercise}
+    \answerspace{9.5cm}
+
+    % --- Exercise 4.8 ---
+    \begin{exercise}
+        A 0.5 kg ball moves with a speed of 10 m/s. What is its kinetic energy?
+    \end{exercise}
+    \answerspace{6.5cm}
+
+    % --- Exercise 4.9 ---
+    \begin{exercise}
+        If a 4 kg object has a kinetic energy of 200 J, at what speed is it moving?
+    \end{exercise}
+    \answerspace{7cm}
+
+    % --- Exercise 4.10 ---
+    \begin{exercise}
+        What is the speed of an 80 kg athlete who has a kinetic energy of 8000 J?
+    \end{exercise}
+    \answerspace{6.5cm}
+
+    % --- Exercise 4.11 ---
+    \begin{exercise}
+        A 2 kg book is on a shelf 1.5 m high. Calculate its gravitational potential energy. (Data: $g = 9.8$ m/s$^2$)
+    \end{exercise}
+    \answerspace{9cm}
+
+    % --- Exercise 4.12 ---
+    \begin{exercise}
+        A 5 kg flowerpot is located on a balcony 12 m from the ground. What is its gravitational potential energy?
+    \end{exercise}
+    \answerspace{6.5cm}
+
+    % --- Exercise 4.13 ---
+    \begin{exercise}
+        If an object has a potential energy of 600 J and is located 3 m high, what is its mass?
+    \end{exercise}
+    \answerspace{6.5cm}
+
+    % --- Exercise 4.14 ---
+    \begin{exercise}
+        At what height must a 2 kilogram object be raised so that its potential energy is 125 J?
+    \end{exercise}
+    \answerspace{6.5cm}
+
+    % --- Exercise 4.15 ---
+    \begin{exercise}
+            Calculate the energy of the following objects:
+            \begin{enumerate}[label=\alph*)]
+        \item A 1200 kg car travelling at a speed of \qty{6}{\mps}
+        \item A 450 gram picture frame located 1.75 meters above the ground.
+        \item A 60 gram tennis ball with a speed of \qty{65}{\mps} and a height of 1.25 meters.
+            \end{enumerate}
+    \end{exercise}
+    \answerspace{13.5cm}
+
+    % --- Exercise 4.16 ---
+    \begin{exercise}
+        Find the mechanical energy of an eagle of 2500 grams that is flying at a speed of \qty{100}{\kmph} and at a height of 250 m.
+    \end{exercise}
+    \answerspace{13.5cm}
+
+    % --- Exercise 4.17 ---
+    \begin{exercise}
+            Of the following situations, which will have the greatest mechanical energy?:
+            \begin{enumerate}[label=\alph*)]
+        \item A 10 kg rock at a height of 5 meters.
+        \item A 5 kg rock at a height of 10 meters.
+        \item A 250-gram drone flying close to the ground at a speed of \qty{25}{\mps}
+        \item A 500-gram stone at a height of 250 meters and a speed of \qty{10}{\mps}
+            \end{enumerate}
+    \end{exercise}
+    \answerspace{7cm}
+
+    % --- Exercise 4.18 ---
+    \begin{exercise}
+        A 0.4 kg ball is at a height of 5 m and moves with a speed of 8 m/s. Calculate:
+        \begin{enumerate}
+            \item Its potential energy
+            \item Its kinetic energy
+            \item Its total mechanical energy
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{12cm}
+
+    % --- Exercise 4.19 ---
+    \begin{exercise}
+        A 0.2 kg bird flies at a height of 15 m with a speed of 12 m/s. Determine its total mechanical energy.
+    \end{exercise}
+    \answerspace{12cm}
+
+    % --- Exercise 4.20 ---
+    \begin{exercise}
+            A 50 kg metal sphere is dropped from a height of 8 meters to the ground.
+            \begin{enumerate}[label=\alph*)]
+        \item Calculate the mechanical energy it has at the moment it is dropped.
+        \item With what speed does it reach the ground?
+            \end{enumerate}
+    \end{exercise}
+    \answerspace{11cm}
+
+    % --- Exercise 4.21 ---
+    \begin{exercise}
+            From a height of \qty{15}{\metre}, an object of mass \qty{3}{\kilo\gram} is thrown vertically downward with an initial speed of \qty{2}{\mps}. If there is no air resistance, find:
+            \begin{enumerate}[label=\alph*)]
+        \item The kinetic energy at 5 meters above the ground.
+        \item The speed at that moment and the speed with which it reaches the ground.
+            \end{enumerate}
+    \end{exercise}
+    \answerspace{15cm}
+
+    % --- Exercise 4.22 ---
+    \begin{exercise}
+        On a slide 2 meters high, there is a 25 kg child. With what speed would they reach the ground when sliding down?
+    \end{exercise}
+    \answerspace{9cm}
+
+    % --- Exercise 4.23 ---
+    \begin{exercise}
+            A 0.5 kg ball is dropped from a window 30 m above the street. Calculate:
+            \begin{enumerate}[label=\alph*)]
+        \item The potential energy relative to the ground at the moment of release.
+        \item The kinetic energy at the moment it reaches the ground.
+        \item The speed with which it hits the ground.
+            \end{enumerate}
+    \end{exercise}
+    \answerspace{11.5cm}
+
+    % --- Exercise 4.24 ---
+    \begin{exercise}
+            At the top of a roller coaster, a car and its occupants with a total mass of 1000 kg are at a height of 50 meters above the ground and have a speed of \qty{5}{\mps}.
+            \begin{enumerate}[label=\alph*)]
+        \item What speed will the car have when it reaches the next hilltop, which is at a height of 25 meters above the ground?
+        \item If the speed it has at the next hilltop is \qty{20}{\mps}, what is the work done by friction between the wheels and the rails?
+            \end{enumerate}
+    \end{exercise}
+    \answerspace{14.5cm}
+
+    % --- Exercise 4.25 ---
+    \begin{exercise}
+        A 0.3 kg ball is dropped from a height of 10 m. Calculate:
+        \begin{enumerate}
+            \item The initial mechanical energy
+            \item The speed with which it reaches the ground
+            \item The kinetic energy just before touching the ground
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{11.5cm}
+
+    % --- Exercise 4.26 ---
+    \begin{exercise}
+        A pendulum has a mass of 0.5 kg and is released from a height of 2 m. If there is no friction:
+        \begin{enumerate}
+            \item What is its initial potential energy?
+            \item What will be its maximum speed at the lowest point?
+            \item What kinetic energy will it have when it is at a height of 1 m?
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{13cm}
+
+    % --- Exercise 4.27 ---
+    \begin{exercise}
+        A 70 kg skier starts from rest from the top of a slope located 20 m high. If we neglect friction, with what speed will they reach the base of the slope?
+    \end{exercise}
+    \answerspace{6.5cm}
+
+    % --- Exercise 4.28 ---
+    \begin{exercise}
+        A crane lifts a load of $500\,\text{kg}$ to a height of $20\,\text{meters}$ in $10\,\text{seconds}$. Calculate the power developed by the crane. (Use $g = 9.8\,\text{m/s}^2$).
+    \end{exercise}
+    \answerspace{5.5cm}
+
+    % --- Exercise 4.29 ---
+    \begin{exercise}
+        An electric motor has a power of $1200\,\text{W}$. How long will it take to perform $18,000\,\text{J}$ of work?
+    \end{exercise}
+    \answerspace{4.5cm}
+
+    % --- Exercise 4.30 ---
+    \begin{exercise}
+        A student with a mass of $60\,\text{kg}$ climbs a staircase $5\,\text{meters}$ high in $12\,\text{seconds}$.
+        Calculate the power generated.
+    \end{exercise}
+    \answerspace{4.5cm}
+
+    % --- Exercise 4.31 ---
+    \begin{exercise}
+        A light bulb has a power of $60\,\text{W}$.
+        If it remains on for $2\,\text{hours}$, how much total energy (in Joules) does it consume?
+    \end{exercise}
+    \answerspace{6cm}
+
+    % --- Exercise 4.32 ---
+    \begin{exercise}
+        You should review a home electricity bill and calculate the cost of having three appliances switched on for a certain period of time.
+    \end{exercise}
+    \answerspace{12cm}
+
+    % --- Exercise 4.33 ---
+    \begin{exercise}
+        Explain why the temperature on the surface of the sun is very high, while its heat is not as high in comparison.
+        Find the answer online, including relevant sources.
+    \end{exercise}
+    \answerspace{10cm}
+
+
+%----------------------------------------------------------------------
+%   CHAPTER 5
+%----------------------------------------------------------------------
+    \chapterimage{Images/portada_cabeceras/cabecera_U5_sistemas_materiales}
+    \chapter{Material Systems}
+
+    % --- Exercise 5.1 ---
+    \begin{exercise}
+        Steel is an alloy composed of iron, carbon and other elements. A \qty{120}{\g} mass of steel contains 1.8\% carbon and 1.2\% manganese. Find the mass of each element.
+    \end{exercise}
+    \answerspace{8.5cm}
+
+    % --- Exercise 5.2 ---
+    \begin{exercise}
+        We dissolve 12 g of sodium chloride and 13 g of potassium chloride in 250 g of distilled water. Find the percentage by mass of each solute in the final solution.
+    \end{exercise}
+    \answerspace{7cm}
+
+    % --- Exercise 5.3 ---
+    \begin{exercise}
+        We want to prepare 500 g of an aqueous solution containing 0.5\% sodium chloride, 0.3\% potassium chloride and 0.2\% potassium nitrate by mass. How much of each solute is needed? How much water do we need?
+    \end{exercise}
+    \answerspace{10cm}
+
+    % --- Exercise 5.4 ---
+    \begin{exercise}
+        What does it mean that a solution of iodine in alcohol is 1\% by mass?
+    \end{exercise}
+    \answerspace{5cm}
+
+    % --- Exercise 5.5 ---
+    \begin{exercise}
+        We use a mixture of lead and tin in soldering. If the percentage by mass of lead is 66\% and that of tin is 34\%, what masses of each metal would you melt to prepare 250 g of this alloy?
+    \end{exercise}
+    \answerspace{9cm}
+
+    % --- Exercise 5.6 ---
+    \begin{exercise}
+        The percentage by mass of potassium chloride in a certain solution is 10\%. How much of this solute is dissolved in 250 g of solution?
+    \end{exercise}
+    \answerspace{5.5cm}
+
+    % --- Exercise 5.7 ---
+    \begin{exercise}
+        A bottled water contains 99.8\% by mass of water and 0.2\% carbon dioxide. Identify the solute and solvent in this solution. What mass of carbon dioxide would 1 kg of water contain?
+    \end{exercise}
+    \answerspace{7.5cm}
+
+    % --- Exercise 5.8 ---
+    \begin{exercise}
+        A solution of ether and chloroform is prepared by adding \qty{10}{\mL} of ether to 90 mL of chloroform. What is the percentage by volume of each component?
+    \end{exercise}
+    \answerspace{10.5cm}
+
+    % --- Exercise 5.9 ---
+    \begin{exercise}
+        The composition by volume of the active ingredients in a 200 mL bottle of body lotion is: 2.14\% sweet almond oil; 2.14\% corn oil; 4.29\% peanut oil and 2.88\% hydrogenated copra oil. Calculate the volume of each component.
+    \end{exercise}
+    \answerspace{8.5cm}
+
+    % --- Exercise 5.10 ---
+    \begin{exercise}
+        We have dissolved \qty{25}{\cmcubicos} of alcohol in distilled water to obtain a total solution volume of \qty{250}{\cmcubicos}.
+        \begin{enumerate}[label=\letraminuscula]
+            \item What is the volume of the solute and the solvent?
+            \item Calculate the percentage by volume of each component of this solution.
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{8.5cm}
+
+    % --- Exercise 5.11 ---
+    \begin{exercise}
+        200 ml of an aqueous solution contains 12 g of sugar. The density of this solution is \qty{1.022}{\g\per\cmcubicos}.
+        \begin{enumerate}[label=\letraminuscula]
+            \item Calculate the percentage by mass of the sugar.
+            \item Find the mass concentration in g/L.
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{8.5cm}
+
+    % --- Exercise 5.12 ---
+    \begin{exercise}
+        An isotonic saline infusion can be prepared by dissolving 0.9 g of sodium chloride in water to give 100 mL of solution.
+        Calculate:
+        \begin{enumerate}[label=\letraminuscula]
+                \item the mass concentration in g/L of this solution.
+                \item the mass of sodium chloride needed to prepare 250 mL of isotonic saline.
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{7.5cm}
+
+    % --- Exercise 5.13 ---
+    \begin{exercise}
+        Use the solubility curves on the last page to answer these questions.
+        \begin{enumerate}[label=\letraminuscula]
+                \item What’s the solubility of KNO3 at 25 °C and 45 °C?
+                \item What mass of \ch{KNO3} crystals will form if a saturated solution of 100 g of water is cooled from 45 °C to 25 °C? And from 50 °C to 20 °C?
+                \item What’s the greatest mass of KNO3 that could dissolve in 1 kg of water at 50 °C?
+                \item How much water is needed to dissolve 100 g of potassium nitrate at 45 °C?
+                \item At what temperature does potassium nitrate have a solubility of 20 g per 100 g of water?
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{14cm}
+
+    % --- Exercise 5.14 ---
+    \begin{exercise}
+        Use the solubility curves of \ch{KCl} and \ch{KClO3} on the last page to answer the questions.
+        \begin{enumerate}[label=\letraminuscula]
+                \item The solubility of which of these two substances varies less with temperature?
+                \item What are their solubilities at \qty{10}{\celsius}?
+                \item What’s the solubility of \ch{KCl} at \qty{30}{\celsius}? And of \ch{KClO3} at 80 °C?
+                \item What mass of \ch{KCl} will form if a solution saturated in 100 g of water is cooled from
+                30 °C to 10 °C?
+                \item What mass of \ch{KClO3} crystals will form if a solution saturated in 100 g of water is cooled
+                from 80 °C to 10 °C?
+                \item At what temperature does ammonium chloride (\ch{NH4Cl}) have a solubility of 55 g in 100 g of water?
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{14cm}
+
+    \clearpage
+    \begin{figure}[H]
+        \centering
+        \begin{tikzpicture}
+            \begin{axis}
+                [
+                grid=both,
+                major grid style={line width=.2pt,draw=gray!70},
+                minor grid style={line width=.1pt,draw=gray!50},
+                width=0.9\textwidth,
+                height=0.7\textwidth,
+                axis x line=bottom,
+                axis y line=left,
+                axis line style=thick,
+                xmax=160, xmin=0,
+                ymax=160, ymin=0,
+                xtick={0,20,40,60,80,100, 120, 140, 160},
+                ytick={0,20,40,60,80,100,120,140,160},
+                minor tick num=3,
+                xlabel={Temperature (\unit{\celsius})},
+                ylabel={Solubility\vspace*{5pt}\\ \( \left(  \dfrac{\unit{\g} \text{ of solute}}{\qty{100}{\g} \text{ of water}} \right) \)},
+                ylabel style={
+                    at={(axis description cs:0.1,1.09)},
+                    anchor=south east,
+                    xshift=-15pt,
+                    rotate=-90,
+                    align=center,
+                    font=\small
+                },
+                xlabel near ticks,
+                ]
+                \addplot[draw, black, smooth, thick] coordinates {(0,3.3) (10,5.2) (20,7.3) (30,10.1) (40,13.9) (60,23.8) (80,37.5) (100,56.3)};
+                \node[font=\footnotesize, anchor=north west] at (axis cs:70,28) {\ch{KClO3}};
+                \addplot[blue, smooth, thick] coordinates {(0,35.7) (20,35.9) (40,36.2) (60,36.5) (80,36.8) (100,37) (160,38)};
+                \node[blue, font=\footnotesize, anchor=south] at (axis cs:132,39) {\ch{NaCl}};
+                \addplot[red, smooth, thick] coordinates {(0,13.3) (20,31.6) (40,63.9) (60,108) (77,160)};
+                \node[red, font=\footnotesize, anchor=east] at (axis cs:72,145) {\ch{KNO3}};
+                \addplot[green!60!black, smooth, thick] coordinates {(0,28.0) (20,34.0) (40,40.5) (60,46.5) (80,52.0) (100,56.5) (160,74)};
+                \node[green!60!black, font=\footnotesize, anchor=north west] at (axis cs:115,71) {\ch{KCl}};
+                \addplot[orange, smooth, thick] coordinates {(0,29.0) (20,37.0) (40,45.0) (60,55.0) (80,66.0) (100,76.0) (160,105)};
+                \node[orange, font=\footnotesize, anchor=south west] at (axis cs:111,89) {\ch{NH4Cl}};
+            \end{axis}
+        \end{tikzpicture}
+        \caption{Solubility Curve}
+        \label{fig:curva_solubilidad}
+    \end{figure}
+
+
+%----------------------------------------------------------------------
+%   CHAPTER 6
+%----------------------------------------------------------------------
+    \chapterimage{Images/portada_cabeceras/cabecera_U6_atomo_tp}
+    \chapter{Atom and the Periodic Table (PT)}
+
+    % --- Exercise 6.1 ---
+    \begin{exercise}
+        Indicate the number of protons, neutrons, and electrons in a chlorine atom \isotope{Cl}.
+    \end{exercise}
+    \answerspace{5cm}
+
+    % --- Exercise 6.2 ---
+    \begin{exercise}
+        How would you represent an electrically neutral potassium atom if Z = 19 and A = 39? How many protons, neutrons, and electrons does it have?
+    \end{exercise}
+    \answerspace{6cm}
+
+    % --- Exercise 6.3 ---
+    \begin{exercise}
+        Can we say that Z always indicates the number of electrons? Explain your answer.
+    \end{exercise}
+    \answerspace{5cm}
+
+    % --- Exercise 6.4 ---
+    \begin{exercise}
+        The number of neutrons in lithium is one more than the number of protons. Knowing that its mass number is 7:
+        \begin{enumerate}[label=\letraminuscula]
+        \item What is its atomic number?
+        \item How many electrons does an electrically neutral lithium atom have?
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{6cm}
+
+    % --- Exercise 6.5 ---
+    \begin{exercise}
+        Represent in the notation \ch{^{A}_{Z}X} indicating the number of protons, neutrons, and electrons of the following atoms:
+        \begin{multicols}{2}
+            \begin{enumerate}[label=\letraminuscula]
+        \item Boron with 5 protons and 6 neutrons
+        \item Nitrogen with 7 protons and 7 neutrons
+        \item Carbon with 6 protons and 6 neutrons
+        \item Oxygen with 8 protons and 8 neutrons
+        \item Fluorine with 9 protons and 10 neutrons
+        \item Helium with 2 protons and 2 neutrons
+            \end{enumerate}
+        \end{multicols}
+    \end{exercise}
+    \answerspace{12cm}
+
+    % --- Exercise 6.6 ---
+    \begin{exercise}
+        Indicate the number of protons, neutrons, and electrons in the following atoms:
+        \begin{multicols}{5}
+            \begin{enumerate}[label=\letraminuscula]
+            \item \isotope{He}
+            \item \isotope{F}
+            \item \isotope{Ne}
+            \item \isotope{Mg}
+            \item \isotope{Ar}
+            \end{enumerate}
+        \end{multicols}
+    \end{exercise}
+    \answerspace{10cm}
+
+    % --- Exercise 6.7 ---
+    \begin{exercise}
+        Indicate the number of protons, neutrons, and electrons in the following ions:
+        \begin{multicols}{4}
+            \begin{enumerate}[label=\letraminuscula]
+            \item \isotope{Ca}$^{2+}$
+            \item \isotope{O}$^{2-}$
+            \item \isotope{Al}$^{3+}$
+            \item \isotope{S}$^{2-}$
+            \end{enumerate}
+        \end{multicols}
+    \end{exercise}
+    \answerspace{10cm}
+
+    % --- Exercise 6.8 ---
+    \begin{exercise}
+        How many electrons has an aluminum atom (\( Z = 13 \)) lost or gained to become \ch{Al^{3+}}?
+    \end{exercise}
+    \answerspace{4.5cm}
+
+    % --- Exercise 6.9 ---
+    \begin{exercise}
+        Which of the following atoms are isotopes of each other?
+        \begin{multicols}{4}
+            \begin{enumerate}[label=\letraminuscula]
+            \item \isotope{Ne}
+            \item \isotope{21,Ne}
+            \item \isotope{F}
+            \item \isotope{Na}
+            \end{enumerate}
+        \end{multicols}
+    \end{exercise}
+    \answerspace{8cm}
+
+    % --- Exercise 6.10 ---
+    \begin{exercise}
+        Hydrogen has three known isotopes:
+        \begin{itemize}
+            \item Common hydrogen: 1 proton, 0 neutrons
+            \item Deuterium: 1 proton, 1 neutron
+            \item Tritium: 1 proton, 2 neutrons
+        \end{itemize}
+        Represent them using the notation \ch{^{A}_{Z}X}.
+    \end{exercise}
+    \answerspace{6cm}
+
+    % --- Exercise 6.11 ---
+    \begin{exercise}
+        Write the electron configuration of Carbon (\( Z = 6 \)) in its ground state (does not lose or gain \el{}).
+    \end{exercise}
+    \answerspace{5.5cm}
+
+    % --- Exercise 6.12 ---
+    \begin{exercise}
+        Determine the electron configuration of Phosphorus (\( Z = 15 \)).
+    \end{exercise}
+    \answerspace{5.5cm}
+
+    % --- Exercise 6.13 ---
+    \begin{exercise}
+        Indicate the electron configuration of the chloride anion \ch{Cl^{-}} (\( Z = 17 \)).
+    \end{exercise}
+    \answerspace{5.5cm}
+
+    % --- Exercise 6.14 ---
+    \begin{exercise}
+        Write the electron configuration of the oxide ion \ch{O^{2-}} (\( Z = 8 \)).
+    \end{exercise}
+    \answerspace{5.5cm}
+
+    % --- Exercise 6.15 ---
+    \begin{exercise}
+        Determine the electron configuration of the sulfide anion \ch{S^{2-}} (\( Z = 16 \)).
+    \end{exercise}
+    \answerspace{5.5cm}
+
+    % --- Exercise 6.16 ---
+    \begin{exercise}
+        Write the electron configuration of the sodium cation \ch{Na^{+}} (\( Z = 11 \)).
+    \end{exercise}
+    \answerspace{5.5cm}
+
+    % --- Exercise 6.17 ---
+    \begin{exercise}
+        Indicate the electron configuration of the calcium ion \ch{Ca^{2+}} (\( Z = 20 \)).
+    \end{exercise}
+    \answerspace{5.5cm}
+
+    % --- Exercise 6.18 ---
+    \begin{exercise}
+        Identify the valence shell and the number of valence electrons of Lithium (\( Z = 3 \)).
+    \end{exercise}
+    \answerspace{7cm}
+
+    % --- Exercise 6.19 ---
+    \begin{exercise}
+        Determine the valence shell and valence electrons of Nitrogen (\( Z = 7 \)).
+    \end{exercise}
+    \answerspace{7cm}
+
+    % --- Exercise 6.20 ---
+    \begin{exercise}
+        For the Magnesium atom (\( Z = 12 \)), indicate its configuration and valence electrons.
+    \end{exercise}
+    \answerspace{7cm}
+
+    % --- Exercise 6.21 ---
+    \begin{exercise}
+        Write the configuration of Aluminum (\( Z = 13 \)) and identify its valence shell.
+    \end{exercise}
+    \answerspace{7cm}
+
+    % --- Exercise 6.22 ---
+    \begin{exercise}
+        Determine the valence electrons of Sulfur (\( Z = 16 \)).
+    \end{exercise}
+    \answerspace{7cm}
+
+    % --- Exercise 6.23 ---
+    \begin{exercise}
+        Indicate the group and period in which the following elements are found: nitrogen, aluminum, krypton, silver, rubidium, titanium, cesium, and lead.
+    \end{exercise}
+    \answerspace{12cm}
+
+    % --- Exercise 6.24 ---
+    \begin{exercise}
+        Write the symbol of the following elements:
+        \begin{multicols}{4}
+            \begin{enumerate}[label=\letraminuscula]
+            \item magnesium
+            \item carbon
+            \item aluminum
+            \item argon
+            \item lithium
+            \item silicon
+            \item copper
+            \item zinc
+            \item helium
+            \item phosphorus
+            \item palladium
+            \item rubidium
+            \end{enumerate}
+        \end{multicols}
+    \end{exercise}
+    \answerspace{8cm}
+
+    % --- Exercise 6.25 ---
+    \begin{exercise}
+        Write the name of the following elements:
+        \begin{multicols}{4}
+            \begin{enumerate}[label=\letraminuscula]
+            \item O
+            \item N
+            \item Ni
+            \item H
+            \item Ne
+            \item Mn
+            \item Ag
+            \item Au
+            \item Hg
+            \item I
+            \item Cu
+            \item Pt
+            \end{enumerate}
+        \end{multicols}
+    \end{exercise}
+    \answerspace{8cm}
+
+    % --- Exercise 6.26 ---
+    \begin{exercise}
+        Write the name and symbol of the following elements given their group and period.
+        \begin{multicols}{3}
+            \begin{enumerate}[label=\letraminuscula]
+            \item Group 1 Period 4
+            \item Group 18 Period 2
+            \item Group 13 Period 3
+            \item Group 2 Period 5
+            \item Group 14 Period 4
+            \item Group 12 Period 5
+            \item Group 10 Period 4
+            \item Group 16 Period 2
+            \item Group 15 Period 5
+            \item Group 14 Period 3
+            \item Group 18 Period 6
+            \item Group 8 Period 4
+            \end{enumerate}
+        \end{multicols}
+    \end{exercise}
+    \answerspace{14cm}
+
+    % --- Exercise 6.27 ---
+    \begin{exercise}
+        Search the periodic table for three elements that are:
+        \begin{multicols}{4}
+            \begin{enumerate}[label=\letraminuscula]
+        \item Metals
+        \item Nonmetals
+        \item Noble gases
+        \item Halogens
+            \end{enumerate}
+        \end{multicols}
+    \end{exercise}
+    \answerspace{12cm}
+
+
+%----------------------------------------------------------------------
+%   CHAPTER 7
+%----------------------------------------------------------------------
+    \chapterimage{Images/portada_cabeceras/cabecera_formulacion}
+    \chapter{Nomenclature}
+
+    \newgeometry{top=1.5cm, bottom=1cm, left=1cm, right=1cm}
+    \pagestyle{empty}
+    \begin{landscape}
+    % --- Exercise 7.1 ---
+    \begin{exercise}
+        Complete Table~\ref{tab:compuestos_binarios}: write the formula or the missing names (multipliers and oxidation state) of each compound.
+    \end{exercise}
+    \setcounter{numeroformula}{0}
+    \begin{longtable}{@{}c C{2cm} C{12cm} C{12cm}@{}}
+                \caption{Binary compounds (I)}\label{tab:compuestos_binarios} \\
+                \toprule
+                \textbf{No.} & \textbf{Formula} & \textbf{Multipliers} & \textbf{Oxidation State} \\
+                \midrule
+                \endfirsthead
+                \toprule
+                \textbf{No.} & \textbf{Formula} & \textbf{Multipliers} & \textbf{Oxidation State} \\
+                \midrule
+                \endhead
+                \bottomrule
+                \endlastfoot
+                \multicolumn{4}{c}{\textbf{Oxides}} \\[3pt]
+                \myorder{} & \ch{Na2O} &  &  \\ \filafina
+                \myorder{} & \ch{Co2O3} &  &  \\ \filafina
+                \myorder{} & \ch{CuO} &  &  \\ \filafina
+                \myorder{} & \ch{Ag2O} &  &  \\ \filafina
+                \myorder{} & \ch{CdO} &  &  \\ \filafina
+                \myorder{} & \ch{NO} &  &  \\ \filafina
+                \myorder{} & \ch{CO2} &  &  \\ \filafina
+                \myorder{} & \ch{As2O5} &  &  \\ \filafina
+                \myorder{} & \ch{SO3} &  &  \\ \filafina
+                \myorder{} & \ch{O5I2} &  &  \\ \filafina
+                \myorder{} & \ch{O7Br2} &  &  \\ \filafina
+                \myorder{} &  & Dilithium oxide &  \\ \filafina
+                \myorder{} &  &  & Magnesium oxide \\ \filafina
+                \myorder{} &  &  & Potassium oxide \\ \filafina
+                \myorder{} &  &  & Strontium oxide \\ \filafina
+                \myorder{} &  &  & Iron(II) oxide \\ \filafina
+                \myorder{} &  & Lead dioxide &  \\ \filafina
+                \myorder{} &  &  & Gold(III) oxide \\ \filafina
+                \myorder{} &  & Dialuminium trioxide &  \\ \filafina
+                \myorder{} &  &  & Tin(II) oxide \\ \filafina
+                \myorder{} &  &  & Zinc oxide \\ \filafina
+                \myorder{} &  &  & Mercury(II) oxide \\ \filafina
+                \myorder{} &  & Dinitrogen tetraoxide &  \\ \filafina
+                \myorder{} &  &  & Cobalt(III) oxide \\ \filafina
+                \myorder{} &  & Dinitrogen pentoxide &  \\ \filafina
+                \myorder{} &  &  & Barium oxide \\ \filafina
+                \myorder{} &  & Sulfur trioxide &  \\ \filafina
+                \myorder{} &  & Dichromium trioxide &  \\ \filafina
+                \myorder{} &  &  & Manganese(IV) oxide \\ \filafina
+                \myorder{} &  & Dinitrogen monoxide &  \\ \filafina
+                \myorder{} &  &  & Platinum(IV) oxide \\ \filafina
+                \myorder{} &  & Trioxygen dibromide &  \\ \filafina
+                \multicolumn{4}{c}{\textbf{Hydrides}} \\[3pt]
+                \myorder{} & \ch{NaH} &  &  \\ \filafina
+                \myorder{} & \ch{CaH2} &  &  \\ \filafina
+                \myorder{} & \ch{CoH2} &  &  \\ \filafina
+                \myorder{} & \ch{CuH2} &  &  \\ \filafina
+                \myorder{} & \ch{AgH} &  &  \\ \filafina
+                \myorder{} & \ch{AlH3} &  &  \\ \filafina
+                \myorder{} & \ch{NH3} &  &  \\ \filafina
+                \myorder{} & \ch{CdH2} &  &  \\ \filafina
+                \myorder{} & \ch{AuH3} &  &  \\ \filafina
+                \myorder{} & \ch{MnH3} &  &  \\ \filafina
+                \myorder{} & \ch{PtH2} &  &  \\ \filafina
+                \myorder{} &  & Nickel dihydride &  \\ \filafina
+                \myorder{} &  &  & Nickel(III) hydride \\ \filafina
+                \myorder{} &  &  & Sodium hydride \\ \filafina
+                \myorder{} &  &  & Calcium hydride \\ \filafina
+                \myorder{} &  & Magnesium dihydride &  \\ \filafina
+                \myorder{} &  &  & Mercury(II) hydride \\ \filafina
+                \myorder{} &  & Iron dihydride &  \\ \filafina
+                \myorder{} &  &  & Zinc hydride \\ \filafina
+                \myorder{} &  & Copper dihydride &  \\ \filafina
+                \myorder{} &  &  & Lead(IV) hydride \\ \filafina
+                \myorder{} &  &  & Tin(II) hydride \\ \filafina
+                \myorder{} &  &  & Nickel(III) hydride \\ \filafina
+                \myorder{} &  & Chromium trihydride &  \\ \filafina
+                \myorder{} &  &  & Chromium(II) hydride \\ \filafina
+                \myorder{} & \ch{PH3} &  &  \\ \filafina
+                \myorder{} & \ch{AsH3} &  &  \\ \filafina
+                \myorder{} & \ch{SbH3} &  &  \\ \filafina
+                \myorder{} & \ch{BH3} &  &  \\ \filafina
+                \myorder{} & \ch{SiH4} &  &  \\ \filafina
+                \myorder{} & \ch{CH4} &  &  \\ \filafina
+                \myorder{} & \ch{H2O} &  &  \\ \filafina
+                \myorder{} & \ch{H2S} &  &  \\ \filafina
+                \myorder{} & \ch{H2Se} &  &  \\ \filafina
+                \myorder{} & \ch{H2Te} &  &  \\ \filafina
+                \myorder{} & \ch{HF} &  &  \\ \filafina
+                \myorder{} & \ch{HCl} &  &  \\ \filafina
+                \myorder{} & \ch{HBr} &  &  \\ \filafina
+                \myorder{} & \ch{HI} &  &  \\ \filafina
+                \multicolumn{4}{c}{\textbf{Binary salts}} \\[3pt]
+                \myorder{} & \ch{NaCl} &  &  \\ \filafina
+                \myorder{} & \ch{MgI2} &  &  \\ \filafina
+                \myorder{} & \ch{BeBr2} &  &  \\ \filafina
+                \myorder{} & \ch{K2S} &  &  \\ \filafina
+                \myorder{} & \ch{FeF2} &  &  \\ \filafina
+                \myorder{} & \ch{PbCl4} &  &  \\ \filafina
+                \myorder{} & \ch{Au2S3} &  &  \\ \filafina
+                \myorder{} & \ch{SnS} &  &  \\ \filafina
+                \myorder{} & \ch{ZnBr2} &  &  \\ \filafina
+                \myorder{} & \ch{HgTe} &  &  \\ \filafina
+                \myorder{} & \ch{CoI2} &  &  \\ \filafina
+                \myorder{} & \ch{CaCl2} &  &  \\ \filafina
+                \myorder{} & \ch{Al2S3} &  &  \\ \filafina
+                \myorder{} & \ch{Cr2S3} &  &  \\ \filafina
+                \myorder{} & \ch{MnBr2} &  &  \\ \filafina
+                \myorder{} & \ch{Na2Te} &  &  \\ \filafina
+                \myorder{} & \ch{ZnCl2} &  &  \\ \filafina
+                \myorder{} & \ch{Ag2S} &  &  \\ \filafina
+                \myorder{} & \ch{CI4} &  &  \\ \filafina
+                \myorder{} & \ch{NF3} &  &  \\ \filafina
+                \myorder{} & \ch{IBr} &  &  \\ \filafina
+                \myorder{} & \ch{SeBr4} &  &  \\ \filafina
+                \myorder{} & \ch{SeCl6} &  &  \\ \filafina
+                \myorder{} & \ch{AsF5} &  &  \\ \filafina
+                \myorder{} & \ch{CCl4} &  &  \\ \filafina
+                \myorder{} & \ch{SiF4} &  &  \\ \filafina
+                \myorder{} &  &  & Lithium chloride \\ \filafina
+                \myorder{} &  & Magnesium diiodide &  \\ \filafina
+                \myorder{} &  &  & Beryllium bromide \\ \filafina
+                \myorder{} &  & Dipotassium sulfide &  \\ \filafina
+                \myorder{} &  &  & Iron(II) fluoride \\ \filafina
+                \myorder{} &  & Lead tetrachloride &  \\ \filafina
+                \myorder{} &  &  & Gold(III) sulfide \\ \filafina
+                \myorder{} &  &  & Tin(II) sulfide \\ \filafina
+                \myorder{} &  & Zinc dibromide &  \\ \filafina
+                \myorder{} &  &  & Mercury(II) telluride \\ \filafina
+                \myorder{} &  &  & Cobalt(II) iodide \\ \filafina
+                \myorder{} &  &  & Calcium chloride \\ \filafina
+                \myorder{} &  & Dialuminium trisulfide &  \\ \filafina
+                \myorder{} &  & Dichromium trisulfide &  \\ \filafina
+                \myorder{} &  &  & Manganese(II) bromide \\ \filafina
+                \myorder{} &  & Disodium telluride &  \\ \filafina
+                \myorder{} &  &  & Zinc chloride \\ \filafina
+                \myorder{} &  & Disilver sulfide &  \\ \filafina
+                \myorder{} &  & Bromine trifluoride &  \\ \filafina
+                \myorder{} &  &  & Bromine(I) chloride \\ \filafina
+                \myorder{} &  & Sulfur hexafluoride &  \\ \filafina
+                \myorder{} &  &  & Carbon(IV) sulfide \\ \filafina
+                \multicolumn{4}{c}{\textbf{Hydroxides}} \\[3pt]
+                \myorder{} & \ch{CsOH} &  &  \\ \filafina
+                \myorder{} & \ch{KOH} &  &  \\ \filafina
+                \myorder{} & \ch{Be(OH)2} &  &  \\ \filafina
+                \myorder{} & \ch{Fe(OH)3} &  &  \\ \filafina
+                \myorder{} & \ch{AgOH} &  &  \\ \filafina
+                \myorder{} & \ch{Al(OH)3} &  &  \\ \filafina
+                \myorder{} & \ch{NH4OH} &  &  \\ \filafina
+                \myorder{} & \ch{Cd(OH)2} &  &  \\ \filafina
+                \myorder{} & \ch{Au(OH)3} &  &  \\ \filafina
+                \myorder{} & \ch{Mn(OH)3} &  &  \\ \filafina
+                \myorder{} & \ch{Pt(OH)2} &  &  \\ \filafina
+                \myorder{} &  & Nickel dihydroxide &  \\ \filafina
+                \myorder{} &  &  & Nickel(III) hydroxide \\ \filafina
+                \myorder{} &  &  & Sodium hydroxide \\ \filafina
+                \myorder{} &  &  & Calcium hydroxide \\ \filafina
+                \myorder{} &  & Magnesium dihydroxide &  \\ \filafina
+                \myorder{} &  &  & Mercury(II) hydroxide \\ \filafina
+                \myorder{} &  & Iron dihydroxide &  \\ \filafina
+                \myorder{} &  &  & Zinc hydroxide \\ \filafina
+                \myorder{} &  & Copper dihydroxide &  \\ \filafina
+                \myorder{} &  &  & Lead(IV) hydroxide \\ \filafina
+                \myorder{} &  &  & Tin(II) hydroxide \\ \filafina
+                \myorder{} &  &  & Nickel(III) hydroxide \\ \filafina
+                \myorder{} &  & Chromium trihydroxide &  \\ \filafina
+                \myorder{} &  &  & Chromium(II) hydroxide \\ \filafina
+                \multicolumn{4}{c}{\makecell{\textbf{Peroxides}. \\ In this case we have only given the nomenclature for peroxides.       \\ You can write their name in the multipliers column leaving the rest blank}} \\[3pt]
+                \myorder{} & \ch{Na2O2} &  & -- \\ \filafina
+                \myorder{} & \ch{K2O2} &  & -- \\ \filafina
+                \myorder{} & \ch{SrO2} &  & -- \\ \filafina
+                \myorder{} & \ch{CaO2} &  & -- \\ \filafina
+                \myorder{} & \ch{Rb2O2} &  & -- \\ \filafina
+                \myorder{} & \ch{CuO2} &  & -- \\ \filafina
+                \myorder{} & \ch{MgO2} &  & -- \\ \filafina
+                \myorder{} & \ch{BaO2} &  & -- \\ \filafina
+                \multicolumn{4}{c}{\makecell{\textbf{Hydrides from groups 16 and 17 in aqueous solution}. Only one nomenclature has been given.       \\ You can write their name in the multipliers column leaving the rest blank}} \\[3pt]
+                \myorder{} & \ch{HCl_{(aq)}} &  &  \\ \filafina
+                \myorder{} & \ch{HBr_\acu} &  &  \\ \filafina
+                \myorder{} & \ch{HI_\acu} &  &  \\ \filafina
+                \myorder{} & \ch{HF_\acu} &  &  \\ \filafina
+                \myorder{} & \ch{H2S_\acu} &  &  \\ \filafina
+                \myorder{} & \ch{H2Te_\acu} &  &  \\ \filafina
+                \myorder{} & \ch{H2Se_\acu} &  &  \\ \filafina
+            \end{longtable}
+    \newpage
+
+    % --- Exercise 7.2 ---
+    \begin{exercise}
+        Complete Table~\ref{tab:binary_compounds}: write the formula or the missing names (multipliers and oxidation state) of each compound.
+    \end{exercise}
+    \setcounter{numeroformula}{0}
+    \begin{longtable}{@{}c C{2cm} C{12cm} C{12cm}@{}}
+                \caption{Binary compounds}\label{tab:binary_compounds} \\
+                \toprule
+                \textbf{No.} & \textbf{Formula} & \textbf{Multipliers} & \textbf{Oxidation State} \\
+                \midrule
+                \endfirsthead
+                \toprule
+                \textbf{No.} & \textbf{Formula} & \textbf{Multipliers} & \textbf{Oxidation State} \\
+                \midrule
+                \endhead
+                \bottomrule
+                \endlastfoot
+                \multicolumn{4}{c}{\textbf{Oxides}} \\[3pt]
+                \myorder{} & \ch{Na2O} &  &  \\ \filafina
+                \myorder{} & \ch{Co2O3} &  &  \\ \filafina
+                \myorder{} & \ch{CuO} &  &  \\ \filafina
+                \myorder{} & \ch{Ag2O} &  &  \\ \filafina
+                \myorder{} & \ch{CdO} &  &  \\ \filafina
+                \myorder{} & \ch{NO} &  &  \\ \filafina
+                \myorder{} & \ch{CO2} &  &  \\ \filafina
+                \myorder{} & \ch{As2O5} &  &  \\ \filafina
+                \myorder{} & \ch{SO3} &  &  \\ \filafina
+                \myorder{} & \ch{O5I2} &  &  \\ \filafina
+                \myorder{} & \ch{O7Br2} &  &  \\ \filafina
+                \myorder{} &  & Dilithium oxide &  \\ \filafina
+                \myorder{} &  &  & Magnesium oxide \\ \filafina
+                \myorder{} &  &  & Potassium oxide \\ \filafina
+                \myorder{} &  &  & Strontium oxide \\ \filafina
+                \myorder{} &  &  & Iron(II) oxide \\ \filafina
+                \myorder{} &  & Lead dioxide &  \\ \filafina
+                \myorder{} &  &  & Gold(III) oxide \\ \filafina
+                \myorder{} &  & Dialuminium trioxide &  \\ \filafina
+                \myorder{} &  &  & Tin(II) oxide \\ \filafina
+                \myorder{} &  &  & Zinc oxide \\ \filafina
+                \myorder{} &  &  & Mercury(II) oxide \\ \filafina
+                \myorder{} &  & Dinitrogen tetraoxide &  \\ \filafina
+                \myorder{} &  &  & Cobalt(III) oxide \\ \filafina
+                \myorder{} &  & Dinitrogen pentoxide &  \\ \filafina
+                \myorder{} &  &  & Barium oxide \\ \filafina
+                \myorder{} &  & Sulfur trioxide &  \\ \filafina
+                \myorder{} &  & Dichromium trioxide &  \\ \filafina
+                \myorder{} &  &  & Manganese(IV) oxide \\ \filafina
+                \myorder{} &  & Dinitrogen monoxide &  \\ \filafina
+                \myorder{} &  &  & Platinum(IV) oxide \\ \filafina
+                \myorder{} &  & Trioxygen dibromide &  \\ \filafina
+                \multicolumn{4}{c}{\textbf{Hydrides}} \\[3pt]
+                \myorder{} & \ch{NaH} &  &  \\ \filafina
+                \myorder{} & \ch{CaH2} &  &  \\ \filafina
+                \myorder{} & \ch{CoH2} &  &  \\ \filafina
+                \myorder{} & \ch{CuH2} &  &  \\ \filafina
+                \myorder{} & \ch{SnH4} &  &  \\ \filafina
+                \myorder{} & \ch{LiH} &  &  \\ \filafina
+                \myorder{} & \ch{HgH2} &  &  \\ \filafina
+                \myorder{} & \ch{NiH3} &  &  \\ \filafina
+                \myorder{} & \ch{AlH3} &  &  \\ \filafina
+                \myorder{} & \ch{H4Pb} &  &  \\ \filafina
+                \myorder{} & \ch{H3Mn} &  &  \\ \filafina
+                \myorder{} &  &  & Magnesium hydride \\ \filafina
+                \myorder{} &  &  & Sodium hydride \\ \filafina
+                \myorder{} &  &  & Strontium hydride \\ \filafina
+                \myorder{} &  &  & Chromium(II) hydride \\ \filafina
+                \myorder{} &  & Iron trihydride &  \\ \filafina
+                \myorder{} &  &  & Lead(IV) hydride \\ \filafina
+                \myorder{} &  & Zinc dihydride &  \\ \filafina
+                \myorder{} &  &  & Cadmium hydride \\ \filafina
+                \myorder{} &  &  & Copper(I) hydride \\ \filafina
+                \myorder{} &  &  & Gold(III) hydride \\ \filafina
+                \myorder{} &  &  & Tin(II) hydride \\ \filafina
+                \myorder{} &  & Potassium hydride &  \\ \filafina
+                \myorder{} &  &  & Cobalt(II) hydride \\ \filafina
+                \myorder{} &  &  & Platinum(IV) hydride \\ \filafina
+                \myorder{} &  & Barium dihydride &  \\ \filafina
+                \myorder{} &  & Silver hydride &  \\ \filafina
+                \myorder{} &  &  & Gold(I) hydride \\ \filafina
+                \multicolumn{4}{c}{\textbf{Acids}} \\[3pt]
+                \myorder{} & \ch{HCl} &  &  \\ \filafina
+                \myorder{} & \ch{HBr} &  &  \\ \filafina
+                \myorder{} & \ch{HI} &  &  \\ \filafina
+                \myorder{} & \ch{HF} &  &  \\ \filafina
+                \myorder{} & \ch{H2S} &  &  \\ \filafina
+                \myorder{} & \ch{H2Te} &  &  \\ \filafina
+                \myorder{} & \ch{H2Se} &  &  \\ \filafina
+                \myorder{} &  & Hydrogen chloride &  \\ \filafina
+                \myorder{} &  &  & Hydrogen bromide \\ \filafina
+                \myorder{} &  &  & Hydrogen iodide \\ \filafina
+                \myorder{} &  &  & Hydrogen fluoride \\ \filafina
+                \myorder{} &  & Dihydrogen sulfide &  \\ \filafina
+                \myorder{} &  &  & Hydrogen telluride \\ \filafina
+                \myorder{} &  &  & Hydrogen selenide \\ \filafina
+                \multicolumn{4}{c}{\textbf{Binary salts}} \\[3pt]
+                \myorder{} & \ch{MgCl2} &  &  \\ \filafina
+                \myorder{} & \ch{BaBr2} &  &  \\ \filafina
+                \myorder{} & \ch{Na3N} &  &  \\ \filafina
+                \myorder{} & \ch{K2S} &  &  \\ \filafina
+                \myorder{} & \ch{CaI2} &  &  \\ \filafina
+                \myorder{} & \ch{FeBr3} &  &  \\ \filafina
+                \myorder{} & \ch{PbS2} &  &  \\ \filafina
+                \myorder{} & \ch{Au2S3} &  &  \\ \filafina
+                \myorder{} & \ch{HgF2} &  &  \\ \filafina
+                \myorder{} & \ch{AlCl3} &  &  \\ \filafina
+                \myorder{} & \ch{SnBr2} &  &  \\ \filafina
+                \myorder{} & \ch{CuI} &  &  \\ \filafina
+                \myorder{} & \ch{CI4} &  &  \\ \filafina
+                \myorder{} & \ch{NF3} &  &  \\ \filafina
+                \myorder{} & \ch{IBr} &  &  \\ \filafina
+                \myorder{} & \ch{SeBr4} &  &  \\ \filafina
+                \myorder{} & \ch{SeCl6} &  &  \\ \filafina
+                \myorder{} & \ch{AsF5} &  &  \\ \filafina
+                \myorder{} & \ch{CCl4} &  &  \\ \filafina
+                \myorder{} & \ch{SiF4} &  &  \\ \filafina
+                \myorder{} &  &  & Lithium chloride \\ \filafina
+                \myorder{} &  & Magnesium diiodide &  \\ \filafina
+                \myorder{} &  &  & Beryllium bromide \\ \filafina
+                \myorder{} &  & Dipotassium sulfide &  \\ \filafina
+                \myorder{} &  &  & Iron(II) fluoride \\ \filafina
+                \myorder{} &  & Lead tetrachloride &  \\ \filafina
+                \myorder{} &  &  & Gold(III) sulfide \\ \filafina
+                \myorder{} &  &  & Tin(II) sulfide \\ \filafina
+                \myorder{} &  & Zinc dibromide &  \\ \filafina
+                \myorder{} &  &  & Mercury(II) telluride \\ \filafina
+                \myorder{} &  &  & Cobalt(II) iodide \\ \filafina
+                \myorder{} &  &  & Calcium chloride \\ \filafina
+                \myorder{} &  & Dialuminium trisulfide &  \\ \filafina
+                \myorder{} &  & Dichromium trisulfide &  \\ \filafina
+                \myorder{} &  &  & Manganese(II) bromide \\ \filafina
+                \myorder{} &  & Disodium telluride &  \\ \filafina
+                \myorder{} &  &  & Zinc chloride \\ \filafina
+                \myorder{} &  & Disilver sulfide &  \\ \filafina
+                \myorder{} &  & Bromine trifluoride &  \\ \filafina
+                \myorder{} &  &  & Bromine(I) chloride \\ \filafina
+                \myorder{} &  & Sulfur hexafluoride &  \\ \filafina
+                \myorder{} &  &  & Carbon(IV) sulfide \\ \filafina
+                \multicolumn{4}{c}{\textbf{Hydroxides}} \\[3pt]
+                \myorder{} & \ch{CsOH} &  &  \\ \filafina
+                \myorder{} & \ch{KOH} &  &  \\ \filafina
+                \myorder{} & \ch{Be(OH)2} &  &  \\ \filafina
+                \myorder{} & \ch{Fe(OH)3} &  &  \\ \filafina
+                \myorder{} & \ch{AgOH} &  &  \\ \filafina
+                \myorder{} & \ch{Al(OH)3} &  &  \\ \filafina
+                \myorder{} & \ch{NH4OH} &  &  \\ \filafina
+                \myorder{} & \ch{Cd(OH)2} &  &  \\ \filafina
+                \myorder{} & \ch{Au(OH)3} &  &  \\ \filafina
+                \myorder{} & \ch{Mn(OH)3} &  &  \\ \filafina
+                \myorder{} & \ch{Pt(OH)2} &  &  \\ \filafina
+                \myorder{} &  & Nickel dihydroxide &  \\ \filafina
+                \myorder{} &  &  & Nickel(III) hydroxide \\ \filafina
+                \myorder{} &  &  & Sodium hydroxide \\ \filafina
+                \myorder{} &  &  & Calcium hydroxide \\ \filafina
+                \myorder{} &  & Magnesium dihydroxide &  \\ \filafina
+                \myorder{} &  &  & Mercury(II) hydroxide \\ \filafina
+                \myorder{} &  & Iron dihydroxide &  \\ \filafina
+                \myorder{} &  &  & Zinc hydroxide \\ \filafina
+                \myorder{} &  & Copper dihydroxide &  \\ \filafina
+                \myorder{} &  &  & Lead(IV) hydroxide \\ \filafina
+                \myorder{} &  &  & Tin(II) hydroxide \\ \filafina
+                \myorder{} &  &  & Nickel(III) hydroxide \\ \filafina
+                \myorder{} &  & Chromium trihydroxide &  \\ \filafina
+                \myorder{} &  &  & Chromium(II) hydroxide \\ \filafina
+                \multicolumn{4}{c}{\makecell{\textbf{Peroxides}. \\ In this case we have only given the nomenclature for peroxides.       \\ You can write their name in the multipliers column leaving the rest blank}} \\[3pt]
+                \myorder{} & \ch{Na2O2} &  & -- \\ \filafina
+                \myorder{} & \ch{K2O2} &  & -- \\ \filafina
+                \myorder{} & \ch{SrO2} &  & -- \\ \filafina
+                \myorder{} & \ch{CaO2} &  & -- \\ \filafina
+                \myorder{} & \ch{Rb2O2} &  & -- \\ \filafina
+                \myorder{} & \ch{CuO2} &  & -- \\ \filafina
+                \myorder{} & \ch{MgO2} &  & -- \\ \filafina
+                \myorder{} & \ch{BaO2} &  & -- \\ \filafina
+                \multicolumn{4}{c}{\makecell{\textbf{Hydrides from groups 16 and 17 in aqueous solution}. Only one nomenclature has been given.       \\ You can write their name in the multipliers column leaving the rest blank}} \\[3pt]
+                \myorder{} & \ch{HCl_{(aq)}} &  &  \\ \filafina
+                \myorder{} & \ch{HBr_\acu} &  &  \\ \filafina
+                \myorder{} & \ch{HI_\acu} &  &  \\ \filafina
+                \myorder{} & \ch{HF_\acu} &  &  \\ \filafina
+                \myorder{} & \ch{H2S_\acu} &  &  \\ \filafina
+                \myorder{} & \ch{H2Te_\acu} &  &  \\ \filafina
+                \myorder{} & \ch{H2Se_\acu} &  &  \\ \filafina
+            \end{longtable}
+    \end{landscape}
+    \restoregeometry
+    \pagestyle{fancy}
+
+
+%----------------------------------------------------------------------
+%   CHAPTER 8
+%----------------------------------------------------------------------
+    \chapterimage{Images/portada_cabeceras/cabecera_U7_elementos_compuestos}
+    \chapter{Elements and Compounds}
+
+    % --- Exercise 8.1 ---
+    \begin{exercise}
+            Indicate which is the correct way to calculate the molecular mass of calcium sulfate, \ch{CaSO4}:
+            \begin{enumerate}[label=\letraminuscula]
+        \item Atomic mass of calcium + atomic mass of sulfur + atomic mass of oxygen.
+        \item Atomic mass of calcium + atomic mass of sulfur + four times the atomic mass of oxygen.
+            \end{enumerate}
+    \end{exercise}
+    \answerspace{9cm}
+
+    % --- Exercise 8.2 ---
+    \begin{exercise}
+        Air, mainly composed of nitrogen (\ch{N2}) and oxygen (\ch{O2}), contains variable amounts of carbon dioxide (\ch{CO2}). Look up the atomic masses in the periodic table and calculate the molecular mass of these three gases.
+    \end{exercise}
+    \answerspace{8.5cm}
+
+    % --- Exercise 8.3 ---
+    \begin{exercise}
+        Calculate the molecular mass of zinc oxide (\ch{ZnO}), potassium nitrate (\ch{KNO3}), calcium sulfate (\ch{CaSO4}), butane (\ch{C4H10}), and calcium carbonate (\ch{CaCO3}).
+    \end{exercise}
+    \answerspace{10cm}
+
+    % --- Exercise 8.4 ---
+    \begin{exercise}
+        Look up the atomic masses in the periodic table of this unit and arrange the following compounds from highest to lowest oxygen percentage: \ch{BaO}, \ch{K2O}, and \ch{CO2}.
+    \end{exercise}
+    \answerspace{9cm}
+
+    % --- Exercise 8.5 ---
+    \begin{exercise}
+        Indicate which of these two substances has a higher percentage of potassium: potassium chloride (\ch{KCl}) or potassium nitrate (\ch{KNO3}).
+    \end{exercise}
+    \answerspace{8.5cm}
+
+    % --- Exercise 8.6 ---
+    \begin{exercise}
+        How many molecules are in \qty{0.5}{\mole} of oxygen molecules (\ch{O2})? What amount of substance, in moles, is in \num{6.022e23} oxygen atoms?
+    \end{exercise}
+    \answerspace{11.5cm}
+
+    % --- Exercise 8.7 ---
+    \begin{exercise}
+        Where are there more molecules, in 1 mole of hydrogen (\ch{H2}) or in 1 mole of water (\ch{H2O})?
+    \end{exercise}
+    \answerspace{5.5cm}
+
+    % --- Exercise 8.8 ---
+    \begin{exercise}
+        Indicate whether the following statement is true or false and justify your answer:
+        ``In 1 mole of helium atoms there is the same number of helium atoms as there are molecules in 1 mole of butane, \ch{C4H10}.''
+    \end{exercise}
+    \answerspace{9cm}
+
+    % --- Exercise 8.9 ---
+    \begin{exercise}
+        How many hydrogen atoms are in \qty{2}{\mole} of water (\ch{H2O})?
+    \end{exercise}
+    \answerspace{9cm}
+
+    % --- Exercise 8.10 ---
+    \begin{exercise}
+        A flask contains \qty{100}{\g} of calcium carbonate, \ch{CaCO3}. Calculate the amount of this substance, in moles, in that container.
+    \end{exercise}
+    \answerspace{9.5cm}
+
+    % --- Exercise 8.11 ---
+    \begin{exercise}
+        What amount in moles of gaseous nitrogen, \ch{N2}, is in \qty{56}{\g} of this substance? How many molecules are there? And how many atoms?
+    \end{exercise}
+    \answerspace{13.5cm}
+
+    % --- Exercise 8.12 ---
+    \begin{exercise}
+        Calculate the molar masses of the following substances: bromine (\ch{Br2}), potassium iodide (\ch{KI}), calcium carbonate (\ch{CaCO3}), and sodium carbonate (\ch{Na2CO3}).
+    \end{exercise}
+    \answerspace{9cm}
+
+    % --- Exercise 8.13 ---
+    \begin{exercise}
+        What amount of substance, in moles, is in \qty{66}{\g} of carbon dioxide, \ch{CO2}?
+    \end{exercise}
+    \answerspace{8.5cm}
+
+    % --- Exercise 8.14 ---
+    \begin{exercise}
+            Calculate the mass of:
+            \begin{enumerate}[label=\letraminuscula]
+        \item \qty{2}{\mole} of hydrogen chloride, \ch{HCl}.
+        \item \qty{2}{\mole} of water, \ch{H2O}.
+        \item \qty{1.5}{\mole} of sulfuric acid, \ch{H2SO4}.
+        \item \qty{0.5}{\mole} of chlorine, \ch{Cl2}.
+            \end{enumerate}
+    \end{exercise}
+    \answerspace{11.5cm}
+
+    % --- Exercise 8.15 ---
+    \begin{exercise}
+        What amount in moles of substance is in \qty{36.5}{\g} of \ch{HCl}, in \qty{73}{\g} of \ch{HCl}, and in \qty{146}{\g} of \ch{HCl}?
+    \end{exercise}
+    \answerspace{8.5cm}
+
+    % --- Exercise 8.16 ---
+    \begin{exercise}
+        We have \qty{3}{\mole} of an ideal gas at a temperature of \qty{300}{\kelvin} and a pressure of \qty{2}{\atmosphere}. Calculate the volume occupied by the gas.
+    \end{exercise}
+    \answerspace{7.5cm}
+
+    % --- Exercise 8.17 ---
+    \begin{exercise}
+        An ideal gas occupies a volume of \qty{10}{\litre} at a pressure of \qty{1.5}{\atmosphere} and a temperature of \qty{350}{\kelvin}. How many moles of gas are there?
+    \end{exercise}
+    \answerspace{8cm}
+
+    % --- Exercise 8.18 ---
+    \begin{exercise}
+        What is the volume in mL occupied by an ideal gas if \qty{0.553}{\mol} are at a temperature of \qty{1226.49}{\kelvin} and a pressure of \qty{4935}{\mmHg}?
+    \end{exercise}
+    \answerspace{10cm}
+
+    % --- Exercise 8.19 ---
+    \begin{exercise}
+        What is the temperature in \unit{\kelvin} of an ideal gas, if \qty{0.405}{\mole} occupy a volume of \qty{7720}{\mL} at a pressure of \qty{790}{\mmHg}?
+    \end{exercise}
+    \answerspace{10cm}
+
+    % --- Exercise 8.20 ---
+    \begin{exercise}
+        What is the temperature in \unit{\degreeCelsius} of an ideal gas, if \qty{0.746}{\mol} occupy a volume of \qty{9890}{\mL} at a pressure of \qty{1.41}{\atmosphere}?
+    \end{exercise}
+    \answerspace{10cm}
+
+    % --- Exercise 8.21 ---
+    \begin{exercise}
+        What is the pressure in atm of an ideal gas if \qty{0.532}{\mol} occupy a volume of \qty{4390}{\mL} at a temperature of \qty{183.93}{\kelvin}?
+    \end{exercise}
+    \answerspace{10cm}
+
+    % --- Exercise 8.22 ---
+    \begin{exercise}
+        How many moles of an ideal gas are in a volume of \qty{4220}{\mL} if the temperature is \qty{279.35}{\kelvin} and the pressure is \qty{1.75}{\atmosphere}?
+    \end{exercise}
+    \answerspace{10cm}
+
+    % --- Exercise 8.23 ---
+    \begin{exercise}
+        What volume do \qty{2}{\mole} of oxygen (\ch{O2}) occupy under standard conditions?
+    \end{exercise}
+    \answerspace{6.5cm}
+
+    % --- Exercise 8.24 ---
+    \begin{exercise}
+        How many moles of an ideal gas are in \qty{11.2}{\litre} under standard conditions?
+    \end{exercise}
+    \answerspace{7cm}
+
+    % --- Exercise 8.25 ---
+    \begin{exercise}
+        What is the volume in mL occupied by \qty{0.553}{\mol} of an ideal gas at STP?
+    \end{exercise}
+    \answerspace{8cm}
+
+    % --- Exercise 8.26 ---
+    \begin{exercise}
+        How many moles of an ideal gas are in a volume of \qty{7720}{\mL} at STP?
+    \end{exercise}
+    \answerspace{8cm}
+
+    % --- Exercise 8.27 ---
+    \begin{exercise}
+        What is the volume in \unit{\liter} occupied by \qty{0.746}{\mol} of an ideal gas at STP?
+    \end{exercise}
+    \answerspace{8cm}
+
+    % --- Exercise 8.28 ---
+    \begin{exercise}
+        How many moles of an ideal gas are in a volume of \qty{4390}{\mL} at STP?
+    \end{exercise}
+    \answerspace{8cm}
+
+    % --- Exercise 8.29 ---
+    \begin{exercise}
+        What is the volume in mL occupied by \qty{1.75}{\mol} of an ideal gas at STP?
+    \end{exercise}
+    \answerspace{8cm}
+
+
+%----------------------------------------------------------------------
+%   CHAPTER 9
+%----------------------------------------------------------------------
+    \chapterimage{Images/portada_cabeceras/cabecera_U8_reacciones}
+    \chapter{Chemical Reactions}
+
+    % --- Exercise 9.1 ---
+    \begin{exercise}
+        Cu represents the element copper, S the element sulphur and CuS the sulphide of copper(II). Use your own words to explain what this chemical
+        equation represents
+    \end{exercise}
+    \answerspace{6cm}
+
+    % --- Exercise 9.2 ---
+    \begin{exercise}
+        Calcium carbonate (CaCO3) decomposes at
+        high temperatures into calcium oxide (CaO) and
+        carbon dioxide (CO2). This process is known as
+        calcination. Write the chemical equation for this
+        reaction.
+    \end{exercise}
+    \answerspace{7.5cm}
+
+    % --- Exercise 9.3 ---
+    \begin{exercise}
+        What's the name of the theory that explains how chemical reactions occur?
+    \end{exercise}
+    \answerspace{4.5cm}
+
+    % --- Exercise 9.4 ---
+    \begin{exercise}
+        Explain the following chemical equations in words:
+        \begin{reaction*}
+            CuCO3\sld{} -> CuO\sld{} + CO2\gas{}
+        \end{reaction*}
+        \begin{reaction*}
+            H2\gas{} + O2\gas{} ->  H2O\lqd{}
+        \end{reaction*}
+    \end{exercise}
+    \answerspace{10.5cm}
+
+    % --- Exercise 9.5 ---
+    \begin{exercise}
+        In your notebook, balance the chemical equations.
+        \begin{multicols}{2}
+            \begin{enumerate}[label=\letraminuscula]
+                \item
+                \begin{reaction*}
+                    Na\sld{} + O2\gas{}  → Na2O2\sld{}
+                \end{reaction*}
+                \item
+                \begin{reaction*}
+                    H2 \gas{} + Cl2\gas{} → HCl\gas{}
+                \end{reaction*}
+                \item
+                \begin{reaction*}
+                    Ca\sld{} + O2\gas{} → CaO\sld{}
+                \end{reaction*}
+                \item
+                \begin{reaction*}
+                    Al\sld{} + Br2\lqd{} → AlBr3\sld{}
+                \end{reaction*}
+            \end{enumerate}
+        \end{multicols}
+    \end{exercise}
+    \answerspace{13.5cm}
+
+    % --- Exercise 9.6 ---
+    \begin{exercise}
+        Explain how to balance chemical equations
+    \end{exercise}
+    \answerspace{10.5cm}
+
+    % --- Exercise 9.7 ---
+    \begin{exercise}
+        Hydrogen reacts with oxygen to give water. What mass of liquid water is obtained if \qty{2}{\g} of hydrogen reacts exactly with \qty{16}{\g} of oxygen?
+    \end{exercise}
+    \answerspace{4.5cm}
+
+    % --- Exercise 9.8 ---
+    \begin{exercise}
+        We react iron with sulphur to obtain iron sulphide:
+        \begin{reaction*}
+            S (s) + Fe (s) → FeS (s)
+        \end{reaction*}
+        We know that 32 g of sulphur reacts exactly with
+        56 g of iron.
+        \begin{enumerate}[label=\letraminuscula]
+                \item What mass of iron sulphide is obtained?
+                \item What's the percentage of sulphur and iron in
+                iron sulphide?
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{8cm}
+
+    % --- Exercise 9.9 ---
+    \begin{exercise}
+        In an experiment, we verify that 3.2 g of sulphur
+        (S) reacts fully with 20 g of mercury (Hg) to give
+        mercury (II) sulphide (HgS). Balance the reaction
+        and do the calculations for the questions below.
+        \begin{reaction*}
+            S (s) + Hg (l) → HgS (s)
+        \end{reaction*}
+        \begin{enumerate}[label=\letraminuscula]
+                \item the amount of mercury sulphide obtained.
+                \item the mass of sulphur required to fully react with
+                5 g of mercury.
+                \item the mass of mercury needed to fully react with
+                10 g of sulphur.
+                \item the percentage of sulphur and mercury in the
+                mercury(II) sulphide.
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{12cm}
+
+    % --- Exercise 9.10 ---
+    \begin{exercise}
+        Write the chemical equation for the reaction of
+        solid magnesium with hydrogen chloride (HCl)
+        in an aqueous solution to give solid magnesium
+        chloride (MgCl2) and hydrogen gas (H2). Balance
+        the chemical equation.
+    \end{exercise}
+    \answerspace{4.5cm}
+
+    % --- Exercise 9.11 ---
+    \begin{exercise}
+        Balance these reactions.
+        \begin{enumerate}[label=\letraminuscula]
+                \item Ca (s) + O2 (g) → CaO (s)
+                \item CuO (s) + C (s) → Cu (s) + CO2 (g)
+                \item Na (s) + Cl2 (g) → NaCl (s)
+                \item Al (s) + O2 (g) → Al2O3 (s)
+                \item Fe (s) + O2 (g) → FeO (s)
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{8cm}
+
+    % --- Exercise 9.12 ---
+    \begin{exercise}
+        What mass of hydrogen is formed when 27 g of aluminium react with excess hydrochloric acid (HCl) according to the equation?
+        \begin{reaction*}
+            2 Al + 6 HCl → 2 AlCl3 + 3 H2
+        \end{reaction*}
+    \end{exercise}
+    \answerspace{4.5cm}
+
+    % --- Exercise 9.13 ---
+    \begin{exercise}
+        Calcium carbonate (CaCO3), or limestone,
+        decomposes at high temperatures into calcium
+        oxide (CaO), or lime, and carbon dioxide,
+        according to this equation:
+        \begin{reaction*}
+            CaCO3 (s) → CaO (s) + CO2 (g)
+        \end{reaction*}
+        If we heat 160 kg of calcium carbonate, we
+        obtain 89.6 kg of calcium oxide. What mass of
+        calcium oxide would we obtain from 80 kg of
+        carbonate?
+    \end{exercise}
+    \answerspace{4.5cm}
+
+    % --- Exercise 9.14 ---
+    \begin{exercise}
+        Heating 0.5 g of pulverised iron under a stream
+        of gaseous chlorine produces iron dichloride
+        according to this reaction:
+        \begin{reaction*}
+            Fe (s) + Cl2 (g) → FeCl2 (s)
+        \end{reaction*}
+        \begin{enumerate}[label=\letraminuscula]
+            \item Calculate the mass of chlorine consumed.
+            \item Calculate the mass of iron dichloride
+            produced.
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{8cm}
+
+    % --- Exercise 9.15 ---
+    \begin{exercise}
+        One gram of zinc burns in the air according to the equation:
+        \begin{reaction*}
+            Zn (s) + O2 (g) → ZnO (s)
+        \end{reaction*}
+        \begin{enumerate}[label=\letraminuscula]
+            \item Balance the chemical equation.
+            \item How much oxygen does it consume?
+            \item How much zinc oxide does it produce?
+            \item What percentage of zinc oxide is zinc?
+            \item Is the law of conservation of mass fulfilled?
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{10cm}
+
+    % --- Exercise 9.16 ---
+    \begin{exercise}
+        Mercury and sulphur react to make mercury sulphide according to this formula:
+        \begin{reaction*}
+            S (s) + Hg (l) → HgS (s)
+        \end{reaction*}
+        If 20 g of Hg reacts:
+        \begin{enumerate}[label=\letraminuscula]
+            \item how much sulphur does it react with?
+            \item what mass of mercury sulphide does it
+            produce?
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{8cm}
+
+    % --- Exercise 9.17 ---
+    \begin{exercise}
+        Magnesium (Mg) reacts with oxygen (O2) to give magnesium oxide (MgO).
+        \begin{enumerate}[label=\letraminuscula]
+            \item Write and balance this chemical equation.
+            \item If 48.6 g of magnesium reacts with the
+            required amount of oxygen, how much
+            magnesium oxide is obtained?
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{10cm}
+
+    % --- Exercise 9.18 ---
+    \begin{exercise}
+        Aluminium reacts with oxygen producing aluminium oxide.
+        Calculate the mass of aluminium oxide produced when \qty{15}{\g} of aluminium reacts with excess oxygen.
+    \end{exercise}
+    \answerspace{16.5cm}
+
+    % --- Exercise 9.19 ---
+    \begin{exercise}
+        Iron reacts with oxygen producing iron(III) oxide (\ch{Fe2O3}).
+        Calculate the mass of iron(III) oxide produced when \qty{28}{\g} of iron react with excess oxygen.
+    \end{exercise}
+    \answerspace{14.5cm}
+
+    % --- Exercise 9.20 ---
+    \begin{exercise}
+        Ammonia (NH3) is formed by the reaction of nitrogen with hydrogen.
+        If
+        420 g of nitrogen are available, how many grams of ammonia are formed? What volume of
+        hydrogen under standard conditions is consumed in the reaction?
+    \end{exercise}
+    \answerspace{19cm}
+
+    % --- Exercise 9.21 ---
+    \begin{exercise}
+        Zinc sulfide reacts with oxygen producing zinc oxide and sulfur dioxide.
+        With 168 L of oxygen under standard conditions:
+        \begin{enumerate}[label=\letraminuscula]
+        \item
+        what mass of zinc sulfide will react?
+        \item
+        how many moles of zinc oxide will be produced?
+        \item
+        what volume of sulfur dioxide under standard conditions will be obtained?
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{20cm}
+
+    % --- Exercise 9.22 ---
+    \begin{exercise}
+        Methane (\ch{CH4}) reacts with oxygen producing carbon dioxide and water.
+        With \qty{20}{\mol} of methane:
+        \begin{enumerate}[label=\letraminuscula]
+        \item what volume of oxygen, under standard conditions, reacts?
+        \item what mass of carbon dioxide is formed?
+        how many moles of water are produced?
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{20cm}
+
+    % --- Exercise 9.23 ---
+    \begin{exercise}
+        By the effect of heat, \qty{245}{\g} of potassium chlorate (\ch{KClO3}) decompose. Calculate the mass of KCl and the moles of oxygen that are formed.
+    \end{exercise}
+    \answerspace{17.5cm}
+
+    % --- Exercise 9.24 ---
+    \begin{exercise}
+        Calculate the volume of carbon dioxide (under standard conditions) and the mass of water produced in the combustion of 100 g of butane (C4H10).
+        How many moles of oxygen are consumed?
+    \end{exercise}
+    \answerspace{20cm}
+
+    % --- Exercise 9.25 ---
+    \begin{exercise}
+        Ammonia (NH3) reacts with oxygen producing nitrogen monoxide and water. If
+        500 cm³ of nitrogen monoxide have been obtained, measured under standard conditions,
+        how many grams of ammonia and how many moles of oxygen will have been consumed?
+    \end{exercise}
+    \answerspace{18.5cm}
+
+    % --- Exercise 9.26 ---
+    \begin{exercise}
+        Calcium carbonate (CaCO3) reacts with hydrochloric acid producing calcium
+        chloride, carbon dioxide, and water.
+        \begin{enumerate}[label=\letraminuscula]
+        \item
+        What mass of calcium carbonate will be necessary for 100 moles of
+        hydrochloric acid to react?
+        \item
+        What volume of carbon dioxide will be produced measured at STP?
+        \end{enumerate}
+    \end{exercise}
+    \answerspace{14cm}
+
+
+%----------------------------------------------------------------------
+%   PERIODIC TABLE
+%----------------------------------------------------------------------
+    \cleardoublepage
+    \pagestyle{empty}
+    \begin{landscape}
+        \begin{figure}[H]
+            \centering
+            \includegraphics[scale=0.51]{images/SP_atomo/2_3_ESO_TP_EN}
+            \caption*{Periodic Table of Elements}
+        \end{figure}
+    \end{landscape}
+
+\end{document}

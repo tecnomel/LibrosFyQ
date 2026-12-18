@@ -1,0 +1,908 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-noquoting]{babel}
+\usepackage[top=2.5cm, left=2.5cm, right=2.5cm, bottom=2.8cm]{geometry}
+\input{paquetes.tex}
+\input{siunix.tex}
+\input{tcolorbox.tex}
+\input{comandos.tex}
+\input{comandos_quimica.tex}
+\usepackage{microtype}
+\usepackage{upgreek}
+
+
+\graphicspath{{images/}}
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Mis colores
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{xcolor} % es necesario cargar el paquete este de color. 
+\input{miscolores.tex}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Cambiar Encabezado
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{lastpage} %Se necesita para la última página.
+\usepackage{fancyhdr}
+    \setlength{\headheight}{43.00pt}
+    \pagestyle{fancy}
+    \fancyhf{}
+    \chead{\negrita{UD 6: Óptica Geométrica}\vspace*{0.3pt}}
+    \rhead{\includegraphics[scale=0.15]{logojoseconde_b.jpg}}
+    \lhead{Dpto. Física y Química\vspace*{0.3pt}}
+    %\cfoot{Página \azuln{\thepage}\ de \azuln{\pageref{LastPage}}}
+    \rfoot{\azuln{\thepage}\ de \azuln{\pageref{LastPage}}}
+    
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Para poner el título
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\title{\textbf{\Huge{UD 6: Óptica Geométrica}}}
+\author{IES José Conde García}
+\date{}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Cambiar los estilos de las secciones
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\usepackage{caption}
+
+
+\DeclareCaptionFont{blue}{\color{blue}}
+\captionsetup{labelformat=parens, labelfont={bf,blue}}
+
+
+\usepackage{titlesec}
+
+
+\titleformat{\section}
+    {\normalfont\Large\sffamily\bfseries\color{darkblue}}
+    {\tcbox[colback=darkblue, colframe=darkblue, coltext=blue!1, on line, boxsep=0pt, left=4pt, right=4pt, top=4pt, bottom=4pt]{\thesection}}{0.5em}{}
+
+
+
+\titleformat{\subsection}
+    {\normalfont\large\sffamily\bfseries\color{darkblue!80}}
+    {\hspace{2mm}\tcbox[colback=darkblue!70, colframe=darkblue, coltext=blue!1, on line, boxsep=0pt, left=4pt, right=4pt, top=4pt, bottom=4pt]{\thesubsection}}{0.5em}{}
+
+\sisetup{%
+    %alsoload = synchem,
+    detect-family,%
+    per-mode = fraction,
+    %per-mode = symbol-or-fraction,
+    output-decimal-marker = {,},
+    inter-unit-product = \cdot,
+    exponent-product = \cdot    
+}
+
+
+
+%\includecomment{anaya}
+\includecomment{soluciones}
+%\excludecomment{soluciones}
+%\includecomment{enunciados}
+%\excludecomment{enunciados}
+
+
+
+\begin{document}
+\maketitle
+\spacing{1.2}
+
+\tableofcontents
+
+\spacing{1.3}
+
+\newpage
+
+
+
+\section{Óptica geométrica}
+
+\subsection{Principios de óptica geométrica}
+
+Llamamos óptica geométrica a la rama de la física que estudia los cambios que sufre la dirección de propagación de los rayos de luz al experimentar procesos de reflexión o refracción a través de representaciones geométricas.
+
+La óptica se basa en los siguientes principios:
+
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item La luz se propaga en línea recta en un medio homogéneo o isótropo. Entendemos por medio homogéneo como aquel en el que todas las características no varían desde un punto a otro punto y por medio isótropo entendemos como aquel en el sus propiedades no dependen de la dirección.
+    \item Los rayos de luz son independientes, es decir, la acción de un rayo es independiente a la de los demás.
+    \item Las leyes de la reflexión y la refracción (vistas en el tema anterior).
+    \item Los rayos luminosos son reversibles.
+\end{enumerate}
+
+
+\section{Imágenes por reflexión}
+
+
+\subsection{Reflexión en espejos planos}
+
+\caja{Un \negrita{espejo plano} tiene una superficie plana pulimentada que refleja los rayos que le llegan}
+
+La imagen que tenemos en un espejo plano tiene las siguientes características.
+
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item \negrita{Imagen virtual}. La obtenemos al prolongar las direcciones de los rayos reflejados hasta que coinciden.
+    \item Imagen derecha con inversión lateral. Si nos fijamos en la figura  vemos que la la imagen virtual del del objeto está \textquote{derecha} es decir no se ha dado la vuelta. También es lateral porque el objeto está inclinado hacia la izquierda y la imagen virtual hacia la derecha, por lo tanto la imagen tiene una inclinación lateral hacia la derecha en este caso.
+    \item Tienen el mismo tamaño que el objeto. Si medimos ambas imágenes son las mismas.
+    \item La distancia del objeto al espejo es la misma que la de la imagen al espejo. Las distancias que aparecen en la figura \(a = a\prima\) y \(b = b\prima\).
+\end{enumerate}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{optica_01.png}
+    %\caption{}
+    %\label{fig:}
+\end{figure}
+
+\begin{problemas}
+\problema{} La caja de la siguiente figura contiene un espejo plano que refleja el rayo de luz que entra por la abertura lateral. Establece cuál debe ser el ángulo \(\alpha\)
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{optica_ejercicio_1.png}
+    %\caption{}
+    %\label{fig:}
+\end{figure}
+
+\problema{} Con dos espejos se ha conseguido el rayo de luz \(b\) a partir de \(a\). Dibújalos, especificando los ángulos de incidencia correspondientes.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{optica_ejercicio_2.png}
+    %\caption{}
+    %\label{fig:}
+\end{figure}
+
+\problema{} Si nos situamos delante de un espejo plano, la imagen que observamos ¿es real o virtual? Razona la respuesta
+\end{problemas}
+
+\subsection{Reflexión con espejos esféricos}
+
+Podemos considerar dos tipos de espejos el \negrita{cóncavo} (parte hueca) y el espejo \negrita{convexo}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.6]{optica_02.png}
+    %\caption{}
+    %\label{fig:}
+\end{figure}
+
+Los componentes de los un espejo esférico, las podemos resumir:
+
+\begin{itemize}
+    \item \(\bm{F}\) es el foco del espejo. Siempre está a la mitad del radio.
+    \item \(\bm{C}\) es el centro de curvatura del espejo.
+    \item La distancia \(OF\) que se le denomina \negrita{distancia focal}, \(\bm{f}\).
+    \item Eje del espejo. El eje de simetría del espejo.
+    \item \(\bm{O}\), punto de intersección del eje con el espejo.
+    \item La normal en un punto del espejo pasa por el radio.
+\end{itemize}
+
+Podemos relacionar \(OF\) con \(OC\) de la siguiente manera:
+\begin{equation*}
+    OF = \dfrac{OC}{2}
+\end{equation*}
+si \(OF\) es la distancia focal \(\bm{f}\) y \(R\) el radio de la curvatura podemos escribir que:
+\begin{equation*}
+    f = \frac{R}{2}
+\end{equation*}
+
+
+Llegados a este punto, podemos hacernos la siguiente cuestión ¿cómo podemos formar imágenes con espejos esféricos?
+
+Para ello, seguiremos dos rayos que proceden del objeto y se reflejan en el espejo.
+
+\begin{itemize}[label={\color{myOrange3}\(\blacksquare\)}]
+    \item Si los rayos reflejados se cortan en un punto, se obtiene una \azuln{imagen real}.
+          \begin{figure}[H]
+              \centering
+              \includegraphics[scale=.6]{optica_03.png}
+              %\caption{}
+              %\label{fig:}
+          \end{figure}
+    \item Si los rayos reflejados son divergentes, se cortarán sus prolongaciones y obtendremos una \azuln{imagen virtual}.
+          \begin{figure}[H]
+              \centering
+              \includegraphics[scale=.6]{optica_04.png}
+              %\caption{}
+              %\label{fig:}
+          \end{figure}
+\end{itemize}
+
+Para obtener una imagen podemos seguir las siguientes reglas generales:
+
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item Si el rayo llega al espejo \azuln{paralelo al eje óptico}, al reflejarse pasa por el \azuln{foco}.
+    \item Si la dirección del rayo \azuln{apunta al foco}, al reflejarse sale paralelo al eje óptico.
+    \item Si el rayo va directo al punto \(C\), se refleja en la misma dirección  pero en sentido opuesto.
+\end{enumerate}
+
+
+\subsection{Posición y tamaño de la imagen en un espejo esférico}
+
+Para poder aplicar fórmulas que nos permitan calcular la posición y el tamaño de la imagen generada en el espejo, debemos usar las \rojon{normas DIN} (Deutsches Institut für Normung):
+
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item Las figuras se dibujan de modo que la luz entre por la izquierda y se propague hacia la derecha.
+    \item Para medir distancias y tamaños se sitúa un sistema cartesiano con centro en \(O\) y cuyo eje \(x\) coincide con el eje óptico. Se consideran positivas todas las mediciones que estén a la derecha de \(O\) y encima del eje óptico y negativas las contrarias.
+    \item Los valores referidos al objeto se señalan con las letras \(\bm{s}\) (distancia a \(O\)) e \(\bm{y}\) (tamaño). Los referidos a la imagen se señalan con \(\bm{s\prima}\) e \(\bm{y\prima}\).
+\end{enumerate}
+
+Según estas reglas, podemos establecer la ecuación general del espejo esférico como:
+
+\begin{equation}
+    \dfrac{1}{s} + \dfrac{1}{s\prima} = \dfrac{1}{f}
+\end{equation}
+
+Definimos \negrita{aumento lateral} como la relación entre el tamaño del objeto y el de la imagen. En los espejos esféricos su ecuación es:
+
+\begin{equation}
+    \dfrac{y\prima}{y} = - \dfrac{s\prima}{s}
+\end{equation}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.4]{optica_05.png}
+    %\caption{}
+    %\label{fig:}
+\end{figure}
+
+\subsection{Formación de imágenes en espejos esféricos cóncavos y convexos}
+
+\subsubsection{Imágenes en un espejo cóncavo}
+
+En este tipo de casos, es muy importante saber donde voy a colocar el objeto. Tenemos los siguientes posibles casos: a la izquierda del punto \(\bm{C}\), en el punto \(\bm{C}\), entre el \(\bm{C}\) y \(\bm{F}\), el punto \(\bm{F}\) o a la derecha del punto \(\bm{F}\)
+
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item \negsubro{A la izquierda del punto \(\bm{C}\)}
+          \begin{figure}[H]
+              \centering
+              \includegraphics[scale=.6]{optica_06.png}
+              %\caption{}
+              %\label{fig:}
+          \end{figure}
+          En este caso obtendremos una imagen que estará situada entre el punto \(\bm{C}\) y \(\bm{F}\), será una imagen real por que se obtiene al cortarse los rayos reflejados en un punto, será una imagen invertida y de menor tamaño que el objeto.
+    \item \negsubro{En el punto \(\bm{C}\)}
+          \begin{figure}[H]
+              \centering
+              \includegraphics[scale=.6]{optica_07.png}
+              %\caption{}
+              %\label{fig:}
+          \end{figure}
+          En este caso tendremos una imagen también real situada en \(\bm{C}\), vemos que es también invertida y de igual tamaño que el objeto.
+    \item \negsubro{Entre el punto \(\bm{C}\) y \(\bm{F}\) }
+          \begin{figure}[H]
+              \centering
+              \includegraphics[scale=.6]{optica_08.png}
+              %\caption{}
+              %\label{fig:}
+          \end{figure}
+          Tendremos también una imagen real, situada a la izquierda del punto \(\bm{C}\), invertida y de mayor tamaño que el objeto.
+    \item \negsubro{En el punto \(\bm{F}\) }
+          \begin{figure}[H]
+              \centering
+              \includegraphics[scale=.6]{optica_09.png}
+              %\caption{}
+              %\label{fig:}
+          \end{figure}
+          No se generará imagen.
+          invertida y de mayor tamaño que el objeto.
+    \item \negsubro{A la derecha del punto \(\bm{F}\) }
+          \begin{figure}[H]
+              \centering
+              \includegraphics[scale=.6]{optica_10.png}
+              %\caption{}
+              %\label{fig:}
+          \end{figure}
+          En este caso tendremos una imagen virtual, derecha y mayor que el objeto.
+\end{enumerate}
+
+\subsubsection{Imágenes en un espejo convexo}
+
+En este caso, podemos situar el objeto en cualquier punto.
+invertida y de mayor tamaño que el objeto.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.6]{optica_11.png}
+    %\caption{}
+    %\label{fig:}
+\end{figure}
+Ahora tendremos una que se situará entre el punto \(\bm{O}\) y el punto \(\bm{F}\), será una imagen virtual y menor que el objeto.
+
+
+
+\section{Imagen por refracción}
+
+\caja{Definimios \negrita{dipotrio} como la superficie que separa dos medios transparentes, homogéneos e isótropos con distinto \(n\) (índice de refracción)}
+
+Estos dioptrios pueden ser cóncavos o convexos.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.6]{optica_12.png}
+    \caption{Dioptrio convexo}
+    %\label{fig:}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.6]{optica_13.png}
+    \caption{Dioptrio cóncavo}
+    %\label{fig:}
+\end{figure}
+
+Estos dioptrios también tiene un vértice denominado punto \(\bm{O}\) y un eje óptico que pasará por el vértice \(\bm{O}\) y el punto \(\bm{F}\).
+
+
+\caja{Un \negrita{dioptrio} es la superficie que separa dos medio transparentes, homogéneos e isótropos con distinto \(n\), índice de refracción.}
+
+\subsection{Formación de imágenes en un dioptrio}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{optica_14.png}
+    %\caption{Dioptrio cóncavo}
+    %\label{fig:}
+\end{figure}
+
+Tenemos un objeto en el punto \(A\), un rayo que parta de este punto \(A\) perpendicular al vértice del dioptrio cuando difracta no se desvía siguiendo por tanto la misma dirección y sentido (sigue recto). Si ahora tenemos otro rayo que parta también del punto \(A\) pero ahora formando un ángulo \(\alpha\) con el eje óptico sufrirá una refracción. El punto de corte del primer rayo y el segundo rayo será donde tendremos la imagen \(A\prima\).
+
+Normalmente se trabaja tendiendo en cuenta una aproximación paraxial, es decir el ángulo \(\alpha\) es muy pequeño.
+
+Vamos a suponer que \(n\prima > n\) ya que el medio inician suele ser el aire. Teniendo en cuenta esto, al ser \(n\prima > n\) el ángulo de incidencia del ángulo ( \(\hat{i}\)) es mayor que el ángulo de refracción (\(\hat{i\prima}\)).
+
+Tenemos la que la distancia entre \(\overline{OC}\) es el radio de curvatura, en esta imagen lo tenemos representado como \(r\). La distancia \(a\) será la distancia entre el objeto y el vértice mientras que la distancia \(s\prima\) será la distancia entre el vértice y la imagen \(A\prima\).
+
+\subsection{Refracción de un dioptrio esférico}
+
+En óptica geométrica, es interesante establecer una ecuación que me de información a qué distancia y el tamaño de la imagen formada.
+
+Al igual que en los espejos, en este caso también tenemos que tener en cuentas las normas DIN. Estas normas DIN son las siguientes:
+
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item Las figuras se dibujan de modo que la luz entre por la izquierda y se propague hacia la derecha.
+    \item Para medir distancias y tamaños se sitúa un sistema cartesiano con centro en \(O\) y cuyo eje \(x\) coincide con el eje óptico. Se consideran positivas todas las mediciones que estén a la derecha de \(O\) y encima del eje óptico y negativas las contrarias.
+    \item Los valores referidos al objeto se señalan con las letras \(\bm{s}\) (distancia a \(O\)) e \(\bm{y}\) (tamaño). Los referidos a la imagen se señalan con \(\bm{s\prima}\) e \(\bm{y\prima}\).
+    \item Los ángulos de incidencia \(\hat{i}\), reflexión y refracción \(\hat{i\prima}\), se considerarán positivos cuando el rayo gira para superponerse a la normal por el camino más corto, es decir lo hacen en sentido horario. En caso contrario son negativos.
+
+          Siguiendo las mencionadas reglas tendremos que \(\hat{i} > 0\).
+
+    \item Los ángulos formados por los rayos o la normal con el eje óptico se consideran positivos si, cuando giran para superponerse con el eje óptico por el camino más corto, lo hacen en sentido antihorario. En el caso contrario serán negativos.
+
+          En la imagen podemos ver por tanto que siguiendo las mencionadas reglas tendremos que \(\alpha < 0\) mientras que \(\beta > 0\).
+\end{enumerate}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{optica_15.png}
+    %\caption{Dioptrio cóncavo}
+    %\label{fig:}
+\end{figure}
+
+Con estas reglas, podríamos deducir la \negrita{ecuación fundamental del dioptrio esférico} en función a los índices de refracción, del radio del dioptrio y de las distancias al objeto y a la imagen. La expresión es:
+
+\begin{equation}
+    \tcboxmath[opteqA]{\dfrac{n - n\prima}{r} = \dfrac{n}{s} - \dfrac{n\prima}{s\prima}}
+\end{equation}
+
+siendo por norma general se establece \(n\) como el índice de refracción donde se encuentra el objeto, \(n\prima\) el índice de refracción donde se encuentre la imagen, \(r\) el radio de curvatura del dioptrio, \(s\) la distancia del vértice al objeto y \(s\prima\) la distancia del vértice a la imagen.
+
+\subsection{Cálculo de la posición de los focos objeto e imagen de un dioptrio esférico}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{optica_17.png}
+    \caption{Dioptrio convexo}
+    %\label{fig:}
+\end{figure}
+
+Si tenemos un objeto tal y como se muestra en la figura, un rayo que parta paralelo al eje óptico se difractará pasando or el foco donde está la imagen (en este caso \(F\prima\)). Si un rayo que parte del objeto, pasa por el foco (en este caso \(F\)) al llegar al dioptrio seguirá una trayectoria paralela al eje óptico. Con estos dos rayos ya tengo todos los datos para obtener la imagen situándose en el punto donde se cortan ambos rayos.
+
+Normalmente, nos suelen pedir la distancia a la que se forma la imagen, tamaño de la imagen, distancia de los focos etc. Para ello partiremos de la ecuación fundamental del dioptrio esférico vista anteriormente.
+
+Para que los rayos lleguen paralelos desde el objeto al dioptrio, el objeto debe estar muy alejado y por tanto \(s = -\infty\)
+
+\subsubsection{Cálculo de la posición de foco imagen y foco objeto en un dioptrio convexo}
+
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item \negsubro{Cálculo del foco imagen \(F\prima\)}. Si \(s = -\infty\) y \(s\prima = f\prima\). Tendremos lo siguiente aplicando le ecuación fundamental del dioptrio esférico.
+    
+    \begin{gather}
+        \dfrac{n - n\prima}{r} = \dfrac{n}{s} - \dfrac{n\prima}{s\prima} \rightarrow  \dfrac{n - n\prima}{r} = \dfrac{n}{-\infty} - \dfrac{n\prima}{f\prima} \notag \separ
+        \tcboxmath[opteqA]{f\prima = r\cdot \dfrac{n\prima}{n\prima - n}}
+    \end{gather}
+
+    Como \(r > 0\) y \(n\prima - n > 0\) tendremos que \(f\prima > 0\), esto nos indica que la imagen está a la derecha de \(O\).
+
+    \item \negsubro{Cálculo del foco objeto \(F\)}. En este caso \(s\prima = \infty\).
+    
+    \begin{gather}
+        \dfrac{n - n\prima}{r} = \dfrac{n}{s} - \dfrac{n\prima}{\infty} \rightarrow  \dfrac{n - n\prima}{r} = \dfrac{n}{f} - \dfrac{n\prima}{\infty} \notag \separ
+        \tcboxmath[opteqA]{f\prima = -r\cdot \dfrac{n}{n\prima - n}}
+    \end{gather}
+
+    Ahora tendremos que \(f > 0\) y por tanto el objeto estará a la izquierda de \(O\).
+\end{enumerate}
+
+\subsubsection{Cálculo de la posición del foco imagen y foco objeto en un dioptrio cóncavo}
+
+Al igual que en el caso anterior, para que los rayos lleguen paralelos tendremos que \(s = -\infty\).
+
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item \negsubro{Cálculo del foco imagen \(F\prima\)}. Si \(s = -\infty\) y \(s\prima = f\prima\). Tendremos lo siguiente aplicando le ecuación fundamental del dioptrio esférico.
+    
+    \begin{gather}
+        \dfrac{n - n\prima}{r} = \dfrac{n}{s} - \dfrac{n\prima}{s\prima} \rightarrow  \dfrac{n - n\prima}{r} = \dfrac{n}{-\infty} - \dfrac{n\prima}{f\prima} \notag \separ
+        \tcboxmath[opteqA]{f\prima = r\cdot \dfrac{n\prima}{n\prima - n}}
+    \end{gather}
+
+    Como \(r < 0\) y \(n\prima - n > 0\) tendremos que \(f\prima < 0\), esto nos indica que la imagen está a la izquierda de \(O\).
+
+    \item \negsubro{Cálculo del foco objeto \(F\)}. En este caso \(s\prima = \infty\).
+    
+    \begin{gather}
+        \dfrac{n - n\prima}{r} = \dfrac{n}{s} - \dfrac{n\prima}{\infty} \rightarrow  \dfrac{n - n\prima}{r} = \dfrac{n}{f} - \dfrac{n\prima}{\infty} \notag \separ
+        \tcboxmath[opteqA]{f\prima = -r\cdot \dfrac{n}{n\prima - n}}
+    \end{gather}
+
+    Ahora tendremos que \(f > 0\) y por tanto el objeto estará a la derecha de \(O\).
+\end{enumerate}
+
+\subsection{Difracción en un dioptrio plano}
+
+Si en lugar de tener un dioptrio esférico, es un dioptrio plano como el de la siguiente figura.
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.6]{dioptrio_plano.jpg}
+    %\caption{}
+    %\label{fig:}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.6]{dioptrio_plano_b.jpg}
+    %\caption{}
+    %\label{fig:}
+\end{figure}
+
+En las siguientes imágenes vemos como tenemos dos medios, aire agua . Tenemos un objeto y al salir los rayos del objeto y llegar al la superficie de separación de los dos medios se difracta, pero al ser divergentes los rayos tendremos que prolongarlos hacia atrás. El punto de corte entre ambos rayos será donde se forme la imagen.
+
+La ecuación fundamental para el dioptrio plano tendrá la expresión:
+
+\begin{equation}
+    \tcboxmath[opteqA]{\dfrac{n\prima}{s\prima} = \dfrac{n}{s}}
+\end{equation}
+
+En este caso, y al igual que en el caso anterior, \(n\) será el índice de refracción donde esté el objeto, \(n\prima\) el índice de refracción donde se encuentre la imagen, \(s\) la distancia desde la superficie de separación y el objeto y \(s\prima\) la distancia entre la superficie de separación y la imagen.
+
+\section{Lentes}
+
+\caja{Una \negrita{lente} es un sistema óptico centrado limitado por dos dioptrios donde al menos uno de ellos debe ser esférico. El medio a ambos lados de los dioptrios debe tener el mismo índice de refracción}
+
+Las lentes las podemos clasificar en dos grupos:
+
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item \negsubro{Lentes Convergentes}. Son mas gruesas en el centro que en los bordes y tienden a concentrar los rayos. Un ejemplo sería una lupa.
+
+          \begin{figure}[H]
+            \centering
+            \includegraphics[scale=.5]{optica_37.png}
+            \caption{(a) Biconvexa (b) plano-convexa (c) cóncava-convexa}
+            %\label{fig:}
+          \end{figure}
+
+    \item \negsubro{Lentes Divergentes}.  Son mas gruesas en los bordes que en el centro y tienden a abrir el haz de los rayos.
+
+    \begin{figure}[H]
+        \centering
+        \includegraphics[scale=.5]{optica_38.png}
+        \caption{(a) Bicóncava (b) plano-cóncava (c) convexa-cóncava}
+        %\label{fig:}
+      \end{figure}
+\end{enumerate}
+
+\caja{Entendemos como \negrita{lente delgada} como aquella lente que su grosor es pequeño comparado con los radios de curvatura de sus dioptrios}
+
+Al trabajar con lentes delgadas podremos despreciar el desplazamiento que sufre el rayo en su interior, además, en ellas coincide el centro óptico de los dos dioptrios y podemos referirnos solo al centro de la lente, \(O\).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.8]{optica_21.png}
+    %\caption{}
+    %\label{fig:}
+\end{figure}
+
+\subsection{Elementos ópticos de las lentes}
+
+Tanto si la lente es convergente o divergente, los elementos que se deben saber son:
+
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item \negsubro{Centros de curvatura (\(C\)) y (\(C\prima\))}. Son los centros de los dioptrios que la forman, es decir, de sus superficies esféricas. Si una parte del dioptrio es plano, su centro está en el infinito.
+    \item \negsubro{Eje óptico}. ES la recta que une los centro de curvatura de ambos dioptrios.
+    \item \negsubro{Centro óptico (\(O\)) de una lente delgada}. Es un punto de la misma, que está en su eje principal y que tiene como propiedad que todo rayo que pasa por él no cambia de dirección.
+    \item \negsubro{Foco imagen (\(F\prima\))}.
+          \begin{itemize}
+              \item Si sobre una lente convergente inciden rayos paralelos a su eje principal, los rayos refractados correspondientes convergen en un punto de dicho eje: es el \negrita{foco imagen (\(F\prima\))}.
+              \item Si sobre una lente divergente inciden rayos paralelos a sus eje principal, los rayos refractados correspondientes emergen de forma que sus prolongaciones convergen en un punto del eje principal de la lente: este punto (\(F\prima\)) es el \negrita{foco imagen} de la lente.
+          \end{itemize}
+    \item \negsubro{Foco objeto (\(F\))}. Es el punto del eje principal con respecto al cual todo rayo (o prolongación) que lo atraviesa emerge de la lente paralelo al eje principal.
+        
+    \item \negsubro{Distancia focal imagen (\(f\prima\))}. Es la distancia que hay entre el foco imagen (\(F\prima\)) y el centro óptico (\(O\)). Según el convenio de signos:
+    \begin{itemize}
+        \item En lentes convergentes. La distancia focal imagen es positiva (\(f\prima > 0\)).
+        \item En lentes divergentes, la distancia imagen es negativa (\(f\prima < 0\))
+    \end{itemize}
+\end{enumerate}
+
+% \begin{figure}[H]
+%     \centering
+%     \includegraphics[scale=1]{optica_22.png}
+%     %\caption{}
+%     %\label{fig:}
+% \end{figure}
+
+% \begin{figure}[H]
+%     \centering
+%     \includegraphics[scale=1]{optica_23.png}
+%     %\caption{}
+%     %\label{fig:}
+% \end{figure}
+
+% \begin{figure}[H]
+%     \centering
+%     \includegraphics[scale=1]{optica_24.png}
+%     %\caption{}
+%     %\label{fig:}
+% \end{figure}
+
+
+
+\subsubsection{Potencia de una lente. Dioptría}
+
+\caja{La \negrita{potencia} o \negrita{convergencia de una lente} es la inversa de la distancia focal imagen
+\begin{equation}
+    \tcboxmath[opteqA]{P = \dfrac{1}{f\prima}}
+\end{equation}
+}
+
+La unidad de la potencia es la \negrita{dioptría}
+
+\begin{itemize}
+    \item si \(P > 0\) tenemos una lente convergente.
+    \item si \(P < 0\) tenemos una lente divergente.
+\end{itemize}
+
+
+\subsection{Ecuación fundamental de las fuentes delgadas}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{optica_22.png}
+    %\caption{}
+    %\label{fig:}
+\end{figure}
+
+Aplicamos la ecuación del dioptrio esférico de forma sucesiva de las dos imágenes unas provocadas por el dioptrio 1 (\(D1\)) y la otra por el dioptrio 2 \(D2\). 
+
+\begin{gather}
+    \dfrac{n - n\prima}{r_1} = \dfrac{n}{s} - \dfrac{n\prima}{s_1\prima} \separ 
+    \dfrac{n\prima - n}{r_2} = \dfrac{n\prima}{s_1\prima} - \dfrac{n}{s\prima}
+\end{gather}
+
+Si ahora establecemos que \(n\) es el índice de refracción en el aire (\(n = 1\)) las expresiones anteriores quedarán como:
+
+\begin{gather}
+    \dfrac{1 - n\prima}{r_1} = \dfrac{1}{s} - \dfrac{n\prima}{s_1\prima} \label{eq:d1}\separ 
+    \dfrac{n\prima - 1}{r_2} = \dfrac{n\prima}{s_1\prima} - \dfrac{1}{s\prima} \label{eq:d2}
+\end{gather}
+
+Si restamos miembro a miembro \eqref{eq:d1} \(-\) \eqref{eq:d2} y reordenando los términos llegamos a la ecuación:
+
+\begin{equation}
+    (n\prima - 1)\cdot \bigl(\dfrac{1}{r_1} - \dfrac{1}{r_2} \bigr) = \dfrac{1}{s\prima} - \dfrac{1}{s} \label{eq:primera}
+\end{equation}
+
+Tal y como dijimos anteriormente, los rayos que llegan paralelos al eje óptico proceden de un objeto situado en el infinito es decir \(s = - \inf \) y estos convergen en el foco imagen, luego \(s\prima = f\prima\).
+
+\begin{equation}
+    (n\prima - 1)\cdot \bigl(\dfrac{1}{r_1} - \dfrac{1}{r_2} \bigr) = \dfrac{1}{f\prima} - \dfrac{1}{- \infty} \longrightarrow (n\prima - 1)\cdot \bigl(\dfrac{1}{r_1} - \dfrac{1}{r_2} \bigr) = \dfrac{1}{f\prima}\label{eq:segunda}
+\end{equation}
+
+Igualando las dos ecuaciones \eqref{eq:primera} y \eqref{eq:segunda} obtenemos la \negrita{ecuación de las lentes delgadas}
+
+\begin{equation}
+    \tcboxmath[opteqA]{\dfrac{1}{s\prima} - \dfrac{1}{s} = \dfrac{1}{f\prima}}  \label{eq:gauss_optica}
+\end{equation}
+
+La ecuación \eqref{eq:gauss_optica} también se le conoce como \negrita{ecuación de Gauss} de las lentes delgadas.
+
+La ecuación\eqref{eq:gauss_optica} también la podemos poner en función de la potencia según:
+
+
+\begin{equation}
+    \tcboxmath[opteqA]{\dfrac{1}{s\prima} - \dfrac{1}{s} = P}  \label{eq:gauss_optica_potencia}
+\end{equation}
+
+El aumento de uma imagen, también lo podemos calcular de manera similar a como lo hacíamos en los espejos, con la expresión:
+
+\begin{equation}
+    \tcboxmath[opteqA]{\dfrac{y\prima}{y} = \dfrac{s\prima}{s}}
+\end{equation}
+
+\subsection{Formación de imágenes en las lentes}
+
+Para la formación de las imágenes en las lentes delgadas se sigue el mismo procedimiento que el realizado en los espejos es decir:
+
+\begin{itemize}
+    \item De cada objeto se sigue la marcha/trayectoria de dos o más rayos infinitos que partan de él y que lleguen a la lente.
+    \item Si los rayos que emergen de la lente se cortan, ese punto de corte es el punto imagen y es una imagen real.
+    \item Si los rayos son divergentes, el punto imagen es aquel en el que se cortan las prolongaciones de estos rayos refractados y, entonces, esa imagen es virtual.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{optica_40.png}
+    %\caption{}
+    %\label{fig:}
+\end{figure}
+
+\subsubsection{Imágenes en una lente convergente}
+
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item \negsubro{Objeto a la izquierda de \(2F\)}. Tendremos una imagen:
+    \begin{itemize}
+        \item Entre \(F\prima\) y \(2F\prima\).
+        \item Real.
+        \item Invertida.
+        \item Menor que la del objeto.
+    \end{itemize}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[scale=1]{optica_31.png}
+        %\caption{}
+        %\label{fig:}
+    \end{figure}
+
+    \item \negsubro{Objeto en \(2F\)}. Tendremos una imagen:
+    \begin{itemize}
+        \item Entre \(F\prima\) y \(2F\prima\).
+        \item Real.
+        \item Invertida.
+        \item Igual a la del objeto.
+    \end{itemize}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[scale=1]{optica_32.png}
+        %\caption{}
+        %\label{fig:}
+    \end{figure}
+
+    \item \negsubro{Objeto entre \(2F\) y \(F\)}. Tendremos una imagen:
+    \begin{itemize}
+        \item A la derecha de  \(2F\prima\).
+        \item Real.
+        \item Invertida.
+        \item Mayor que la del objeto.
+    \end{itemize}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[scale=1]{optica_33.png}
+        %\caption{}
+        %\label{fig:}
+    \end{figure}
+
+    \item \negsubro{Objeto  \(F\)}. No tendremos una imagen
+    
+    \begin{figure}[H]
+        \centering
+        \includegraphics[scale=1]{optica_34.png}
+        %\caption{}
+        %\label{fig:}
+    \end{figure}
+
+    \item \negsubro{Objeto a la derecha de \(F\)}. Tendremos una imagen:
+    \begin{itemize}
+        \item A la izquierda de \(O\).
+        \item Virtual.
+        \item Derecha.
+        \item Mayor que la del objeto.
+    \end{itemize}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[scale=1]{optica_35.png}
+        %\caption{}
+        %\label{fig:}
+    \end{figure}
+\end{enumerate}
+
+\subsubsection{Imágenes en una lente divergente}
+
+En este caso tendremos una imagen:
+\begin{itemize}
+    \item Entre \(O\) y \(F\prima\).
+    \item Virtual.
+    \item Derecha.
+    \item Menor que el objeto.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{optica_36.png}
+    %\caption{}
+    %\label{fig:}
+\end{figure}
+
+\section{El mecanismo óptico de la visión humana}
+
+\subsection{El ojo como sistema óptico. Analogía con la cámara fotográfica}
+
+Para entender mejor el funcionamiento del ojo humano como sistema óptico, puede establecerse un paralelismo con la cámara fotográfica.
+
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item El objetivo está formado por la \negrita{córnea} y el \negrita{cristalino} que constituyen un sistema de lentes convergentes  de gran potencia y por tanto de una distancia focal muy corta. La mayor potencia la aporta la córnea.
+    \item El diafragma es el \negrita{iris} y la abertura que delimita es la pupila.
+    \item El sensor compuesto por píxeles fotosensibles es la \negrita{retina}, donde se encuentras las células fotorreceptoras. La imagen formada  se recoge en esta parte del sistema
+    \item La imagen formada es real, invertida y menor que el objeto correspondiente, como ocurre cuando un objeto se encuentra considerablemente más alejado que el foco que es un sistema óptico convergente.
+    
+    \begin{figure}[H]
+        \centering
+        \includegraphics[scale=.5]{optica_41.png}
+        \caption{Dada la elasticidad de los tejidos que lo componen, el cristalino puede modificar su curvatura bajo la acción de los músculos que lo sujetan. Así, dentro de unos límites, el cristalino puede abombarse o aplanarse para hacerse más o menos potente, según convenga, y lograr que se enfoque la imagen.}
+        %\label{fig:}
+    \end{figure}
+\end{enumerate}
+
+
+El ojo está \textquote{diseñado} de manera que la retina se encuentra justo en el foco imagen del sistema óptico formado por la córnea y el cristalino. Pero para enfocar los objetos próximos, el ojo no puede hacerlo igual que la cámara pues las dos lentes están fijas. A cambio, puede \negrita{aumentarse la potencia} de una de ellas para hacer que los rayos converjan en la retina. A este proceso se le denomina \negrita{acomodación} y es el esfuerzo que tiene que realizar el ojo.
+
+\subsubsection{Punto remoto y punto lejano}
+
+Cuando el cristalino adopta su \negrita{menor curvatgura}, la acomodación está totalmente \textquote{relajada} y el ojo presenta su \negrita{potencia más baja}. En estas condiciones, en la retina se forma la imagen de los objetos más lejanos que el ojo es capaz de ver nítidamente, cuya posición es situados en el \blueremark{punto remoto} (\(O_R\)). 
+
+Por el contrario, cuando el cristalino adopta su \negrita{mayor curvatura}, se está ejerciendo la máxima acomodación y el ojo adquiere \negrita{potencia más alta}. En este caso en la retina se forma la imagen de los objetos situados en el \blueremark{punto próximo} (\(O_P\)), los más cercanos  que el ojo es capaz de ver. La distancia entre ambos puntos, se denomina \negrita{rango de acomodación}, que es la porción del espacio para la cual el ojo se puede formar imágenes nítidas en la retina. La parte del rango de acomodación que se encuentra delante del ojo es el \textbf{intervalo de visión nítida} (IVN). 
+
+La \textbf{amplitud de acomodación (A\subin{m})} es el máximo incremento de potencia que puede ejercer el ojo. Su valor, expresado en dioptrías, varía con la edad y viene dado por:
+
+\begin{equation}
+    \tcboxmath[opteqA]{A_m = \dfrac{1}{S_R} - \dfrac{1}{S_P}}
+\end{equation}
+
+donde \(S_R\) y \(S_P\) son las distancias objeto, medidas desde la córnea, a los puntos remoto y próximo respectivamente.
+
+\subsection{Defectos ópticos del sistema visual}
+
+Como se ha comentado anteriormente, el ojo humano está \textquote{diseñado} de manera que el foco imagen del sistema óptico se encuentra justo en la retina, cuando el cristalino presenta su menor potencia (sin acomodación). De este modo, la imagen del infinito se forma en la retina y el punto remoto se localiza en el infinito siendo posible ver con nitidez los objetos lejanos. En este caso hablamos de \negrita{metropía}. Pero en muchas ocasiones existen \textquote{errores de diseño} en el ojo que hace que esto no sea así. Tales errores se denominan \negrita{anomalías refractivas o ametropías} y son defectos ópticos que se producen en ojos sanos, es decir, que no son enfermedades.
+
+Los principales tipos de ametropías son:
+
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item La \negrita{miopía} sucede cuando el ojo es más potente de lo que corresponde a su tamaño o más grande de lo que corresponde a su potencia, la distancia focal es menor que la distancia entre la córnea y la retina, la imagen del infinito se forma delante de la retina . en este caso, en lugar de en el infinito, el punto remoto se localiza a una distancia finita delante del ojo y los objetos más lejanos no pueden verse. A cambio  cuando se ejerza la acomodación, se podrán veer objeto más próximo al ojo.
+    
+    \caja{La miopía consiste en la incapacidad de una persona para enfocar sobre la retina los rayos paralelos provenientes de un objeto lejano, porque la imagen del objeto se forma delante de la retina}
+
+    Para corregir la miopía se utilizan \textbf{lentes divergentes}, de forma que el foco de la imagen de la lente coincida con el punto remoto del ojo.  La lente divergente originará una imagen derecha, virtual y más pequeña que el objeto pero más cerca del cristalino, que ahora lea enfoca sobre la retina.
+
+    Según lo dicho, los ojos miopes con lentes correctoras verán los objetos de un tamaño más pequeño del que se un ojo normal.
+
+    \item La \negrita{hipermetropía} sucede cuando el ojo es menos potente de lo que corresponde a su tamaño o más pequeño de lo que corresponde a su potencia, la distancia focal es mayor que la distancia entre la córnea y la retina y la imagen del infinito se forma detrás de la retina. En este caso el punto remoto se localiza a una distancia finita por detrás del ojo y para ver los objetos lejanos situados delante del ojo es preciso aumentar la potencia ejerciendo la acomodación. Puesto que la variación de la potencia del cristalino está limitada, no se podrán ver los objetos más cercados.
+    
+    \caja{Es el efecto opuesto a la miopía. Ahora los rayos procedentes de un objeto próximo al ojo se enfocan en un punto situado detrás de la retina}
+
+    Una persona hipermétrepe \textbf{no ve con claridad los objetos próximos} mientras que los lejanos con cierta acomodación los ve bien.
+
+    Este efecto de hipermetropía se corrige con \textbf{lentes convergentes} que formen una imagen derecha, virtual  y de mayor tamaño que el objeto, pero más alejada del cristalino para que este forme la imagen real en la retina. 
+
+    Los hipermétropes ven,  por tanto, los objetos \textbf{más grandes} de como los vería un ojo normal.
+
+    \begin{figure}[H]
+        \centering
+        \includegraphics[scale=.5]{optica_42.png}
+        \caption{Rango de acomodación para personas sin anomalías refractivas (emétropes) y con ellas (miopes e hipermétropes)}
+        %\label{fig:}
+    \end{figure}
+
+    \begin{figure}[H]
+        \centering
+        \includegraphics[scale=.45]{optica_43.png}
+        \caption{La miopía se compensa con meniscos divergentes (izquierda), y la hipermetropía, con meniscos convergentes (derecha)}
+        %\label{fig:}
+    \end{figure}
+
+    \item El \textbf{astigmatismo} se debe a que la córnea o el cristalino presentan distinto radio de curvatura según la dirección en que se recorran sus superficies (por ejemplo un balón de rugby)
+    
+    El astigmatismo se compensa con \textbf{lentes cilíndricas}, que introducen distintas potencias en las distintas direcciones.
+
+    \begin{figure}[H]
+        \centering
+        \includegraphics[scale=.4]{optica_44.png}
+        \caption{El astigmatismo aparece cuando la curvatura externa de la córnea no es constante, como la de una superficie esférica, sino que varía en cada dirección, dando una superficie elipsoidal.}
+        %\label{fig:}
+    \end{figure}
+
+    \begin{figure}[H]
+        \centering
+        \includegraphics[scale=.4]{optica_45.png}
+        \caption{El astigmatismo puede compensarse con lentes cilíndricas que hagan que se forme solo una imagen. En la figura, esa imagen única se forma delante de la retina, por lo que sería necesario añadir una lente esférica convergente.}
+        %\label{fig:}
+    \end{figure}
+
+    \item La \textbf{presbicia} conocida como \enquote{vista cansada} es la situación en la cual los objetos que se encuentran a una distancia habitual de trabajo ya no pueden verse. Es decir, la presbicia aparece cuando el punto próximo está más alejado de la distancia a la cual es necesario ver para realizar tareas habituales con objetos cercanos como, por ejemplo, leer. Como término medio, se considera que la presbicia aparece cuando no es posible ver objetos situados a una distancia de \distancia[cm]{25}.
+    
+    Para compensar la presbicia, se emplean lentes convergentes denominadas \textbf{lentes de adición} ya que proporcionan una potencia adicional al sistema.
+
+    \begin{figure}[H]
+        \centering
+        \includegraphics[scale=.38]{optica_46.png}
+        \caption{}
+        %\label{fig:}
+    \end{figure}
+
+\end{enumerate}
+
+\section{Instrumentos ópticos}
+
+\subsection{La lupa}
+
+Se trata de una lente convergente muy potente obteniendo una imagen virtual, derecha y de mayor tamaño que el objeto 
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.4]{optica_47.png}
+    \caption{Distancia objeto y ángulo de observación. Cuando disminuye la distancia a la que se observa un objeto, el ángulo que subtiende el objeto es mayor y también el tamaño de la imagen en la retina.}
+    %\label{fig:}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.4]{optica_48.png}
+    \caption{Comparación del ángulo de observación máximo, como si el objeto estuviese en el punto próximo (\(\omega\)), y el ángulo de observación de la imagen que forma una lupa (\(\omega\prima\))}
+    %\label{fig:}
+\end{figure}
+
+\subsection{El microscopio}
+
+Se diseñó para conseguir un aumento mayor que el que proporciona la lupa y para ello se diseñó añadiendo otra lente convergente denominada \textbf{objetivo}. Esta lente se sitúa junto al objeto a una distancia de él ligeramente mayor que su distancia focal, dando una imagen real, ampliada e invertida. La imagen dada por el objetivo es ahora el objeto para que la lente que actúa como una lupa, la cual se denomina \textbf{ocular}, al estar junto al ojo.
+
+Para que el ocular funcione como una lupa, el objetivo debe formar la imagen intermedia en el ocular y su foco objeto tal y como se muestran en el trazado de rayos de la figura de la izquierda. Al estar aumentada la imagen intermedia, aún lo está más la imagen final que forma el ocular.
+
+Como la imagen intermedia está invertida, también lo estará la imagen final. Las imágenes que observamos en los microscopios están muy aumentadas y también invertidas.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{optica_49.png}
+    \caption{}
+    %\label{fig:}
+\end{figure}
+
+\subsection{Telescopio y anteojos}
+
+Para objetos muy lejanos, a fin de poder capturar más luz, es necesario que el objetivo sea muy grande. Como la fabricación de lentes de gran tamaño es muy compleja, en estos casos se emplean \textbf{telescopios reflectores}. Así, en los grandes telescopios destinados a la observación de de objetos astronómicos muy lejanos como, por ejemplo, estrellas, el objetivo es un gran espejo \textbf{cóncavo}. El ocular puede ser un espejo convexo o una lente, a la que un espejo plano dirige la luz.
+
+Para observaciones de objetos menos distantes, se emplean \textbf{anteojos}, en los que tanto el objetivo como el ocular son lentes. Uno de ellos es el a \textbf{anteojo astronómico de Kepler}, consistente en dos lentes convergentes, que proporciona una \textbf{imagen final invertida}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{optica_50.png}
+    \caption{\textbf{Anteojo astronómico de Kepler}. Los anteojos son sistemas afocales, lo que implica que el foco imagen del objetivo coincide con el foco objeto del ocular. Este anteojo se utiliza para la observación de astros cercanos, como planetas o la Luna}
+    %\label{fig:}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{optica_51.png}
+    \caption{\textbf{Anteojo terrestre de Galileo}. Si se sustituye la lente convergente del ocular por una divergente, se consigue que la imagen final se forme derecha. Este anteojo se emplea en actividades deportivas y también en labores de vigilancia.}
+    %\label{fig:}
+\end{figure}
+
+\newpage
+
+\input{UD6_Optica_Geometrica_EvAU.tex}
+
+\end{document}

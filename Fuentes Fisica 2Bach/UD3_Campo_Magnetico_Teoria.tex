@@ -1,0 +1,1021 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[english,spanish, es-tabla]{babel}
+\usepackage[top=2.5cm, left=2.5cm, right=2.5cm, bottom=2.8cm]{geometry}
+
+\usepackage{mystyle}
+\usepackage{mycolours}
+\usepackage{mytcolorbox}
+\usepackage{mycommands}
+\usepackage{chemfig_commands}
+\usepackage{mysiunix}
+
+
+\usepackage{epsfig} % para pner poner imagenes eps
+\graphicspath{{images/}}
+\UseTblrLibrary{siunitx}
+\usepackage{subfig}
+
+\usepackage{soul}
+\usepackage{soulutf8}
+\usepackage{mathpazo}
+\usepackage{euler}
+\usepackage{background} %para la marca de agua
+\backgroundsetup{contents=\includegraphics{logojoseconde_b.jpg}, opacity=0.09, scale=2, angle=45}
+
+\DeclareSIUnit\gauss{G} % lo debo declarar al inicio del coumento para que funcione, no lo entiendo.
+
+%\usepackage{xymtex} este paquete me hace que los vectores con letras mayúsuclas
+%\usepackage{amsthm}
+%\usepackage{amssymb}
+%\usepackage{euler}
+
+%\usepackage{amsmath}
+%\usepackage{amssymb}
+%\usepackage{amsfonts}
+
+
+
+\usepackage{caption}
+\DeclareCaptionFont{blue}{\color{blue}}
+\captionsetup{labelformat=parens, labelfont={bf,blue}}
+
+
+\usepackage{titlesec}
+\titleformat{\section}
+    {\normalfont\Large\sffamily\bfseries\color{darkblue}}
+    {\tcbox[colback=darkblue, colframe=darkblue, coltext=blue!1, on line, boxsep=0pt, left=4pt, right=4pt, top=4pt, bottom=4pt]{\thesection}}{0.5em}{}
+
+\usepackage{lastpage} %para indicar el número de páginas totales
+\usepackage{fancyhdr}
+    \setlength{\headheight}{43.00pt}
+    \pagestyle{fancy}
+    \fancyhf{}
+    \chead{\negrita{UD 3: Campo Magnético}\vspace*{0.3pt}}
+    \rhead{\includegraphics[scale=0.15]{logojoseconde_b.jpg}}
+    \lhead{Dpto. Física y Química\vspace*{0.3pt}}
+    %\cfoot{Página \azuln{\thepage}\ de \azuln{\pageref{LastPage}}}
+    \rfoot{\azuln{\thepage}\ de \azuln{\pageref{LastPage}}}
+    
+
+
+\titleformat{\subsection}
+    {\normalfont\large\sffamily\bfseries\color{darkblue!80}}
+    {\hspace{2mm}\tcbox[colback=darkblue!70, colframe=darkblue, coltext=blue!1, on line, boxsep=0pt, left=4pt, right=4pt, top=4pt, bottom=4pt]{\thesubsection}}{0.5em}{}
+
+\title{\textbf{\Huge{UD 3: Campo Magnético}}}
+\author{IES José Conde García}
+\date{}
+
+
+
+
+
+\usepackage{comment}
+\excludecomment{soluciones}
+%\includecomment{soluciones}
+\excludecomment{comentario}
+\includecomment{anaya}
+\includecomment{bruno}
+%\excludecomment{soluciones}
+
+
+\begin{document}
+
+\maketitle
+\spacing{1.2}
+\tableofcontents
+\newpage
+\spacing{1.3}
+
+\section*{Producto vectorial}
+
+Un preoducto vectorial se puede realizar mediante el cálculo del determinante de una matriz $3\times 3$. Para realizar el producto vectorial de $\vec{a}\times \vec{b}$ donde:
+\begin{gather*}
+    \vec{a} = a_x\ \ui + a_y\ \uj + a_z\ \uk\separ
+    \vec{b} = b_x\ \ui + b_y\ \uj + b_z\ \uk
+\end{gather*}
+Tenemos que desarrollar el determinante:
+\begin{equation*}
+    \vec{a}\times \vec{b} = \begin{vmatrix}
+        \ui & \uj & \uk \\
+        a_x & a_y & a_z \\
+        b_x & b_y & b_z
+    \end{vmatrix}
+\end{equation*}
+\begin{equation*}
+    \vec{a}\times \vec{b} = \begin{vmatrix}
+         a_y & a_z \\
+         b_y & b_z
+    \end{vmatrix}\ \ui - \begin{vmatrix}
+        a_x &  a_z \\
+        b_x &  b_z
+    \end{vmatrix}\ \uj +  \begin{vmatrix}
+        a_x & a_y  \\
+        b_x & b_y 
+    \end{vmatrix}\ \uk
+\end{equation*}
+Desarrollandolo tendremos que:
+\begin{equation*}
+    \vec{a}\times \vec{b} = \Bigl( (a_y \cdot b_z) - (b_y \cdot a_z)\Bigr) \ \ui -  \Bigl( (a_x \cdot b_z) - (b_x \cdot a_z)\Bigr) \ \uj + \Bigl( (a_x \cdot b_y) - (b_x \cdot a_y)\Bigr) \ \uk 
+\end{equation*}
+A continuación se establece la regla para obtener el signo entre el producto vectorial de dos vectores unitarios. Las flechas intican el signo positivo (dirección antihoraria) si lo que tenemos es una dirección horaria el signo será negativo
+\begin{center}
+    \begin{tikzpicture}[scale=.9, transform shape]
+        \tikzstyle{every node} = [circle, fill=darkblue!80]
+        \node (a) at (0, 0) {$\color{white}{\uk}$};
+        \node (b) at +(0: 1.5) {$\color{white}{\ui}$};
+        \node (c) at +(60: 1.5) {$\color{white}{\uj}$};
+        \foreach \from / \to in {a/b, b/c, c/a}
+            \draw [->] (\from) -- (\to);
+    \end{tikzpicture}
+\end{center}
+\vspace*{-6pt}
+\begin{paracol}{2}
+    \begin{gather*}
+        \ui \times \uj = +\uk \separ
+        \uj \times \uk = +\ui \separ
+        \uk \times \ui = +\uj \separ
+    \end{gather*}
+    \switchcolumn{}
+    \begin{gather*}
+        \ui \times \uk = -\uj \separ
+        \uk \times \uj = -\ui \separ
+        \uj \times \ui = -\uk \separ
+    \end{gather*}
+\end{paracol}
+
+
+\section{Campo magnético}
+
+\caja{Podemos definir el campo magnético como la región en el espacio en el que se aprecia una perturbación debido a un imán o una carga en movimento.}
+
+El campo magnético también lo podemos llamar inducción magnética representada por la letra $\bm{\vec{B}}$. El campo magnético es un campo vectorial.
+
+\subsection{Líneas de campo magnético}
+
+Las líneas del campo magnético son algo más complejas que las del campo gravitatorio o eléctrico. Estas líneas representan:
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item Son siempre tangentes al vector campo magnético teniendo también su mismo sentido.
+    \item La cantidad o densidad de las líneas de campo es proporcional al vector $\vec{B}$.
+    \item Estas líneas son cerradas, es decir salen por el polo norte y entran por el polo sur.
+        \begin{figure}[H]
+            \centering
+            \includegraphics[scale=1.2]{lineas_Campo magnetico.jpg}
+            \caption{Líneas del campo magnético}
+            \label{fig:lineas_Campo magnetico.jpg}
+        \end{figure}
+\end{enumerate}
+
+\section{Ley de Lorentz: fuerza que ejerce un campo magnético sobre una partícular cargada}
+
+Nos permite conocer la fuerza que un campo magnético  ejerce sobre una carga en movimiento en un punto.
+
+
+\caja{\negrita{\rojo{Ley de Lorentz}}: Cuando una carga en movimiento se encuentra bajo la acción de un campo magnético, esta se ve sometida a una fuerza que tiene como expresión:
+    \begin{equation}
+        \vec{F}_B = q\cdot \vec{v}\times \vec{B}
+    \end{equation}
+}
+De esta ecuación vemos, que la fuerza ejercida es el producto vectorial de la velocidad y de dicho campo. La fuerza creada por el campo magnético presenta las siguientes propiedades:
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item La fuerza $\vec{F}_B$ es perpendicular ($\perp$) a $\vec{v}$ y $\vec{B}$.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[scale=0.7]{lorentz_antonio.png}
+        \caption{}
+       \label{fig:lorentz_antonio.png}
+    \end{figure}
+    \item El sentido de $\vec{F}_B$ es el del un tornillo (tapón) que gira desde $\vec{v}$ hasta $\vec{B}$ por el camino más corto si es positivo. También podemos hacerlo según la regla memotécnica de la mano derecha:
+          \begin{figure}[H]
+              \centering
+              \subfloat[Regla de la mano derecha]{
+                  \includegraphics[scale=0.45]{mano_derecha_campo_magnetico.png}
+                  \label{fig:mano_derecha_campo_magnetico}
+              }
+              \subfloat[Regla del tornillo o sacacorchos]{
+                  \includegraphics[scale=0.4]{tornillo.png}
+                  \label{fig:tornillo.png}
+              }
+              \caption{Reglas para obtener la dirección y sentido de la fuerza magnética}
+          \end{figure}
+
+    \item El módulo $|\vec{F}_B| = |q|\ v\cdot B \cdot \sen \theta$ (es un producto vectorial) siendo $\theta$ el ángulo que forma $\vec{v}$ y $\vec{B}$
+\end{enumerate}
+Si además del campo magnético, tenemos un campo eléctrico en el espacio en el que se mueve la carga tendremos que:
+\begin{gather}
+    \vec{F} = \vec{F}_e + \vec{F}_B\notag \separ
+    \vec{F} = q\ \vec{E} + q (\vec{v}\times \vec{B})\notag \separ
+    \vec{F} = q\ (\vec{E}+ \vec{v}\times\vec{B})
+\end{gather}
+Debemos recordar cuando son perpendiculares al plano del dibujo (caso del campo magnético). Los representamos:
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.55]{representacion_vectores.png}
+    \caption{Representación de vectores perpendiculares al plano del dibujo}
+    \label{fig:representacion_vectores.png}
+\end{figure}
+La unidad del campo magnético o inducción magnética es el tesla (\si{\tesla}). La podemos definir como el campo magnético que se produce cuando una fuerza de un newton actúa sobre una carga de un coulombio que se mueve a una velicadad de un metro por segundo perpendicularmente al campo.
+\begin{equation}
+    B = \dfrac{F}{|q|\cdot v}
+\end{equation}
+
+
+Otra unidad muy utilizada es el \si{\gauss}, siendo esta unidad en el sistema cegesimal.
+\begin{equation*}
+    \SI{1}{\tesla} =\SI{e4}{\gauss}
+\end{equation*}
+
+
+\subsection{Consecuencias de la ley de Lorentz}
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item La fuerza magnética sobre un cuerpo cargado es siempre perpendicular a la velocidad y a la trayectoria del mismo.
+    \item De la consecuencia anterior pordemos sacar que la fuerza y el desplazamiento son siempre perpendicular.
+    \item Al ser la fuerza y desplazamiento perpendiculares, la fuerza magnética \ul{no realiza ningún trabajo}
+    \item Al ser la fuerza y la velocidad perpendiculares, la fuerza no puede cambiar el módulo de la velocidad.
+    \item De la consecuencia anterior podemos decir que $E_c=cte$
+    \item La fuerza solo puede cambiar la dirección y sentido.
+\end{enumerate}
+\begin{comentario}
+    Los próximos ejercicios son del libroo de Anaya
+\end{comentario}
+\begin{problemas}{}
+    \problema{} Un electrón se mueve a \velocidad[kmh]{1000} cuando entra en la región del espacio en la que ahy un campo magnético de \magnetico[t]{2e-3} formando un ángulo de \ang{20} con la velocidad. Determina la fuerza magnética y la aceleración que experimenta el electrón en ese preciso momento. Realiza un dibujo en el que aparezca la dirección y sentido de la fuerza.
+    
+  
+    \vspace*{8pt}
+    \problema{} Un protón se mueve a \velocidad[ms]{5000} perpendicularmente a un campo magnético de \magnetico[t]{0.6}.  Determina el módulo de la fuerza magnética que actúa sobre el protón y la aceleración que le provocará.
+
+    \datos{} $q_p=\carga[c]{1.6e-19}$; $m_p=\masa[kg]{1.67e-27}$
+
+    \vspace*{8pt}
+    \problema{} Determina la expresión de la fuerza magnética, $\vec{F}_m$, que actúa sobre una partícula cargada con $q = \carga[c]{-1e-5}$ en un instante en el que la partícula se mueve a una velocidad $v=\velocidad[ms]{1e4}$ en sentido positivo al eje $x$ en el seno de un campo magnético uniforme $\vec{B} = 2 \uj \si{\tesla}$
+
+    \vspace*{8pt}
+    \problema{} Una partícula de carga q se mueve a una velocidad $\vec{v} = (10\ \ui + 5\ \uj)\cdot 10^3)$ \si{\metre\per\s} en un campo magnético $B = (-2\ \ui - \uj) \si{\tesla}$. Determina la expresión de $\vec{F}_m$. ¿Por qué crees que se obtiene este resultado?
+
+    \vspace*{8pt}
+    \problema{} Una partícula de \carga[microc]{2} se mueve en la dirección y sentido del eje $X$ estando inmersa en el campo magnético $\vec{B} = (10^{-6}\ \ui + 3\cdot 10^{-6}\ \uk) \si{\tesla}$. Determina la velocidad de la partícula si la fuerza magnética que actúa sobre ella es $\vec{F}_m = -3\cdot 10^{-4}\ \uj\ \si{\newton}$
+\end{problemas}
+
+\begin{soluciones}
+    \includegraphics[scale=0.5]{ud4_1_teoria_magnetico.png}
+\end{soluciones}
+
+\section{Movimiento de partículas cargadas dentro de campos magnéticos perpendiculares al movimiento}
+
+Cuando una partícula con carga ($+$) entra en un campo magnético constante ($\vec{B}$) con una velocidad perpendicular al campo, esta partícula experimentará una fuerza pependicular a la velocidad según la ley de Lorentz y una trayectoria circular.
+
+En función de los signos de las cargas y del sentido de los vectores velocidad y campo se producirá un giro horario o anti horario.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{cargas_movimiento.png}
+    \caption{}
+    \label{fig:cargas_movimiento.png}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{cargas_movimiento_b.png}
+    \caption{}
+    \label{fig:cargas_movimiento_b.png}
+\end{figure}
+En la figura \ref{fig:perpendicular_movimiento.PNG} podemos ver que La partícula sobre la que actúa la fuerza magnéticoa describe un movimiento circular uniforme, m.c.u, cuyo sentido depende del signo de la carga mientras que en la \ref{fig:perpendicular_movimiento_b.PNG} la partícula describe un movimiento heleicoidal en el que el plano de las circunferencias es perpendicular al campo y avanza siguiente un m.r.u
+\begin{figure}[H]
+    \centering
+    \subfloat[\negrita{Velocidad perpendicular al campo}]{
+        \includegraphics[scale=0.7]{perpendicular_movimiento.PNG}
+        \label{fig:perpendicular_movimiento.PNG}
+    }
+    \subfloat[\negrita{Velocidad y ángulo del ángulo $0<\theta<\ang{90}$}]{
+        \includegraphics[scale=0.7]{perpendicular_movimiento_b.PNG}
+        \label{fig:perpendicular_movimiento_b.PNG}
+    }
+    \caption{Trayectoria de una partícula cargada en un campo magnético}
+\end{figure}
+
+\subsection{Características de dicho movimiento}
+
+Al producirse un movimiento circular como se había indicado, podemos calcular por tanto el radio como su periodo.
+
+Para calcular su radio:
+\begin{gather}
+    F_B = F_c\separ
+    q\; v\; B = m\;\dfrac{v^2}{r}\separ
+    r = \dfrac{m\; v}{q\;B}
+\end{gather}
+Para calcular el periodo podríamos:
+\begin{gather}
+    T = \dfrac{2\pi}{\omega} \rightarrow T = \dfrac{2\pi\; r}{v}\separ
+    T = \dfrac{2\pi}{v}\;\dfrac{m\; v}{q\;B}
+\end{gather}
+
+\begin{anaya}
+    \begin{problemas}{}
+        \problema{} Determina el radio de la circunferencia que describe un electrón de $\energia[ev]{500}$ cuando entra en un campo magnético de \magnetico[g]{500} perpendicular a su velocidad. ¿Con qué frecuencia describe el m.c.u?
+
+        \vspace*{8pt}
+        \problema{} Un electrón de \energia[ev]{600} entra en una región donde hay un campo magnético de \magnetico[g]{500} formando un ángulo \ang{30} con la velocidad de la partícula. Describe el movimiento del electrón.
+
+        \vspace*{8pt}
+        \problema{} Un electrón describe circunferencias de \distancia[microm]{228} de diámetro en un campo magnético de \magnetico[g]{5} perpendicular al plano de estas. Determina la velocidad a la que se desplaza.
+        \datos{}: $m_e = \masa[kg]{9,1e-31}$; $q_e =\carga[c]{-1.6e-19}$.
+
+        \vspace*{8pt}
+        \problema{} Determina el período y la frecuencia del movimiento de la partícula anterior.
+
+        \vspace*{8pt}
+        \problema{} Un protón y un electrón entran a la misma velocidad en un campo magnético perpendicular de \magnetico[g]{10}. ¿Qué relación habrá entre los radios de las circunferencias que describen?
+        \datos{} $m_p = \masa[kg]{1,67e-27}$; $m_e = \masa[kg]{9,1e-31}$.
+
+        \vspace*{8pt}
+        \problema{} Un protón de \energia[ev]{900} entra en una región del espacio donde existe un campo magnético de \magnetico[t]{0,65} que forma un ángulo de \ang{80} con el vector velocidad del protón. Determina el radio de las circunferencias que describe, la frecuencia a la que lo hace y la velocidad
+        a la que se desplaza el plano de las circunferencias.
+    \end{problemas}
+\end{anaya}
+\begin{soluciones}
+    \includegraphics[scale=1]{anaya_soluciones_4_5_campo_magnetico.PNG}
+\end{soluciones}
+
+\subsection{Aplicaciones de especial interés}
+\subsubsection{Ciclotrón}
+Sea un partícula de masa $\bm{m}$ y una carga $\bm{q}>0$ (positiva) lanzada con una velocidad $\bm{v}$ según la siguiente figura:
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.5]{ciclotron.png}
+    \caption{}
+    \label{fig:ciclotron}
+\end{figure}
+Suponemos también que el campo magnético es unirme de intensidad $\bm{B}$, perpendicular al plano del papel y dirigido hacia el observador. De la epxresión de Lorentz deducimos que la fuerza ejercida por el campo magnético sobre la pertícula es perpendicular a la veloicadad y por tanto:
+\begin{itemize}
+    \item la aceleración tangencial vale cero. Se trata de un movimiento circular.
+    \item La aceleración normal o centrípeta tendrá la expresión:
+          \begin{equation}
+              a_c = \dfrac{v^2}{R}
+          \end{equation}
+    \item Si la fuerza de Lorentz es la que actúa como fuerza centrípeta tendremos que:
+          \begin{equation}
+              |q|\ v B = m\; \dfrac{v^2}{R}\label{eq:centripeta_magnetica}
+          \end{equation}
+\end{itemize}
+De la ecuación \eqref{eq:centripeta_magnetica} podemos obtener el radio según:
+\begin{equation}
+    R =\dfrac{m\ v}{|q|\ B}
+\end{equation}
+Al tratarse de un movimiento circular también podríamos calcular tanto la velocidad angular como el periodo según;
+\begin{gather}
+    \omega = \dfrac{v}{R} = \dfrac{|q|}{m}\ B\separ
+    T = \dfrac{2\pi}{\omega} = \dfrac{2\pi\ m}{|q|\ B}
+\end{gather}
+A la velocidad angular también se le llama \azul{frecuencia angular} o también \azul{frecuencia ciclotrónica}
+
+Como dato curioso podemos ver de la expresión del periodo, que su valor no depende de la velocidad de la partícula.
+
+Si sobre un electrón, que se mueve a una velocidad $v$, actúa un campo magnético de intensidad $B$ en dirección normal a la velocidad. Entonces su trayectoria será circular porque la fuerza que actúa sobre el electrón dada por la fuerza de Lorentz es perpndicular a la velocidad como se muestra en la siguiente figura.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.5]{movimiento_circular_magnetico.png}
+    \caption{}
+    \label{fig:movimiento_circular_magnetico.png}
+\end{figure}
+
+¿Qué tiene que ver todo esto con el ciclotrón? el ciclotron es una celerador que utiliza un campo magnético para guiar las partículas cargadas a lo largo de la trayectoria en espiral.
+
+Un ciclotrón consta de:
+\begin{itemize}
+    \item Dos electrodos de aceleración, semicurculares y vacíos llamados "des". En su interior las partículas recorren caminos en forma de semicircunferencia.
+    \item Entres las "des", existe un espacio donde las cargas son aceleradas por un campo eléctrico alterno, de alta frecuencia, sincronizado con el paso de las cargas por discho espacio.
+\end{itemize}
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.5]{ciclotron_2.png}
+    \caption{Representación de un ciclotrón. La intensidad de $\vec{B}$ es perpendicular al plano del papel}
+    \label{fig:ciclotron_2.png}
+\end{figure}
+Las partículas entran en los electrodos con velocidades cada vez más altas por lo que las semicircunferencias que recorren tiene un radio prograsivamente mayor.
+
+Una partícula cargada $q$ y masa $m$ que se lanza con una cierta velocidad $v_0$ perpendicular a la intensidad $B$ de un campo magnético uniforme, describe una trayectoria circual de modo que su radio es:
+\begin{equation}
+    R = \dfrac{m\ v_0}{|q|\ B}
+\end{equation}
+Su periodo de:
+\begin{equation}
+    T = \dfrac{2\pi\ m}{|q|\ B}
+\end{equation}
+Y por tanto la velocidad máximoa que puede adquirir estará limitada por el tamaño del ciclotrón siendo su valor:
+\begin{equation}
+    v_{\text{máx}} = \dfrac{|q|\ R_{\text{máx}}\ B}{m}
+\end{equation}
+
+\begin{problemas}{}%Página 90. Bruño
+    \problema{} Un protón describe una circunferencia de 0,35 m de radio dentro de un ciclotrón antes de salir despedido. Calcula:
+    \begin{enumerate}
+        \item La velocidad del protón en ese instante.
+        \item La frecuencia de la tensión alterna que se aplica a las "des"
+        \item La energía cinétic que posee en $MeV$
+    \end{enumerate}
+    \datos{}: $B = \magnetico[t]{1.8}$; $q_p = \carga[c]{1.6e-19}$; $m_p=\masa[kg]{1.67e-27}$; $1eV=\energia[j]{1.6e-19}$
+\end{problemas}
+
+\subsubsection{Espectrógrafo de masas}
+
+Los estudios con descargas eléctricas en gases permitieron descubrir los electrones y medir también su carga específica. 
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.5]{espectrografo_a.png}
+    \caption{}
+    \label{fig:espectrografo_a.png}
+\end{figure}
+El \rojon{espectrógrafo de masas} permite por tanto determinar la masa de partículas con carga eléctrica haciéndolas pasar por un un campo magnético perpendicular.
+
+El funcionamiento de este espectrógrafo consiste en ionizar primero la la molécula o partícula con la misma carga. Al tener distinta masa descirbirán por tanto distintas trayectorias circulares con distintos radios de curvatura chocando posteriormente en una plícula fotográfica que nos ayudará a determinar el radio de curvatura de cada partícula o molécula.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{espectrografo_b.png}
+    \caption{}
+    \label{fig:espectrografo_b.png}
+\end{figure}
+Consideremos un haz de iones formado previamente con una fuente de ionización. Sean $\bm{m}$ y $\bm{q}$ las masas y cargas de esos iones formados, $\bm{V}$ la diferencia de potencial que acelera los iones y $\bm{B}$ el campo magnético. La energía cinética que adquiere los electrones podemos calcularla a partir del trabajo que se realiza sobre ellos quedando:
+\begin{equation}
+    \dfrac{1}{2}\ m\ v^2 = |q|\ V
+\end{equation}
+si despejamos por tanto la velocidad tendremos que:
+\begin{equation}
+    v = \sqrt{2\dfrac{|q|}{m}\ V}\label{eq:velocidad_espectrografo}
+\end{equation}
+Ya hemos visto anteriormente que el radio de la trayectoria vendrá dado por la expresión:
+\begin{equation*}
+    R = \dfrac{m\ v}{|q|\ B}
+\end{equation*}
+Si situtidimos el valor de la velocidad de la expresión \eqref{eq:velocidad_espectrografo} tendremos:
+\begin{equation}
+    \dfrac{|q|}{m} = \dfrac{2\ V}{B^2\ R^2}
+\end{equation}
+\begin{problemas}
+    \problema{} Se utiliza un espectrógramo de masas para determinar la masa de las partículas producidas por una fuente de iones. Cuando se somenten a un potencial acelerador de \SI{10}{\kilo\volt} y el campo magnético establecido es de \magnetico[t]{1.0}, los iones describen una trayectoria circular de \distancia[cm]{5}. Calcula sabiendo que la carga es $q=\carga[c]{1.6e-19}$ y $\masa[kg]{1} = \num{6.023e26} \si{uma}$:
+    \begin{enumerate}
+        \item Carga específica ($q/m$)
+        \item La masa expresada en masa atómica
+    \end{enumerate}
+\end{problemas}
+
+\subsubsection{Selector de velocidades}
+Un selector de velocidades permite seleccionar la velocidad de las partículas mediante la combinación conjunta de un campo eléctrico y uno magnético perpendiculares a la dirección del movimiento.
+
+La idea es establecer los campos de modo que cada uno de ellos desvía el haz de partículas en dirección pependicular al inición pero en sentidos contrarios.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.4]{selector_particulas.png}
+    \caption{}
+    \label{fig:selector_particulas.png}
+\end{figure}
+Para unos valores dados de $E$ y $B$ de dichos campos, las partículas se moveran con una velocidad:
+\begin{gather}
+    F_m = F_e\separ
+    |q|\ v\ B = |q|\ E\separ
+    v_c =\dfrac{E}{B}
+\end{gather}
+y por tanto no se desviaran de su trayectoria pero los que tenga valores mayores o menores si lo harán
+\begin{anaya}
+    \begin{problemas}
+        \problema{} Una carga eléctrica q se mueve a una velocidad constante $\vec{v} = \num{20000}\ \ui \si{\metre\per\s}$ a pesar de estar dentro de un campo magnético $\vec{B} = 10\ \uj \si{\tesla}$. ¿Existe además un campo eléctrico? Determínalo.
+
+        \vspace*{8pt}
+        \problema{} Un selector de velocidades consta de los siguientes campos:
+        \begin{equation*}
+            \vec{B} = \num{500}\ \ui\ \si{\gauss}\qquad ;\qquad \vec{E} = \num{-e4}\ \uj \si{\volt\per\metre}
+        \end{equation*}
+        Obtén la velocidad de las cargas seleccionadas.
+
+        \vspace*{8pt}
+        \problema{} Un selector de velocidades se prepara para que seleccione a los protones de \velocidad[ms]{1500}. ¿Qué les ocurrirá a los de \velocidad[ms]{1600}? ¿Y a los de \velocidad[ms]{1400}? ¿Y si fuesen electrones?
+
+        \vspace*{8pt}
+        \problema{} El isótopo que describe una circunferencia mayor en un espectrógrafo de masas, ¿es el de mayor masa o el de menor?
+    \end{problemas}
+\end{anaya}
+
+\section{Efecto del campo magnético sobre un hilo de corriente}
+
+
+\subsection{Ley de Laplace}
+
+Una corriente eléctrica está constituida por electrones que se desplazan en el interior eléctrico. Si sometemos un circuito eléctrico a la acción de un campo magnético externo, el campo interacciona con esos electrones. Al estar estos electrones ligados a hilo conductor, el campo magnético ejerce una fuerza sobre dicho hilo. Esta fuerza dependerá de la geometría del circuito ya que los electrones al recorrerlo van tomando distintas direcciones y la fuerza magnética depende de estas direcciones.
+
+Imaginemos ahora un trozo de hilo del circuito tan pequeño que podamos considerarlo rectilíneo y que el campo magnético que aplicamos sea constante en toda la longitud \azuln{elemental}. A esta longitud elemental se le denomina \rojon{infinitesimal} y la representamos por $\bm{dl}$. Por esta longitud infinitesimal tendremos también una carga infinitesimal $\bm{dq}$ que tardará un tiempo infinitesimal $\bm{dt}$ en recorrerla. Definimos por tanto la \azuln{Intensidad de corriente} como la carga infinitesimal que pasa por la sección transversal de un hilo conductor por unidad de tiempo infinitesimal:
+\begin{equation*}
+    I = \dfrac{dq}{dt}
+\end{equation*}
+
+Por convenio, el sentido de la intensidad se establece al contrario que siguen los electrones.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{intensidad_elemental.png}
+    \caption{}
+    \label{fig:intensidad_elemental.png}
+\end{figure}
+
+De esta figura \eqref{fig:intensidad_elemental.png} podemos ver como $\bm{d\vec{l}}$ es tantente al hilo doncutor y su sentido el de la corriente (movimiento contrario de los electrones). El vector fuerza magnética $d\vec{F}_m$ es perpendicular a $d\vec{l}$ y a $\vec{B}$
+
+Si tenemos encuenta también que la velocidad con la que atraviesan los electrones es:
+\begin{equation}
+    v =\dfrac{dl}{dt}
+\end{equation}
+
+La fuerza magnética ($d\vec{F}_m$) la podemos escribir como:
+\begin{gather}
+    d\vec{F}_m = dq\cdot (\vec{v}\times\vec{B}) = \underbrace{I\cdot dt}_{dq = I\cdot dt}\cdot\left(\dfrac{d\vec{l}}{dt}\times \vec{B}\right)\separ
+    \tcboxmath[opteqA]{d\vec{F}_m = I\cdot (d\vec{l}\times\vec{B})} \label{eq:primera_ley_Laplace}
+\end{gather}
+A la expresión \eqref{eq:primera_ley_Laplace} se le conoce como \azuln{primera ley de Laplace}
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{primera_ley_laplace.png}
+    \caption{La fuerza sobre cualquier corriente eléctrica sometida a un campo magnético, viene dada por la expresión $\vec{F}_m = \int_L I\cdot d\vec{l}\times\vec{B}$}
+    \label{fig:primera_ley_laplace.png}
+\end{figure}
+
+La dirección de $d\vec{l}$ es la del hilo infinitesimal y el sentido de la corriente $I$. Para llegar a la ley de Laplace, tan solo hemos sustituido $dq\vec{l}\cdot \vec{v}$ por $I\cdot d\vec{l}$.
+
+
+
+\subsection{Fuerza magnética por un hilo conductor de corriente rectilíneo}
+
+Un hilo conductor por el que circula cuna corriente (lo podemos ver como un chorro de electrones) sufrirá una fuerza si lo entroducimos en un campo magnético según la equación de la ley de Laplace tendremos que:
+\begin{equation}
+    \vec{F}_m = I\;\vec{l}\times\vec{B}
+\end{equation}
+Donde
+\begin{itemize}
+    \item $I$ es la intensidad de corriente.
+    \item $\vec{l}$ es un vector cuyo módulo es igual a la longitud del donductor y su dirección y sentido coinciden con la corriente.
+    \item $\vec{F}_m$ es perpendicular ($\perp$) a $\vec{l}$ y a $\vec{B}$.
+    \item El sentido de la fuerza será la de un tornillo que gire de $\vec{l}$ hasta $\vec{B}$ por el camino más corto.
+    \item El módulo de $\vec{F}_m$ será:
+          \begin{equation}
+              |\vec{F}_m| = I\ l\ B\ \sen\theta
+          \end{equation}
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{magnetico_hilo_conductor.png}
+    \caption{$B$ como $d\vec{l}$ son iguales para todos los elementos de la corriente longitudinal y por tanto todas las fuerzas magnéticas son iguales}
+    \label{fig:magnetico_hilo_conductor.png}
+\end{figure}
+
+\begin{problemas}{}
+    \problema{} Por un hilo conductor rectilíneo de \distancia[m]{5} de longitud, colcado paralelo al eje $X$, circula una corriente de \SI{0.8}{\ampere} en el sentido negativo de dicho eje. ¿Qué fuerza magnética ejercerá sobre el hilo si en todo el espacio hay un campo magnético descrito por el vector $\vec{B} = (0.5\ \ui - 0.7\ \uj)$ \si{\tesla}?
+
+    \vspace*{8pt}
+    \problema{}  En el polo sur terrestre, las líneas del campo magnético salen perpendiculares al suelo y con un valor de unos \SI{5e-3}{\tesla} Halla la fuerza que experimenta un cable de \distancia[m]{2}, paralelo al suelo, por el que circulan \SI{10}{\ampere}.
+
+    \vspace*{8pt}
+    \problema{} En el interior de un campo magnético horizontal, colocamos un hilo de corriente perpendicular al campo magnético y horizontal por el que van a circular \SI{8}{\ampere}. La densidad  lineal del hilo es de \SI{10}{\g\per\metre}. ¿Qué valor deberá tomar el campo magnético para que el cable levite? Realiza un esquema de los distintos elementos en el que representes la dirección y el sentido de todas las fuerzas que actúan sobre el hilo.
+\end{problemas}
+
+\begin{soluciones}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[scale=.5]{solucion problema_3_1.png}
+        \caption{}
+        \label{fig:solucion problema_3_1.png}
+    \end{figure}
+\end{soluciones}
+
+
+\section{Campo magnético creado por cargas y corrientes}
+
+\subsection{Campo magnético creado por una carga puntual en movimiento}
+
+La expresión del campo magnético sería:
+
+\begin{equation*}
+    \vec{B} = \dfrac{\mu}{4\pi}\cdot\dfrac{q\cdot(\vec{v}\times\vec{u}_r)}{r^2}
+\end{equation*}
+Donde:
+\begin{itemize}
+    \item $\mu$ es la \azul{permeabilidad magnética del medio}, se suele expresar en función de la permeabilidad del vacío donde $\mu = \mu_r \cdot \mu_0$, donde $\mu_r$ es la permeabilidad relativa del medio y $\mu_0= 4\pi\cdot10^{-7}$ \si{\tesla\meter\per\ampere}
+\end{itemize}
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{magnetico_carba_puntual.png}
+    \caption{}
+    \label{fig:magnetico_carba_puntual.png}
+\end{figure}
+
+\subsection{Campo magnético creado por un elemento infinitesimal de corriente: Ley de Biot-Savart}
+
+Tanto Biot y Savart como Ampère, encontraron una expresión matemática para el campo magnético creado por un elemento infiniteismal de corriente eléctrica.
+
+Para ellos, imaginaron un trozo de hilo corriente infinitesimal $d\vec{l}$, como vemos en la figura \ref{fig:magnetico_elemento_infinitesimal.PNG}. Este trozo es recto y por tanto todos los electrones que circulan por él deben llevar la misma velocidad ($\vec{v}$). El campo magnético infiniteismal $d\vec{B}$ que se crea debido a la carga infinitesiaml $dq$, que se mueve ene l interior del hilo infinitesimal es:
+\begin{equation}
+    d\vec{B} = \dfrac{\mu}{4\pi}\cdot dq\cdot \dfrac{\vec{v}\times \vec{u}_r}{r^2}
+\end{equation}
+Si se hace el cambio de que $dq\cdot \vec{v} = I\cdot d\vec{l}$ se obtiene una expresión que depende de la intensidad de corriente $I$, que circula por el hilo llegando a lo que se conoce como \azuln{ley de Biot y Savart}
+\begin{equation}
+    \tcboxmath[opteqA]{d\vec{B} = \dfrac{\mu}{4\pi}\cdot I\cdot  \dfrac{d\vec{l}\times \vec{u}_r}{r^2}}
+\end{equation}
+De esta forma, cuando se queira determinar el campo magnético que crea en un circuito eléctrico completo, se tendrá que sumar continuamente el campo magnético creado por estos elementos infinitesimales de corriente.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.6]{magnetico_elemento_infinitesimal.PNG}
+    \caption{Las líneas de fuerza describen circunferencias centradas en el hilo conductor elemental y perpendiculares a él}
+    \label{fig:magnetico_elemento_infinitesimal.PNG}
+\end{figure}
+
+\subsection{Campo magnético creado por un hilo de corriente}
+
+Si tenemos un hilo por el que circula una corriente eléctrica (tendremos una intensidad de corriente $I$), este crea como se dijo al comienzo del tema un campo magnético a su alrededor cuyo módulo para un punto $P$ a una distancia $x$ del hilo sería:
+\begin{equation}
+    B = \dfrac{\mu}{2\pi}\cdot \dfrac{I}{x}
+\end{equation}
+
+Las líneas del campo son circunferencias centradas en el hilo que se encuentran en un plano perpendicular al mismo y su sentido viene dado por la regla de la mano derecha tal y como se aprecia en la siguiente figura.
+\begin{figure}[H]
+    \centering
+    \subfloat[]{
+        \includegraphics[scale=.7]{biot_savart.png}
+        \label{fig:biot_savart.png}
+    }
+    \subfloat[]{
+        \includegraphics[scale=.7]{campo_magnetico_intensidad.png}
+        \label{fig:campo_magnetico_intensidad.png}
+    }
+\end{figure}
+Tenemos que poner el pulgar de la mano derecha en la dirección de la corriente, el resto de los dedos nos indicarán el sentido del campo magnético.
+
+\begin{anaya}
+    \begin{problemas}
+        \problema{} Disponemos de dos hilos de corriente my largos paralelos, separados por \distancia[cm]{20}. Por uno de ellos pasa una intensidad de \intensidad[a]{1} y por el otro, de \intensidad[a]{1.2} en sentido contrario. Determina el campo magnético en el punto medio de los dos hilos.
+
+        \problema{} Por un hilo muy largo circula una corriente de \intensidad[ma]{400}. Determine el módulo del campo magnético a \distancia[cm]{1} de él.
+
+        \problema{} Colocamos dos hilos de corriente paralelos a \distancia[m]{1} de distancia, con intensidades de \intensidad[a]{2} y \intensidad[a]{1.5} en el mismo sentido. ¿En qué puntos se anula el campo magnético.
+    \end{problemas}
+\end{anaya}
+\begin{soluciones}
+    \includegraphics[scale=0.7]{problema_campo_magnetico.png}
+\end{soluciones}
+
+\subsection{Acciones entre corrientes}
+
+Tenemos dos hilos de corriente en este caso, de longitud $l$, separados ambos por una distancia $d$. El campo generado por cada uno de ellos justo donde está el otro hará que aparezca una fuerza sobre ellos.
+\begin{gather}
+    \vec{F}_{12} = I_2\cdot \vec{l}\times\vec{B}_1 \rightarrow F_{12} = l \cdot I_2 \cdot B_1\separ
+    B_1 = \dfrac{\mu}{2\pi}\;\dfrac{I_1}{d}\separ
+    \vec{F}_{12} =\dfrac{\mu}{2\pi}\;\dfrac{I_1\;I_2}{d}\;l
+\end{gather}
+¿Cómo deducimos el sentido de las fuerzas? para ello usamos la regla de la mano derecha donde:
+\begin{itemize}
+    \item Si dos corrientes paralelas circulas en el mismo sentido, aparece una fuerza de atracción.
+    \item Si dos corrientes circulan en sentido contratio aparece una fuerza de repulsión
+\end{itemize}
+\begin{figure}[H]
+    \centering
+    \subfloat[]{
+        \includegraphics[scale=.6]{acciones_corrientes.png}
+        \label{fig:acciones_corrientes.png}
+    }
+    \subfloat[]{
+        \includegraphics[scale=.6]{acciones_corrientes_b.png}
+        \label{fig:acciones_corrientes_b.png}
+    }
+    \caption{Acciones entre corrientes}    
+\end{figure}
+
+A partir de aquí, se establece la definición de amperio (\si{\ampere}): intensidad de corriente eléctrica que debe circular por dos conductores rectilíneos paralelos e indefinidos, par aque separdo a una distancia de \distancia[m]{1}, ejerzan una fuerza entre ellos de \fuerza{2e-7} por cada metro de conductor
+
+\begin{anaya}
+    \begin{problemas}
+        \problema{} Colocamos dos hilos de corriente paralelos a \distancia[m]{1}, con intensidades de \intensidad[a]{2} y \intensidad[a]{1,5}. ¿En qué puntos se anula el campo magnético?.
+
+        \problema{} Por un hilo de corriente muy largo, colocado horizontalmente, circulan \intensidad[a]{10}. ¿A qué altura se quedará levitando otro cable muy largo, colocado encima del anterior, por el que circulan \intensidad[a]{6}. \datos{} El cable tiene una densidad lineal de \SI{0.4}{\g\per\m}. Se monta un experimento para que un hilo superir se mantenga encima del hilo inferior.
+        \begin{figure}[H]
+            \centering
+            \includegraphics[scale=0.5]{14_figura.png}
+            \caption{}
+            \label{fig:14_figura.png}
+        \end{figure}
+
+        \problema{} ¿Qué fuerza por unidad de longitud experimentarán dos cables paralelos, separados por una distancia de \distancia[cm]{10}, cuyas intensidades son de \intensidad[a]{0.5} en el mismo sentido? 
+
+        \problema{} Un hilo de corriente de \distancia[m]{10} de longitud por el que circulan \intensidad[a]{2} es repelido por otro hilo, paralelo a él, con una fuerza de \fuerza{0.05} cuando están a \distancia[mm]{1} de separación. ¿Qué intensidad de corriente eléctrica circula por el otro hilo?. ¿Cuál es su sentido?
+       \end{problemas}
+\end{anaya}
+\begin{soluciones}
+    \includegraphics[scale=0.5]{14_resuelto_campo_magnetico_anaya.png}
+\end{soluciones}
+\subsection{Campo magnético creado por una espiral circular}
+
+El campo magnético creado por una espira en su centro, presenta las siguientes características:
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item $B = \dfrac{\mu}{2}\;\dfrac{I}{R}$. Siendo $I$ la intensidad de corriente y $R$ el radio de la espira.
+    \item La dirección es perpendicular al plano de la espira.
+    \item El sentido, depende del sentido de giro de la corriente, si circula en sentido anti horario, el campo sale y si circula en sentido horario el campo entra.
+          \begin{figure}[H]
+              \centering
+              \includegraphics[scale=.5]{espira_circular.png}
+              \caption{}
+              \label{fig:espira_circular.png}
+          \end{figure}
+\end{enumerate}
+
+\begin{anaya}
+    \begin{problemas}
+        \problema{} Calcula el campo magnético que crea una espira circular de \distancia[cm]{5} de dia´metro, en su centro, si por ella circula la intensidad de corriente de \intensidad[ma]{200}
+        \problema{} Calcula el campo magnético que crea un hilo de corriente rectilíneo a \distancia[cm]{2} de distancia, y compáralo con el que crea una espira circular de \distancia[cm]{2} de radio en su centro. La intensidad de corriente en ambos casos es de \intensidad[ma]{200}.
+    \end{problemas}
+\end{anaya}
+\begin{soluciones}
+    \includegraphics[scale=0.5]{resuelto_campo_magnetico_10.png}
+\end{soluciones}
+
+\subsection{Campo magnético creado por un solenoide}
+Una bobina o un solenoide es un hilo de corriente enrollado formando espiras orientadas en torno a un eje recto. Supongamos un solenoide de longitud $L$, con $N$ espiras por el que circula una corriente eléctrica de intensidad $I$, el campo magnético en el deje de ese solenoide vendrá dado por la expresión:
+\begin{equation}
+    B = \mu\dfrac{N\; I}{L} = \mu\cdot n\cdot I
+\end{equation}
+Siendo $n$ el número espiras por unidad de longitud es decir $n = \dfrac{N}{l}$
+\vspace*{6pt}
+\begin{anaya}
+    \begin{problemas}
+        \problema{} Un solenoide de \distancia[cm]{9} de longitud está formado por \num{600} espiras. Determina el campo magnético en su interior cuando lo recorre una intensidad de \intensidad[ma]{200}.
+        \problema{} Una bobina de espiras apretadas tiene una longitud de \distancia[cm]{5}, y es atravesada por uan intensidad de $I =\intensidad[a]{0,05} $ que produce en su interior un campo magnético $B = \magnetico[t]{1,9e-3}$. ¿Cuántas espieras forman la bobina? 
+    \end{problemas}
+\end{anaya}
+\begin{soluciones}
+    \includegraphics[scale=0.5]{13_resuelto_campo_magnetico_anaya}
+\end{soluciones}
+
+\subsection{Campo magnético creado por un toroide}
+
+Podemos ver un toroide como una bobina que hemos plagado en forma de circunferencia. El campo magnético en el eje de dicho toroide vendría dado por la expresión:
+\begin{equation}
+    B = \mu\; \dfrac{N\ I}{2\pi\ R}
+\end{equation}
+Sidndo $\bm{R}$ el radio de la circunferencia, $\bm{N}$ el número de espiras por el que circula una corriente $\bm{I}$
+\vspace*{6pt}
+\begin{anaya}
+    \begin{problemas}
+        \problema{} Determina el campo magnético creado por solenoide toroidal de \num{1000} espiras, y un radio de \distancia[cm]{2}, cuando es recorrido por \intensidad[ma]{8}. Supongamos que tiene un núcleo con una permeabilidad magnética $\mu = \SI{0,004}{\newton\per\square\ampere}$
+    \end{problemas}
+\end{anaya}
+
+\newpage
+
+\section{Ejercicios Libro Bruño}
+\mybox{ Pág 117, 1} Considera dos hilos largos, paralelos, separados una distancia d, por los que circulan sendas corrientes de intensidades $I_1$ e $I_2$ ($I_1 < I_2$). Sea un segmento de longitud d, perpendicular a los dos conductores y situado entre ambos. Razona si existe algún punto en el citado segmento en el que la intensidad de campo magnético sea nula, si:
+\begin{enumerate}[label=\letraminuscula]
+    \item Las corrientes circulan en el mismo sentido
+    \item Las corrientes circulan en sentidos opuestos.
+    Si existe dicho punto
+\end{enumerate}
+¿de qué conductor estará más cerca?
+
+\vspace*{8pt}
+\mybox{ Pág 117, 4} En el sistema de referencia $(O; \ui, \uj, \uk)$, un hilo conductor colocado en la dirección del eje $OY$, tiene una intensidad de 10,0 A en el sentido positivo de dicho eje. Si existe, además, un campo magnético de intensidad $B = \magnetico[t]{2,0e-5}\ \ui$, calcula la intensidad del campo magnético resultante en los puntos $A (0, 0, 1,0)$, $C (1,0, 0, 0)$ y $D (0, 0, -1,0)$ en unidades del SI.
+
+\vspace*{8pt}
+\mybox{ Pág 117, 5} Se tienen dos conductores rectilíneos paralelos e indefinidos, separados por una distancia d. Por el conductor 1 circula una intensidad de \intensidad[a]{4.0} en el sentido indicado en la figura. a) Determina el valor y sentido de la intensidad que debe circular por el conductor 2 de forma que el campo magnético resultante en el punto $P_1$ se anule.
+b) Si la distancia que separa los conductores rectilíneos paralelos e indefinidos es $d = \distancia[m]{0.30}$, calcula la intensidad de campo magnético, B (módulo, dirección y sentido), producido por los dos conductores en el punto $P_2$, en la situación anterior.
+
+\vspace*{8pt}
+\mybox{ Pág 118, 7}  Dos hilos rectilíneos, paralelos y verticales están separados 100 cm; por el A pasa una corriente $I_A = \intensidad[a]{3,0}$  dirigida hacia fuera del plano de la figura. Determina: a) La intensidad y sentido de la corriente en el conductor C si la intensidad del campo magnético en el punto N es nula. b) La intensidad del campo magnético creado en los puntos M y P por ambas corrientes.
+
+\vspace*{8pt}
+\mybox{ Pág 118, 8} Se tienen cuatro conductores rectilíneos, paralelos, indefinidos, perpendiculares al plano del papel y que pasan por los vértices de un cuadrado de 1,0 m de lado. Si por ellos circulan
+corrientes de 2,0 A en el mismo sentido: a) Calcula la intensidad del campo magnético en el centro del cuadrado.
+b) Calcula la intensidad del campo magnético en el punto medio del lado CD. c) Repite los cálculos en el caso de que, empezando por el vértice C, las corrientes vayan alternativamente hacia
+fuera y hacia dentro del plano del papel.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.5]{magnetico_bruno_8.png}
+    \caption{}
+    \label{fig:magnetico_bruno_8.png}
+\end{figure}
+
+\vspace*{8pt}
+\mybox{ Pág 118, 9} Se tienen dos conductores rectilíneos, indefinidos, paralelos entre sí y perpendiculares al plano del papel, por los
+que circulan sendas corrientes de 5,0 A en sentido hacia el lector.a) Calcula la intensidad del campo magnético en el punto P.b) Repite el cálculo si la corriente que circula por C lo hace en sentido contrario.
+
+\vspace*{8pt}
+\mybox{ Pág 118, 10} Dos conductores rectilíneos indefinidos por los que circulan corrientes de \intensidad[a]{5,0} se cruzan perpendicularmente
+a una distancia de \distancia[m]{3,0}. Suponiendo que uno va en dirección sur-norte, con la corriente circulando hacia el norte,
+y otro en la dirección oeste-este, con la corriente circulando hacia el este, calcula la intensidad del campo en un punto situado en la posición en que se cruzan y equidistante de ambos. Si dichos conductores están a \distancia[m]{7,0} y \distancia[m]{10,0} del suelo, respectivamente, ¿cuánto vale la intensidad del campo en el suelo?
+
+\vspace*{8pt}
+\mybox{ Pág 118, 11} Se tienen tres conductores paralelos, rectilíneos, perpendiculares al plano del
+papel, de modo que sus puntos de corte por el plano del papel forman un triángulo equilátero de 1,0 m de lado. Si circulan por ellos corrientes de 3,0 A, calcula: a) La intensidad del campo magnético en el baricentro del triángulo y en el punto medio del lado AD. b) La intensidad del campo en el baricentro si las corrientes C y D cambian de
+sentido.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{magnetico_bruno_11.png}
+\end{figure}
+
+\vspace*{8pt}
+\mybox{ Pág 118, 12} En el plano $XY$ hay dos cables rectilíneos y muy largos, separados por una distancia $d$ y paralelos al eje $OX$. Por
+ambos circula una corriente, $I$, en el sentido positivo del eje $OX$. Calcula la intensidad del campo magnético en los puntos del espacio contenidos en el plano $XY$ y que:
+\begin{enumerate}
+    \item Sean equidistantes de ambos conductores.
+    \item Estén situados a una distancia $d/2$ por encima del cable superior.
+    \item Estén situados a una distancia $d/2$ por debajo del cable inferior.
+\end{enumerate}
+
+
+\vspace*{8pt}
+\mybox{ Pág 119, 13} Se tienen dos espiras de radios r1 y r2 con el mismo centro, por las que circulan sendas corrientes de valores I1 e I2.
+a) ¿Cómo tienen que estar colocadas las espiras si se desea que la intensidad del campo magnético total sea cero?
+b) ¿Cómo han de circular las corrientes en tal caso?
+c) ¿Qué relación debe existir entre ellas?
+
+\vspace*{8pt}
+\mybox{ Pág 119, 14}  Un motor de arranque tiene una bobina de 10,0 cm de longitud que está formada por 500 espiras de hilo conductor,
+siendo 1,0 cm el radio de cada una de ellas. Calcula la intensidad del campo magnético en el interior de la bobina
+cuando circula una corriente de 50 A.
+
+\vspace*{8pt}
+\mybox{ Pág 119, 17} Se tienen dos solenoides largos coaxiales, de radios r1 < r2, de valores muy próximos, por los que circulan sendas
+corrientes de valores I1 e I2 en el mismo sentido. Los correspondientes números de espiras por unidad de longitud
+son n1 y n2. Calcula la intensidad del campo:
+
+\vspace*{8pt}
+\mybox{ Pág 119, 18} Una partícula con carga q y masa m penetra con velocidad v en un campo magnético uniforme de intensidad B;
+¿qué fuerza actúa sobre la partícula? Demuestra que el trabajo efectuado por dicha fuerza es nulo y obtén el radio
+de la trayectoria circular que la partícula describe en el caso en que v y B sean perpendiculares
+
+\vspace*{8pt}
+\mybox{ Pág 119, 19} Se sabe que en una zona determinada existen un campo eléctrico de intensidad E y un campo magnético de intensidad
+B. Una partícula con carga q entra en dicha región con velocidad v, perpendicular a B y se observa que no
+sufre desviación alguna. Contesta razonadamente las siguientes preguntas:
+a) ¿Qué relación existe entre los vectores E, B y v?
+b) ¿Cuál es la relación entre los módulos de los tres vectores?
+
+\vspace*{8pt}
+\mybox{ Pág 119, 20} En una región del espacio existe un campo magnético uniforme dirigido en el sentido negativo del eje Z. Indica
+mediante un esquema la dirección y el sentido de la fuerza que actúa sobre una carga en los siguientes casos:
+a) La carga es positiva y se mueve en el sentido positivo del eje Z.
+b) La carga es negativa y se mueve en el sentido positivo del eje X.
+
+\vspace*{8pt}
+\mybox{ Pág 119, 21} Una partícula cargada penetra con velocidad v en una región en la
+que existe un campo magnético de intensidad B. Determina la expresión
+de la fuerza ejercida en los siguientes casos:
+a) La carga es negativa, la velocidad es v = v0 j, y la intensidad del
+campo magnético es B = -B0 k.
+b) La carga es positiva, la velocidad es v = v0 (j + k), y la intensidad
+del campo magnético es B = B0 j.
+
+\vspace*{8pt}
+\mybox{ Pág 119, 22} Responde a las siguientes preguntas:
+a) Un haz de electrones atraviesa una región del espacio sin desviarse; ¿se puede afirmar que en esa región no
+hay campo magnético? De existir, ¿cómo tiene que ser?
+b) En una región existe un campo magnético uniforme dirigido verticalmente hacia abajo. Se disparan dos protones
+horizontalmente en sentidos opuestos. Razona qué trayectorias describen, en qué plano están y en qué sentidos
+tienen sus movimientos.
+
+\vspace*{8pt}
+\mybox{ Pág 119, 22} Un electrón se dirige con velocidad $v = \velocidad[ms]{8,0e7}$ hacia un conductor rectilíneo por el que circula una corriente ascendente de $I = \intensidad[a]{2,0}2,0$. Determina la fuerza magnética que el conductor ejerce sobre el electrón cuando este se
+encuentra a \distancia[m]{2} del conductor.
+
+\vspace*{8pt}
+\mybox{ Pág 120, 25} Por un hilo conductor rectilíneo y de gran longitud circula una corriente de 12 A. El hilo define el eje Z de coordenadas
+y la corriente fluye en sentido positivo. Un electrón se encuentra en el eje Y a una distancia del hilo de 1,0 cm.
+Calcula el vector aceleración instantánea que experimentaría dicho electrón si:
+a) Se encuentra en reposo.
+b) Su velocidad es de 1,0 m s-1 según el sentido positivo del eje Y.
+c) Su velocidad es de 1,0 m s-1 según la dirección positiva del eje Z.
+d) Su velocidad es de 1,0 m s-1 según la dirección negativa del eje X.
+
+\vspace*{8pt}
+\mybox{ Pág 120, 26} Una partícula de carga q = 3,2 · 10-19 C se desplaza con una velocidad v = 2,0i + 4,0j + 1,0 k m s-1 por una región
+en la que existe un campo magnético de intensidad B = 2,0i + 4,0j + 1,0k T y un campo eléctrico de intensidad E
+= 4,0i - 1,0j - 2,0k N C-1.
+a) ¿Cuál es la fuerza total ejercida sobre la partícula?
+b) ¿Y si la partícula tuviera una velocidad -v?
+
+\vspace*{8pt}
+\mybox{ Pág 120, 27} Un electrón penetra perpendicularmente en un campo magnético uniforme de intensidad B = 0,020 T con
+velocidad v0 = 1,0 · 105 m s-1. Deduce la trayectoria que describe y el tiempo (periodo) que tarda en recorrerla.
+
+\vspace*{8pt}
+\mybox{ Pág 120, 28} Se aceleran una partícula q y un protón mediante una diferencia de potencial $\Delta V$ y penetran perpendicularmente
+en un campo magnético uniforme de intensidad B. Determina:
+a) La relación existente entre las energías cinéticas con que entran la partícula q y el protón en el campo magnético.
+b) La relación que existe entre los radios de sus respectivas trayectorias.
+
+\vspace*{8pt}
+\mybox{ Pág 120, 29} Un electrón con una energía cinética de 1,0 eV recorre una órbita circular plana y horizontal dentro de un campo
+magnético uniforme cuya intensidad vale 1,0 · 10-4 T, dirigido perpendicularmente a la misma y de arriba hacia abajo.
+a) Averigua el radio de la órbita del electrón.
+b) Halla el periodo del movimiento.
+
+\vspace*{8pt}
+\mybox{ Pág 120, 30} En una región donde hay un campo eléctrico de intensidad E = 1 000 k (V m-1)
+junto a un campo magnético cuya intensidad vale B = 0,50 j (T) penetra un
+protón perpendicularmente
+a ambos sin desviarse. Determina el valor de la
+velocidad, v0, del protón.
+
+\vspace*{8pt}
+\mybox{ Pág 120, 31} En una cámara de ionización se inyecta hidrógeno y se obtienen iones H+2
+que, posteriormente, se aceleran mediante
+una diferencia de potencial $\Delta V$ y penetran en un campo magnético uniforme de intensidad B perpendicular
+a la velocidad de los iones, v0.
+a) Averigua el sentido del vector intensidad de campo, B, si el detector de los iones está a la derecha de la cámara
+de ionización.
+b) Si el detector está a 20 cm del punto de salida de los iones, calcula la diferencia de potencial, $\Delta V$, que se debe
+aplicar a los iones para que lleguen al detector.
+Datos: B = 0,080 T; masa del ion H+2
+, m = 3,34 · 10-27 kg
+
+\vspace*{8pt}
+\mybox{ Pág 120, 32} electrón se mueve por una órbita circular de 0,50 m de radio, perpendicular a un campo magnético uniforme de
+intensidad 2,5 mT. Determina:
+a) La velocidad angular del electrón.
+b) El periodo del movimiento.
+c) La energía que posee, en MeV.
+
+\vspace*{8pt}
+\mybox{ Pág 120, 33} Un protón se desplaza siguiendo una trayectoria circular en un campo magnético uniforme con una energía cinética
+de 1,5 MeV. Halla la energía cinética que posee:
+• Un deuterón.
+• Una partícula q.
+Considera que ambas partículas describen la misma trayectoria que el protón.
+
+\vspace*{8pt}
+\mybox{ Pág 120, 34} Un electrón de 1,0 · 104 eV de energía se mueve horizontalmente y penetra en una región donde hay un campo
+eléctrico de 100 V cm-1 de intensidad dirigido verticalmente hacia abajo.
+a) Halla la magnitud y dirección del campo magnético capaz de lograr que el electrón conserve su movimiento
+horizontal en presencia de ambos campos.
+b) Si fuera un protón, ¿cómo debe ser B para conseguir el mismo resultado?
+Despréciese en ambos casos la acción de la fuerza de la gravedad.
+Datos: masa del electrón, me = 9,1 · 10-31 kg; masa del protón, mp = 1,67 · 10-27 kg; carga del electrón, q = 1,60 · 10-19 C
+
+\vspace*{8pt}
+\mybox{ Pág 120, 35} En una cámara de burbujas se observan las trayectorias de las partículas elementales 1 y 2, que es, esta última,
+un protón.
+a) Si la intensidad del campo magnético B es perpendicular al plano de las trayectorias, deduce el sentido del mismo.
+b) Si el radio de curvatura de la trayectoria de la partícula 2 es R2 = 14 cm y, por otro lado, B = 1,5 T, deduce la
+cantidad de movimiento del protón.
+78 Solucionario
+c) Si el radio de la trayectoria de la partícula 1 es R1 = 7,0 cm, deduce el signo de la carga de la partícula y la cantidad
+de movimiento de la misma.
+
+\vspace*{8pt}
+\mybox{ Pág 121, 36} Por un conductor de 0,12 m de longitud, orientado según el eje Y, circula una corriente de 3,0 A dirigida en el sentido
+positivo de dicho eje. Si se coloca el conductor dentro de un campo magnético uniforme de intensidad 0,040 T
+dirigido en el sentido positivo del eje Z, calcula:
+a) La fuerza que se ejerce sobre el conductor.
+b) Lo mismo si el campo magnético se orienta en el sentido positivo del eje X.
+c) La fuerza cuando el campo es paralelo al plano XY y forma con el eje X un ángulo de 30°.
+
+\vspace*{8pt}
+\mybox{ Pág 121, 37} Un conductor de 0,20 m situado en un campo magnético de intensidad B = 0,50 T forma un ángulo $\phi = \ang{45}$ con el
+campo. Si pasa por el conductor una corriente de 3,0 A:
+a) Calcula la fuerza que actúa sobre el conductor.
+b) Representa la variación de la fuerza en función del ángulo si este varía de 0° a 90°.
+
+\vspace*{8pt}
+\mybox{ Pág 121, 38} Por un conductor de 0,50 m de longitud situado en el eje OY pasa una corriente
+de 1,0 A en el sentido positivo del eje. Si el conductor está dentro de
+un campo magnético de intensidad B = 0,010 i + 0,030 k (T), calcula la fuerza
+que actúa sobre el conductor.
+
+\vspace*{8pt}
+\mybox{ Pág 121, 39} En el interior de un solenoide hay un campo magnético uniforme de intensidad B = 0,60 T. Calcula:
+a) La fuerza que ejerce el solenoide sobre un conductor de 30 cm, situado en su interior y paralelo a su eje, por el
+que pasan 4,0 A de corriente.
+b) La fuerza cuando el conductor forma un ángulo de 30° con el eje del solenoide.
+
+\vspace*{8pt}
+\mybox{ Pág 121, 40} Dos conductores rectilíneos, paralelos y de gran longitud, están separados por una distancia de 10 cm. Por cada
+uno de ellos circula una corriente eléctrica en el mismo sentido cuyas intensidades son I1 = 8,0 A e I2 = 2,0 A, respectivamente.
+a) Determina la expresión vectorial de la intensidad del campo magnético en el punto P, situado entre los dos
+conductores y a 4,0 cm del primero.
+b) Determina la fuerza que, por unidad de longitud, ejerce el primer conductor sobre el segundo. Para ello, haz un
+dibujo en el que figuren la fuerza y los vectores cuyo producto vectorial te permiten determinar la dirección y
+sentido de dicha fuerza. ¿La fuerza es atractiva o repulsiva?
+
+\vspace*{8pt}
+\mybox{ Pág 121, 41} Por dos conductores, A y D, rectilíneos, paralelos e indefinidos, separados por 0,12 m, circulan corrientes iguales.
+Si dichos conductores se repelen con una fuerza de 6,0 · 10-8 N m-1, determina:
+a) El sentido de la corriente en los conductores.
+b) El valor de la corriente.
+c) La fuerza que ejercen, por unidad de longitud, sobre otro conductor, C, equidistante de ambos y en el mismo
+plano, si circula por él una corriente de intensidad 0,20 A en el mismo sentido que la de A.
+
+\vspace*{8pt}
+\mybox{ Pág 121, 43} Los axones son una parte de las neuronas y transmiten los impulsos nerviosos. La corriente eléctrica que circula
+por el axón produce un campo magnético que podemos considerar igual al que produciría un hilo conductor rectilíneo
+infinitamente largo. Por dos axones paralelos circulan sendas corrientes de 0,66 · 10-6 A en el mismo sentido:
+a) Indica la dirección y el sentido del campo magnético que produce cada axón en la posición que ocupa el otro.
+Dibuja la fuerza que actúa sobre cada axón causada por la corriente que circula por el otro.
+b) Calcula el módulo de la fuerza que actúa sobre 2,0 cm del axón 2 si el módulo de la intensidad del campo magnético
+que produce el axón 1 en la posición del axón 2 es 1,1 · 10-10 T.
+
+
+\end{document}

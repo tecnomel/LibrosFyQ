@@ -1,0 +1,940 @@
+% \documentclass{article}
+% \usepackage[utf8]{inputenc}
+% \usepackage[spanish,es-noquoting]{babel}
+% \usepackage[top=2.5cm, left=2.5cm, right=2.5cm, bottom=2.8cm]{geometry}
+% \usepackage{amsfonts}
+% \usepackage{amssymb}
+% \usepackage{amsmath}
+% \usepackage{amsthm} %añade funcionalidades theorema proof
+% \usepackage{enumitem} % paquete para listas y cambiar la etiqueta
+% \usepackage{tabularray} % para tablas
+% %\UseTblrLibrary{amsmath} % para poner fórmulas en las tablas
+% \usepackage{bm} % Para poner negrita en fórmulas
+% \usepackage{chemformula}
+% \usepackage{elements}
+% \usepackage{float} % para poner la gráfica donde considere
+% \usepackage{varwidth} % Se necesita para algunos tcolorbox
+% \usepackage{hyperref}
+% \hypersetup{%
+%     colorlinks=true,
+%     linkcolor = darkblue
+%     %urlcolor=myOrange3
+% }
+% \usepackage{xparse} 
+% \usepackage{pdflscape}
+% \usepackage{setspace} % Para establecer el espacio , se hace con \spacing{1.2}
+% \usepackage{paracol}
+% \usepackage{lewis}
+% \usepackage[normalem]{ulem}
+% \usepackage{soul}
+% \usepackage{soulutf8}
+% \usepackage{chemfig}
+% \usepackage{comment}
+% \usepackage{xstring}% Necesario para ifEqcases
+% \usepackage{cancel}
+% \usepackage{multicol}
+% \usepackage[spanish=mexican]{csquotes} %para las comillas
+% %\useackage{epsfig} %para pasar a eps a pdf
+% \usepackage{upgreek}
+% \usepackage{mathpazo}
+% \usepackage{euler}
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% % TIKZ y librería
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% \usepackage{tikz}
+% \usetikzlibrary{matrix,arrows, positioning,shadows,shadings,backgrounds,
+% calc, shapes, tikzmark}
+
+% \UseTblrLibrary{siunitx}
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% \usepackage{mathtools} % lo he cargado para que me de acceso a rcases
+% \usepackage{siunitx} 
+
+% \graphicspath{{images/}}
+
+% \usepackage{subfig} %para poner varias imágenes juntas con subfloat
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% % Para las listas
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% \newcommand{\cnumero}[2]{\tikz[baseline=(myanchor.base)]
+% \node[minimum size=0.2cm,circle,
+% inner sep=1pt,draw, #2,thick,fill=#2] (myanchor)
+% {\color{white}\bfseries\fontsize{8}{8}#1};}
+
+% \newcommand*{\itembolasazules}[1]{\protect\cnumero{#1}{azulF}}
+% \newcommand*{\itembolascolor}[2]{\protect\cnumero{#1}{#2}}
+% \newcommand*{\numberballgreen}{\protect\cnumero{\arabic*}{mygreen}}
+% \newcommand*{\numberballblue}{\protect\cnumero{\arabic*}{blue}}
+% \newcommand*{\numberballred}{\protect\cnumero{\arabic*}{red}}
+
+% \newcommand*{\numberballmDarkTeal}{\protect\cnumero{\arabic*}{mDarkTeal}}
+% \newcommand*{\numberballmDarkBrown}{\protect\cnumero{\arabic*}{mDarkBrown}}
+% \newcommand*{\numberballmLightBrown}{\protect\cnumero{\arabic*}{mLightBrown}}
+% \newcommand*{\numberballmLightGreen}{\protect\cnumero{\arabic*}{mLightGreen}}
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% % Mis colores
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% \usepackage{xcolor} % es necesario cargar el paquete este de color. 
+% \input{miscolores.tex}
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% % TCOLORBOX CAJAS
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% \usepackage[breakable, theorems]{tcolorbox}
+% \tcbuselibrary{skins}
+
+% \tcbset{opteqA/.style={ %
+% tcbox % se aplica a tcbox , importante
+% raise base,
+% nobeforeafter,
+% extrude by=-1mm,
+% colback=white,
+% colframe=red}}
+
+% \newtcbox{\xmybox}[1][green]{on line,
+% arc=7pt,colback=#1!10!white,colframe=#1!50!black,
+% before upper={\rule[1pt]{0pt}{10pt}},boxrule=1pt,
+% boxsep=0pt,left=6pt,right=6pt,top=2pt,bottom=2pt}
+
+% \newtcolorbox{impt}[1][]{breakable,
+% enhanced,
+%         left=8mm,
+%         right=8mm,
+%         boxrule=0.8pt,
+%         colback=red!5!white,
+%         colframe=red!75!black,fonttitle=\bfseries,
+% fonttitle=\bfseries,
+% center title,
+% title={},
+% lifted shadow={1mm}{-2mm}{3mm}{0.1mm}{black!50!white},
+% leftrule=1.5mm,
+% width=0.8\textwidth
+% #1    
+% }
+
+% \newtcolorbox{solucion}[1][]{enhanced,breakable,before skip=2mm,after skip=2mm,
+% colback=black!1,colbacktitle=blue!80, colframe=blue!90,boxrule=0.2mm,
+% attach boxed title to top left={xshift=1cm,yshift*=1mm-\tcboxedtitleheight},
+% varwidth boxed title*=-3cm,
+% boxed title style={frame code={
+% \path[fill=tcbcolback!30!black]
+% ([yshift=-1mm,xshift=-1mm]frame.north west)
+% arc[start angle=0,end angle=180,radius=1mm]
+% ([yshift=-1mm,xshift=1mm]frame.north east)
+% arc[start angle=180,end angle=0,radius=1mm];
+% \path[left color=tcbcolback!60!black,right color=tcbcolback!60!black,
+% middle color=tcbcolback!80!black]
+% ([xshift=-2mm]frame.north west) -- ([xshift=2mm]frame.north east)
+% [rounded corners=1mm]-- ([xshift=1mm,yshift=-1mm]frame.north east)
+% -- (frame.south east) -- (frame.south west)
+% -- ([xshift=-1mm,yshift=-1mm]frame.north west)
+% [sharp corners]-- cycle;
+% },interior engine=empty,
+% },
+% fonttitle=\bfseries,
+% title=Solución,
+% #1}
+% %title={#2},#1}
+
+% \newtcolorbox[auto counter,number within=section]{problemas}[1][]{colback=orange!1!white,colframe=orange!75!black, breakable, title=Problemas}
+
+% \newtcbox{\xmyboxorange}[1][orange]{on line,
+% arc=7pt,colback=#1!10!white,colframe=#1!50!black,
+% before upper={\rule[1pt]{0pt}{10pt}},boxrule=1pt,
+% boxsep=0pt,left=6pt,right=6pt,top=2pt,bottom=2pt}
+
+% \newtcolorbox{ejemplo}[1][]{enhanced,breakable,before skip=2mm,after skip=2mm,
+% colback=black!1,colbacktitle=green!65!black, colframe=green!65!black,boxrule=0.2mm,
+% attach boxed title to top left={xshift=1cm,yshift*=1mm-\tcboxedtitleheight},
+% varwidth boxed title*=-3cm,
+% boxed title style={frame code={
+% \path[fill=tcbcolback!30!black]
+% ([yshift=-1mm,xshift=-1mm]frame.north west)
+% arc[start angle=0,end angle=180,radius=1mm]
+% ([yshift=-1mm,xshift=1mm]frame.north east)
+% arc[start angle=180,end angle=0,radius=1mm];
+% \path[left color=tcbcolback!60!black,right color=tcbcolback!60!black,
+% middle color=tcbcolback!80!black]
+% ([xshift=-2mm]frame.north west) -- ([xshift=2mm]frame.north east)
+% [rounded corners=1mm]-- ([xshift=1mm,yshift=-1mm]frame.north east)
+% -- (frame.south east) -- (frame.south west)
+% -- ([xshift=-1mm,yshift=-1mm]frame.north west)
+% [sharp corners]-- cycle;
+% },interior engine=empty,
+% },
+% fonttitle=\bfseries,
+% before title={\stepcounter{ejemplo}},
+% title=Ejemplo~\thesection.\theejemplo,
+% #1}
+
+
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% % MIS Comandos Generales
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% \newcommand{\blueremark}[1]{%
+%     \textcolor{blue}{\texttt{\textbf{#1}}}
+%     }
+    
+% \newcommand{\rojo}[1]{\textcolor{red}{#1}}
+
+% \newcommand{\rojon}[1]{\textbf{\textcolor{red}{#1}}}
+
+% \newcommand{\azul}[1]{\textcolor{blue}{#1}}
+
+% \newcommand{\azuln}[1]{\textbf{\textcolor{blue}{#1}}}
+
+% \newcommand{\verde}[1]{\textcolor{green!50!black}{#1}}
+
+% \newcommand{\verden}[1]{\textbf{\textcolor{green!50!black}{#1}}}
+
+% \newcommand{\caja}[1]{\begin{center}%
+%     \begin{impt}%
+%         #1
+%     \end{impt}
+%     \end{center}}
+    
+% \newcommand{\separ}{\\[2mm]}
+
+% \newcounter{ejercicio}
+% \setcounter{ejercicio}{0}
+
+% \newcounter{ejemplo}
+% \setcounter{ejemplo}{0}
+
+% \newcommand{\mybox}[1]{\noindent\xmybox{\phantom{l}\textbf{\addtocounter{ejercicio}{1}\arabic{ejercicio} #1}\phantom{j}}}
+
+% \newcommand{\marcador}[1]{\colorbox{yellow}{#1}}
+
+% \newcommand{\negrita}[1]{\textbf{#1}}
+% \newcommand{\subin}[1]{\textsubscript{#1}} 
+% \newcommand{\supin}[1]{\textsuperscript{#1}}
+% \newcommand{\negsubro}[1]{\negrita{\coloruline{red}{#1}}}
+
+% \newcommand{\letramayuscula}{\Alph*)}
+% \newcommand{\letraminuscula}{\textit{\textbf{\alph*})}}
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% % PARA SUBRAYAR REquiere paquete ulem
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%5
+% \makeatletter
+%     \newcommand{\coloruline}[2]{%
+%         \newcommand\temp@reduline{\bgroup\markoverwith
+%             {\textcolor{#1}{\rule[-0.5ex]{2pt}{0.4pt}}}\ULon}%
+%         \temp@reduline{#2}%
+%     }
+
+%     \newcommand{\coloruuline}[2]{%
+%         \UL@protected\def\temp@uuline{\leavevmode \bgroup
+%             \UL@setULdepth
+%             \ifx\UL@on\UL@onin \advance\ULdepth2.8\p@\fi
+%             \markoverwith{\textcolor{#1}{\lower\ULdepth\hbox
+%                 {\kern-.03em\vbox{\hrule width.2em\kern1\p@\hrule}\kern-.03em}}}%
+%         \ULon}%
+%         \temp@uuline{#2}%
+%     }
+
+%     \newcommand{\coloruwave}[2]{%
+%         \UL@protected\def\temp@uwave{\leavevmode \bgroup
+%         \ifdim \ULdepth=\maxdimen \ULdepth 3.5\p@
+%         \else \advance\ULdepth2\p@
+%         \fi \markoverwith{\textcolor{#1}{\lower\ULdepth\hbox{\sixly \char58}}}\ULon}
+%         \font\sixly=lasy6 % does not re-load if already loaded, so no memory drain.
+%         \temp@uwave{#2}%
+%     }
+% \makeatother
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% % para hacer cancelto en rojo
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% \let\cancelorigcolor\CancelColor% Just for conveniency...
+
+% \newcommand{\CancelTo}[3][]{%
+%   \ifblank{#1}{}{%
+%     \renewcommand{\CancelColor}{#1}%
+%   }
+%   \cancelto{#2}{#3}% 
+% }
+
+
+% \newcommand{\canceltored}[2]{\CancelTo[\color{red}]{#1}{#2}}
+
+% \newcommand\cancelred[1]{\renewcommand\CancelColor{\color{red}}\cancel{#1}}
+
+
+% \newcounter{problema}
+% \setcounter{problema}{0}
+% \newcommand{\problema}[1]{\noindent\xmyboxorange{\phantom{l}\textbf{\addtocounter{problema}{1}\arabic{problema} #1}\phantom{j}}}
+
+% \newcommand{\ejercicio}[2]{\noindent\xmybox{\bfseries #1 Página #2}} %xmybox está en tcolorbox definida. Es para los ejercicos, indicando el ejercicio y la página.
+
+% %\newcommand{\mybox}[1]{\noindent\xmybox{\phantom{l}\textbf{#1}\phantom{j}}}
+
+
+% \newcommand{\solution}[1]{\textcolor{red}{\textbf{\ul{Solución:} #1}}}
+
+
+% \newcommand{\itblue}[1]{\textit{\azul{#1}}}
+
+% \newcommand{\datos}{\textbf{\ul{Datos:}}}
+% \newcommand{\ayuda}{\textbf{\ul{Ayuda:}}}
+
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% % MIS Comandos FÍSICA Y QUÍMICA
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% \newcommand{\kcoulomb}{\dfrac{1}{4\pi\varepsilon_0}}
+
+% %\newcommand{\electron}{$e^-$}
+
+% \newcommand\elec{\ch{e^-}}
+% \newcommand{\electron}{\ce{e-}}
+% \newcommand\prot{\ch{p^+}}
+% \newcommand\neut{\ch{n^0}}
+
+% \newcommand{\carga}[2][c]{
+%     \IfEqCase {#1}{
+%         {c}{\SI{#2}{\coulomb}\;}
+%         {mc}{\SI{#2}{\milli\coulomb}\;}
+%         {microc}{\SI{#2}{\micro\coulomb}\;}
+%         {nc}{\SI{#2}{\nano\coulomb}\;}
+%         {pc}{\SI{#2}{\pico\coulomb}\;}
+%     }
+% }
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% % Química
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% \newcommand{\velocidad}[2][ms]{
+%     \IfEqCase {#1}{
+%         {ms}{\SI{#2}{\m\per\s}\;}
+%         {kmh}{\SI{#2}{\kilo\m\per\s}\;}
+%         {kms}{\SI{#2}{\kilo\m\per\s}\;}
+%     }
+% }
+
+% \newcommand{\distancia}[2][m]{
+%     \IfEqCase {#1}{
+%         {m}{\SI{#2}{\m}\;}
+%         {km}{\SI{#2}{\kilo\m}\;}
+%         {cm}{\SI{#2}{\centi\m}\;}
+%         {mm}{\SI{#2}{\milli\m}\;}
+%         {dm}{\SI{#2}{\deci\m}\;}
+%         {microm}{\SI{#2}{\micro\m}\;}
+%         {nm}{\SI{#2}{\nano\m}\;}
+%     }
+% }
+
+% \newcommand{\masa}[2][g]{
+%     \IfEqCase {#1}{
+%         {g}{\SI{#2}{\g}\;}
+%         {mg}{\SI{#2}{\milli\g}\;}
+%         {kg}{\SI{#2}{\kilo\g}\;}
+%     }
+% }
+% \newcommand{\densidad}[2][gl]{
+%     \IfEqCase {#1}{
+%         {gl}{\SI{#2}{\g\per\liter}\;}
+%         {gml}{\SI{#2}{\g\per\milli\liter}\;}
+%     }
+% }
+
+% \newcommand{\energia}[2][j]{
+%     \IfEqCase {#1}{
+%         {j}{\SI{#2}{\joule}\;}
+%         {kj}{\SI{#2}{\kilo\joule}\;}
+%         {kcal}{\SI{#2}{\kilo\calorie}\;}
+%         {cal}{\SI{#2}{\calorie}\;}
+%         {jmol}{\SI{#2}{\joule\per\mole}\;}
+%         {kjmol}{\SI{#2}{\kilo\joule\per\mole}\;}
+%         {kcalmol}{\SI{#2}{\kilo\calorie\per\mole}\;}
+%         {calmol}{\SI{#2}{\calorie\per\mole}\;}
+%         {ev}{\SI{#2}{e\volt}\;}
+%     }
+% }
+
+% \newcommand{\temperatura}[2][c]{
+%     \IfEqCase {#1}{
+%         {c}{\SI{#2}{\celsius}\;}
+%         {k}{\SI{#2}{\kelvin}\;}
+%     }
+% }
+
+
+% \newcommand{\volumen}[2][l]{
+%     \IfEqCase {#1}{
+%         {l}{\SI{#2}{\liter}\;}
+%         {ml}{\SI{#2}{\milli\liter}\;}
+%         {metroscubicos}{\SI{#2}{\cubic\m}\;}
+%         {decimetroscubicos}{\SI{#2}{\cubic\deci\m}\;}
+%         {centimetroscubicos}{\SI{#2}{\cubic\centi\m}\;}
+%     }
+% }
+
+
+% \newcommand{\concentracion}[2][molar]{
+%     \IfEqCase {#1}{
+%         {molar}{\SI{#2}{\mole\per\litre}\;}
+%         {m}{\SI{#2}{\molar\;}}
+%         {gl}{\SI{#2}{\g\per\litre}\;}
+%         {mgl}{\SI{#2}{\milli\g\per\litre}\;}
+%     }
+% }
+
+% \newcommand{\resistencia}[2][o]{
+%     \IfEqCase {#1}{
+%         {o}{\SI{#2}{\ohm\;}}
+%         {mo}{\SI{#2}{\milli\ohm}\;}
+%     }
+% }
+
+% \newcommand{\magnetico}[2][t]{
+%     \IfEqCase {#1}{
+%         {t}{\SI{#2}{\tesla}\;}
+%         {mt}{\SI{#2}{\milli\tesla}\;}
+%         {g}{\SI{#2}{\gauss}\;}
+%     }
+% }
+
+% \newcommand{\intensidad}[2][a]{
+%     \IfEqCase {#1}{
+%         {a}{\SI{#2}{\ampere}\;}
+%         {ma}{\SI{#2}{\milli\ampere}\;}
+%     }
+% }
+
+% \newcommand{\eo}[3]{$\overset{^{\color{#1}#2}}{\text{\ch{#3}}}$}
+% \newcommand{\eob}[2]{$\overset{^{\color{blue}#1}}{\text{\ch{#2}}}$}
+% \newcommand{\eor}[2]{$\overset{^{\color{red}#1}}{\text{\ch{#2}}}$}
+
+
+% \newcommand{\entalpia}[1]{\Delta H_{#1}}
+
+% \newcommand{\formula}[1]{\ch{#1}}
+
+% \newcommand{\conc}[1]{[\ch{#1}]}
+
+% \newcommand{\prima}{^\prime}
+
+% \newcommand{\moles}[1]{\SI{#1}{\mole}}
+
+% \newcommand{\epgravitatoria}{-G\cdot \dfrac{M\cdot m}{r}}
+% \newcommand{\potencialgravitatorio}{-G\cdot \dfrac{M}{r}}
+
+% \newcommand{\gravitacion}{\SI{6.67e-11}{\newton\square\metre\per\square\kilogram}}
+
+% \newcommand{\aceleracion}[1]{\SI{#1}{\m\per\square\s}}
+
+% \newcommand{\fuerza}[1]{\SI{#1}{\newton}}
+
+% \newcommand{\ctecoulomb}{K = \SI{9e9}{\newton\square\metre\per\square\coulomb}}
+
+% \newcommand{\ui}{\;\vec{i}\;} % Vector unitario
+% \newcommand{\uj}{\;\vec{j}\;} % Vector unitario
+% \newcommand{\uk}{\;\vec{k}\;} % Vector unitario
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% % Unidades SIUNIX
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% \DeclareSIUnit\cv{CV}
+% \DeclareSIUnit\kilopondio{kp}
+% \DeclareSIUnit\dina{din}
+% \DeclareSIUnit\atmospher{atm}
+% \DeclareSIUnit\calorie{cal}
+% \DeclareSIUnit\erg{erg}
+% \DeclareSIUnit\kwh{\kilo\watt\hour}
+% \DeclareSIUnit\kilojoule{\kilo\joule}
+% \DeclareSIUnit\uma{u}
+% %\DeclareSIUnit\mol{mol}
+% \DeclareSIUnit\mmhg{mmHg}
+% \DeclareSIUnit{\molar}{M}
+% \DeclareSIUnit\gauss{G}
+% \DeclareSIUnit\gauss{G} % lo debo declarar al inicio del coumento para que funcione, no lo entiendo.
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% % Encabezados
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
+% \usepackage{fancyhdr}
+%     \setlength{\headheight}{43.00pt}
+%     \pagestyle{fancy}
+%     \fancyhf{}
+%     \chead{}
+%     \rhead{\includegraphics[scale=0.15]{logojoseconde_b.jpg}}
+%     \lhead{Dpto. Física y Química\vspace*{0.3pt}}
+%     %\rfoot{Página \azuln{\thepage}\ de \azuln{\pageref{LastPage}}}
+%     \cfoot{\azuln{\thepage}}
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% % Cambiar los estilos de las secciones
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% \usepackage{caption}
+
+% \DeclareCaptionFont{blue}{\color{blue}}
+% \captionsetup{labelformat=parens, labelfont={bf,blue}}
+
+
+% \usepackage{titlesec}
+
+% \titleformat{\section}
+%     {\normalfont\Large\sffamily\bfseries\color{darkblue}}
+%     {\tcbox[colback=darkblue, colframe=darkblue, coltext=blue!1, on line, boxsep=0pt, left=4pt, right=4pt, top=4pt, bottom=4pt]{\thesection}}{0.5em}{}
+
+
+
+
+% \titleformat{\subsection}
+%     {\normalfont\large\sffamily\bfseries\color{darkblue!80}}
+%     {\hspace{2mm}\tcbox[colback=darkblue!70, colframe=darkblue, coltext=blue!1, on line, boxsep=0pt, left=4pt, right=4pt, top=4pt, bottom=4pt]{\thesubsection}}{0.5em}{}
+
+% \sisetup{%
+%     %alsoload = synchem,
+%     detect-family,%
+%     per-mode = fraction,
+%     %per-mode = symbol-or-fraction,
+%     output-decimal-marker = {,},
+%     inter-unit-product = \cdot,
+%     exponent-product = \cdot    
+% }
+
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% % Cambiar Encabezado
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% \usepackage{lastpage} %Se necesita para la última página.
+% \usepackage{fancyhdr}
+%     \setlength{\headheight}{43.00pt}
+%     \pagestyle{fancy}
+%     \fancyhf{}
+%     \chead{\negrita{UD 5: Movimiento Ondulatorio. EvAU}\vspace*{0.3pt}}
+%     \rhead{\includegraphics[scale=0.15]{logojoseconde_b.jpg}}
+%     \lhead{Dpto. Física y Química\vspace*{0.3pt}}
+%     %\cfoot{Página \azuln{\thepage}\ de \azuln{\pageref{LastPage}}}
+%     \rfoot{\azuln{\thepage}\ de \azuln{\pageref{LastPage}}}
+    
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% % Para poner el título
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% \title{\textbf{\Huge{UD 5: Movimiento Ondulatorio. EvAU}}}
+% \author{IES José Conde García}
+% \date{}
+
+% \usepackage{comment}
+% \includecomment{anaya}
+% %\excludecomment{anaya}
+% \includecomment{bruno}
+% \excludecomment{comentario}
+% %\includecomment{comentario}
+% \includecomment{soluciones}
+% %\excludecomment{soluciones}
+% \includecomment{enunciados}
+% \excludecomment{enunciados}
+
+
+% \begin{document}
+
+
+% \spacing{1.2}
+
+% \spacing{1.3}
+
+
+\section{Problemas EvAU}
+
+\subsection{Movimiento Ondulatorio}
+
+\mybox{} Calcular para el instante \(t = \dfrac{T}{4}\)  la elongación de un punto cuya distancia a un foco emisor de ondas es \(x = \dfrac{\lambda}{4}\)  sabiendo que la amplitud de la vibración es \distancia[cm]{2}  y que la onda se desplaza de izquierda a derecha. ¿Y si viaja en sentido contrario?
+
+\mybox{} ¿Puede el índice de refracción absoluto de un medio transparente tener un valor menor que la unidad? ¿Puede la longitud de onda de una luz monocromática ser mayor en el agua que en el vacío? Razona las respuestas.
+\begin{soluciones}
+    \begin{solucion}
+         El índice de refracción de un medio es igual al cociente entre la velocidad de la luz en el vacío y la velocidad de la luz en ese medio según la expresión:
+         \begin{equation*}
+            n = \dfrac{c}{v}
+         \end{equation*}
+         Para que el índice de refracción del medio sea menor que la unidad, la velocidad en ese medio debería ser mayor que la de la luz en el vacío. Como esto es imposible, no puede haber ningún medio con un índice de refracción menor que la unidad.
+
+         La frecuencia no cambia al pasar la luz de un medio a otro. Como la velocidad de la luz en cualquier medio siempre es menor que en el vacío la longitud de onda en ese medio también será menor que en el vacío, siendo esta segunda posibilidad también imposible.
+         \begin{gather*}
+            c = \dfrac{\lambda}{T} \longrightarrow c = \lambda\ \nu  
+         \end{gather*}
+    \end{solucion}
+\end{soluciones}
+
+\mybox{} En un experimento de refracción de luz hacemos que un haz que viaja por vidrio (\(n=1.5\)) llegue a la frontera de separación con el aire (\(n=1\)) a distintos ángulos de incidencia (en grados). Copia la siguiente tabla en tu cuadernillo de examen, completa las casillas que puedas y explica por qué alguna(s) tienen que quedarse en blanco.
+
+\begin{table}[H]
+    \centering
+    \begin{tblr}{|c|c|c|c|c|c|}
+        \hline
+        $\theta$ incidente & & 25 & 35 & 45 & 55 \\
+        \hline
+        $\theta$ refractado & 6.6 & & & & \\
+        \hline
+    \end{tblr}
+\end{table}
+
+
+\mybox{} Una fuente situada en el origen de coordenadas (\(x_1=0\)) genera ondas armónicas que se propagan con una velocidad de \velocidad[ms]{10}  en la dirección del eje \(X\) positivo. Las ondas tienen amplitud \distancia[cm]{20} y frecuencia \(\nu = \SI{5}{\hertz} \). El desfase inicial es nulo.
+\begin{enumerate}[label=\letraminuscula]
+    \item  Determina la frecuencia angular y el número de ondas de la fuente.
+    \item Escribe la función de onda y el valor que tiene en el punto \(x=\distancia[m]{10}\) cuando \(t = \SI{0.975}{\s}\).
+    \item ¿En qué posición (\(x_2\) ) podríamos colocar una segunda fuente idéntica y en fase con la primera para que la interferencia de ambas en este punto x=10 m fuese completamente destructiva? ¿Y totalmente constructiva? Justifica la respuesta.
+\end{enumerate}
+\ayuda{}:
+\begin{equation}
+    \sen \alpha + \sen \beta = 2\ \sen \dfrac{\alpha + \beta}{2}\ \cos \dfrac{\alpha - \beta}{2}
+\end{equation}
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=.45]{onda_EvAU_4.PNG}
+            %\caption{}
+            %\label{fig:}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+\mybox{} Tres rayos de luz llegan desde el agua (\(n=1.33\)) a la superficie de plástico transparente del recipiente que la contiene. A partir de los datos conocidos indicados en el esquema a) Determina el índice de refracción del plástico b) Elabora una tabla con todos los ángulos de incidencia y refracción del experimento.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.3]{ondulatorio_EvAU_4.png}
+    %\caption{}
+    %\label{fig:}
+\end{figure}
+
+
+% \mybox{} Dos ondas electromagnéticas de igual longitud de onda \(\lambda = \distancia[nm]{600}\) igual amplitud \(E_0 = \SI{500}{\volt\per\m} \)  se propagan en el vacío en la misma dirección y sentido, pero están desfasadas \ang{90}  entre sí. Calcular: a) ¿Cuál es su frecuencia, su frecuencia angular, su periodo y su número de ondas? b) Escribir la ecuación de onda resultante de su interferencia. c) ¿Cuál es el desfase entre dos puntos separados por una distancia de \distancia[m]{200}? Velocidad de la luz en el vacío = \velocidad[ms]{3e8}.
+% \ayuda{}:
+% \begin{equation}
+%     \sen \alpha + \sen \beta = 2\ \sen \dfrac{\alpha + \beta}{2}\ \cos \dfrac{\alpha - \beta}{2}
+% \end{equation}
+
+\mybox{} En una práctica de laboratorio observamos que un rayo de luz viaja desde el fondo de una cubeta llena de líquido hacia la superficie, y cuando la alcanza se refleja hacia la masa líquida con el mismo ángulo \(\theta\) con el que incidió sin que haya luz alguna que se transmita en el aire situado por encima (ver figura). a) ¿Qué nombre recibe este fenómeno? ¿Cuál es su explicación? b) Si el índice de refracción del líquido de la cubeta es \num{1.33}, ¿a partir de qué valor del ángulo de incidencia se produce el fenómeno?
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.75]{ondulatorio_EvAU_6.png}
+    %\caption{}
+    %\label{fig:}
+\end{figure}
+
+\mybox{} Consideramos una onda viajera transversal de amplitud \SI{4}{\centi\metre} y periodo \SI{0.02}{\s} que se propaga a \velocidad[ms]{40}  en una cuerda tensa en la dirección y sentido positivo del eje \(x\). En el instante \(t=0\) la elongación del punto \(x=0\) es \(y=2\) \unit{\centi\metre} . a) Calcular los parámetros de la onda y escribir su ecuación. b) ¿Cuál es la velocidad vertical del punto \(x=0\) en el instante \(t = 0\)? c) ¿Cuál es la diferencia de fase entre \(x=\distancia[m]{0}\) y \(x=\distancia[m]{0.20}\)?
+
+\mybox{} Se hacen pasar haces luminosos con distintos ángulos de incidencia a través de una lámina de metacrilato cuyo índice de refracción queremos medir. Los ángulos de incidencia \(i\) y los ángulos de refracción \(r\) están dados en la siguiente tabla (todos los valores en grados).
+\begin{enumerate}[label=\letraminuscula]
+    \item Enunciar y explicar brevemente la ley de Snell.
+    \item Calcular el índice de refracción de la lámina de metacrilato a partir de los datos de la tabla.
+\end{enumerate}
+\begin{table}[H]
+    \centering
+    \begin{tblr}{|c|c|}
+        \hline
+        \SetRow{gray!20}i & r \\
+        \hline
+        5.5&3.5  \\
+        \hline
+        15.0& 10.0 \\
+        \hline
+        25.4& 17.0 \\
+        \hline
+        40.0& 25.5 \\
+        \hline
+    \end{tblr}
+\end{table}
+
+\mybox{} (a) Explicar brevemente el concepto de interferencia en las ondas. (b) En las figuras siguientes se presentan tres casos de interferencia de dos ondas de igual frecuencia. Indicar cuál de ellos corresponde a interferencia constructiva y cuál a interferencia destructiva.
+
+
+\begin{soluciones}
+    \begin{solucion}
+        \marcador{Poner figura}
+
+        Dos o varias ondas interfieren cuando se propagan por la misma región en el espacio en un mismo instante. En cada punto la onda tendrá la elongación que será la suma de las elongaciones de cada una de las ondas individuales si no hubiera interferencia. Después de la interferencia cada onda sigue su camino como si no hubiera habido interferencia.
+
+        La interferencia es destructiva cuando en un mismo punto dos ondas están en oposición de fase, como ocurre en el ejemplo 1. En este caso las ondas se anulan.
+
+        La interferencia es constructiva cuando las ondas llegan a un punto en igualdad de fase, como ocurre en el ejemplo 3. La onda tendrá una amplitud que será la suma de las amplitudes de las ondas que interfieren.
+    \end{solucion}
+\end{soluciones}
+
+\mybox{} Un rayo de luz se propaga en el interior de un diamante. ¿Cuál es el mayor valor posible para el ángulo de incidencia i mostrado en la figura de manera que no haya rayo refractado hacia el exterior? Explicar razonadamente. \datos{} el índice de refracción del diamante es \num{2.43}.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.75]{ondulatorio_EvAU_10.png}
+    %\caption{}
+    %\label{fig:}
+\end{figure}
+
+
+\mybox{} Un rayo de luz que se propaga por un líquido de índice de refracción \(n_1 = 1.63\) se refracta al llegar a la base de la cubeta que lo contiene con un ángulo de \(r=\ang{42}\). Si el índice de refracción del vidrio de la cubeta es \(n_2 = 1.52\), ¿cuál es el ángulo de incidencia \(i\)? ¿Es mayor o menor que el ángulo de refracción? ¿En qué ley nos basamos para hacer este cálculo?.
+
+\mybox{} \begin{enumerate}[label=\letraminuscula]
+    \item Explicar el concepto de ángulo límite en la refracción.
+    \item Se lanzan tres rayos de luz desde un medio de índice de refracción \num{1.33} hacia otro medio de índice de refracción igual a \num{1} (aire). Los ángulos de estos tres rayos con la normal a la superficie son: rayo A \(\theta = \ang{38}\), rayo B \(\theta = \ang{49}\) y rayo C \(\theta = \ang{60}\). ¿ Cuál o cuáles de estos rayos se transmitirán del primer al segundo medio y cuál o cuáles no?. Justificar.
+\end{enumerate}
+
+\mybox{} Una onda armónica se propaga a lo largo de una cuerda tensa está descrita por la ecuación:
+\begin{equation*}
+    y = 9\ \sen \left(0.4\ \pi\ x - 20\ \pi\ t - \dfrac{\pi}{6} \right)
+\end{equation*}
+donde y está en cm y x,t en unidades del S.I. Calcular la velocidad de propagación de la onda y la diferencia de fase entre dos puntos separados por \distancia[m]{7.5}.
+
+\mybox{}
+\begin{enumerate}[label=\letraminuscula]
+    \item Enuncia la ley de refracción.
+    \item A partir de los datos de la tabla para los ángulos de incidencia \(i\) y de refracción \(r\), calcular el índice de refracción de la lámina de vidrio de la figura.
+\end{enumerate}
+\begin{table}[H]
+    \centering
+    \begin{tblr}{|c|c|c|c|c|}
+        \hline
+        \SetColumn{gray!20}i & 16.0 & 25.5& 34.5& 45.5\\
+        \hline
+        r & 10.5 & 16.5& 22.0& 28.0 \\
+        \hline
+    \end{tblr}
+\end{table}
+
+
+
+\mybox{} Un rayo láser procedente de la parte izquierda de la figura alcanza la superficie del agua que llena parcialmente la cubeta, y se observa que se refleja sin que haya ningún rayo refractado que atraviese la superficie pasando al aire que hay encima.
+\begin{enumerate}[label=\letraminuscula]
+    \item Explicar por qué se produce este fenómeno.
+    \item ¿Tiene algo que ver en este fenómeno el ángulo \(i\) con el que incide el rayo de luz por debajo de la superficie?.
+\end{enumerate}
+\datos{}: Índice de refracción del agua \(\dfrac{4}{3}\); Índice de refracción del aire \num{1}.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.75]{ondulatorio_EvAU_15.png}
+    %\caption{}
+    %\label{fig:}
+\end{figure}
+\mybox{}
+\begin{enumerate}[label=\letraminuscula]
+    \item ¿Qué es  el índice de refracción?
+    \item Se estudia el fenómeno de la refracción en una lámina de vidrio haciendo incidir unr ayo de luz con distintos ángulos sobre la superficie. En la tabla al margen aparecen los ángulos de incidencia y los ángulos de refracción. Calcula el índice de refracción y la velocidad de la luz en este material.
+\end{enumerate}
+\datos{}: Velocidad de la Luz en el aire \(\approx\) Velocidad de la luz en el vacío \(= \velocidad[ms]{3e8}\).
+
+\mybox{} En un medio elástico se propagan simultáneamente dos ondas transversales dadas por las ecuaciones \(y_1\) y \(y_2\) siguientes (las amplitudes de ambos son longitudes, y todos los parámetros se expresan en unidades del S.I):
+\begin{equation*}
+    y_1 = 0.12\ \sen \Bigl( \dfrac{\pi\ x}{2}+ 32\ \pi\ t \Bigr) \qquad y_2 = 0.12\ \sen \Bigl( \dfrac{\pi\ x}{2}+ 32\ \pi\ t + \dfrac{\pi}{2}\Bigr)
+\end{equation*}
+\begin{enumerate}[label=\letraminuscula]
+    \item Calcular la frecuencia, la longitud de onda y la velocidad de propagación y el sentido de la propagación.
+    \item Calcular la ecuación de onda resultante de la interferencia de las dos ondas dadas.
+    \item Determinar la velocidad de vibración transversal y la aceleración del punto \(x=0\) en el instante (\(t=0\))
+\end{enumerate}
+\ayuda{}
+\begin{equation}
+    \sen \alpha + \sen \beta = 2\ \sen \dfrac{\alpha + \beta}{2}\ \cos \dfrac{\alpha - \beta}{2}
+\end{equation}
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=.6]{onda_Evau_17.png}
+            %\caption{}
+            %\label{fig:}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+\mybox{} Un silbato de ultrasonidos emite a una frecuencia de \SI{40000}{\hertz}. La velocidad de propagación en el aire es \velocidad[ms]{340}  y la longitud de onda en el agua es \num{4.40} veces más larga que en el aire. ¿Cuál es la velocidad de propagación y la longitud de onda en el agua?
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=.40]{EvAU_sonido_18.png}
+            %\caption{}
+            %\label{fig:}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+\mybox{} Un altavoz emite el siguiente sonido  \(\Uppsi(x,t) = 0.1\sen(8.3\pi\ x- 2960\pi \ t + \pi)\)  en unidades del sistema internacional. a) Determina las siguientes características de esa onda: periodo, longitud de onda, desfase y velocidad de propagación. b) ¿Qué diferencia de fase habrá entre dos puntos que están separados \distancia[m]{0.12}? c) ¿Con qué rapidez cambia la presión a \distancia[m]{0.25} de la fuente en \(t = \SI{0.5}{\milli\s}\)? ¿Cuál es la máxima velocidad con que cambia la presión en ese punto?
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=.40]{EvAU_sonido_19.png}
+            %\caption{}
+            %\label{fig:}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+\subsection{Sonido}
+
+\mybox{} Una explosión libera \energia[j]{e7} de energía en 5 s, el 50 \% de esta energía se convierte en ondas sonoras. Si el sonido se propaga formando frentes de onda esféricos. Calcula lo siguiente: a. La intensidad de la onda a 110 m del foco de la explosión. b. El nivel de intensidad sonora a dicha distancia (\(I_0 = \SI{e-12}{\watt\per\square\metre}\)  ).
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=.55]{EvAU_sonido_20.png}
+            %\caption{}
+            %\label{fig:}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+\mybox{} Si el nivel de presión acústica que crea un espectador de un partido de futbol en un jugador es 40 dB, ¿Qué nivel producirían 1000 espectadores a la vez, todos a la misma distancia del jugador?
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=.55]{EvAU_sonido_21.png}
+            %\caption{}
+            %\label{fig:}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+
+\mybox{} Un murciélago emite ultrasonidos de \SI{4e4}{\hertz}, que se propagan en todas direcciones a 340 m/s. (a) ¿Cuál es la longitud de onda? (b) Si la potencia de emisión es \SI{5e-4}{\watt}, ¿cuál es la intensidad a 4 m de distancia?
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=0.8]{EvAU_sonido_22.png}
+            %\caption{}
+            %\label{fig:}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+\mybox{} Un altavoz emite ondas sonoras de forma homogénea en todas direcciones. A cierta distancia del altavoz, la intensidad del sonido es \(I_0 = \SI{5e-6}{\watt\per\square\metre}\) (a) ¿Cuál es el nivel de intensidad sonora que corresponde a dicha distancia? (b) ¿Qué nivel de intensidad sonora registraríamos si en vez de uno solo, hubiese cuatro altavoces iguales a la misma distancia? Referencia de intensidad \(I_0 = \SI{e-12}{\watt\per\square\metre}\)   
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=.6]{EvAU_sonido_23.png}
+            %\caption{}
+            %\label{fig:}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+\mybox{} El nivel de intensidad sonora de la sirena de una fábrica registrado en un punto de las instalaciones es de 88 dB. ¿Qué nivel de intensidad sonora se registrará en ese mismo lugar si hubiese cuatro sirenas iguales funcionando simultáneamente, todas ellas a la misma distancia? Referencia de intensidad \(I_0 = \SI{e-12}{\watt\per\square\metre}\)
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=.6]{EvAU_sonido_24.png}
+            %\caption{}
+            %\label{fig:}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+% ? Debería ponerlo \subsubsection{Comunidad de Madrid}
+
+%? \mybox{} Dos altavoces de \SI{60}{\watt} y  \SI{60}{\watt}  de potencia están situados, respectivamente, en los puntos \((0, 0, 0)\) y \((4, 0, 0)\) \si{\metre}. Determine:
+%? \begin{enumerate}[label=\letraminuscula]
+%?     \item El nivel de intensidad sonora en el punto \((4,3,0)\) \si{\metre} debido a cada uno de los altavoces.
+%?     \item El nivel de intensidad sonora en el punto \((4,3,0)\) \si{\metre} debido a ambos altavoces.
+%? \end{enumerate}
+%? Referencia de intensidad \(I_0 = \SI{e-12}{\watt\per\square\metre}\)
+
+%? \begin{soluciones}
+%?     \begin{solucion}
+%?          \begin{figure}[H]
+%?             \centering
+%?             \includegraphics[scale=.6]{onda_EvAU_sonido_madrid.png}
+%?             %\caption{}
+%?             %\label{fig:}
+%?          \end{figure}
+%?     \end{solucion}
+%? \end{soluciones}
+
+\subsection{Ondas electromagnéticas}
+
+\mybox{} Dos ondas electromagnéticas de igual longitud de onda = \distancia[nm]{600} e igual amplitud \(E_0 = \SI{500}{\volt\per\m}\) se propagan en el vacío en la misma dirección y sentido, pero están desfasadas \ang{90} entre sí. Calcular: a) ¿Cuál es su frecuencia, su frecuencia angular, su periodo y su número de ondas? b) Escribir la ecuación de onda resultante de su interferencia. c) ¿Cuál es el desfase entre dos puntos separados por una distancia de \distancia[m]{200}? Velocidad de la luz en el vacío \(c= \velocidad[ms]{3e8}\).
+\ayuda{}:
+\begin{equation}
+    \sen \alpha + \sen \beta = 2\ \sen \dfrac{\alpha + \beta}{2}\ \cos \dfrac{\alpha - \beta}{2}
+\end{equation}
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=.55]{onda_EvAU_25.png}
+            %\caption{}
+            %\label{fig:}
+         \end{figure}
+    \end{solucion}
+\end{soluciones}
+
+\mybox{} Una onda electromagnética se propaga en el vacío en el sentido negativo del eje \(X\) . Su longitud de onda es \distancia[m]{5.32e-7}, y el valor máximo del campo eléctrico es \SI{275}{\volt\per\m}. Se pide: (a) Determinar su frecuencia y número de ondas. Escribir la ecuación de la onda en unidades S.I. (b) Si esta onda se propagase en un medio de índice de refracción \(n = 2\), ¿cuál sería la ecuación de onda en ese medio? (Suponemos que la amplitud del campo eléctrico de la onda es la misma que en el vacío). (c) La onda de campo eléctrico máximo \SI{275}{\volt\per\m} tiene una intensidad de \SI{100}{\watt\per\square\m}. ¿Cuál será la intensidad de otra onda de igual frecuencia cuyo campo eléctrico máximo sea \SI{1100}{\volt\per\m} ? 
+
+\datos{} \(c = \velocidad[ms]{3e8}\)
+
+\begin{soluciones}
+    \begin{solucion}
+
+         \begin{figure}[H]
+            \centering
+            \includegraphics[scale=0.7]{onda_EvaU_26.png}
+            %\caption{}
+            %\label{fig:}
+         \end{figure}
+
+            \begin{figure}[H]
+               \centering
+               \includegraphics[scale=0.7]{onda_EvaU_26_b.png}
+               %\caption{}
+               %\label{fig:}
+            \end{figure}
+
+    \end{solucion}
+\end{soluciones}
+
+% \subsubsection{Comunidad de Madrid}
+
+% \mybox{} El valor del campo eléctrico asociado a una onda electromagnética que se propaga en un medio material en la dirección del eje x viene expresado por: \(E (x,t) = 4 \cos (\num{3.43e15}\ t - \num{1.52e7}\ x)\) \unit{\newton\per\coulomb}, donde todas las magnitudes están expresadas en unidades del S.I. Calcule: a) La frecuencia y la longitud de onda asociadas a la onda electromagnética. b) La velocidad de propagación de la onda y el índice de refracción del medio por el cual se propaga. Dato: Velocidad de la luz en el vacío, \(c = \velocidad[ms]{3e8}\).
+
+% \begin{soluciones}
+%     \begin{solucion}
+%          \begin{figure}[H]
+%             \centering
+%             \includegraphics[scale=.55]{onda_EvAU_27.png}
+%             %\caption{}
+%             %\label{fig:}
+%          \end{figure}
+%     \end{solucion}
+% \end{soluciones}
+
+% \end{document}
+

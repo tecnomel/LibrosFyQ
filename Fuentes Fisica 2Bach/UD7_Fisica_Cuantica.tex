@@ -1,0 +1,560 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-noquoting]{babel}
+\usepackage[top=2.5cm, left=2.5cm, right=2.5cm, bottom=2.8cm]{geometry}
+\input{paquetes.tex}
+\input{siunix.tex}
+\input{tcolorbox.tex}
+\input{comandos.tex}
+\input{comandos_quimica.tex}
+\usepackage{microtype}
+\usepackage{upgreek}
+
+
+\graphicspath{{images/}}
+
+
+    
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Mis colores
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{xcolor} % es necesario cargar el paquete este de color. 
+\input{miscolores.tex}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Cambiar Encabezado
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{lastpage} %Se necesita para la última página.
+\usepackage{fancyhdr}
+    \setlength{\headheight}{43.00pt}
+    \pagestyle{fancy}
+    \fancyhf{}
+    \chead{\negrita{UD 7: Física Cuántica}\vspace*{0.3pt}}
+    \rhead{\includegraphics[scale=0.15]{logojoseconde_b.jpg}}
+    \lhead{Dpto. Física y Química\vspace*{0.3pt}}
+    %\cfoot{Página \azuln{\thepage}\ de \azuln{\pageref{LastPage}}}
+    \rfoot{\azuln{\thepage}\ de \azuln{\pageref{LastPage}}}
+    
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Para poner el título
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\title{\textbf{\Huge{UD 7: Física Cuántica}}}
+\author{IES José Conde García}
+\date{}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Cambiar los estilos de las secciones
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\usepackage{caption}
+
+
+\DeclareCaptionFont{blue}{\color{blue}}
+\captionsetup{labelformat=parens, labelfont={bf,blue}}
+
+
+\usepackage{titlesec}
+
+
+\titleformat{\section}
+    {\normalfont\Large\sffamily\bfseries\color{darkblue}}
+    {\tcbox[colback=darkblue, colframe=darkblue, coltext=blue!1, on line, boxsep=0pt, left=4pt, right=4pt, top=4pt, bottom=4pt]{\thesection}}{0.5em}{}
+
+
+
+\titleformat{\subsection}
+    {\normalfont\large\sffamily\bfseries\color{darkblue!80}}
+    {\hspace{2mm}\tcbox[colback=darkblue!70, colframe=darkblue, coltext=blue!1, on line, boxsep=0pt, left=4pt, right=4pt, top=4pt, bottom=4pt]{\thesubsection}}{0.5em}{}
+
+\sisetup{%
+    %alsoload = synchem,
+    detect-family,%
+    per-mode = fraction,
+    %per-mode = symbol-or-fraction,
+    output-decimal-marker = {,},
+    inter-unit-product = \cdot,
+    exponent-product = \cdot    
+}
+
+
+
+\includecomment{anaya}
+\includecomment{soluciones}
+%\excludecomment{soluciones}
+\includecomment{enunciados}
+\excludecomment{enunciados}
+
+
+
+\begin{document}
+\maketitle
+\spacing{1.2}
+
+\tableofcontents
+
+\spacing{1.3}
+
+\newpage
+
+\section{Origen de la Física Cuántica}
+
+A finales del siglo XIX y principios del siglo XX había una serie de fenómenos que la física clásica no era capaz de explicar. Estos fenómenos son:
+
+\begin{itemize}
+    \item La radiación térmica emitida por un cuerpo negro.
+    \item El efecto fotoeléctrico.
+    \item Espectros atómicos.
+\end{itemize}
+
+
+\section{Radiación Térmica Emitida por un Cuerpo Negro}
+
+Si colocamos dos cuerpos a diferente temperatura en un recipiente en el que se ha realizado el vacío y cuyas paredes no admiten el paso de calor (paredes adiabáticas), trascurrido un tiempo ambos cuerpos estarán a la misma temperatura alcanzando lo que se denomina \textbf{equilibrio térmico}. Esto se debe a que el cuerpo más caliente se enfría radiando energía que es absorbida por el cuerpo más frío. De esta manera, ambos cuerpos alcanzarán una temperatura intermedia.
+
+Una vez que ambos cuerpos han alcanzado esa temperatura intermedia, los cuerpos siguen emitiendo radiación pero en ese caso ni se calientan ni se enfrían. Esto se debe porque se encuentran también en un \textbf{equilibrio dinámico} en el que emiten la misma energía que absorben. Esta radiación  es de naturaleza electromagnética y recibe el nombre de \textbf{radiación térmica}.
+
+La magnitud de la radiación térmica es la \textbf{exitancia} \(\bm{M}\). Llamamos exitancia de un cuerpo que se encuentra a una determinada temperatura, a la energía emitida por unidad de tiempo y por unidad de superficie del tiempo.
+
+\begin{equation*}
+    \tcboxmath[opteqA]{M = \dfrac{dE/dt}{ds}}
+\end{equation*}
+
+La exitancia dependerá de:
+
+\begin{itemize}
+    \item La temperatura del cuerpo.
+    \item La naturaleza y el estado de su superficie.
+    \item La longitud de onda (\(\lambda\))
+\end{itemize}
+
+
+Como hemos dicho, esta exitancia dependerá dependerá de la naturaleza del cuerpo, es conveniente buscar un patrón para estudiar su dependencia con respecto de la temperatura. A este patrón se le denomina \textbf{cuerpo negro}. 
+
+\caja{Un \textbf{cuerpo negro} es aquel que es capaz de absorber toda la radiación que incide en él sin reflejar nada.}
+
+También podemos decir que:
+
+\caja{Un \textbf{cuerpo negro} es aquel que solo emite la radicación debida a su estado térmico.}
+
+Esto es así porque cuando calentamos un cuerpo, este siempre emitirá radiación debido a esta temperatura.
+
+
+A la expresión que da la dependencia entre la exitancia y la longitud de onda a una temperatura dada se le denomina \textbf{distribución espectral de la radiación térmica}. 
+
+
+Al estudiar la distribución espectral de la radiación emitida por un cuerpo negro a diferentes temperaturas, se obtienen una serie de curvas que tienen la forma:
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{Cuantica_exitancia_longitud.png}
+    \caption{\textbf{Espectros de radiación térmica del cuerpo negro para diferentes temperaturas \(T_1 >  T_2 > T_3\)}}
+    %\label{fig:}
+\end{figure}
+
+
+de las que se pueden sacar las siguientes conclusiones:
+
+
+\begin{itemize}
+    \item La cantidad de energía emitida aumenta con la temperatura.
+    \item La radiación de intensidad máxima se desplaza hacia el lado de longitudes de onda cortas a medida que aumenta la temperatura.
+\end{itemize}
+
+Estos aspectos fueron estudiados y dieron lugar a la \textbf{ley de Stefan-Boltzmann}:
+
+\caja{La energía total emitida en unidad de tiempo por unidad de superficie (\(M\)) de un cupero negro es directamente poroporcional a la cuarta potencia de la tempetatura absoluta.
+
+\begin{equation*}
+    \tcboxmath[opteqA]{M = \sigma\ T^4}\label{eq:Stefan-Boltzmann}
+\end{equation*}
+
+donde \(\sigma = \SI{5.6687e-8}{\watt\metre^{-2}\kelvin^{-4}}\) es la constante de \textbf{Stefan-Boltzmann}
+}
+
+La ecuación \eqref{eq:Stefan-Boltzmann} también la podemos escribir como:
+
+\begin{equation}
+    M = \dfrac{dE/dt}{s} = \dfrac{P}{ds} \rightarrow P = \sigma\ ds\ T^4
+\end{equation}
+
+\begin{ejemplo}
+    Suponiendo que el sol radia como un cuerpo negro que emite a \SI{6381}{\watt\centi\metre^{-2}} calcula:
+    \begin{enumerate}[label=\letraminuscula]
+        \item La temperatura del Sol.
+        \item La energía que recibe cada centímetro cuadrado de la Tierra, suponiendo que los rayos llegan perpendicularmente.
+    \end{enumerate}
+    \datos{} radio del Sol, \(R_s = \distancia[km]{6.96e5}\); distancia del Sol a la Tierra, \(D = \distancia[m]{1.49e11}\), \(\sigma = \SI{5.6687e-8}{\watt\metre^{-2}\kelvin^{-4}}\)
+\end{ejemplo}
+
+Otra ley derivada de estas especificaciones es la \textbf{ley de desplazamiento de Wien} cuyo enunciado es:
+
+\caja{La longitud de onda de la radiación para la cual la energía es máxima es inversamente proporcional a la temperatura abosluta
+
+\begin{equation*}
+    \tcboxmath[opteqA]{\lambda_{\text{máx}}\ T = \SI{2.898e-3}{\metre\kelvin} }
+\end{equation*}
+
+} 
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{Fisica_Cuantica_01.png}
+    \caption{\textbf{Espectro electromagnético}: La luz visible ocupa una pequeña zona del mismo}
+    %\label{fig:}
+\end{figure}
+
+\begin{ejemplo}
+    Calcula las longitudes de onda correspondientes a los máximos del espectro de la radiación térmica de un cuerpo negro para \temperatura[k]{5000} y \temperatura[k]{15000}, respectivamente
+\end{ejemplo}
+
+A pesar de todo esto, el espectro de radiación térmica no podía ser explicado con las leyes de la Física Clásica ya que la expresión descrita arriba, funcionaba bien a elevadas longitudes de onda pero no así a bajas longitudes de onda.
+
+\subsection{Interpretación de Planck}
+
+En el año \num{1900}, Planck (Premio Nobel de Física por la creación de la mecánica cuántica) concibió la idea de que la emisión de radiación por parte de la materia no tiene lugar de manera continua, como suponía la física clásica, sino de manera discontinua, y estableció:
+
+\caja{La luz emitida por la materia en cantidades discretas e indivisibles llamadas \textbf{cuantos} cuya energía es proporcional a la frecuencia \(f\) de la radiación emitida:
+
+\begin{equation*}
+    \tcboxmath[opteqA]{E = h\ f}
+\end{equation*}
+
+siendo \(h\) una constante cuyo valor es de \SI{6.62e-34}{\joule\s}
+}
+
+Con esta hipótesis Planck consiguió una expresión que se ajusta al espectro de la radiación térmica obtenido experimentalmente.
+
+\begin{ejemplo}
+    Una fuente de luz monocromática emite una radiación electromagnética de longitud de onda \(\lambda = \distancia[m]{4.80e-7}\), con una potencia de \SI{20.0}{\watt}. ¿Cuántos fotones por segundo emite esa fuente?
+\end{ejemplo}
+
+Con esta idea Planck, establece que en la materia existen osciladores (átomos / moléculas) que vibran en determinadas frecuencias \(f\) emitiendo y absorbiendo energía (\(E\)). Por lo tanto si consideremos los distintos niveles energéticos \(n\) para los átomos / moléculas, la expresión anterior la podemos escribir.
+
+\begin{equation}
+    \tcboxmath[opteqA]{E = n\ h\ f}
+\end{equation}
+
+siendo \(n = 1, 2, 3, \dots\)
+
+Cuando le vamos dando valores a \(n\), obtenemos los distintos estados cuánticos de ese oscilador, es decir los distintos niveles energéticos. Cuando un oscilador pasa de un estado cuántico a otro, absorbe o emite la energía que resulta de la diferencia de ellas. Esta diferencia de energía es un múltiplo de la energía básica es decir de \(E = h\ f\) que hemos llamado anteriormente cuanto o fotón por lo que decimos que \textbf{la energía está CUANTIZADA}.
+
+Con esta idea de cuantización, Planck encontró una expresión que permite conocer la intensidad de la radiación emitida (medida de la potencia) para cada longitud de onda en función del tiempo según la expresión
+
+\begin{equation*}
+    \tcboxmath[opteqA]{I = P = \dfrac{2\pi\ h\ c^2}{\lambda^5 \biggl( \exp\biggl(\dfrac{h\ c}{\lambda\ \sigma T}\biggr) - 1 \biggr)}}
+\end{equation*}
+
+\section{Efecto Fotoeléctrico}
+
+Fué descubierto en \num{1887} por \textbf{H. Hertz} que al establecer una diferencia de potencial pequeña entre dos electrodos metálicos, se producía una chispa eléctrica cuando estos se irradiaban con lu ultravioleta.
+
+\caja{El \textbf{efecto fotoeléctrico} consiste en la emisión de electrones por parte de ciertas sustancias (generalmente metales), cuando son irradiados con radiación electromagnética de frecuencia superior a una característica para cada sustancia.}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.5]{Fisica_Cuantica_02.png}
+    \caption{\textbf{Dispositivo experimental para el estudio del efecto fotoeléctrico.} El tubo es de vidrio, pero transparente al ultravioleta}
+    %\label{fig:}
+\end{figure}
+
+P. Lenard realizó una serie de experimentos y encontró:
+
+\begin{itemize}
+    \item Para arrancar un \el{} la luz incidente debe tener una frecuencia mínima llamada frecuencia umbral \(f_0\).
+    \begin{itemize}
+        \item Si \(f < f_0\) No se produce el efecto foto eléctrico.
+        \item Si \(f > f_0\) Si se produce efecto fotoeléctrico.
+    \end{itemize}
+    \item Se puede impedir que los \el arrancados lleguen al ánodo invirtiendo la polaridad de las placas. Al mínimo potencial para lograr este efecto se le denomina \textbf{potencial de frenado}. Este potencial dependerá de la frecuencia de la radiación incidente.
+\end{itemize}
+
+\begin{ejemplo}
+    El potencial de frenado de los electrones de una célula fotoeléctrica es de \SI{1.0}{\volt}. Calcula la velocidad d máxima de los electrones emitidos.
+
+    \datos{}: \(m_e = \masa[kg]{9.1e-31}\); \(\el = \carga[c]{1.6e-19}\).
+\end{ejemplo}
+
+\subsection{Interpretación del efecto fotoeléctrico}.
+
+Einstein usó la teoría de Plack para explicar el efecto fotoeléctrico estableciendo lo siguiente:
+
+\begin{itemize}
+    \item La radiación solo se emite en forma discreta, sino que se  propaga y es absorbida de la misma manera.
+    \item Cuando un cuanto de radiación, es decir un fotón de energía \(h\ f\) choca con un \el del metal, es absorbido y, si su energía es suficiente, puede arrancar el \el del metal.
+\end{itemize}
+
+La existencia por tanto de esa frecuencia umbral \(f_0\), permite medir la energía de ligadura de los \el al metal, ya que la energía mínima necesaria para arrancar una de estas cargas elementales vendrá dad por:
+
+\begin{equation}
+    \tcboxmath[opteqA]{W_0 = h\ f_0}
+\end{equation}
+
+Esta energía, corresponde a la energía en la que su energía cinética es \num{0} quedando por tanto los electrones en reposo tras ser arrancados de la superficie metálica.
+
+La magnitud \(W_0\) se le conoce como \textbf{trabajo umbral} o \textbf{trabajo de extracción}.
+
+Por lo tanto, si la energía que incide sobre el metal, es mayor que el trabajo umbral, entonces ese exceso de energía se en energía cinética del \el.
+
+\begin{equation*}
+    \tcboxmath[opteqA]{E_{\text{fotón}} = W_0 + E_{\text{c, \el}}}
+\end{equation*}
+
+Esta última expresión la podemos expresar como:
+
+\begin{equation*}
+    h\ f_{\text{fotón}} = h\ f_0 + \dfrac{1}{2}\ m_e\ v_{\el}^2
+\end{equation*}
+
+\begin{ejemplo}
+    Se hacen incidir sobre una placa metálica rayos UV de \distancia[nm]{300}. Si la longitud de onda umbral des de \distancia[nm]{360}, calcula:
+    \begin{enumerate}[label=\letraminuscula]
+        \item La energía máxima de los fotoelectrones emitidos.
+        \item La función de trabajo o trabajo umbral del metal.
+    \end{enumerate}
+    \datos{} \(c = \velocidad[ms]{3e8}\); \(q_e = \carga[c]{1.60e-19}\); \(h = \SI{6.624e-34}{\joule\s}\)
+\end{ejemplo}
+
+
+
+\section{Los modelos atómicos}
+
+Si el modelo atómico de Rutherford fuera correcto, de acuerdo con la teoría clásica de la radiación, los espectros de emisión y absorción atómicos deberían ser continuos, como el espectro de a luz blanca.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{Fisica_Cuantica_03.png}
+    \caption{\textbf{Espectro continuo de la luz blanca}}
+    %\label{fig:}
+\end{figure}
+
+Sin embargo los datos experimentales obtenidos mostraban espectros de absorción y emisión discontinuos para todos los elementos estudiados. 
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{Fisica_Cuantica_04.png}
+    \caption{\textbf{Espectro de emisión del mercurio (a) y del sodio (b)}}
+    %\label{fig:}
+\end{figure}
+
+Pero ¿qué es un espectro de emisión?
+
+\caja{Un espectro de emisión es el conjunto de longitudes de onda emitidas por un átomo que se encuentra en estado excitado. Al emitir radiación electromagnética, el átomo exictado pasa a un estado inferior. 
+% \begin{figure}[H]
+%     \centering
+%     \includegraphics[scale=1]{espectro_emision_hierro}
+%     \caption{Espectro de emisión del \ch{Fe}
+%     %\label{fig:}
+% \end{figure}
+}
+
+\caja{Un espectro de absorción es aquel que nos muestra las distintas longitudes de onda que absorbe un electró cuando pasa un estado más excitado.}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{espectro-absorcion-y-emision-hidrogeno.png}
+    \caption{Espectros de absorción y emisión del hidrógeno.}
+    %\label{fig:}
+\end{figure}
+
+Otro problema encontrado en el modelo de Rutherford era que si seguimos la Física Clásica de la radiación, toda carga acelerada emite energía y como un electrón en la órbita alrededor del núcleo tiene aceleración y está cargado, debería emitir energía de forma continua y , en consecuencia los electrones deberían caer sobre el núcleo gradualmente, describiendo trayectorias espirales.
+
+Estos dos problemas podrían resolverse si se encontraba alguna razón para admitir que no todas la órbitas posibles del electrón eran estables, sino solo algunas; pero había que explicar cuáles y por qué.
+
+\textbf{Bohr} en \num{1913}, estableció su modelo atómico basado en el de Rutherford pero con los siguientes postulados.
+
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item Las únicas órbitas estables son aquellas en el el que el momento angular \(L\) del electrón respecto al centro del núcleo es un múltiplo entero de \(h/2\pi\).
+    \begin{equation}
+        \tcboxmath[opteqA]{L = n\ \dfrac{h}{2\pi}}
+    \end{equation}
+
+    Siendo \(n\) un número natural distinto de cero y \(h/2\pi\) se le denomina \(\hslash\) y se lee \textquote{h barra}.
+    \item Únicamente se producirá emisión o absorción de energía cuando se pase de un nivel a otro.
+    \begin{equation}
+        \Delta E = h\ f
+    \end{equation}
+    Si \(E_f\) corresponde a la órbita final y \(E_i\) a la órbita inicial, tendremos:
+    \begin{equation*}
+        E_f - E_i = h\ f
+    \end{equation*}
+\end{enumerate}
+
+\section{La hipótesis de De Broglie}
+
+Louis De Broglie tras determinarse que la luz presentada un doble comportamiento, ondulatorio y corpuscular se preguntó si las partículas materiales pudieran tener también este comportamiento dual. Este pensamiento llevó a De Broglie a proponer en \num{1924} la hipótesis que lleva su nombre.
+
+\caja{\begin{center}
+    \textbf{Hipótesis de De Broglie}
+\end{center}
+
+Toda partícula de masa \(m\) que se mueve con una velocidad \(v\) lleva asociada una onda cuya longitud de onda y frecuencia vienen dadas por:
+
+\begin{equation*}
+    \lambda = \dfrac{h}{p} = \dfrac{h}{m\ v} \qquad f = \dfrac{E}{h} 
+\end{equation*}
+
+donde \(h\) es la constante de Planck, \(p\) es la cantidad de movimiento o momento lineal de la partícula \(p = m\ v\) y \(E\) la energía.
+}
+
+La hipótesis de De Broglie permitía resolver las dos dificultades principales del modelo de Rutherford pero para ello era necesario establecer un criterio que permitiera distinguir las órbitas estables de otras que no lo fueran. 
+
+
+\subsection{Cálculo de la órbita de un electrón}
+
+Los electrones solo podrían permanecer en su movimiento alrededor del núcleo en dichas órbitas.
+
+Si el radio de la órbita del electrón \(r\) se supone circular, \(v\) su velocidad y \(m_e\) la masa del electrón, entonces:
+
+\begin{equation}
+    \lambda = \dfrac{h}{m_e\ v}
+\end{equation}
+
+La condición de que la longitud de la órbita contenga un número entero de veces la longitud de onda asociada se expresa como:
+
+\begin{equation*}
+    2\ \pi\ r = n\ \lambda
+\end{equation*}
+
+siendo \(n\) un número natural distinto de cero. Si sustituimos el valor de \(\lambda\) y sabiendo que el momento angular en una trayectoria circular es \(L = r\ m\ v_e\) se tiene que:
+
+\begin{equation*}
+    2\ \pi\ r = n\ \dfrac{h}{m_e\ v} \longrightarrow r\ m_e\ v = n\ \dfrac{h}{2\pi}
+\end{equation*}
+
+Si también imponemos la condición de que la fuerza electrostática entre el protón y el electrón actúa como fuerza centrípeta tendremos que:
+
+\begin{equation*}
+    \dfrac{1}{4\pi\ \varepsilon_0 } \ \dfrac{Z q_e^2}{r^2} = m\ \dfrac{v^2}{r}
+\end{equation*}
+
+Elevamos todo al cuadrado y despejamos el radio \(r\) tendremos que:
+
+\begin{equation}
+   \tcboxmath[opteqA]{r = n^2\ \dfrac{h^2\ \varepsilon_0}{\pi\ m_e\ Z\ q_e^2}} 
+\end{equation}
+
+Esta última expresión nos dice que el radio de la órbita está cuantizado y por tanto dependerá del número cuántico \(n\).
+
+\subsection{Cálculo de la energía de un electrón en un órbita}
+
+Para calcular la energía de esas órbitas, decimos que la energía total será la suma de la energía cinética y la energía potencial quedando:
+
+\begin{gather*}
+    E = E_c + E_p = \dfrac{1}{2}\ m_e\ v^2 - \dfrac{1}{4\pi\ \varepsilon_0}\ \dfrac{Z\ q_e^2}{r^2} = -\dfrac{1}{2}\ \dfrac{1}{4\pi\ \varepsilon_0}\ \dfrac{Z\ q_{e}^2}{r^2} \separ
+    \text{Sustituyendo el valor de r tendremos:}\separ
+    E = -\dfrac{1}{n^2}\ \dfrac{m_e\ Z^2\ q_e^4 }{8\ h^2\ \varepsilon_0^2}
+\end{gather*}
+
+Siendo \(q_e\) la carga del electrón, \(Z\) el número atómico, es decir el número de protones que tiene el átomo.
+
+Si agrupamos los términos en una constante \(K\) tendremos que: 
+
+\[E_n = -\dfrac{K}{n^2}\]
+
+\subsection{Cálculo de la energía emitida o absorbida en una transición electrónica}
+
+Cuando un \el{} cambia de una órbita a otra, emitirá energía si pasa de un nivel energético mayor a otro menor y absorberá energía si pasa de un nivel energético menor a otro mayor.
+
+Supongamos una órbita  \(n_1\) y otra órbita \(n_2\) siendo sus respectivas energías las siguientes:
+
+\begin{equation}
+    E_{1} =  -\dfrac{1}{n_1^2}\ \dfrac{m_e\ Z^2\ q_e^4 }{8\ h^2\ \varepsilon_0^2} \longrightarrow  E_{2} =  -\dfrac{1}{n_2^2}\ \dfrac{m_e\ Z^2\ q_e^4 }{8\ h^2\ \varepsilon_0^2} 
+\end{equation}
+
+Si al pasar del estado \(n_1\) al estado \(n_2\) la variación de energía será:
+
+\begin{gather}
+    \Delta E = E_2 - E_1 = -\dfrac{1}{n_2^2}\ \dfrac{m_e\ Z^2\ q_e^4 }{8\ h^2\ \varepsilon_0^2} - \biggl( -\dfrac{1}{n_1^2}\ \dfrac{m_e\ Z^2\ q_e^4 }{8\ h^2\ \varepsilon_0^2} \biggr) \separ \notag
+    \Delta E = \dfrac{m_e\ Z^2\ q_e^4 }{8\ h^2\ \varepsilon_0^2}\biggl[\dfrac{1}{n_1^2} - \dfrac{1}{n_2^2} \biggr]
+\end{gather}
+
+Si llamamos \(K\) a:
+
+\begin{equation*}
+    K = \dfrac{m_e\ Z^2\ q_e^4 }{8\ h^2\ \varepsilon_0^2}
+\end{equation*}
+
+La expresión para la variación de energía en una transición electrónica quedaría como:
+
+\begin{equation}
+   \tcboxmath[opteqA]{\Delta E = K\ \biggl[ \dfrac{1}{n_1^2} - \dfrac{1}{n_2^2} \biggr]} 
+\end{equation}
+
+Si recordamos uno de los postulados de Bohr en el que decía que \(E_f - E_i = h f\), si sustituimos esa diferencia de energía obtenida en esta ecuación tendremos que:
+
+\begin{equation*}
+    K\ \biggl[ \dfrac{1}{n_1^2} - \dfrac{1}{n_2^2} \biggr] = h\ f
+\end{equation*}
+
+Si despejamos la frecuencia \(f\) tendremos que:
+
+\begin{equation}
+    f = \dfrac{K}{h}\ \biggl[ \dfrac{1}{n_1^2} - \dfrac{1}{n_2^2} \biggr] \label{eq:eq_frecuencia_n}
+\end{equation}
+
+Si además como sabemos que \(c = \dfrac{\lambda}{T} \rightarrow c = \lambda \ f\), si despejamos la frecuencia tendremos que \(f = \dfrac{c}{\lambda}\) y la sustituimos en la ecuación \eqref{eq:eq_frecuencia_n} tendremos que:
+
+\begin{equation*}
+    \dfrac{c}{\lambda} = \dfrac{K}{h}\ \biggl[ \dfrac{1}{n_1^2} - \dfrac{1}{n_2^2} \biggr] 
+\end{equation*}
+
+Si pasamos \(c\) al otro miembro,
+
+
+\begin{equation*}
+    \dfrac{1}{\lambda} = \dfrac{K}{h\ c}\ \biggl[ \dfrac{1}{n_1^2} - \dfrac{1}{n_2^2} \biggr] 
+\end{equation*}
+
+Si llamamos \(K\prima\) a \(\dfrac{K}{h\ c} \) tendremos finalmente que :
+
+\begin{equation}
+    \tcboxmath[opteqA]{\dfrac{1}{\lambda} = K\prima \ \biggl[ \dfrac{1}{n_1^2} - \dfrac{1}{n_2^2} \biggr]} 
+\end{equation}
+
+Esta última expresión es importante porque en las transiciones electrónicas se suele representar el \(\dfrac{1}{\lambda}\) frente la energía. A \(\dfrac{1}{\lambda}\) también se le conoce como número de onda y suele representarse con \(\tilde{\nu}\) 
+
+\section{Principio de Incertidumbre de Heisenberg}
+
+W. Heisenberg en \num{1927} tras analizar un conjunto de situaciones experimentales enunció el \textbf{principio de incertidumbre de Heisenberg} del que se deduce que no podía ser desarrollado una física determinista a nivel microscópico.
+
+Consideremos el siguiente experimento:
+
+Se lanza un haz de luz perpendicularmente a una pantalla recubierta de un material que permita detectar los impactos de los fotones (una placa). Para intentar determinar la incertidumbre (error) en el valor de la coordenada \(z\) de los fotones que llegan a la pantalla, puede colocarse otra, en la que se haya hecho una rendija de anchura pequeña, para que se verifique el fenómeno de difracción. La incertidumbre en la determinación de la posición no es mayor que las dimensiones del agujero \(\Delta z\).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.5]{Fisica_Cuantica_05.png}
+    \caption{\textbf{Principio de incertidumbre de  Heisenberg aplicado a la difracción de un fotón.} Cuanto más precisa sea la determinación de la posición del fotón, tanto menos lo será la de su dirección y, por lo tanto, la de su velocidad y , como consecuencia la de su momento lineal.}
+    %\label{fig:}
+\end{figure}
+
+Este experimento también pone de manifiesto la dualidad onda-corpúsculo. Al difractarse en la rejilla actúa como una onda pero al impactar en la placa como una partícula (corpúsculo).
+
+Existe también una incertidumbre en la dirección en la que se mueven los fotones (medida por ejemplo con el ángulo que forma la trayectoria con la horizontal), ya que puede moverse en cualquiera de las direcciones. La incertidumbre en la dirección se traduce en la componente \(z\) de la velocidad y por lo tanto en el momento lineal \(p_z\). Sea un incertidumbre \(\Delta p_z\).
+
+Para disminuir la imprecisión en la medida de la posición, bastará con hacer el agujero más pequeño pero el haz de la luz que va desde la rendija a la pantalla se abre con lo que se incrementa la imprecisión en la determinación de la dirección y por lo tanto de \(p_z\), es decir que a medida que aumenta \(\Delta z\) aumenta \(\Delta p_z\) y viceversa por lo que podemos escribir que:
+
+\begin{equation}
+    \Delta z \cdot \Delta p_z \geq \dfrac{\hslash}{2}
+\end{equation}
+
+Como \(\hslash = \dfrac{h}{2\pi}\) podemos escribir:
+
+\begin{equation}
+    \tcboxmath[opteqA]{\Delta z \cdot \Delta p_z \geq \dfrac{h}{4\pi}}
+\end{equation}
+
+De manera análoga podemos escribir que:
+
+\begin{gather*}
+    \Delta y \cdot \Delta p_y \geq \dfrac{h}{4\pi} \separ
+    \Delta x \cdot \Delta p_x \geq \dfrac{h}{4\pi}
+\end{gather*}
+
+
+\end{document}
+

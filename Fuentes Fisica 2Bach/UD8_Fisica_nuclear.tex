@@ -1,0 +1,389 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-noquoting]{babel}
+\usepackage[top=2.5cm, left=2.5cm, right=2.5cm, bottom=2.8cm]{geometry}
+\input{paquetes.tex}
+\input{siunix.tex}
+\input{tcolorbox.tex}
+\input{comandos.tex}
+\input{comandos_quimica.tex}
+\usepackage{microtype}
+\usepackage{upgreek}
+
+
+\graphicspath{{images/}}
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Mis colores
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{xcolor} % es necesario cargar el paquete este de color. 
+\input{miscolores.tex}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Cambiar Encabezado
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{lastpage} %Se necesita para la última página.
+\usepackage{fancyhdr}
+    \setlength{\headheight}{43.00pt}
+    \pagestyle{fancy}
+    \fancyhf{}
+    \chead{\negrita{UD 8: Física Nuclear}\vspace*{0.3pt}}
+    \rhead{\includegraphics[scale=0.15]{logojoseconde_b.jpg}}
+    \lhead{Dpto. Física y Química\vspace*{0.3pt}}
+    %\cfoot{Página \azuln{\thepage}\ de \azuln{\pageref{LastPage}}}
+    \rfoot{\azuln{\thepage}\ de \azuln{\pageref{LastPage}}}
+    
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Para poner el título
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\title{\textbf{\Huge{UD 8: Física Nuclear}}}
+\author{IES José Conde García}
+\date{}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Cambiar los estilos de las secciones
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\usepackage{caption}
+
+
+\DeclareCaptionFont{blue}{\color{blue}}
+\captionsetup{labelformat=parens, labelfont={bf,blue}}
+
+
+\usepackage{titlesec}
+
+
+\titleformat{\section}
+    {\normalfont\Large\sffamily\bfseries\color{darkblue}}
+    {\tcbox[colback=darkblue, colframe=darkblue, coltext=blue!1, on line, boxsep=0pt, left=4pt, right=4pt, top=4pt, bottom=4pt]{\thesection}}{0.5em}{}
+
+
+
+\titleformat{\subsection}
+    {\normalfont\large\sffamily\bfseries\color{darkblue!80}}
+    {\hspace{2mm}\tcbox[colback=darkblue!70, colframe=darkblue, coltext=blue!1, on line, boxsep=0pt, left=4pt, right=4pt, top=4pt, bottom=4pt]{\thesubsection}}{0.5em}{}
+
+\sisetup{%
+    %alsoload = synchem,
+    detect-family,%
+    per-mode = fraction,
+    %per-mode = symbol-or-fraction,
+    output-decimal-marker = {,},
+    inter-unit-product = \cdot,
+    exponent-product = \cdot    
+}
+
+
+
+%\includecomment{anaya}
+%\includecomment{soluciones}
+\excludecomment{soluciones}
+%\includecomment{enunciados}
+%\excludecomment{enunciados}
+
+
+
+\begin{document}
+\maketitle
+\spacing{1.2}
+
+\tableofcontents
+
+\newpage
+
+\spacing{1.3}
+
+\section{Estructura y propiedades del núcleo atómico}
+
+El núcleo está formado por lo llamado \textbf{nucleones} que son partículas unidas fuertemente entre sí por fuerzas muy intensas. Los nucleones son de dos tipos:
+
+\begin{table}[H]
+    \centering
+    \begin{tblr}{ccc}
+        \hline
+        \textbf{Partícula} & \textbf{masa} & \textbf{Carga} \\
+        \hline
+        Protón &  \SI{1.007}{\uma} & \(+\)\carga[c]{1.602e-19}\\
+        Neutrón &  \SI{1.009}{\uma} & \(0\)\\
+        \hline
+    \end{tblr}
+\end{table}
+
+\caja{Los \textbf{isótopos} de un elemento, tienen su mismo número atómico (por tanto será el mismo elemento) pero distinto número másico, es decir tendrán el mismo número de protones pero distinto número neutrones}.
+
+
+Como podemos ver \(m_p \approx m_n\) y como la masa del protón es 1840 veces la masa del \el{} entonces podemos decir que la masa del núcleo corresponderá a la masa del átomo.
+
+\caja{
+\begin{itemize}
+    \item El número de protones de un átomo se indica el el \textbf{número atómico} \(Z\).
+    \item El número de nucleones es decir a la suma de los protones y neutrones se le conoce como \textbf{número másico} \(A\).
+    \item Si \(n\) es el número de neutrones entonces \(n = A - Z\)
+\end{itemize}
+}
+
+Debido a que la masa de los neutrones y protones es tan pequeña, se utiliza una nueva unidad llamada \textbf{unidad de masa atómica} (\(u\)) que se define como:
+
+\caja{La \textbf{unidad de masa atómica} es la doceava parte de la masa del átomo de carbono-12(\isotope{12,C})}
+
+Tras esta definición podemos decir que la masa del carbono-12 es de \(12\ u\).
+
+\begin{ejemplo}
+    Determinar la equivalencia entre \unit{\kilo\g} y \(u\)
+\end{ejemplo}
+
+El volumen de un núcleo es extraordinariamente pequeño: mientras que el radio de los átomos es del orden de \distancia[m]{e-10} el de los núcleos es de unos \distancia[m]{e-15}; es decir que el átomo es más de cien mill veces mas grande que el núcleo.
+
+\begin{ejemplo}
+    Determinar la densidad de un núcleo suponiendo que es una esfera perfecta.
+
+    La masa de un núcleo es \(A\) veces la unidad de la masa atómica, la densidad de un número másico \(A\) será:
+
+    \begin{equation}
+        \rho = \dfrac{\text{masa}}{\text{volumen}} = \dfrac{\num{1.66e-27}\unit{\kilo\g}\ A}{\dfrac{4}{3}\ \pi \biggl(\SI{1.2e-15}{\metre}\ \sqrt[3]{A}\biggr)^3} = \SI{2.3e17}{\kilo\g\per\cubic\metre}
+    \end{equation}
+\end{ejemplo}
+
+Como vemos en el ejemplo anterior, la densidad es enorme la densidad es enorme lo que equivaldría a tener \num{230} millones de toneladas en \SI{1}{\cubic\centi\metre}
+
+
+\subsection{Estabilidad del núcleo}
+
+Al ser la densidad el núcleo tan alta, quiere decir que tendremos una gran cantidad de protones todos con carga positiva en un espacio muy reducido lo que provocaría la repulsión de las mismas si tenemos en cuenta tan solo las fuerzas electrostáticas.
+
+La estabilidad del núcleo reside en la existencia de unas fuerzas denominadas \textbf{fuerzas nucleares fuertes}. Esta interacción fuerte des de gran intensidad y decrece de forma notable cuando lo nucleones se alejan ligeramente; de hecho, no se manifiesta fuera del núcleo.
+
+\section{Radioactividad natural}
+
+\caja{La \textbf{radioactividad nuclear} es la transformación espontánea de un núcleo en otro, con la emisión de radiaciones es decir de energía}
+
+La radiactividad natural fue descubierta por \textbf{Becquerel}.
+
+\section{Emisiones radiactivas naturales}
+
+Las radiaciones \textbf{ionizantes} son las emisiones producidas por las sustancias radiactivas y los rayos X. Las emisiones producidas por las sustancias radiactivas naturales pueden ser de tres tipos.
+
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item \negsubro{Alfa (\(\alpha\))}. Está formada por núcleos de Helio-4 es decir \isotope{4,He}.
+    \item \negsubro{Beta (\(\beta\))}. Está formada por electrones.
+    \item \negsubro{Gamma (\(\gamma\))}. Es una radiación electromagnética propagándose a la velocidad de la luz y con una longitud de onda \(\lambda = \distancia[m]{e-10}\) siendo menor que la de los rayos X.
+\end{enumerate}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.7]{images/Fisica_nuclear_01.png}
+    %\caption{}
+    %\label{fig:}
+\end{figure}
+
+
+
+La capacidad de penetración la podemos ver en la siguiente figura.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.7]{images/Fisica_nuclear_02.png}
+    \caption{Poder de penetración de las emisiones \(\alpha\), \(\beta\) y \(\gamma\)}
+    %\label{fig:}
+\end{figure}
+
+\subsection{Transformaciones que se producen en las emisiones radiactivas naturales}
+
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item \negsubro{Emision Alfa}. Se produce cuando un núcleo radiactivo emite partículas \(\alpha\) es decir emite átomos de \isotope{4,He}.
+    \begin{equation*}
+        \ch{^{A}_{Z}X -> ^{A-4}_{Z-2}X + \isotope{4,He} }
+    \end{equation*}
+    Por ejemplo tendríamos que:
+    \begin{equation*}
+        \ch{\isotope{226,Ra} -> \isotope{222,Rn} + \isotope{4,He}}
+    \end{equation*}
+    \item \negsubro{Beta}. Se produce cuando un neutron se transforma en un protón y un electrón más un antineutrino. Este antineutrino es la antipartícula del neutrino y su propuesta es para compensar la aparente pérdida energética que se produce durante la desintegración \(\beta\). El neutrino es una especie no tiene carga y tiene una masa muy pequeña que es difícil de detectar.
+    \begin{equation*}
+        \ch{n -> \el{} + p + } \overline{\nu} 
+    \end{equation*}.
+    De manera general por tanto tendremos que:
+    \begin{equation*}
+        \ch{^{A}_{Z}X -> ^{A}_{Z+1}X + \el{} }
+    \end{equation*}
+    Y un ejemplo específico sería:
+    \begin{equation*}
+        \ch{\isotope{234,Th} -> \isotope{234,Pa} + \el{} }
+    \end{equation*}
+    \item \negsubro{Emisión Gamma}. Se produce cuando el núcleo que emite radiación se encuentra excitado es decir tendrá un exceso de energía y mediante la emisión de radiación gamma desprende parte de esa energía que tiene en exceso. Por ejemplo:
+    \begin{equation*}
+        \ch{\isotope{8,Be}^* -> \isotope{8,Be} + } \gamma
+    \end{equation*} 
+    La emisión gamma no produce o no altera un cambio en el número atómico ni másico. Esta emisión similar a la emisión de luz visible por parte de los átomos.
+\end{enumerate}
+
+\begin{ejemplo}
+    Un elemento radiactivo, E, de número másico 220 y número atómico 85, emite una partícula \(\alpha\) y se transforma en el elemento X, el cual emite una partícula \(\beta\) y da lugar al elemento Y. Establece los números másico y atómico de X y de Y. 
+\end{ejemplo}
+
+\section{Velocidad de desintegración radiactiva}
+
+
+La desintegración de una especie radiactiva es un proceso espontáneo sin estar influido por agentes externos. 
+
+Experimentalmente se ha establecido el el número de núcleos (\(N\))  de un isótopo que se desintegra por unidad de tiempo es proporcional al número de núcleos de dicho isótopo que están presentes en la muestra.
+
+\begin{equation}
+    \tcboxmath[opteqA]{\dfrac{dN}{dt} = - \lambda\ N} \label{eq:Ley_de_desintegracion}
+\end{equation}
+
+La ecuación \eqref{eq:Ley_de_desintegracion} se le denomina \textbf{ley de desintegración radiactiva} siendo:
+
+\begin{itemize}
+    \item \(\bm{N}\). Número de núcleos presentes.
+    \item \(\bm{\lambda}\). Es la constante radiactiva de la especie nuclear.
+    \item El signo negativo expresa que al irse desintegrando el número de núcleos de dicho isótopo disminuye con el tiempo.
+\end{itemize}
+
+El cociente entre \(\dfrac{dN}{dt}\) se le llama \textbf{velocidad de desintegración}, y puede medirse con medidores de emisiones; su valor absoluto es la \textbf{actividad} (\(A\)) de la muestra:
+
+\begin{equation*}
+    A =  \left\lvert \dfrac{dN}{dt}\right\rvert 
+\end{equation*}
+
+Quedando por tanto que la actividad:
+
+\begin{equation*}
+    \tcboxmath[opteqA]{A = \lambda\ N}
+\end{equation*}
+
+La ecuación de la velocidad de desintegración (\eqref{eq:Ley_de_desintegracion}) también puede ponerse en función de la masa \(m\) o de la actividad \(A\).
+
+\begin{gather*}
+    \dfrac{dm}{dt} = - \lambda\ m \separ
+    \dfrac{dA}{dt} = - \lambda\ A
+\end{gather*}
+
+La unidad de la actividad en el SI es el \textbf{Becquerel} siendo su equivalencia:
+
+\begin{equation}
+    1\ \text{Bq} = 1\ \text{desintegración}/\text{s}
+\end{equation}
+
+Si integramos la ecuación \eqref{eq:Ley_de_desintegracion}, primero separando variables  y después tomando domo límites de integración el instante \(t=0\) en el que el número de núcleos en la muestra es \(N_0\), y el instante \(t = t\), donde  el número número de núcleos que hay en la muestra es \(N\) tendremos que:
+
+\begin{gather}
+    \dfrac{dN}{N} = - \lambda\ dt \rightarrow \int^{N}_{N_0} \dfrac{dN}{N} = - \lambda\ \int^t_0 dt \notag \separ
+    \ln \dfrac{N}{N_0} = - \lambda\ t \label{eq:Ecuacion_antes_integrar} \separ
+    \tcboxmath[opteqA]{N = N_0 \ e^{-\lambda\ t}} \label{eq:Ecuacion_integrada}
+\end{gather}
+
+La ecuación \eqref{eq:Ecuacion_integrada} también puede ponerse en función de la actividad y de la masa según las expresiones:
+
+\begin{gather}
+    \tcboxmath[opteqA]{A = A_0\ e^{-\lambda\ t}} \separ
+    \tcboxmath[opteqA]{m = m_0\ e^{-\lambda\ t}}
+\end{gather}
+
+\subsection{Periodo de semidesintegración}
+
+\caja{
+El \textbf{Periodo de semidesintegración} \(T_{1/2}\) es el tiempo que transcurre para que se desintegre la mitad de la muestra de un isótopo radiactivo
+}
+
+Según esta definición cuando \(t = T_{1/2}\) entonces tendremos que \(N = \dfrac{N_0}{2}\) si esto lo sustituimos en la ecuación \eqref{eq:Ecuacion_antes_integrar} tendremos:
+
+\begin{gather}
+    \ln \dfrac{N}{N_0} = - \lambda\ t \rightarrow \ln \dfrac{\dfrac{N_0}{2}}{N_0} = - \lambda\ T_{1/2} \rightarrow \ln \dfrac{1}{2} = -\lambda \  T_{1/2} \rightarrow \ln 2 = \lambda\ T_{1/2} \separ 
+    \tcboxmath[opteqA]{T_{1/2} = \dfrac{\ln 2}{\lambda}}
+\end{gather}
+
+\begin{ejemplo}
+    Si un isótopo radiactivo tiene un periodo de semidesintegración de un día. ¿qué parte de una muestra queda al final del segundo día?
+\end{ejemplo}
+
+
+\section{Masa y energía}
+
+Partimos de dos leyes o principios básicos.
+
+\caja{
+    \begin{center}
+        \textbf{Ley de conservación de la masa}:
+    \end{center}
+
+    La masa permanece constante, independientemente de los procesos químicos que se produzcan  si nos encontramos en un sistema cerrado
+}
+
+\caja{
+    \begin{center}
+        \textbf{Principio de conservación de la energía}:
+    \end{center}
+
+    La energía no se crea ni se destruye; solo se puede transformar de unas formas a otras
+}
+
+La expresión que nos permitirá asociar ambas magnitudes  fue dada por Einstein en \num{1905}:
+
+\begin{equation}
+    \tcboxmath[opteqA]{E = m\ c^2}
+\end{equation}
+
+donde \(c\) es la velocidad de la luz en el vacío.
+
+Así la disminución o incremento de masa (\(\Delta\ m\)) va acompañada del desprendimiento (absorción) de una cantidad equivalente de energía (\(\Delta\ E\)) según la expresión:
+
+\begin{equation}
+    \tcboxmath[opteqA]{\Delta E = \Delta m\ c^2}
+\end{equation}
+
+De esta última expresión podemos ver que una pequeña variación de masa irá acompañada de una gran variación de energía (son directamente proporcionales).
+
+\begin{ejemplo}
+    Considera la reacción nuclear:
+    \begin{equation*}
+        \ch{\isotope{7,Li} + \isotope{1,H} -> 2 \isotope{4,He}}
+    \end{equation*}
+    \begin{enumerate}[label=\letraminuscula]
+        \item Comprueba que en ella no se cumple la ley de conservación de la masa.
+        \item Calcula la energía que se desprende por mol de \ch{Li}.
+        \item Calcula la masa de carbón (calor de combustión, \SI{33}{\kilo\joule\per\g}) que se debe quemar para obtener esa energía
+    \end{enumerate}
+    \datos{} las masas atómicas del litio-7, hidrógeno y helio-4 son, respectivamente \SI{7.01433}{\uma}, \SI{1.00728}{\uma} y \SI{4.00151}{\uma}; \(\SI{1}{\uma} = \masa[kg]{1.66e-27} \)
+\end{ejemplo}
+
+\section{Defecto de masa. Energía de enlace nuclear}
+
+
+La masa del \isotope{4,He} es de \SI{4.00151}{\uma}. El núcleo del átomo de \ch{He} está formado por 2 protones y 2 neutrones. Si la masa del proton es de \SI{2.01456}{\uma} y la del neutrón es de \SI{2.01734}{\uma} la masa del helio tendría que ser de \SI{4.03190}{\uma}. Como vemos la masa real es ligeramente inferior a la masa obtenida sumando todos y cada uno de los nucleones. A esta diferencia entre la masa real y la obtenida al sumar la masa de los nucleones se le conoce como \textbf{defecto de masa} (\(\Delta m\)) del núcleo. En el caso del \isotope{4,He} es de \(\Delta m = \SI{0.03039}{\uma}\).
+
+Para calcular este defecto de masa se usa la expresión:
+
+\begin{equation}
+    \Delta m = [Z\cdot m_p + (A-Z)\cdot m_n] - m
+\end{equation}
+
+Esa diferencia de masa, se ha transformado se transforma en una diferencia de energía que se ha empleado para formar el átomo, de esta manera podemos definir:
+
+\caja{
+    La \textbf{Energía de enlace nuclear} (\(\bm{E_e}\)), es la energía necesaria para disgregar un átomo en sus nucleones:
+    \begin{equation}
+        E_e = \Delta m \ c^2
+    \end{equation}
+}
+
+Cuanto más grande sea \(E_e\), más energía se precisará para \textquote{romper} el núcleo en sus correspondientes nucleones. Para estudiar la estabilidad de los núcleos se utiliza el concepto de \textbf{energía de enlace por nucleón}:
+
+\begin{equation}
+    \tcboxmath[opteqA]{E_n = \dfrac{E_e}{A}}
+\end{equation}
+
+\section{Ejercicio EvAU}
+
+\subsection{Castilla La-Mancha}
+
+
+
+\end{document}

@@ -1,0 +1,762 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-noquoting]{babel}
+\usepackage[top=2.5cm, left=2.5cm, right=2.5cm, bottom=2.8cm]{geometry}
+\input{paquetes.tex}
+\input{siunix.tex}
+\input{tcolorbox.tex}
+\input{comandos.tex}
+\input{comandos_quimica.tex}
+\input{miscolores.tex}
+\usepackage{microtype}
+\usepackage{upgreek}
+
+
+\graphicspath{{images/}}
+
+
+\usepackage{caption}
+\DeclareCaptionFont{blue}{\color{blue}}
+\captionsetup{labelformat=parens, labelfont={bf,blue}}
+
+
+\usepackage{titlesec}
+\titleformat{\section}
+    {\normalfont\Large\sffamily\bfseries\color{darkblue}}
+    {\tcbox[colback=darkblue, colframe=darkblue, coltext=blue!1, on line, boxsep=0pt, left=4pt, right=4pt, top=4pt, bottom=4pt]{\thesection}}{0.5em}{}
+
+\usepackage{lastpage} %para indicar el número de páginas totales
+\usepackage{fancyhdr}
+    \setlength{\headheight}{43.00pt}
+    \pagestyle{fancy}
+    \fancyhf{}
+    \chead{}
+    \rhead{Dpto. Física y Química}
+    \lhead{UD 3: Campo Magnético EvAU}
+    \cfoot{Página \azuln{\thepage}\ de \azuln{\pageref{LastPage}}}
+
+
+
+\titleformat{\subsection}
+    {\normalfont\large\sffamily\bfseries\color{darkblue!80}}
+    {\hspace{2mm}\tcbox[colback=darkblue!70, colframe=darkblue, coltext=blue!1, on line, boxsep=0pt, left=4pt, right=4pt, top=4pt, bottom=4pt]{\thesubsection}}{0.5em}{}
+
+\title{\textbf{\Huge{UD 3: Campo Magnético. Problemas EvAU}}}
+\author{IES José Conde García}
+\date{}
+
+\usepackage{comment}
+\begin{document}
+\maketitle
+\spacing{1.2}
+\tableofcontents
+\newpage
+\spacing{1.3}
+
+\includecomment{soluciones}
+
+
+
+\section{Castilla-La Mancha}
+\vspace*{8pt}
+\mybox{2022} Una bobina circular de radio \distancia[cm]{15} y 50 espiras se coloca de manera que su eje forma un ángulo de \ang{30} con un campo magnético uniforme cuyo valor varía en el tiempo según $B(t) = 4-(t-2)^2$ T. La resistencia total de la bobina son \SI{5}{\ohm}.
+\begin{enumerate}[label=\letraminuscula]
+    \item Calcula el valor del flujo magnético en $t=2$ s.
+    \item Determina el valor la corriente inducida en la bobina en función del tiempo.
+    \item Calcula el valor de la corriente inducida en $t=1$ s y en $t=3$ s, y razona si el sentido en cada caso será el indicado en el esquema como “A” (horario visto desde arriba) o el “B” (antihorario visto desde arriba). Explica por qué no son iguales si el valor del campo es en ambos momentos igual (\SI{3}{\tesla}).
+\end{enumerate}
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{magnetico_1_evau_clm.png}
+\end{figure}
+
+\vspace*{8pt}
+\mybox{} Acercamos a un imán fijo una bobina a la que tenemos conectado un voltímetro, hasta que la bobina queda completamente dentro del imán, y la dejamos ahí unos segundos y la retiramos. Explica razonadamente cómo varían en este proceso el flujo del campo magnético que atraviesa la bobina y la lectura del voltímetro que tenemos conectado.
+
+\begin{soluciones}
+    \begin{solucion}
+        El flujo magnético es el producto escalar del campo y el vector representativo de la superficie de la bobina. Conforme se acerca el imán la intensidad del campo aumenta en la posición de la bobina, y por tanto el flujo, aumenta de valor. Al pararse el imán el flujo queda en un valor constante, y va disminuyendo cuando alejamos el imán.
+
+        La fuerza electromotriz inducida en la bobina, que es lo que registra el voltímetro, depende según la ley de Faraday del ritmo de cambio del flujo. Por tanto, será distinto de cero al acercar el imán, se hace cero mientras el imán esta parado, y cambia de signo al alejar el imán.
+
+        Dado que no se dan detalles ni se establece un criterio de signos, no es preciso decir si el flujo o el voltaje son positivos o negativos en cada caso. Lo esencial es que el flujo primero aumenta y luego disminuye (pero siempre con un mismo signo) y la fem cambia de signo entre el acercamiento y el alejamiento.
+    \end{solucion}
+\end{soluciones}
+\begin{comment}
+2022 ordinario
+\end{comment}
+
+\vspace*{8pt}
+\mybox{} Tenemos en el espacio dos regiones. En la primera ($d =\distancia[cm]{50}$) hay un campo eléctrico de intensidad $E = \SI{50}{\volt\per\metre} $ dirigido según el eje X negativo, y en la segunda (muy gruesa) un campo magnético de intensidad $B=\magnetico[mt]{5}$ dirigido según el eje Z positivo. Lanzamos un protón con una velocidad de \velocidad[kms]{100} como se indica en el esquema.
+\begin{enumerate}[label=\letraminuscula]
+    \item Razona qué trayectoria seguirá la partícula e indica en un dibujo el sentido de la fuerza que actúa sobre ella en distintos puntos de su trayectoria.
+    \item Calcula la aceleración tendrá en la región de campo eléctrico y la velocidad con que entrará en la región del campo magnético.
+    \item Calcula el radio de la trayectoria circular en esta segunda región, deduciendo la fórmula necesaria para ello.
+\end{enumerate}
+
+\datos{}  $m_p=\masa[kg]{1.67e-27}$; $q_p=\carga[c]{1.6e-19}$
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{magnetico_3_evau_clm.png}
+\end{figure}
+
+\vspace*{8pt}
+\mybox{. Año 2021} Calcula la f.e.m. inducida en función del tiempo para una espira cuadrada de \distancia[m]{0.5} de lado, cuando la hacemos girar con una velocidad angular de \velocidadangular[rads]{20} en el interior de un campo magnético uniforme de \magnetico[t]{0.8} tal y como se indica en la figura. Puede suponerse que el ángulo que inicialmente forma el campo con el vector de superficie es cero.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{magnetico_4_evau_clm.png}
+\end{figure}
+\begin{soluciones}
+    \begin{solucion}
+        Si sabemos que:
+        \begin{equation*}
+            \phi = \vec{B} \cdot \vec{S} = B\ S\ \cos \theta
+        \end{equation*}
+        Aunque no varíe ni el campo magnético ni la superficie, si varía el ángulo \(\theta\) y por lo tanto el flujo magnético variará. Según la ley de Faraday tendremos que:
+        \begin{gather*}
+            \varepsilon = -\dfrac{\vec{B} \cdot \vec{S}}{dt} = -\dfrac{B\ S\ \cos \theta}{dt} = -\dfrac{B\ L^2\ \cos (\omega\ t)}{dt}\separ
+            \varepsilon = B\ L^2\ \sen (\omega\ t) = 0.8 \cdot 0.5^2 \cdot 20 \cdot \sen (20t) = 4\ \sen (20 t) \si{\volt}
+        \end{gather*}
+    \end{solucion}
+\end{soluciones}
+
+\vspace*{8pt}
+\mybox{.Año 2021} Dejamos caer un imán con el polo N hacia abajo a través de una bobina, y medimos la siguiente curva de voltaje en la bobina en función del tiempo a. Explica por qué aparece voltaje en la bobina b. Por qué hay un pico positivo seguido por uno negativo c. Como cambiaría la curva si hubiésemos dejado caer el imán con el polo S hacia abajo.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{magnetico_5_evau_clm.png}
+\end{figure}
+\begin{soluciones}
+    \begin{solucion}
+        \begin{enumerate}[label=\letraminuscula]
+            \item Conforme el imán se acerca a la bobina el flujo magnético que la atraviese aumenta con el tiempo,lo que induce una fuerza electromotriz en la misma, que es lo que medimos.
+            \item En cuanto el imán pasa el centro de la bobina el flujo comienza a disminuir(en lugar de aumentar)y al depender la fem de la derivada del flujo su signo cambia.
+            \item Si el campo magnético tiene sentido opuesto habríamos visto un pico negativo seguido por uno positivo,es decir,la misma curva pero cambiada por completo de signo.
+        \end{enumerate}
+    \end{solucion}
+\end{soluciones}
+
+\vspace*{8pt}
+\mybox{} Dos átomos cargados con la misma carga (\carga[c]{-1.6e-19}) y con masas de \masa[kg]{19.91e-27} y \masa[kg]{21.59e-27}, respectivamente, se aceleran hasta una velocidad de \velocidad[ms]{6.7e5}. Seguidamente, entran en una región en la que existe un campo magnético uniforme de \magnetico[t]{0.85} y perpendicular a la velocidad de los iones. Determina:
+\begin{enumerate}[label=\letraminuscula]
+    \item Deduce razonadamente la fórmula que da el radio de cada trayectoria y calcula el cociente entre sus valores.
+    \item Calcula la separación entre los puntos de impacto en la pantalla ($P$ y $P\prima$) de ambos átomos cuando hayan recorrido una semicircunferencia cada uno.
+    \item Realiza un esquema con las trayectorias si las cargas mantuviesen el mismo módulo pero fueran una positiva y otra negativa, y calcula la nueva distancia $P-P\prima$ para este caso.
+\end{enumerate}
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.7]{magnetico_6_evau_clm.png}
+\end{figure}
+
+
+\vspace*{8pt}
+\mybox{} Por dos conductores rectilíneos e indefinidos, dispuestos paralelamente, circulan corrientes eléctricas de la misma intensidad y sentido. Dibuja en un esquema la dirección y sentido del campo magnético que crea cada uno en la posición del otro. Escribe la expresión de la fuerza magnética que aparece sobre cada uno de los conductores justificando la dirección y sentido que toma en este caso en cada hilo. ¿Es de atracción o de repulsión?
+
+\vspace*{8pt}
+\mybox{. Año 2021} Tenemos una espira colocada sobre el plano $XZ$ y un conductor por el que circula una corriente $I$ constante en dirección $Z$ positiva. Razona en cuales de las siguientes situaciones aparecerá corriente inducida e indica en esos casos mediante un esquema el sentido que tendrá.
+\begin{enumerate}[label=\letraminuscula]
+    \item La espira se acerca al hilo con velocidad constante $-\vec{v}\ \ui$ .
+    \item La espira se mueve con v paralela al hilo $+\vec{v}\ \uk$
+    \item Se apaga progresivamente la corriente que circula por el hilo.
+\end{enumerate}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=.75]{magnetico_8_evau_clm.png}
+\end{figure}
+\begin{soluciones}
+    \begin{solucion}
+        \begin{enumerate}[label=\letraminuscula]
+            \item El campo que crea el hilo decrece con la distancia al mismo, de modo que si se acerca la espira está yendo a regiones con mayor B y por tanto el flujo de B está aumentando aparecerá fem inducida. La corriente inducida tratará de oponerse al B externo (que va según +Y en la espira) y por tanto irá en sentido antihorario.
+            \item Si la espira se mueve paralela a Z el campo que atraviesa la espira no cambia con el tiempo, pues solo depende de la distancia de cada punto de la espira al hilo, por tanto en este caso no habrá fem inducida.
+            \item Como el campo que produce el hilo es proporcional a la intensidad que circula por él, su reducción hará que B, y por tanto el flujo que atraviesa la espira, disminuya con el tiempo. Aparecerá fem inducida y tendrá sentido opuesto al del caso (a) en que el flujo aumentaba llevando por tanto sentido horario
+        \end{enumerate}
+    \end{solucion}
+\end{soluciones}
+
+\vspace*{8pt}
+\mybox{. Año 2020} Un campo magnético dirigido según la dirección del eje $Z$, sentido positivo, disminuye con el tiempo según la relación $B = B_0 (1 - \dfrac{t}{4})$, donde $ B_0 =\magnetico[t]{1}$ y el tiempo se expresa en segundos. Si tenemos una espira plana de área $A = \SI{20}{\square\metre}$ colocada en el plano $XY$, cuya resistencia eléctrica es \SI{0.25}{\ohm}, se pide:
+\begin{enumerate}[label=\letraminuscula]
+    \item Calcular la disminución de flujo a través de la espira que ocurre entre $t = 0.2\ s$ y $t = 0.7\ s$.
+    \item Determinar la fuerza electromotriz inducida en la espira.
+    \item Determinar la corriente inducida en la espira y explicar cuál es su sentido. Se valorará un diagrama apropiado.
+\end{enumerate}
+
+\begin{soluciones}
+    \begin{solucion}
+        \begin{enumerate}[label=\letraminuscula]
+            \item Vemos que el campo magnético es perpendicular a la superficie, pudiendo por tanto escribir que:
+                  \begin{equation*}
+                      \phi = B\cdot S = 1\cdot(1-\dfrac{t}{4})\cdot 20
+                  \end{equation*}
+                  sustituyendo los valores del tiempo en la ecuación anterior tendremos que:
+                  \begin{gather*}
+                      \phi_{0.2} = 1\cdot(1-\dfrac{0.2}{4})\cdot 20 = \SI{19}{\weber}\separ
+                      \phi_{0.7} = 1\cdot(1-\dfrac{0.7}{4})\cdot 20 = \SI{16.5}{\weber}\separ
+                      \Delta \phi = \phi_{0.7}- \phi_{0.2} = \SI{-2.5}{\weber}\separ
+                      \Delta \phi =\SI{-2.5}{\weber}
+                  \end{gather*}
+            \item Para calcular la f.e.m aplicamos la Ley de Faraday donde:
+                  \begin{equation*}
+                      \varepsilon = -\dfrac{d\phi}{dt} = -\dfrac{d\biggl(B_0\cdot\bigl(1-\dfrac{t}{4}\bigr)\cdot S\biggr)}{dt} = -\dfrac{- B_0\cdot S\cdot 1}{4} = \dfrac{B_0\cdot S}{4} = \dfrac{1\cdot 20}{4} = \SI{5}{\volt}
+                  \end{equation*}
+            \item Aplicamos la Ley de Ohm donde:
+                  \begin{gather*}
+                      \varepsilon = I\  R \longrightarrow I = \dfrac{\varepsilon}{R} = \dfrac{5}{0,25} = \SI{10}{\ampere}
+                  \end{gather*}
+            \item Si ponemos el eje Z (hacia arriba) y al ir disminuyendo el flujo, para compensar esa disminución, se debe crear un campo magnético en la misma dirección y por tanto la corriente debe ir en sentido \rojon{antihorario}
+        \end{enumerate}
+    \end{solucion}
+\end{soluciones}
+
+\vspace*{8pt}
+\mybox{} Un conductor rectilíneo de longitud está orientado según el eje $Z$, y conduce la corriente en el sentido positivo de dicho eje. En la región donde se encuentra este conductor existe un campo magnético uniforme $\vec{B}$ orientado en el sentido positivo del eje $X$. Construir un diagrama apropiado donde se indique la dirección y sentido de la fuerza que actúa sobre este conductor. ¿Cuánto vale el módulo de dicha fuerza?
+
+\vspace*{8pt}
+\mybox{} Dos conductores paralelos muy largos están separados una distancia $d = \distancia[cm]{4}4$ y conducen corriente en sentidos opuestos. El conductor situado a la izquierda transporta $I_1 = \intensidad[a]{8}$ en sentido saliente, mientras que la corriente $I_2 = \intensidad[a]{2}$ del situado a la derecha tiene sentido entrante (ver figura).
+\begin{enumerate}[label=\letraminuscula]
+    \item Dibujar un esquema indicando cuál es la dirección y el sentido del campo magnético en un punto situado entre los dos conductores y equidistante de ambos.
+    \item Calcular el valor del campo magnético en el punto al que se refiere el apartado a
+    \item Calcular la fuerza por unidad de longitud que estos conductores ejercen entre sí. ¿En qué sentido apunta?
+\end{enumerate}
+
+\datos{} $\permeabilidadvacio$
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{magnetico_2_evau_clm.png}
+\end{figure}
+
+\vspace*{8pt}
+\mybox{} Un condensador plano de capacidad = \SI{4e-9}{\farad} aloja una carga = \carga[c]{4,8e-7} en su armadura positiva. a) ¿Hay carga en su armadura negativa? b) ¿Cuál es la diferencia de potencial entre las armaduras?
+
+\vspace*{8pt}
+\mybox{} En una demostración de laboratorio se pide a los estudiantes que contesten a la siguiente cuestión: “Tenemos un imán cilíndrico colocado encima de la mesa del laboratorio y un aro de material conductor que sujetamos por encima del polo sur del imán; si dejamos caer el aro, ¿circulará corriente por el aro? (el imán permanece inmóvil en todo momento)”.
+
+• Respuesta estudiante 1: “No circulará corriente ya que, aunque el aro se mueve al caer, el imán permanece inmóvil; y sin movimiento del imán no hay corriente inducida”.
+
+• Respuesta estudiante 2: “No circulará corriente porque el aro está enfrentado al polo sur del imán, no al polo norte”. Explicar si estas respuestas son correctas o no, y por qué.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{magnetico_13_evau_clm.png}
+\end{figure}
+\begin{soluciones}
+    \begin{solucion}
+        De acuerdo con la ley de Faraday, se producirá fuerza electromotriz inducida en el contorno delimitado por
+        el aro siempre que haya variación de flujo magnético a través de la superficie que delimita dicho contorno. Además, si el aro es de un material conductor, dicha f.e.m dará lugar a corriente inducida.
+
+        Es evidente que si dejamos el aro caer, éste se va acercando al imán y el campo magnético en los puntos de la superficie delimitados por el aro irá variando con el tiempo. Esto significa que el flujo magnético a través de la superficie del aro también cambia con el tiempo, y de acuerdo con lo indicado en el párrafo
+        anterior, SI habrá corriente inducida.Por lo tanto la respuesta del estudiante 1 es \rojon{incorrecta}, no importa si se mueve el aro o se mueve el imán, lo importante es que haya variación de flujo.
+
+        La respuesta del estudiante 2 también es incorrecta: independientemente de que el aro se acerque por el polo norte o por el polo sur, hay igualmente variación de flujo magnético con el tiempo y por lo tanto corriente inducida.
+    \end{solucion}
+\end{soluciones}
+
+\vspace*{8pt}
+\mybox{} Un haz de partículas cargadas describe una trayectoria circular de 2 cm de radio alrededor de las líneas de un intenso campo magnético $B = \magnetico[t]{4}$, completando una órbita cada \SI{1.64e-8}{\s}. El sentido de giro es horario visto desde arriba (esquema). a) Explicar razonadamente si el signo de la carga de las partículas es positivo o negativo. b) ¿Cuál es la velocidad y cuál es la aceleración centrípeta de las partículas del haz debida al campo magnético? c) Se sabe que la masa de las partículas que forman el haz es \masa[kg]{1,67e-27}. ¿Cuál es su carga?
+
+\vspace*{8pt}
+\mybox{} Un condensador plano está formado por dos láminas metálicas (armaduras), cada una de área 400 cm2, colocadas paralelamente entre si y separadas una distancia 7.08 mm. El medio que separa ambas armaduras tiene una permitividad $\varepsilon_0 = \SI{8,85e-12}{\farad\per\metre}$. a) ¿Cuál es su capacidad? b) Si las armaduras se conectan a los polos de una fuente de 12 V, ¿qué carga almacenará el condensador?
+
+\vspace*{8pt}
+\mybox{} En el laboratorio de Física tenemos una resistencia $R$ conectada con una bobina tal y como se indica en la figura. Explicar razonadamente por cuál de los siguientes procedimientos lograremos que circule una mayor corriente por la resistencia: a) Manteniendo fijo y bien centrado un imán muy potente en el hueco de la bobina. b) Manteniendo fijo un imán potente junto a la bobina pero sin ocupar el hueco. c) Moviendo alternativamente un imán poco potente hacia un lado y otro a través del hueco de la bobina.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{magnetico_16_evau_clm.png}
+\end{figure}
+
+\begin{soluciones}
+    \begin{solucion}
+         Muy fácil
+    \end{solucion}
+\end{soluciones}
+
+\vspace*{8pt}
+\mybox{} Un haz de partículas cargadas que viaja a $\velocidad[kms]{420}$ se introduce en un recinto donde existe un campo magnético uniforme $B = \magnetico[t]{0.12}$ orientado hacia dentro del plano del papel según indica el esquema 1. Como resultado, las partículas del haz describen una semicircunferencia hasta que impactan en un punto situado a la distancia $d = \distancia[cm]{8}$ del punto de entrada.
+\begin{enumerate}[label=\letraminuscula]
+    \item Explicar razonadamente si la carga de las partículas es positiva o negativa.
+    \item Si es el valor absoluto de la carga de cada partícula y es su masa, calcular el cociente $ q/m $.
+    \item Si en el mismo recinto donde tenemos el campo magnético se conecta un campo eléctrico perpendicular cruzado con él, puede conseguirse que las partículas cargadas atraviesen el recinto sin desviarse, tal y como muestra el esquema 2. Calcular el campo eléctrico necesario.
+\end{enumerate}
+\datos{}: Se valorará la presentación de esquemas que ilustren adecuadamente los razonamientos
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{magnetico_17_evau_clm.png}
+\end{figure}
+
+\vspace*{8pt}
+\mybox{} En un laboratorio de Física se han instalado dos cables rectilíneos paralelos muy largos separados por una distancia de \distancia[cm]{80}, que conducen corrientes de igual intensidad. Se observa que los dos cables se repelen entre sí con una fuerza de \num{e-4} \si{\newton} por metro de longitud. La permeabilidad del vacío es $\permeabilidadvacio$. (a) Explicar razonadamente si las corrientes que transportan estos cables circulan o no en el mismo sentido. Se valorará la ilustración de la explicación con un diagrama adecuado. (b) Calcular la corriente que circula por cada cable conductor. (c) Calcular el campo magnético en un punto situado a medio camino entre ambos conductores. Indicar su dirección y sentido.
+
+\vspace*{8pt}
+\mybox{} Un imán está encarado por su polo norte a una espira conductora. Veamos las tres situaciones representadas en las figuras 6A, 6B y 6C. En la figura 6A el imán está en movimiento, acercándose a la espira. En la figura 6B el imán está situado muy cerca del plano de la espira, pero se encuentra en reposo. En la figura 6C el imán también está en movimiento, pero se aleja de la espira. Justificar razonadamente cuál será el sentido de la corriente inducida en cada caso.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1]{magnetico_19_evau_clm.png}
+\end{figure}
+
+\begin{soluciones}
+    \begin{solucion}
+        \begin{enumerate}[label=\letraminuscula]
+            \item \negrita{6A}: En este caso, se acerca el imán y por tanto habrá un aumento en el flujo magnético por lo que la fuerza electromotriz irá dirigida en sentido contrario (sentido para contrarrestar ese efecto) por lo que la espira deberá crear un campo magnético en sentido contrario. De este modo, la dirección de la intensidad en este caso será sentido \rojon{antihorario}.
+            \item \negrita{6B}: En este caso no se producirá intensidad de corriente porque no hay variación en el flujo magnético, superficie o el ángulo que forman ambas magnitudes.
+            \item \negrita{6C}: Disminuye el flujo y por lo tanto el campo magnético inducido debe ir hacia la derecha. El sentido de la corriente será por tanto \rojon{horario}.
+        \end{enumerate}
+    \end{solucion}
+\end{soluciones}
+
+\vspace*{8pt}
+\mybox{} Dos partículas cargadas se lanzan contra las caras opuestas de una delgada lámina siguiendo trayectorias curvadas por un campo magnético uniforme de módulo \magnetico[t]{0.16} (a) Sabemos que el campo magnético es perpendicular al plano del papel y de sentido saliente. Explicar razonadamente cual es el signo de las cargas. (b) La partícula 1 tiene una masa$m_1 = \masa[kg]{e-12}$, una velocidad $v_1 = \velocidad[ms]{480}$ y el radio de su trayectoria es $R_1 = \distancia[mm]{12}$. Calcular su carga. (c) La partícula 2 tiene la misma masa y carga que la partícula 1, pero el radio de su trayectoria es $R_2 =\distancia[mm]{20}$. Calcular su velocidad y el tiempo transcurrido desde que entra al campo magnético hasta que choca contra la lámina.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=2]{magnetico_20_evau_clm.png}
+\end{figure}
+
+\vspace*{8pt}
+\mybox{} Dos conductores rectilíneos paralelos muy largos transportan corrientes iguales en sentidos contrarios. La distancia entre ellos es $d = \distancia[m]{1}$, y el campo magnético en el punto medio de la distancia que los separa es igual a \magnetico[t]{8e-7}. Se pide: a) Explicar razonadamente, ilustrando gráficamente la situación mediante un esquema adecuado, cuál es el sentido del campo magnético en el punto medio entre los dos conductores. b) Calcular el valor de la corriente que circula por cada conductor. c) Calcular la fuerza ejercida entre los dos conductores por unidad de longitud y explicar razonadamente si dicha fuerza es atractiva o repulsiva.
+
+\datos{}: $\permeabilidadvacio$
+
+
+\vspace*{8pt}
+\mybox{. Año 2017} Conteste razonadamente a las siguientes preguntas sobre las partículas $\beta$. (a) Un núcleo radiactivo de número atómico 53 y número másico 131 se desintegra emitiendo una partícula $\beta$. ¿Cuáles serán los números atómico y másico del núcleo resultante? (b) Si la partícula $\beta$ emitida se hace entrar en un campo eléctrico orientado en la forma que se indica en la figura, ¿se desviará hacia arriba o hacia abajo? Explicar
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1.5]{magnetico_22_evau_clm.png}
+\end{figure}
+
+\begin{soluciones}
+    \begin{solucion}
+         \begin{enumerate}[label=\letraminuscula]
+            \item La partícula es un electrón procedente de la transformación de uno de los neutrones del núcleo en un protón. Por consiguiente después de su emisión, el núcleo hijo tendrá un protón más que su
+            progenitor y su número atómico será una unidad mayor, en este caso 54 \(\longrightarrow\) el núcleo emisor se ha convertido en un núcleo del elemento siguiente en la tabla periódica.
+
+            Como la masa del electrón emitido es muy pequeña en comparación con
+            la masa del núcleo, el número másico se mantiene y seguirá siendo 131.
+            \begin{equation*}
+                \ch{^{131}_{53}X -> ^{131}_{54}Y + \(\beta\)}
+            \end{equation*}
+        
+            \item Puesto que la partícula \(\beta\) emitida es un electrón, su carga es negativa y cuando entre en el campo eléctrico que nos indican se desviará hacia los lugares de mayor potencial eléctrico, que se encuentran  situados en la parte superior en vista de la orientación de las líneas de campo que aparecen en la figura. La partícula \(\beta\) se desviará por lo tanto hacia arriba, como se indica en el esquema siguiente
+            \begin{figure}[H]
+                \centering
+                \includegraphics[scale=.7]{magnetico_evau_22.png}
+                %\caption{}
+                %\label{fig:}
+            \end{figure}
+         \end{enumerate}
+    \end{solucion}
+\end{soluciones}
+
+\vspace*{8pt}
+\mybox{} Un conductor rectilíneo muy largo transporta la corriente I tal y como se indica en la figura, donde también se representan las líneas del campo magnético que genera. Contestar razonadamente a las siguientes cuestiones: (a) Dibujar sobre el esquema la dirección y sentido del campo magnético. (b) Suponiendo que una partícula cargada negativamente cuya velocidad es pasa por el origen de coordenadas O mostrado en la figura, ¿cuál es la dirección y sentido de la fuerza que actúa sobre ella en ese instante?
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.7]{magnetico_23_evau_clm.png}
+\end{figure}
+
+\vspace*{8pt}
+\mybox{. Año 2017} Una espira circular de radio \distancia[cm]{20} está colocada dentro de un campo magnético variable con el tiempo
+\[ B = 10- 2\ \sen (100\pi\ t + \frac{\pi}{2})\]
+\marcador{Error en los datos, en realidad debería ser: \( B = 10^{-2}\ \sen (100\pi\ t + \frac{\pi}{2})\)}
+
+donde $B$ se expresa en tesla y $t$ en segundos. El plano de la espira es perpendicular a las líneas del campo magnético. Se pide: a) Calcular el flujo magnético a través de la espira en el instante $t = 0\ s$. ¿Cuánto tiempo tarda en repetirse el mismo valor de flujo? b) Calcular la fuerza electromotriz inducida para $t = 0.005\ s$ y para $t = 0.010\ s$. c) La espira es conductora. ¿Qué sentido tendrá la corriente inducida para $t = 0.005\ s$? Explicar.
+\begin{soluciones}
+    \begin{solucion}
+         \begin{enumerate}[label=\letraminuscula]
+            \item Al ser el campo magnético \(\perp\) al plano de la , entonces el ángulo formado entre \(\vec{B}\) y \(\vec{S}\) es \ang{0}, podemos escribir espira
+            \begin{equation*}
+                \phi = \vec{B}\cdot \vec{S} = B\ S\ \cos \ang{0}= B\ S
+            \end{equation*}
+            Como la espira es circular, tendremos que \(S = \pi\ r^2 = \pi\ 0.2^2 = \distancia[m]{0.1256}\)
+            Por lo tanto tendremos que:
+            \begin{gather*}
+                \phi = (10- 2\ \sen (100\pi\ t + \frac{\pi}{2}))\ \ 0.1256\separ
+                \phi = 1.256 - 0.2512\ \sen (100\pi\ t + \dfrac{\pi}{2})\separ 
+                \tcboxmath[opteqA]{\phi = \SI{1.0048}{\weber}}
+            \end{gather*}
+            El tiempo que tardará en alcanzar el valor máximo del flujo es igual al periodo con que varía el campo magnético.
+            
+            Sabemos que:
+            \begin{equation*}
+                T = \dfrac{2\pi}{\omega} = \dfrac{2\pi}{100\pi} = \dfrac{1}{50} = \SI{0.02}{\s} 
+            \end{equation*}
+            \item Para su cálculo tendremos que:
+            \begin{equation*}
+                \varepsilon = -\dfrac{d\phi}{t} = - \dfrac{d(1.256 - 0.2512\ \sen (100\pi\ t + \dfrac{\pi}{2}))}{dt} = 25.12\ \pi \cos (100\pi\ t + \dfrac{\pi}{2})
+            \end{equation*}
+            Para hacer los cálculos debemos poner primero la calculadora en radianes:
+            \begin{itemize}
+                \item \(\varepsilon(t = 0.005) = 25.12\ \pi\ \cos (100\pi\ 0.005 + \dfrac{\pi}{2}) = \SI{-78.87}{\volt}\).
+                \item \(\varepsilon(t = 0.01) = 25.12\ \pi\ \cos (100\pi\ 0.01 + \dfrac{\pi}{2}) = \SI{0}{\volt}\).
+            \end{itemize}
+         \end{enumerate}
+    \end{solucion}
+\end{soluciones}
+
+\vspace*{8pt}
+\mybox{. Año 2017} Un imán se acerca a una espira enfrentando con ella su polo norte tal y como indica la figura (6a). (a) ¿Cuál será el sentido de la corriente inducida en la espira? Consideremos después la situación mostrada en (6b): el imán ya ha atravesado la espira y se aleja de ella como indica la figura. (b) ¿Cuál será ahora el sentido de la corriente inducida? ¿Se mantendrá igual que en el caso anterior o habrá cambiado? Explicar razonadamente
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=1.5]{magnetico_25_evau_clm.png}
+\end{figure}
+\begin{soluciones}
+    \begin{solucion}
+         \begin{enumerate}[label=\letraminuscula]
+            \item Al acercarse, aumenta el flujo magnético y por lo tanto debe generar un campo magnético en sentido contrario, por lo que la intensidad tendrá un giro \rojon{antihorario}.
+            \item Ahora, se produce una disminución del flujo magnético pero ahora el flujo del imán va para arriba, como se aleja, disminuirá por lo que tendremos que generar otro campo magnético hacia arriba, en este caso también tendremos una intensidad con un sentido \rojon{horario}
+         \end{enumerate}
+    \end{solucion}
+\end{soluciones}
+
+\newpage
+\section{Andalucía}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\newpage
+\section{Asturias}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+\newpage
+\section{Canarias}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+\vspace*{8pt}
+\mybox{}
+
+
+
+
+\end{document}

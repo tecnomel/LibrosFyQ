@@ -1,0 +1,128 @@
+% Student notebook (3º ESO, English): all the exercises of Libro_3_ESO_ENG.tex, same chapters and
+% same numbering, with room to solve each one.
+% Generado con cuaderno/generar_cuaderno.py (si se vuelve a ejecutar, sobrescribe este fichero).
+%
+%   \answerspace{6cm}   espacio para responder; se puede cambiar en cada ejercicio
+%   \cuadriculafalse    espacio en blanco en lugar de cuadrícula
+\documentclass[
+    11pt,
+    fleqn,
+    a4paper,
+]{LegrandOrangeBook}
+
+\usepackage{estilocrispropioLibro}
+\usepackage{longtable}
+\usepackage{needspace}
+\newcommand{\LibroENG}{}
+
+\hypersetup{
+    pdftitle={Physics and Chemistry 3º ESO - Student notebook},
+    pdfauthor={Cristóbal Melero},
+}
+
+% Márgenes estrechos. El ancho de texto (18,5 cm) es múltiplo de 5 mm para que la cuadrícula salga entera
+\geometry{top=1.8cm, bottom=1.2cm, inner=1.5cm, outer=1cm, headsep=8pt, headheight=0.5cm, footskip=0.6cm}
+\setlength{\headwidth}{\textwidth}
+
+\chapterimage{Images/portada_cabeceras/cabecera_general}
+\chapterspaceabove{6.75cm}
+\chapterspacebelow{8.6cm}
+
+% Formulación (igual que en el libro)
+\usepackage{pdflscape}
+\usepackage{rotating}
+\usepackage{tabularray}
+\UseTblrLibrary{siunitx}
+\newcommand{\acu}{{(aq)}}
+\newcounter{numeroformula}
+\newcommand{\myorder}{\textbf{\addtocounter{numeroformula}{1}\arabic{numeroformula}}}
+\newcommand{\filafina}{\specialrule{0.2pt}{6pt}{6pt}} % línea entre filas de las tablas para completar
+
+%----------------------------------------------------------------------
+%   ESPACIO PARA RESPONDER
+%----------------------------------------------------------------------
+\newif\ifcuadricula
+\cuadriculatrue     % \cuadriculafalse: espacio en blanco
+\colorlet{colorcuadricula}{black!22}
+
+\makeatletter
+% Una fila de cuadros de 5 mm (las filas se apilan, así el espacio puede pasar de página)
+\newcommand{\nb@fila}{\hbox to\textwidth{%
+    \ifcuadricula\color{colorcuadricula}%
+        \rlap{\vrule width\textwidth height5.1mm depth-5mm}%
+        \rlap{\vrule width\textwidth height.1mm depth0pt}%
+        \rlap{\hbox to\textwidth{\leaders\hbox to5mm{\vrule width.1mm height5mm depth0pt\hss}\hfill
+            \hbox to0pt{\hss\vrule width.1mm height5mm depth0pt}}}%
+    \fi
+    \vrule width0pt height5mm depth0pt\hfil}}
+\newcount\nb@n
+\newcount\nb@i
+\newdimen\nb@libre
+\newcommand{\answerspace}[1]{%
+    \par\nobreak\vskip2mm
+    \begingroup
+    \offinterlineskip\parskip\z@
+    \nb@libre=\dimexpr\pagegoal-\pagetotal-1mm\relax
+    \nb@n=\dimexpr#1\relax
+    % si falta menos de un cuarto del espacio en la página, se ajusta a ella (evita páginas con 3-4 filas sueltas)
+    \ifdim\nb@libre<#1\relax \ifdim\nb@libre>.75\dimexpr#1\relax \nb@n=\nb@libre \fi\fi
+    \divide\nb@n by\dimexpr5mm\relax
+    \nb@i=\z@
+    \loop\ifnum\nb@i<\nb@n
+        \advance\nb@i\@ne
+        \nb@fila
+        % las cuatro primeras y las cuatro últimas filas no se separan
+        \ifnum\nb@i<4 \nobreak\else\ifnum\numexpr\nb@n-\nb@i<4 \nobreak\else\penalty\z@\fi\fi
+    \repeat
+    \endgroup
+    \penalty\z@\vskip6mm plus2mm}
+
+% El enunciado no se parte entre páginas y lleva siempre debajo unos 5 cm de espacio
+\newsavebox{\nb@caja}
+\let\nb@exercise\exercise
+\let\nb@endexercise\endexercise
+\renewenvironment{exercise}{%
+    \begin{lrbox}{\nb@caja}\begin{minipage}{\linewidth}\nb@exercise
+}{%
+    \nb@endexercise\end{minipage}\end{lrbox}%
+    \par\Needspace{\dimexpr\ht\nb@caja+\dp\nb@caja+5cm\relax}%
+    \noindent\usebox{\nb@caja}\par\nobreak}
+\makeatother
+
+\begin{document}
+    \raggedbottom
+
+%----------------------------------------------------------------------
+%   TITLE PAGE
+%----------------------------------------------------------------------
+    \begingroup\thispagestyle{empty}
+        \begin{tikzpicture}[remember picture, overlay]
+            \node[anchor=north west, inner sep=0pt] at (current page.north west)
+                {\includegraphics[width=\paperwidth]{Images/portada_cabeceras/cabecera_general}};
+        \end{tikzpicture}
+        \vspace*{9cm}
+        \begin{center}
+            \sffamily
+            {\Huge\bfseries\color{ocre} Student notebook\par}
+            \vspace{14pt}
+            {\LARGE\bfseries Physics and Chemistry\par}
+            \vspace{8pt}
+            {\Large 3º ESO\par}
+            \vspace{3.5cm}
+            \large
+            \renewcommand{\arraystretch}{2}
+            \begin{tabular}{@{}l@{\hspace{1em}}l@{}}
+                \textbf{Name:} & \rule{9cm}{0.4pt} \\
+                \textbf{Group:} & \rule{9cm}{0.4pt} \\
+                \textbf{School year:} & \rule{9cm}{0.4pt} \\
+            \end{tabular}
+            \vfill
+            {IES José Conde García\par}
+        \end{center}
+    \clearpage\endgroup
+
+    \pagestyle{empty}
+    \setcounter{tocdepth}{0}
+    \tableofcontents
+    \pagestyle{fancy}
+    \cleardoublepage
