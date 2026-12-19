@@ -35,7 +35,7 @@ Entre paréntesis, los temas del libro en los que aparece cada uno.
 - **B.2** Experimentos relacionados con los sistemas materiales: conocimiento y descripción de sus propiedades, su composición y su clasificación. Técnicas de separación de mezclas. *(temas: 1, 2, 3)*
 - **B.3** Estructura atómica: desarrollo histórico de los modelos atómicos, existencia, formación y propiedades de los isótopos y ordenación de los elementos en la tabla periódica. *(temas: 4)*
 - **B.4** Principales compuestos químicos: su formación y sus propiedades físicas y químicas, valoración de sus aplicaciones. Masa atómica y masa molecular. *(temas: 4)*
-- **B.5** Nomenclatura: participación de un lenguaje científico común y universal formulando y nombrando sustancias simples, iones monoatómicos y compuestos binarios mediante las reglas de nomenclatura de la IUPAC. *(temas: 5)*
+- **B.5** Nomenclatura: participación de un lenguaje científico común y universal formulando y nombrando sustancias simples, iones monoatómicos y compuestos binarios mediante las reglas de nomenclatura de la IUPAC. *(temas: 4, 5)*
 
 ### C. La energía
 
@@ -309,6 +309,8 @@ Archivos: `Unidad_3_Mezclas_Separacion.tex`, `Unit_3_Mixtures_Separation.tex`
 | &emsp;3.2. Separación de mezclas homogéneas | A.3, B.2 | 1.1, 1.2 |
 | &emsp;3.3. Varias técnicas de separación seguidas | A.2, A.3, B.2 | 1.2, 2.3, 6.2 |
 
+*(ampliación)* Al final de la unidad: porcentaje en volumen, solubilidad y cálculos inversos con la concentración (A.5, B.1, B.2; 1.2). No cuenta como trabajado.
+
 **Saberes básicos**
 
 - **A.2**: Trabajo experimental y proyectos de investigación: estrategias en la resolución de problemas y en el desarrollo de investigaciones mediante la indagación, la deducción, la búsqueda de evidencias y el razonamiento lógico-matemático, haciendo inferencias válidas de las observaciones y obteniendo conclusiones.
@@ -339,7 +341,8 @@ Archivos: `Unidad_3_Diversidad_Materia.tex`, `Unit_3_Diversity_of_Matter.tex`
 |---|---|---|
 | **1. De qué está formada la materia** | A.7, B.3 | 1.1, 6.1 |
 | &emsp;1.1. La estructura del átomo | B.3 | 1.2, 3.1, 3.2 |
-| &emsp;1.2. Elementos, moléculas y cristales | B.4 | 1.1, 3.1 |
+| &emsp;1.2. Los iones | B.3, B.5 | 1.2, 3.2 |
+| &emsp;1.3. Elementos, moléculas y cristales | B.4 | 1.1, 3.1 |
 | **2. La tabla periódica de los elementos** | A.7, B.3 | 3.1, 6.1 |
 | &emsp;2.1. Algunos grupos importantes | B.3 | 1.1, 2.3 |
 
@@ -348,6 +351,7 @@ Archivos: `Unidad_3_Diversidad_Materia.tex`, `Unit_3_Diversity_of_Matter.tex`
 - **A.7**: Valoración de la cultura científica y del papel de científicos y científicas en los principales hitos históricos y actuales de la física y la química en el avance y la mejora de la sociedad.
 - **B.3**: Estructura atómica: desarrollo histórico de los modelos atómicos, existencia, formación y propiedades de los isótopos y ordenación de los elementos en la tabla periódica.
 - **B.4**: Principales compuestos químicos: su formación y sus propiedades físicas y químicas, valoración de sus aplicaciones. Masa atómica y masa molecular.
+- **B.5**: Nomenclatura: participación de un lenguaje científico común y universal formulando y nombrando sustancias simples, iones monoatómicos y compuestos binarios mediante las reglas de nomenclatura de la IUPAC.
 
 **Criterios de evaluación**
 
@@ -601,7 +605,7 @@ Archivos: `Unidad_9_Energia.tex`, `Unit_9_Energy.tex`
 | **B.2** Sistemas materiales y separación de mezclas |  | ✓ | ✓ | ✓ |  |  |  |  |  |  |
 | **B.3** Estructura atómica y tabla periódica |  |  |  |  | ✓ |  |  |  |  |  |
 | **B.4** Principales compuestos químicos. Masa atómica y molecular |  |  |  |  | ✓ |  |  |  |  |  |
-| **B.5** Nomenclatura IUPAC |  |  |  |  |  | ✓ |  |  |  |  |
+| **B.5** Nomenclatura IUPAC |  |  |  |  | ✓ | ✓ |  |  |  |  |
 | **C.1** La energía: propiedades y manifestaciones |  |  |  |  |  |  |  |  |  | ✓ |
 | **C.2** Uso doméstico e industrial de la energía y transformaciones |  |  |  |  |  |  |  |  |  | ✓ |
 | **C.3** Fuentes renovables y no renovables. Eólica en CLM |  |  |  |  |  |  |  |  |  | ✓ |
