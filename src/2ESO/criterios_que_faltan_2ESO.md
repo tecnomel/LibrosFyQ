@@ -2,7 +2,7 @@
 
 Para cada tema: los criterios de evaluación que no se pueden evaluar solo con el libro y actividades sencillas para trabajarlos. Las actividades de cada tema cubren entre todas los criterios que le faltan; se pueden elegir solo las que interesen.
 
-El texto completo de los criterios y lo que se trabaja en cada apartado están en [materias.md](materias.md).
+El texto completo de los criterios y lo que se trabaja en cada apartado están en [materias_2ESO.md](materias_2ESO.md).
 
 ## Criterios que no aparecen en ningún tema
 

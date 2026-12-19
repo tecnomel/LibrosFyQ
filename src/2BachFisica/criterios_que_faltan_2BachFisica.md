@@ -2,7 +2,7 @@
 
 Para cada tema: los criterios de evaluación que no se pueden evaluar solo con el libro y actividades sencillas para trabajarlos. Las actividades de cada tema cubren entre todas los criterios que le faltan; se pueden elegir solo las que interesen.
 
-El texto completo de los criterios y lo que se trabaja en cada apartado están en [materias.md](materias.md).
+El texto completo de los criterios y lo que se trabaja en cada apartado están en [materias_2BachFisica.md](materias_2BachFisica.md).
 
 Las prácticas y la situación de aprendizaje de cada tema ya se han tenido en cuenta: **si no se hacen en clase, faltan también los criterios que cubren ellas**, sobre todo el 5.1 y el 5.2.
 

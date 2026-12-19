@@ -8,7 +8,7 @@ Currículo de Castilla-La Mancha (DOCM n.º 134, 14 de julio de 2022).
 - Los códigos de los saberes siguen el orden del currículo oficial, que no los numera: **B.3.2** es el segundo saber del apartado 3 del bloque B.
 - Cada tema tiene dos archivos: teoría y ejercicios (la UD 10 no tiene archivo de ejercicios). Los apartados de ejercicios siguen la numeración del capítulo.
 - En el currículo oficial, «Enlace químico y fuerzas intermoleculares» aparece como un guion más del apartado 3 del bloque A. Por la numeración de los otros bloques, se entiende que es el título del apartado 4.
-- Los criterios que faltan en cada tema, con actividades para trabajarlos, están en [criterios_que_faltan.md](criterios_que_faltan.md).
+- Los criterios que faltan en cada tema, con actividades para trabajarlos, están en [criterios_que_faltan_2BachQuimica.md](criterios_que_faltan_2BachQuimica.md).
 
 ## 1. Situación de 2.º de Bachillerato
 

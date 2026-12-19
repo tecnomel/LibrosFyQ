@@ -2,9 +2,9 @@
 
 Para cada tema: los criterios de evaluación que no se pueden evaluar solo con el libro y actividades sencillas para trabajarlos. Las actividades de cada tema cubren entre todas los criterios que le faltan; se pueden elegir solo las que interesen.
 
-El texto completo de los criterios y lo que se trabaja en cada apartado están en [materias.md](materias.md).
+El texto completo de los criterios y lo que se trabaja en cada apartado están en [materias_4ESO.md](materias_4ESO.md).
 
-Las prácticas y las situaciones de aprendizaje de los anexos ya se han tenido en cuenta: **si no se hacen en clase, faltan también los criterios que cubren ellas** (están en la tabla de cada unidad de `materias.md`).
+Las prácticas y las situaciones de aprendizaje de los anexos ya se han tenido en cuenta: **si no se hacen en clase, faltan también los criterios que cubren ellas** (están en la tabla de cada unidad de `materias_4ESO.md`).
 
 ## Criterios que no aparecen en ningún tema
 

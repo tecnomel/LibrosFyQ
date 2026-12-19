@@ -2,9 +2,9 @@
 
 Para cada tema: los criterios de evaluación que no se pueden evaluar solo con el libro y actividades sencillas para trabajarlos. Las actividades de cada tema cubren entre todas los criterios que le faltan; se pueden elegir solo las que interesen.
 
-El texto completo de los criterios y lo que se trabaja en cada apartado están en [materias.md](materias.md).
+El texto completo de los criterios y lo que se trabaja en cada apartado están en [materias_1BachFyQ.md](materias_1BachFyQ.md).
 
-Las prácticas y la situación de aprendizaje de cada tema ya se han tenido en cuenta: **si no se hacen en clase, faltan también los criterios que cubren ellas** (están en la tabla de cada unidad de `materias.md`).
+Las prácticas y la situación de aprendizaje de cada tema ya se han tenido en cuenta: **si no se hacen en clase, faltan también los criterios que cubren ellas** (están en la tabla de cada unidad de `materias_1BachFyQ.md`).
 
 ## Criterios que no aparecen en ningún tema
 

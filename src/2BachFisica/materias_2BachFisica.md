@@ -9,7 +9,7 @@ Currículo de Castilla-La Mancha (DOCM n.º 134, 14 de julio de 2022).
 - Cada tema tiene dos archivos: teoría (`_Libro`) y ejercicios (`_Ejercicios`). Los apartados de ejercicios siguen la numeración del capítulo.
 - Las prácticas y la situación de aprendizaje de cada tema están dentro del libro, así que **sí cuentan**. Para cumplir del todo el 5.2 hay que pedir en las prácticas un informe con incertidumbres y bibliografía, que el libro no exige.
 - La sección «Ejercicios PAU CLM» se genera con `pau_clm/`. El comentario del currículo está fuera de las marcas `% >>> PAU CLM`, así que no se pierde al volver a generarla.
-- Los criterios que faltan en cada tema, con actividades para trabajarlos, están en [criterios_que_faltan.md](criterios_que_faltan.md).
+- Los criterios que faltan en cada tema, con actividades para trabajarlos, están en [criterios_que_faltan_2BachFisica.md](criterios_que_faltan_2BachFisica.md).
 
 ## 1. Situación de 2.º de Bachillerato
 

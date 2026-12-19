@@ -6,7 +6,7 @@ Currículo de Castilla-La Mancha (DOCM n.º 134, 14 de julio de 2022).
 
 - **Solo se asocia lo que sale en el libro compilado.** Los apartados que están comentados en el `.tex` no cuentan.
 - Los códigos de los saberes (**A.1**, **B.2**…) siguen el orden del currículo oficial, que no los numera.
-- Los criterios que faltan en cada tema, con actividades para trabajarlos, están en [criterios_que_faltan.md](criterios_que_faltan.md).
+- Los criterios que faltan en cada tema, con actividades para trabajarlos, están en [criterios_que_faltan_2ESO.md](criterios_que_faltan_2ESO.md).
 
 ## 1. Situación de 2.º ESO
 

@@ -9,7 +9,7 @@ Currículo de Castilla-La Mancha (DOCM n.º 134, 14 de julio de 2022).
 - Cada tema tiene dos archivos: teoría (`_Libro`) y ejercicios (`_Ejercicios`). Los apartados de ejercicios siguen la numeración del capítulo.
 - Las prácticas y la situación de aprendizaje de cada tema están dentro del libro, así que **sí cuentan**.
 - Los temas se nombran por el número de su archivo. En el libro, Reacciones químicas (`UD6`) va antes que Nomenclatura (`UD5`): **en el PDF, la UD 6 es el capítulo 5 y la UD 5 es el capítulo 6**.
-- Los criterios que faltan en cada tema, con actividades para trabajarlos, están en [criterios_que_faltan.md](criterios_que_faltan.md).
+- Los criterios que faltan en cada tema, con actividades para trabajarlos, están en [criterios_que_faltan_1BachFyQ.md](criterios_que_faltan_1BachFyQ.md).
 
 ## 1. Situación de 1.º de Bachillerato
 

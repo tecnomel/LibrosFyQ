@@ -8,7 +8,7 @@ Currículo de Castilla-La Mancha (DOCM n.º 134, 14 de julio de 2022).
 - Los códigos de los saberes (**A.1**, **B.2**…) siguen el orden del currículo oficial, que no los numera.
 - Los anexos del libro (actividades de síntesis, prácticas de laboratorio y situaciones de aprendizaje) se compilan, así que **sí cuentan**: cada uno suma en la unidad a la que corresponde.
 - Las «Actividades de consolidación» no tienen número: comparten los saberes y criterios de su apartado.
-- Los criterios que faltan en cada tema, con actividades para trabajarlos, están en [criterios_que_faltan.md](criterios_que_faltan.md).
+- Los criterios que faltan en cada tema, con actividades para trabajarlos, están en [criterios_que_faltan_4ESO.md](criterios_que_faltan_4ESO.md).
 
 ## 1. Situación de 4.º ESO
 

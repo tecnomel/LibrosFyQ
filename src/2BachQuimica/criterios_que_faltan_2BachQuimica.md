@@ -2,7 +2,7 @@
 
 Para cada tema: los criterios de evaluación que no se pueden evaluar solo con el libro y actividades sencillas para trabajarlos. Las actividades de cada tema cubren entre todas los criterios que le faltan; se pueden elegir solo las que interesen.
 
-El texto completo de los criterios y lo que se trabaja en cada apartado están en [materias.md](materias.md).
+El texto completo de los criterios y lo que se trabaja en cada apartado están en [materias_2BachQuimica.md](materias_2BachQuimica.md).
 
 En este libro predominan la teoría y los problemas, así que los criterios de laboratorio, trabajo en equipo, aplicaciones y relación con otras ciencias son los que más faltan.
 
