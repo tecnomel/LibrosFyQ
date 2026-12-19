@@ -21,8 +21,8 @@ Seguimiento de `INSTRUCCIONES_CLAUDE_CODE_2ESO_3ESO.md`. Estado: pendiente, en c
 | 2.º ESO | 2. Los estados de la materia | terminada | 2026-12-19 |
 | 2.º ESO | 3. Mezclas y técnicas de separación | terminada | 2026-12-19 |
 | 2.º ESO | 4. El átomo y la tabla periódica | terminada | 2026-12-19 |
-| 2.º ESO | 5. Formulación con prefijos | pendiente | 2026-12-19 |
-| 2.º ESO | 6. Cambios y reacciones químicas | pendiente | 2026-12-19 |
+| 2.º ESO | 5. Formulación con prefijos | terminada | 2026-12-19 |
+| 2.º ESO | 6. Cambios y reacciones químicas | terminada | 2026-12-19 |
 | 2.º ESO | 7. El movimiento | pendiente | 2026-12-19 |
 | 2.º ESO | 8. Las fuerzas | pendiente | 2026-12-19 |
 | 2.º ESO | 9. La energía | pendiente | 2026-12-19 |

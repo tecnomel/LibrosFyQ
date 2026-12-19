@@ -13,7 +13,7 @@ Currículo de Castilla-La Mancha (DOCM n.º 134, 14 de julio de 2022).
 | | En el libro | Solo en parte | No aparecen |
 |---|---|---|---|
 | **Criterios** (15) | 11: 1.1, 1.2, 1.3, 2.1, 2.2, 2.3, 3.1, 3.2, 3.3, 6.1, 6.2 | — | 4: 4.1, 4.2, 5.1, 5.2 |
-| **Saberes** (25) | 20: A.1, A.2, A.3, A.4, A.5, A.6, A.7, B.1, B.2, B.3, C.1, C.2, C.3, C.4, D.1, D.2, D.3, E.1, E.2, E.4 | 5: B.4, B.5, C.5, D.4, E.3 | — |
+| **Saberes** (25) | 21: A.1, A.2, A.3, A.4, A.5, A.6, A.7, B.1, B.2, B.3, B.5, C.1, C.2, C.3, C.4, D.1, D.2, D.3, E.1, E.2, E.4 | 4: B.4, C.5, D.4, E.3 | — |
 
 ## 2. Saberes básicos de 2.º ESO
 
@@ -384,13 +384,15 @@ Archivos: `Unit_4_nomenclature_EN_ES.tex`
 | &emsp;3.1. Nombrar: de la fórmula al nombre | B.5 | 3.2 |
 | &emsp;3.2. Formular: del nombre a la fórmula | B.5 | 3.2 |
 | &emsp;3.3. ¿Qué tipo de compuesto es? | B.5 | 3.2 |
-| **4. Óxidos** | B.5 | 3.2 |
-| **5. Hidruros: metal + hidrógeno** | B.5 | 3.2 |
-| **6. Hidrógeno + no metal** | B.5 | 3.2 |
-| &emsp;6.1. Con los grupos 16 (S, Se, Te) y 17 (F, Cl, Br, I): el hidrógeno va a la izquierda | B.5 | 3.2 |
-| &emsp;6.2. Tres nombres especiales: agua, amoniaco y metano | B.5 | 3.2 |
-| **7. Sales binarias** | B.5 | 3.2 |
-| **8. Hidróxidos** | B.5 | 3.2 |
+| **4. Sustancias simples e iones** | B.5 | 3.2 |
+| &emsp;4.1. Sustancias simples | B.5 | 3.2 |
+| &emsp;4.2. Iones monoatómicos | B.5 | 3.2 |
+| **5. Óxidos** | B.5 | 3.2 |
+| **6. Hidruros: metal + hidrógeno** | B.5 | 3.2 |
+| **7. Hidrógeno + no metal** | B.5 | 3.2 |
+| &emsp;7.1. Con los grupos 16 (S, Se, Te) y 17 (F, Cl, Br, I): el hidrógeno va a la izquierda | B.5 | 3.2 |
+| &emsp;7.2. Tres nombres especiales: agua, amoniaco y metano | B.5 | 3.2 |
+| **8. Sales binarias** | B.5 | 3.2 |
 | **9. Errores frecuentes** | B.5 | 3.2 |
 | **10. Repaso final** | B.5 | 3.2 |
 | &emsp;10.1. Óxidos | B.5 | 3.2 |
@@ -399,6 +401,8 @@ Archivos: `Unit_4_nomenclature_EN_ES.tex`
 | &emsp;10.4. Sales binarias: metal + no metal | B.5 | 3.2 |
 | &emsp;10.5. Sales binarias: no metal + no metal | B.5 | 3.2 |
 | &emsp;10.6. Todo mezclado | B.5 | 3.2 |
+
+*(ampliación)* Al final de la unidad: hidróxidos, con sus ejercicios (B.5; 3.2). No cuenta como trabajado.
 
 **Saberes básicos**
 
@@ -430,6 +434,8 @@ Archivos: `Unidad_6_Reacciones_Quimicas.tex`, `Unit_6_Chemical_Reactions.tex`
 | &emsp;2.4. Reacciones químicas importantes | E.2 | 1.1 |
 | &emsp;2.5. Reacciones químicas, tecnología y sociedad | E.2 | 1.1, 1.3, 6.2 |
 | &emsp;2.6. Cómo cambiar la velocidad de una reacción | E.4 | 1.1 |
+
+*(ampliación)* Al final de la unidad: ajustes más difíciles (el ejemplo del aluminio y cinco ecuaciones) (A.5, E.3; 1.2). No cuenta como trabajado.
 
 **Saberes básicos**
 
@@ -623,7 +629,6 @@ Archivos: `Unidad_9_Energia.tex`, `Unit_9_Energy.tex`
 ## 8. Saberes que el libro no trabaja o trabaja solo en parte
 
 - **B.4 (en parte)**: Faltan la masa atómica, la masa molecular y las aplicaciones de los compuestos.
-- **B.5 (en parte)**: Se nombran y formulan compuestos. Faltan las sustancias simples y los iones monoatómicos.
 - **C.5 (en parte)**: Se trabajan los circuitos, la ley de Ohm y el ahorro energético (Unidad 9). Falta la electrización de los cuerpos.
 - **D.4 (en parte)**: Se trabaja el peso. Faltan los fenómenos eléctricos y magnéticos.
 - **E.3 (en parte)**: Falta la ley de las proporciones definidas.
