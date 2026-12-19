@@ -10,3 +10,29 @@ Cada curso se analiza por separado, en su carpeta:
 | **1.º Bachillerato · Física y Química** | [src/BachFyQ1/materias_1BachFyQ.md](src/BachFyQ1/materias_1BachFyQ.md) | [src/BachFyQ1/criterios_que_faltan_1BachFyQ.md](src/BachFyQ1/criterios_que_faltan_1BachFyQ.md) |
 | **2.º Bachillerato · Química** | [src/2BachQuimica/materias_2BachQuimica.md](src/2BachQuimica/materias_2BachQuimica.md) | [src/2BachQuimica/criterios_que_faltan_2BachQuimica.md](src/2BachQuimica/criterios_que_faltan_2BachQuimica.md) |
 | **2.º Bachillerato · Física** | [src/2BachFisica/materias_2BachFisica.md](src/2BachFisica/materias_2BachFisica.md) | [src/2BachFisica/criterios_que_faltan_2BachFisica.md](src/2BachFisica/criterios_que_faltan_2BachFisica.md) |
+
+## Estado del reparto de 2.º y 3.º ESO
+
+Seguimiento de `INSTRUCCIONES_CLAUDE_CODE_2ESO_3ESO.md`. Estado: pendiente, en curso o terminada. La fecha es la del último cambio de estado.
+
+| Curso | Unidad | Estado | Fecha |
+|---|---|---|---|
+| 2.º ESO | 1. La materia y su medida | pendiente | 2026-12-19 |
+| 2.º ESO | 2. Los estados de la materia | pendiente | 2026-12-19 |
+| 2.º ESO | 3. Mezclas y técnicas de separación | pendiente | 2026-12-19 |
+| 2.º ESO | 4. El átomo y la tabla periódica | pendiente | 2026-12-19 |
+| 2.º ESO | 5. Formulación con prefijos | pendiente | 2026-12-19 |
+| 2.º ESO | 6. Cambios y reacciones químicas | pendiente | 2026-12-19 |
+| 2.º ESO | 7. El movimiento | pendiente | 2026-12-19 |
+| 2.º ESO | 8. Las fuerzas | pendiente | 2026-12-19 |
+| 2.º ESO | 9. La energía | pendiente | 2026-12-19 |
+| 3.º ESO | 1. Método científico y medida | pendiente | 2026-12-19 |
+| 3.º ESO | 2. Cinemática | pendiente | 2026-12-19 |
+| 3.º ESO | 3. Fuerzas y leyes de Newton | pendiente | 2026-12-19 |
+| 3.º ESO | 4. Electricidad y magnetismo | pendiente | 2026-12-19 |
+| 3.º ESO | 5. La energía y su uso | pendiente | 2026-12-19 |
+| 3.º ESO | 6. Leyes de los gases y disoluciones | pendiente | 2026-12-19 |
+| 3.º ESO | 7. El átomo y el sistema periódico | pendiente | 2026-12-19 |
+| 3.º ESO | 8. Formulación inorgánica | pendiente | 2026-12-19 |
+| 3.º ESO | 9. Compuestos, mol y gases ideales | pendiente | 2026-12-19 |
+| 3.º ESO | 10. Las reacciones químicas | pendiente | 2026-12-19 |

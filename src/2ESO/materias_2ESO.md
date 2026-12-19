@@ -22,20 +22,20 @@ Entre paréntesis, los temas del libro en los que aparece cada uno.
 ### A. Las destrezas científicas básicas
 
 - **A.1** Metodologías de la investigación científica: identificación y formulación de cuestiones, elaboración de hipótesis y comprobación experimental de las mismas. *(ningún tema)*
-- **A.2** Trabajo experimental y proyectos de investigación: estrategias en la resolución de problemas y en el desarrollo de investigaciones mediante la indagación, la deducción, la búsqueda de evidencias y el razonamiento lógico-matemático, haciendo inferencias válidas de las observaciones y obteniendo conclusiones. *(temas: 1, 5)*
-- **A.3** Diversos entornos y recursos de aprendizaje científico como el laboratorio o los entornos virtuales: materiales, sustancias y herramientas tecnológicas. *(temas: 1, 5)*
+- **A.2** Trabajo experimental y proyectos de investigación: estrategias en la resolución de problemas y en el desarrollo de investigaciones mediante la indagación, la deducción, la búsqueda de evidencias y el razonamiento lógico-matemático, haciendo inferencias válidas de las observaciones y obteniendo conclusiones. *(temas: 1, 3)*
+- **A.3** Diversos entornos y recursos de aprendizaje científico como el laboratorio o los entornos virtuales: materiales, sustancias y herramientas tecnológicas. *(temas: 1, 3)*
 - **A.4** Normas de uso de cada espacio, asegurando y protegiendo así la salud propia y comunitaria, la seguridad en las redes y el respeto hacia el medio ambiente. *(temas: 1)*
 - **A.5** El lenguaje científico: unidades del Sistema Internacional y sus símbolos. Herramientas matemáticas básicas en diferentes escenarios científicos y de aprendizaje. *(temas: 0, 1, 2, 3, 6, 7, 8, 9)*
 - **A.6** Estrategias de interpretación y producción de información científica utilizando diferentes formatos y diferentes medios: desarrollo del criterio propio basado en lo que el pensamiento científico aporta a la mejora de la sociedad para hacerla más justa, equitativa e igualitaria. *(temas: 0, 1, 2, 7, 9)*
-- **A.7** Valoración de la cultura científica y del papel de científicos y científicas en los principales hitos históricos y actuales de la física y la química en el avance y la mejora de la sociedad. *(temas: 3, 6)*
+- **A.7** Valoración de la cultura científica y del papel de científicos y científicas en los principales hitos históricos y actuales de la física y la química en el avance y la mejora de la sociedad. *(temas: 4, 6)*
 
 ### B. La materia
 
 - **B.1** Teoría cinético-molecular: aplicación a observaciones sobre la materia explicando sus propiedades, los estados de agregación, los cambios de estado y la formación de mezclas y disoluciones. *(temas: 2, 3)*
-- **B.2** Experimentos relacionados con los sistemas materiales: conocimiento y descripción de sus propiedades, su composición y su clasificación. Técnicas de separación de mezclas. *(temas: 1, 2, 3, 5)*
-- **B.3** Estructura atómica: desarrollo histórico de los modelos atómicos, existencia, formación y propiedades de los isótopos y ordenación de los elementos en la tabla periódica. *(temas: 3)*
-- **B.4** Principales compuestos químicos: su formación y sus propiedades físicas y químicas, valoración de sus aplicaciones. Masa atómica y masa molecular. *(temas: 3)*
-- **B.5** Nomenclatura: participación de un lenguaje científico común y universal formulando y nombrando sustancias simples, iones monoatómicos y compuestos binarios mediante las reglas de nomenclatura de la IUPAC. *(temas: 4)*
+- **B.2** Experimentos relacionados con los sistemas materiales: conocimiento y descripción de sus propiedades, su composición y su clasificación. Técnicas de separación de mezclas. *(temas: 1, 2, 3)*
+- **B.3** Estructura atómica: desarrollo histórico de los modelos atómicos, existencia, formación y propiedades de los isótopos y ordenación de los elementos en la tabla periódica. *(temas: 4)*
+- **B.4** Principales compuestos químicos: su formación y sus propiedades físicas y químicas, valoración de sus aplicaciones. Masa atómica y masa molecular. *(temas: 4)*
+- **B.5** Nomenclatura: participación de un lenguaje científico común y universal formulando y nombrando sustancias simples, iones monoatómicos y compuestos binarios mediante las reglas de nomenclatura de la IUPAC. *(temas: 5)*
 
 ### C. La energía
 
@@ -54,7 +54,7 @@ Entre paréntesis, los temas del libro en los que aparece cada uno.
 
 ### E. El cambio
 
-- **E.1** Los sistemas materiales: análisis de los diferentes tipos de cambios que experimentan, relacionando las causas que los producen con las consecuencias que tienen. *(temas: 1, 2, 5)*
+- **E.1** Los sistemas materiales: análisis de los diferentes tipos de cambios que experimentan, relacionando las causas que los producen con las consecuencias que tienen. *(temas: 1, 2, 6)*
 - **E.2** Interpretación macroscópica y microscópica de las reacciones químicas: explicación de las relaciones de la química con el medio ambiente, la tecnología y la sociedad. *(temas: 6)*
 - **E.3** Ley de conservación de la masa y de la ley de las proporciones definidas: aplicación de estas leyes como evidencias experimentales que permiten validar el modelo atómico-molecular de la materia. *(temas: 6)*
 - **E.4** Factores que afectan a las reacciones químicas: predicción cualitativa de la evolución de las reacciones, entendiendo su importancia en la resolución de problemas actuales por parte de la ciencia. *(temas: 6)*
@@ -65,8 +65,8 @@ Entre paréntesis, los temas del libro en los que aparece cada uno.
 
 Comprender y relacionar los motivos por los que ocurren los principales fenómenos fisicoquímicos del entorno, explicándolos en términos de las leyes y teorías científicas adecuadas, para resolver problemas con el fin de aplicarlas para mejorar la realidad cercana y la calidad de vida humana.
 
-- **1.1** Identificar, comprender y explicar los fenómenos fisicoquímicos cotidianos más relevantes a partir de los principios, teorías y leyes científicas adecuadas, expresándolos, de manera argumentada, utilizando diversidad de soportes y medios de comunicación. *(temas: 1, 2, 3, 5, 6, 7, 8, 9)*
-- **1.2** Resolver los problemas fisicoquímicos planteados utilizando las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar las soluciones y expresando adecuadamente los resultados. *(temas: 0, 1, 2, 3, 5, 6, 7, 8, 9)*
+- **1.1** Identificar, comprender y explicar los fenómenos fisicoquímicos cotidianos más relevantes a partir de los principios, teorías y leyes científicas adecuadas, expresándolos, de manera argumentada, utilizando diversidad de soportes y medios de comunicación. *(temas: 1, 2, 3, 4, 6, 7, 8, 9)*
+- **1.2** Resolver los problemas fisicoquímicos planteados utilizando las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar las soluciones y expresando adecuadamente los resultados. *(temas: 0, 1, 2, 3, 4, 6, 7, 8, 9)*
 - **1.3** Reconocer y describir en el entorno inmediato situaciones problemáticas reales de índole científica y emprender iniciativas en las que la ciencia, y en particular la física y la química, pueden contribuir a su solución, analizando críticamente su impacto en la sociedad. *(temas: 6, 8, 9)*
 
 ### Competencia específica 2. Preguntar, formular hipótesis y experimentar
@@ -75,14 +75,14 @@ Expresar las observaciones realizadas por el alumnado en forma de preguntas, for
 
 - **2.1** Emplear las metodologías propias de la ciencia en la identificación y descripción de fenómenos a partir de cuestiones a las que se pueda dar respuesta a través de la indagación, la deducción, el trabajo experimental y el razonamiento lógico-matemático, diferenciándolas de aquellas pseudocientíficas que no admiten comprobación experimental. *(ningún tema)*
 - **2.2** Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada. *(ningún tema)*
-- **2.3** Aplicar las leyes y teorías científicas conocidas al formular cuestiones e hipótesis, siendo coherente con el conocimiento científico existente y diseñando los procedimientos experimentales o deductivos necesarios para resolverlas o comprobarlas. *(temas: 2, 3, 5)*
+- **2.3** Aplicar las leyes y teorías científicas conocidas al formular cuestiones e hipótesis, siendo coherente con el conocimiento científico existente y diseñando los procedimientos experimentales o deductivos necesarios para resolverlas o comprobarlas. *(temas: 2, 3, 4)*
 
 ### Competencia específica 3. Manejar el lenguaje y las normas de la ciencia
 
 Manejar con soltura las reglas y normas básicas de la física y la química en lo referente al lenguaje de la IUPAC, al lenguaje matemático, al empleo de unidades de medida correctas, al uso seguro del laboratorio y a la interpretación y producción de datos e información en diferentes formatos y fuentes, para reconocer el carácter universal y transversal del lenguaje científico y la necesidad de una comunicación fiable en investigación y ciencia entre diferentes países y culturas.
 
-- **3.1** Emplear datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto, relacionando entre sí lo que cada uno de ellos contiene, y extrayendo en cada caso lo más relevante para la resolución de un problema. *(temas: 0, 1, 2, 3, 7, 9)*
-- **3.2** Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso de unidades de medida, las herramientas matemáticas y las reglas de nomenclatura, consiguiendo una comunicación efectiva con toda la comunidad científica. *(temas: 0, 1, 2, 3, 4, 6, 7, 8, 9)*
+- **3.1** Emplear datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto, relacionando entre sí lo que cada uno de ellos contiene, y extrayendo en cada caso lo más relevante para la resolución de un problema. *(temas: 0, 1, 2, 4, 7, 9)*
+- **3.2** Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso de unidades de medida, las herramientas matemáticas y las reglas de nomenclatura, consiguiendo una comunicación efectiva con toda la comunidad científica. *(temas: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9)*
 - **3.3** Poner en práctica las normas de uso de los espacios específicos de la ciencia, como el laboratorio de física y química, asegurando la salud propia y colectiva, la conservación sostenible del medio ambiente y el cuidado de las instalaciones. *(temas: 1)*
 
 ### Competencia específica 4. Usar recursos y plataformas digitales
@@ -103,8 +103,8 @@ Utilizar las estrategias propias del trabajo colaborativo, potenciando el crecim
 
 Comprender y valorar la ciencia como una construcción colectiva en continuo cambio y evolución, en la que no solo participan las personas dedicadas a ella, sino que también requiere de una interacción con el resto de la sociedad, para obtener resultados que repercutan en el avance tecnológico, económico, ambiental y social.
 
-- **6.1** Reconocer y valorar, a través del análisis histórico de los avances científicos logrados por hombres y mujeres de ciencia, que la ciencia es un proceso en permanente construcción y que existen repercusiones mutuas de la ciencia actual con la tecnología, la sociedad y el medio ambiente. *(temas: 3, 6)*
-- **6.2** Detectar en el entorno las necesidades tecnológicas, ambientales, económicas y sociales más importantes que demanda la sociedad, entendiendo la capacidad de la ciencia para darles solución sostenible a través de la implicación de todos los ciudadanos. *(temas: 5, 6, 9)*
+- **6.1** Reconocer y valorar, a través del análisis histórico de los avances científicos logrados por hombres y mujeres de ciencia, que la ciencia es un proceso en permanente construcción y que existen repercusiones mutuas de la ciencia actual con la tecnología, la sociedad y el medio ambiente. *(temas: 4, 6)*
+- **6.2** Detectar en el entorno las necesidades tecnológicas, ambientales, económicas y sociales más importantes que demanda la sociedad, entendiendo la capacidad de la ciencia para darles solución sostenible a través de la implicación de todos los ciudadanos. *(temas: 3, 6, 9)*
 
 ## 4. Descriptores y competencias específicas
 
@@ -160,6 +160,8 @@ La misma información por competencia específica, con los temas de 2.º ESO en 
 
 Archivos: `Unidad_0_Herramientas_Matematicas.tex`, `MathTools.tex`
 
+**Sesiones**: se imparte dentro de la unidad 1 (sus 15 sesiones incluyen esta unidad)
+
 | Apartado | Saberes | Criterios |
 |---|---|---|
 | **1. Potencias de 10** | A.5 | 3.2 |
@@ -193,6 +195,10 @@ Archivos: `Unidad_0_Herramientas_Matematicas.tex`, `MathTools.tex`
 ### UD 1. La materia y su medida
 
 Archivos: `Unidad_1_Materia_Medida.tex`, `Unit_1_Matter_Measurement.tex`
+
+**Criterios que se evalúan**: 1.2, 2.1, 2.2, 3.2, 3.3, 5.1
+
+**Sesiones**: 15
 
 | Apartado | Saberes | Criterios |
 |---|---|---|
@@ -239,6 +245,10 @@ Archivos: `Unidad_1_Materia_Medida.tex`, `Unit_1_Matter_Measurement.tex`
 ### UD 2. Los estados de la materia
 
 Archivos: `Unidad_2_Estados_Materia.tex`, `Unit_2_State_of_Matter.tex`
+
+**Criterios que se evalúan**: 1.1, 2.2, 3.1, 4.2
+
+**Sesiones**: 12
 
 | Apartado | Saberes | Criterios |
 |---|---|---|
@@ -287,9 +297,13 @@ Archivos: `Unidad_2_Estados_Materia.tex`, `Unit_2_State_of_Matter.tex`
 
 **Criterios que faltan**: 1.3, 2.1, 2.2, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2
 
-### UD 3. La diversidad de la materia
+### UD 3. Mezclas y técnicas de separación
 
-Archivos: `Unidad_3_Diversidad_Materia.tex`, `Unit_3_Diversity_of_Matter.tex`
+Archivos: `Unidad_3_Mezclas_Separacion.tex`, `Unit_3_Mixtures_Separation.tex`
+
+**Criterios que se evalúan**: 1.2, 1.3, 2.1, 3.1, 3.3
+
+**Sesiones**: 12
 
 | Apartado | Saberes | Criterios |
 |---|---|---|
@@ -298,18 +312,48 @@ Archivos: `Unidad_3_Diversidad_Materia.tex`, `Unit_3_Diversity_of_Matter.tex`
 | &emsp;2.1. Mezclas homogéneas | A.5, B.2 | 1.1, 1.2, 3.2 |
 | &emsp;2.2. Mezclas heterogéneas | B.2 | 1.1 |
 | &emsp;2.3. Tamaño de las partículas y tipos de mezclas | B.1, B.2 | 1.1 |
-| **3. De qué está formada la materia** | A.7, B.3 | 1.1, 6.1 |
-| &emsp;3.1. La estructura del átomo | B.3 | 1.2, 3.1, 3.2 |
-| &emsp;3.2. Elementos, moléculas y cristales | B.4 | 1.1, 3.1 |
-| **4. La tabla periódica de los elementos** | A.7, B.3 | 3.1, 6.1 |
-| &emsp;4.1. Algunos grupos importantes | B.3 | 1.1, 2.3 |
+| **3. Separación de los componentes de una mezcla** | B.2 | 1.1 |
+| &emsp;3.1. Separación de mezclas heterogéneas | A.3, B.2 | 1.1, 1.2 |
+| &emsp;3.2. Separación de mezclas homogéneas | A.3, B.2 | 1.1, 1.2 |
+| &emsp;3.3. Varias técnicas de separación seguidas | A.2, A.3, B.2 | 1.2, 2.3, 6.2 |
 
 **Saberes básicos**
 
+- **A.2**: Trabajo experimental y proyectos de investigación: estrategias en la resolución de problemas y en el desarrollo de investigaciones mediante la indagación, la deducción, la búsqueda de evidencias y el razonamiento lógico-matemático, haciendo inferencias válidas de las observaciones y obteniendo conclusiones.
+- **A.3**: Diversos entornos y recursos de aprendizaje científico como el laboratorio o los entornos virtuales: materiales, sustancias y herramientas tecnológicas.
 - **A.5**: El lenguaje científico: unidades del Sistema Internacional y sus símbolos. Herramientas matemáticas básicas en diferentes escenarios científicos y de aprendizaje.
-- **A.7**: Valoración de la cultura científica y del papel de científicos y científicas en los principales hitos históricos y actuales de la física y la química en el avance y la mejora de la sociedad.
 - **B.1**: Teoría cinético-molecular: aplicación a observaciones sobre la materia explicando sus propiedades, los estados de agregación, los cambios de estado y la formación de mezclas y disoluciones.
 - **B.2**: Experimentos relacionados con los sistemas materiales: conocimiento y descripción de sus propiedades, su composición y su clasificación. Técnicas de separación de mezclas.
+
+**Criterios de evaluación**
+
+- **1.1** Explicar fenómenos cotidianos
+- **1.2** Resolver problemas
+- **2.3** Formular hipótesis con las leyes conocidas
+- **3.2** Usar unidades, matemáticas y nomenclatura
+- **6.2** Detectar necesidades de la sociedad
+
+**Criterios que faltan**: 1.3, 2.1, 2.2, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1
+
+### UD 4. El átomo y la tabla periódica
+
+Archivos: `Unidad_3_Diversidad_Materia.tex`, `Unit_3_Diversity_of_Matter.tex`
+
+**Criterios que se evalúan**: 1.1, 1.2, 4.1, 4.2, 6.1
+
+**Sesiones**: 12
+
+| Apartado | Saberes | Criterios |
+|---|---|---|
+| **1. De qué está formada la materia** | A.7, B.3 | 1.1, 6.1 |
+| &emsp;1.1. La estructura del átomo | B.3 | 1.2, 3.1, 3.2 |
+| &emsp;1.2. Elementos, moléculas y cristales | B.4 | 1.1, 3.1 |
+| **2. La tabla periódica de los elementos** | A.7, B.3 | 3.1, 6.1 |
+| &emsp;2.1. Algunos grupos importantes | B.3 | 1.1, 2.3 |
+
+**Saberes básicos**
+
+- **A.7**: Valoración de la cultura científica y del papel de científicos y científicas en los principales hitos históricos y actuales de la física y la química en el avance y la mejora de la sociedad.
 - **B.3**: Estructura atómica: desarrollo histórico de los modelos atómicos, existencia, formación y propiedades de los isótopos y ordenación de los elementos en la tabla periódica.
 - **B.4**: Principales compuestos químicos: su formación y sus propiedades físicas y químicas, valoración de sus aplicaciones. Masa atómica y masa molecular.
 
@@ -324,9 +368,13 @@ Archivos: `Unidad_3_Diversidad_Materia.tex`, `Unit_3_Diversity_of_Matter.tex`
 
 **Criterios que faltan**: 1.3, 2.1, 2.2, 3.3, 4.1, 4.2, 5.1, 5.2, 6.2
 
-### UD 4. Formulación y nomenclatura
+### UD 5. Formulación con prefijos
 
 Archivos: `Unit_4_nomenclature_EN_ES.tex`
+
+**Criterios que se evalúan**: 3.2, 5.1, 6.2
+
+**Sesiones**: 9
 
 | Apartado | Saberes | Criterios |
 |---|---|---|
@@ -366,54 +414,32 @@ Archivos: `Unit_4_nomenclature_EN_ES.tex`
 
 **Criterios que faltan**: 1.1, 1.2, 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2
 
-### UD 5. Los cambios de la materia
+### UD 6. Cambios y reacciones químicas
 
-Archivos: `Unidad_5_Cambios_Materia.tex`, `Unit_5_Change_of_Matter.tex`
+Archivos: `Unidad_6_Reacciones_Quimicas.tex`, `Unit_6_Chemical_Reactions.tex`
+
+**Criterios que se evalúan**: 1.1, 1.2, 2.2, 2.3, 6.1
+
+**Sesiones**: 12
 
 | Apartado | Saberes | Criterios |
 |---|---|---|
 | **1. Cambios físicos y cambios químicos** | E.1 | 1.1 |
 | &emsp;1.1. Cambios físicos | E.1 | 1.1 |
 | &emsp;1.2. Cambios químicos | E.1 | 1.1 |
-| **2. Separación de los componentes de una mezcla** | B.2 | 1.1 |
-| &emsp;2.1. Separación de mezclas heterogéneas | A.3, B.2 | 1.1, 1.2 |
-| &emsp;2.2. Separación de mezclas homogéneas | A.3, B.2 | 1.1, 1.2 |
-| &emsp;2.3. Varias técnicas de separación seguidas | A.2, A.3, B.2 | 1.2, 2.3, 6.2 |
-
-**Saberes básicos**
-
-- **A.2**: Trabajo experimental y proyectos de investigación: estrategias en la resolución de problemas y en el desarrollo de investigaciones mediante la indagación, la deducción, la búsqueda de evidencias y el razonamiento lógico-matemático, haciendo inferencias válidas de las observaciones y obteniendo conclusiones.
-- **A.3**: Diversos entornos y recursos de aprendizaje científico como el laboratorio o los entornos virtuales: materiales, sustancias y herramientas tecnológicas.
-- **B.2**: Experimentos relacionados con los sistemas materiales: conocimiento y descripción de sus propiedades, su composición y su clasificación. Técnicas de separación de mezclas.
-- **E.1**: Los sistemas materiales: análisis de los diferentes tipos de cambios que experimentan, relacionando las causas que los producen con las consecuencias que tienen.
-
-**Criterios de evaluación**
-
-- **1.1** Explicar fenómenos cotidianos
-- **1.2** Resolver problemas
-- **2.3** Formular hipótesis con las leyes conocidas
-- **6.2** Detectar necesidades de la sociedad
-
-**Criterios que faltan**: 1.3, 2.1, 2.2, 3.1, 3.2, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1
-
-### UD 6. Las reacciones químicas
-
-Archivos: `Unidad_6_Reacciones_Quimicas.tex`, `Unit_6_Chemical_Reactions.tex`
-
-| Apartado | Saberes | Criterios |
-|---|---|---|
-| **1. Las reacciones químicas** | E.2 | 1.1 |
-| &emsp;1.1. ¿Cómo tiene lugar una reacción química? | E.2 | 1.1 |
-| &emsp;1.2. Ecuaciones químicas y ley de conservación de la masa | A.7, E.2, E.3 | 1.2, 3.2, 6.1 |
-| &emsp;1.3. Ajuste de ecuaciones químicas | A.5, E.3 | 1.2, 3.2 |
-| &emsp;1.4. Reacciones químicas importantes | E.2 | 1.1 |
-| &emsp;1.5. Reacciones químicas, tecnología y sociedad | E.2 | 1.1, 1.3, 6.2 |
-| &emsp;1.6. Cómo cambiar la velocidad de una reacción | E.4 | 1.1 |
+| **2. Las reacciones químicas** | E.2 | 1.1 |
+| &emsp;2.1. ¿Cómo tiene lugar una reacción química? | E.2 | 1.1 |
+| &emsp;2.2. Ecuaciones químicas y ley de conservación de la masa | A.7, E.2, E.3 | 1.2, 3.2, 6.1 |
+| &emsp;2.3. Ajuste de ecuaciones químicas | A.5, E.3 | 1.2, 3.2 |
+| &emsp;2.4. Reacciones químicas importantes | E.2 | 1.1 |
+| &emsp;2.5. Reacciones químicas, tecnología y sociedad | E.2 | 1.1, 1.3, 6.2 |
+| &emsp;2.6. Cómo cambiar la velocidad de una reacción | E.4 | 1.1 |
 
 **Saberes básicos**
 
 - **A.5**: El lenguaje científico: unidades del Sistema Internacional y sus símbolos. Herramientas matemáticas básicas en diferentes escenarios científicos y de aprendizaje.
 - **A.7**: Valoración de la cultura científica y del papel de científicos y científicas en los principales hitos históricos y actuales de la física y la química en el avance y la mejora de la sociedad.
+- **E.1**: Los sistemas materiales: análisis de los diferentes tipos de cambios que experimentan, relacionando las causas que los producen con las consecuencias que tienen.
 - **E.2**: Interpretación macroscópica y microscópica de las reacciones químicas: explicación de las relaciones de la química con el medio ambiente, la tecnología y la sociedad.
 - **E.3**: Ley de conservación de la masa y de la ley de las proporciones definidas: aplicación de estas leyes como evidencias experimentales que permiten validar el modelo atómico-molecular de la materia.
 - **E.4**: Factores que afectan a las reacciones químicas: predicción cualitativa de la evolución de las reacciones, entendiendo su importancia en la resolución de problemas actuales por parte de la ciencia.
@@ -432,6 +458,10 @@ Archivos: `Unidad_6_Reacciones_Quimicas.tex`, `Unit_6_Chemical_Reactions.tex`
 ### UD 7. El movimiento
 
 Archivos: `Unidad_7_Movimiento.tex`, `Unit_7_Motion.tex`
+
+**Criterios que se evalúan**: 1.2, 1.3, 2.3, 3.1, 3.2
+
+**Sesiones**: 9
 
 | Apartado | Saberes | Criterios |
 |---|---|---|
@@ -466,6 +496,10 @@ Archivos: `Unidad_7_Movimiento.tex`, `Unit_7_Motion.tex`
 
 Archivos: `Unidad_8_Fuerzas.tex`, `Unit_8_Forces.tex`
 
+**Criterios que se evalúan**: 1.1, 2.1, 3.1, 5.2, 6.2
+
+**Sesiones**: 9
+
 | Apartado | Saberes | Criterios |
 |---|---|---|
 | **1. Introducción** | D.2 | 1.1 |
@@ -497,6 +531,10 @@ Archivos: `Unidad_8_Fuerzas.tex`, `Unit_8_Forces.tex`
 ### UD 9. La energía
 
 Archivos: `Unidad_9_Energia.tex`, `Unit_9_Energy.tex`
+
+**Criterios que se evalúan**: 1.1, 4.1, 5.2, 6.1, 6.2
+
+**Sesiones**: 9
 
 | Apartado | Saberes | Criterios |
 |---|---|---|
@@ -540,38 +578,38 @@ Archivos: `Unidad_9_Energia.tex`, `Unit_9_Energy.tex`
 
 | Criterio | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| **1.1** Explicar fenómenos cotidianos |  | ✓ | ✓ | ✓ |  | ✓ | ✓ | ✓ | ✓ | ✓ |
-| **1.2** Resolver problemas | ✓ | ✓ | ✓ | ✓ |  | ✓ | ✓ | ✓ | ✓ | ✓ |
+| **1.1** Explicar fenómenos cotidianos |  | ✓ | ✓ | ✓ | ✓ |  | ✓ | ✓ | ✓ | ✓ |
+| **1.2** Resolver problemas | ✓ | ✓ | ✓ | ✓ | ✓ |  | ✓ | ✓ | ✓ | ✓ |
 | **1.3** Reconocer problemas reales y proponer iniciativas |  |  |  |  |  |  | ✓ |  | ✓ | ✓ |
 | **2.1** Emplear las metodologías de la ciencia |  |  |  |  |  |  |  |  |  |  |
 | **2.2** Elegir cómo comprobar una hipótesis |  |  |  |  |  |  |  |  |  |  |
-| **2.3** Formular hipótesis con las leyes conocidas |  |  | ✓ | ✓ |  | ✓ |  |  |  |  |
-| **3.1** Interpretar y comunicar datos en distintos formatos | ✓ | ✓ | ✓ | ✓ |  |  |  | ✓ |  | ✓ |
-| **3.2** Usar unidades, matemáticas y nomenclatura | ✓ | ✓ | ✓ | ✓ | ✓ |  | ✓ | ✓ | ✓ | ✓ |
+| **2.3** Formular hipótesis con las leyes conocidas |  |  | ✓ | ✓ | ✓ |  |  |  |  |  |
+| **3.1** Interpretar y comunicar datos en distintos formatos | ✓ | ✓ | ✓ |  | ✓ |  |  | ✓ |  | ✓ |
+| **3.2** Usar unidades, matemáticas y nomenclatura | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | **3.3** Cumplir las normas del laboratorio |  | ✓ |  |  |  |  |  |  |  |  |
 | **4.1** Usar recursos variados e interactuar con respeto |  |  |  |  |  |  |  |  |  |  |
 | **4.2** Consultar fuentes fiables y crear contenidos |  |  |  |  |  |  |  |  |  |  |
 | **5.1** Cooperar en equipo |  |  |  |  |  |  |  |  |  |  |
 | **5.2** Emprender proyectos científicos guiados |  |  |  |  |  |  |  |  |  |  |
-| **6.1** Valorar la historia de la ciencia |  |  |  | ✓ |  |  | ✓ |  |  |  |
-| **6.2** Detectar necesidades de la sociedad |  |  |  |  |  | ✓ | ✓ |  |  | ✓ |
+| **6.1** Valorar la historia de la ciencia |  |  |  |  | ✓ |  | ✓ |  |  |  |
+| **6.2** Detectar necesidades de la sociedad |  |  |  | ✓ |  |  | ✓ |  |  | ✓ |
 
 ## 7. Resumen: saberes por tema
 
 | Saber | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | **A.1** Metodologías de la investigación científica |  |  |  |  |  |  |  |  |  |  |
-| **A.2** Trabajo experimental y proyectos de investigación |  | ✓ |  |  |  | ✓ |  |  |  |  |
-| **A.3** Entornos y recursos: laboratorio y entornos virtuales |  | ✓ |  |  |  | ✓ |  |  |  |  |
+| **A.2** Trabajo experimental y proyectos de investigación |  | ✓ |  | ✓ |  |  |  |  |  |  |
+| **A.3** Entornos y recursos: laboratorio y entornos virtuales |  | ✓ |  | ✓ |  |  |  |  |  |  |
 | **A.4** Normas de uso y seguridad |  | ✓ |  |  |  |  |  |  |  |  |
 | **A.5** Lenguaje científico, SI y herramientas matemáticas | ✓ | ✓ | ✓ | ✓ |  |  | ✓ | ✓ | ✓ | ✓ |
 | **A.6** Interpretación y producción de información científica | ✓ | ✓ | ✓ |  |  |  |  | ✓ |  | ✓ |
-| **A.7** Cultura científica y papel de científicos y científicas |  |  |  | ✓ |  |  | ✓ |  |  |  |
+| **A.7** Cultura científica y papel de científicos y científicas |  |  |  |  | ✓ |  | ✓ |  |  |  |
 | **B.1** Teoría cinético-molecular |  |  | ✓ | ✓ |  |  |  |  |  |  |
-| **B.2** Sistemas materiales y separación de mezclas |  | ✓ | ✓ | ✓ |  | ✓ |  |  |  |  |
-| **B.3** Estructura atómica y tabla periódica |  |  |  | ✓ |  |  |  |  |  |  |
-| **B.4** Principales compuestos químicos. Masa atómica y molecular |  |  |  | ✓ |  |  |  |  |  |  |
-| **B.5** Nomenclatura IUPAC |  |  |  |  | ✓ |  |  |  |  |  |
+| **B.2** Sistemas materiales y separación de mezclas |  | ✓ | ✓ | ✓ |  |  |  |  |  |  |
+| **B.3** Estructura atómica y tabla periódica |  |  |  |  | ✓ |  |  |  |  |  |
+| **B.4** Principales compuestos químicos. Masa atómica y molecular |  |  |  |  | ✓ |  |  |  |  |  |
+| **B.5** Nomenclatura IUPAC |  |  |  |  |  | ✓ |  |  |  |  |
 | **C.1** La energía: propiedades y manifestaciones |  |  |  |  |  |  |  |  |  | ✓ |
 | **C.2** Uso doméstico e industrial de la energía y transformaciones |  |  |  |  |  |  |  |  |  | ✓ |
 | **C.3** Fuentes renovables y no renovables. Eólica en CLM |  |  |  |  |  |  |  |  |  | ✓ |
@@ -581,7 +619,7 @@ Archivos: `Unidad_9_Energia.tex`, `Unit_9_Energy.tex`
 | **D.2** Las fuerzas como agentes de cambio |  |  |  |  |  |  |  |  | ✓ |  |
 | **D.3** Aplicación de las leyes de Newton |  |  |  |  |  |  |  |  | ✓ |  |
 | **D.4** Fenómenos gravitatorios, eléctricos y magnéticos |  |  |  |  |  |  |  |  | ✓ |  |
-| **E.1** Tipos de cambios en los sistemas materiales |  | ✓ | ✓ |  |  | ✓ |  |  |  |  |
+| **E.1** Tipos de cambios en los sistemas materiales |  | ✓ | ✓ |  |  |  | ✓ |  |  |  |
 | **E.2** Interpretación de las reacciones químicas |  |  |  |  |  |  | ✓ |  |  |  |
 | **E.3** Conservación de la masa y proporciones definidas |  |  |  |  |  |  | ✓ |  |  |  |
 | **E.4** Factores que afectan a las reacciones químicas |  |  |  |  |  |  | ✓ |  |  |  |

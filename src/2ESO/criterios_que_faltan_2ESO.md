@@ -22,13 +22,36 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 | UD 0. Herramientas matemáticas | 1.1, 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 |
 | UD 1. La materia y su medida | 1.3, 2.1, 2.2, 2.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 |
 | UD 2. Los estados de la materia | 1.3, 2.1, 2.2, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 |
-| UD 3. La diversidad de la materia | 1.3, 2.1, 2.2, 3.3, 4.1, 4.2, 5.1, 5.2, 6.2 |
-| UD 4. Formulación y nomenclatura | 1.1, 1.2, 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 |
-| UD 5. Los cambios de la materia | 1.3, 2.1, 2.2, 3.1, 3.2, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1 |
-| UD 6. Las reacciones químicas | 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2 |
+| UD 3. Mezclas y técnicas de separación | 1.3, 2.1, 2.2, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1 |
+| UD 4. El átomo y la tabla periódica | 1.3, 2.1, 2.2, 3.3, 4.1, 4.2, 5.1, 5.2, 6.2 |
+| UD 5. Formulación con prefijos | 1.1, 1.2, 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 |
+| UD 6. Cambios y reacciones químicas | 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2 |
 | UD 7. El movimiento | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 |
 | UD 8. Las fuerzas | 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 |
 | UD 9. La energía | 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1 |
+
+## Cambio de numeración de las actividades (reparto de 2.º y 3.º ESO)
+
+Las actividades se renumeraron al pasar a la nueva estructura de unidades. «(principal)» marca las que la programación usa como actividades principales; las demás son opcionales.
+
+| Antes | Ahora | | Antes | Ahora |
+|---|---|---|---|---|
+| 0.1 | 1.1 | | 4.2 | 5.2 |
+| 0.2 | 1.2 | | 4.3 | 5.3 |
+| 0.3 | 1.3 | | 4.4 | 5.4 (principal) |
+| 1.1 | 1.4 (principal) | | 6.1 | 6.1 (principal) |
+| 1.2 | 1.5 | | 6.2 | 6.2 |
+| 1.3 | 1.6 | | 6.3 | 6.3 |
+| 2.1 | 2.1 (principal) | | 7.1 | 7.1 (principal) |
+| 2.2 | 2.2 (principal) | | 7.2 | 7.2 |
+| 2.3 | 2.3 | | 7.3 | 7.3 (principal) |
+| 3.1 | 3.1 | | 8.1 | 8.1 (principal) |
+| 3.3 | 3.2 (principal) | | 8.2 | 8.2 |
+| 5.1 | 3.3 (principal) | | 8.3 | 8.3 (principal) |
+| 5.2 | 3.4 | | 9.1 | 9.1 |
+| 5.3 | 3.5 | | 9.2 | 9.2 (principal) |
+| 3.2 | 4.1 (principal) | | 9.3 | 9.3 (principal) |
+| 4.1 | 5.1 (principal) | |  |  |
 
 ## UD 0. Herramientas matemáticas
 
@@ -47,37 +70,7 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 - **6.1** Valorar la historia de la ciencia
 - **6.2** Detectar necesidades de la sociedad
 
-### Actividad 0.1. ¿Cuántas gotas caben?
-
-**Criterios**: 1.1, 2.1, 2.2, 2.3, 3.3, 5.1 · Parejas · 30 min · clase o laboratorio
-
-1. Pregunta: si echo el doble de gotas con un cuentagotas en una probeta, ¿el volumen es también el doble? Escribid vuestra hipótesis antes de empezar.
-2. Decidid qué vais a medir y qué no debe cambiar (mismo cuentagotas, misma agua).
-3. Medid el volumen con 20, 40, 60 y 80 gotas y dibujad la gráfica volumen-número de gotas.
-4. Secad la mesa y guardad el material limpio en su sitio.
-5. ¿Sale una recta que pasa por el origen? Decid si vuestra hipótesis era correcta y explicad por qué.
-
-**Entrega**: Tabla, gráfica y tres líneas de conclusión. Cada uno indica qué hizo en el equipo.
-
-### Actividad 0.2. ¿Quién inventó estos números?
-
-**Criterios**: 4.1, 4.2, 6.1 · Parejas · 40 min · ordenador
-
-1. Buscad quién introdujo las coordenadas cartesianas y qué hizo Ada Lovelace.
-2. Usad dos fuentes y apuntad quién ha escrito cada una. Descartad una página poco fiable y explicad por qué.
-3. Comentad con respeto el trabajo de otra pareja: algo bueno y algo que mejorar.
-
-**Entrega**: Ficha de media página con las fuentes.
-
-### Actividad 0.3. La gráfica del agua del centro
-
-**Criterios**: 1.3, 5.2, 6.2 · Grupos de 4 · dos ratos de 20 min
-
-1. Medid cuánta agua sale en 10 s de un grifo del instituto, recogiéndola en una jarra.
-2. Calculad cuánta se pierde si se deja abierto 1, 2 y 3 minutos y dibujad la gráfica.
-3. Proponed una medida sencilla para gastar menos. Regad una planta con el agua recogida.
-
-**Entrega**: Cartel con la gráfica y la propuesta para poner junto al grifo.
+La unidad 0 se imparte dentro de la unidad 1: sus actividades son ahora la 1.1, la 1.2 y la 1.3.
 
 ## UD 1. La materia y su medida
 
@@ -94,7 +87,39 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 - **6.1** Valorar la historia de la ciencia
 - **6.2** Detectar necesidades de la sociedad
 
-### Actividad 1.1. ¿Flota o se hunde?
+### Actividad 1.1. ¿Cuántas gotas caben?
+
+**Criterios**: 1.1, 2.1, 2.2, 2.3, 3.3, 5.1 · Parejas · 30 min · clase o laboratorio
+
+1. Pregunta: si echo el doble de gotas con un cuentagotas en una probeta, ¿el volumen es también el doble? Escribid vuestra hipótesis antes de empezar.
+2. Decidid qué vais a medir y qué no debe cambiar (mismo cuentagotas, misma agua).
+3. Medid el volumen con 20, 40, 60 y 80 gotas y dibujad la gráfica volumen-número de gotas.
+4. Secad la mesa y guardad el material limpio en su sitio.
+5. ¿Sale una recta que pasa por el origen? Decid si vuestra hipótesis era correcta y explicad por qué.
+
+**Entrega**: Tabla, gráfica y tres líneas de conclusión. Cada uno indica qué hizo en el equipo.
+
+### Actividad 1.2. ¿Quién inventó estos números?
+
+**Criterios**: 4.1, 4.2, 6.1 · Parejas · 40 min · ordenador
+
+1. Buscad quién introdujo las coordenadas cartesianas y qué hizo Ada Lovelace.
+2. Usad dos fuentes y apuntad quién ha escrito cada una. Descartad una página poco fiable y explicad por qué.
+3. Comentad con respeto el trabajo de otra pareja: algo bueno y algo que mejorar.
+
+**Entrega**: Ficha de media página con las fuentes.
+
+### Actividad 1.3. La gráfica del agua del centro
+
+**Criterios**: 1.3, 5.2, 6.2 · Grupos de 4 · dos ratos de 20 min
+
+1. Medid cuánta agua sale en 10 s de un grifo del instituto, recogiéndola en una jarra.
+2. Calculad cuánta se pierde si se deja abierto 1, 2 y 3 minutos y dibujad la gráfica.
+3. Proponed una medida sencilla para gastar menos. Regad una planta con el agua recogida.
+
+**Entrega**: Cartel con la gráfica y la propuesta para poner junto al grifo.
+
+### Actividad 1.4. ¿Flota o se hunde? (principal)
 
 **Criterios**: 2.1, 2.2, 2.3, 5.1 · Grupos de 3 · 40 min · laboratorio o casa
 
@@ -106,7 +131,7 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 
 **Entrega**: Tabla objeto / hipótesis / resultado y una conclusión.
 
-### Actividad 1.2. La medida de la Tierra
+### Actividad 1.5. La medida de la Tierra
 
 **Criterios**: 4.1, 4.2, 6.1 · Parejas · 45 min · ordenador
 
@@ -117,7 +142,7 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 
 **Entrega**: Línea del tiempo con tres fechas y las fuentes.
 
-### Actividad 1.3. Productos peligrosos en casa
+### Actividad 1.6. Productos peligrosos en casa
 
 **Criterios**: 1.3, 5.2, 6.2 · Individual en casa y grupo en clase · 20 + 30 min
 
@@ -142,7 +167,7 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 - **6.1** Valorar la historia de la ciencia
 - **6.2** Detectar necesidades de la sociedad
 
-### Actividad 2.1. ¿Dónde se evapora antes?
+### Actividad 2.1. ¿Dónde se evapora antes? (principal)
 
 **Criterios**: 2.1, 2.2, 3.3, 5.1 · Grupos de 3 · 15 min y observación al día siguiente
 
@@ -154,7 +179,7 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 
 **Entrega**: Dibujo del montaje, tabla de datos y explicación con la teoría cinética.
 
-### Actividad 2.2. Eunice Foote y el calentamiento del aire
+### Actividad 2.2. Eunice Foote y el calentamiento del aire (principal)
 
 **Criterios**: 4.1, 4.2, 6.1 · Parejas · 45 min · ordenador
 
@@ -175,7 +200,76 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 
 **Entrega**: Foto o dibujo de las dos macetas y una recomendación para los vecinos.
 
-## UD 3. La diversidad de la materia
+## UD 3. Mezclas y técnicas de separación
+
+**Criterios que faltan**
+
+- **1.3** Reconocer problemas reales y proponer iniciativas
+- **2.1** Emplear las metodologías de la ciencia
+- **2.2** Elegir cómo comprobar una hipótesis
+- **3.1** Interpretar y comunicar datos en distintos formatos
+- **3.3** Cumplir las normas del laboratorio
+- **4.1** Usar recursos variados e interactuar con respeto
+- **4.2** Consultar fuentes fiables y crear contenidos
+- **5.1** Cooperar en equipo
+- **5.2** Emprender proyectos científicos guiados
+- **6.1** Valorar la historia de la ciencia
+
+### Actividad 3.1. ¿Cuánto azúcar cabe?
+
+**Criterios**: 2.1, 2.2, 3.3, 5.1 · Grupos de 3 · 40 min · laboratorio
+
+1. Pregunta: ¿se disuelve más azúcar en agua fría o en agua templada (del grifo, nunca hirviendo)?
+2. Escribid la hipótesis y decidid qué cantidad de agua usaréis y cómo contaréis las cucharadas.
+3. Repartid las tareas: quién mide, quién remueve y quién anota.
+4. Haced la prueba y tirad los restos por el desagüe con agua. No se prueba nada en el laboratorio.
+
+**Entrega**: Tabla con las cucharadas disueltas y conclusión.
+
+### Actividad 3.2. Azúcar a la vista (principal)
+
+**Criterios**: 1.3, 5.2, 6.2 · Grupos de 3 · 20 min en casa y 30 min en clase
+
+1. Anotad los gramos de azúcar por cada 100 mL de tres bebidas.
+2. Calculad el azúcar de un envase entero y ordenad las bebidas.
+3. Explicad qué problema de salud hay detrás y qué podría hacer el instituto.
+
+**Entrega**: Cartel con los terrones de azúcar de cada bebida dibujados y una propuesta para la cantina.
+
+### Actividad 3.3. Limpia el agua (principal)
+
+**Criterios**: 2.1, 2.2, 3.1, 3.2, 3.3, 5.1 · Grupos de 3 · 50 min · laboratorio
+
+1. Mezclad 100 mL de agua con 10 g de tierra.
+2. Comparad dos filtros (papel de filtro y algodón). Escribid cuál creéis que limpiará mejor y cómo lo vais a comprobar.
+3. Medid con una probeta los mL recogidos y el tiempo en segundos con cada filtro.
+4. Haced una tabla y un diagrama de barras con las unidades correctas.
+5. Importante: el agua filtrada no se bebe. Dejad limpio el sitio.
+
+**Entrega**: Tabla, gráfica y conclusión.
+
+### Actividad 3.4. María la Judía y la destilación
+
+**Criterios**: 4.1, 4.2, 6.1 · Parejas · 40 min · ordenador
+
+1. Buscad quién fue María la Judía y qué tiene que ver con el «baño maría» y con los aparatos de destilación.
+2. Buscad un uso actual de la destilación.
+3. Comparad dos fuentes y decid qué datos son seguros y cuáles son solo tradición.
+4. Intercambiad el trabajo con otra pareja y proponed una mejora.
+
+**Entrega**: Ficha «antes y ahora» con las fuentes.
+
+### Actividad 3.5. Separar para reciclar
+
+**Criterios**: 1.3, 5.2 · Grupos de 4 · 30 min y una semana de recogida
+
+1. Observad la papelera de clase (sin tocar la basura): ¿qué materiales se mezclan?
+2. Diseñad un sistema para separarlos y relacionadlo con un método de separación de la unidad.
+3. Probadlo una semana en clase y contad cuántos envases habéis separado.
+
+**Entrega**: Cartel de la papelera y recuento final.
+
+## UD 4. El átomo y la tabla periódica
 
 **Criterios que faltan**
 
@@ -189,18 +283,7 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 - **5.2** Emprender proyectos científicos guiados
 - **6.2** Detectar necesidades de la sociedad
 
-### Actividad 3.1. ¿Cuánto azúcar cabe?
-
-**Criterios**: 2.1, 2.2, 3.3, 5.1 · Grupos de 3 · 40 min · laboratorio
-
-1. Pregunta: ¿se disuelve más azúcar en agua fría o en agua templada (del grifo, nunca hirviendo)?
-2. Escribid la hipótesis y decidid qué cantidad de agua usaréis y cómo contaréis las cucharadas.
-3. Repartid las tareas: quién mide, quién remueve y quién anota.
-4. Haced la prueba y tirad los restos por el desagüe con agua. No se prueba nada en el laboratorio.
-
-**Entrega**: Tabla con las cucharadas disueltas y conclusión.
-
-### Actividad 3.2. Un átomo con mucha historia
+### Actividad 4.1. Un átomo con mucha historia (principal)
 
 **Criterios**: 4.1, 4.2 · Grupos de 4 · 50 min · ordenador o biblioteca
 
@@ -210,17 +293,7 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 
 **Entrega**: Mural con los cuatro modelos en orden y las fuentes.
 
-### Actividad 3.3. Azúcar a la vista
-
-**Criterios**: 1.3, 5.2, 6.2 · Grupos de 3 · 20 min en casa y 30 min en clase
-
-1. Anotad los gramos de azúcar por cada 100 mL de tres bebidas.
-2. Calculad el azúcar de un envase entero y ordenad las bebidas.
-3. Explicad qué problema de salud hay detrás y qué podría hacer el instituto.
-
-**Entrega**: Cartel con los terrones de azúcar de cada bebida dibujados y una propuesta para la cantina.
-
-## UD 4. Formulación y nomenclatura
+## UD 5. Formulación con prefijos
 
 **Criterios que faltan**
 
@@ -239,7 +312,7 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 - **6.1** Valorar la historia de la ciencia
 - **6.2** Detectar necesidades de la sociedad
 
-### Actividad 4.1. Química en la despensa
+### Actividad 5.1. Química en la despensa (principal)
 
 **Criterios**: 1.1, 1.3, 3.1, 6.2 · Individual en casa · 25 min
 
@@ -249,7 +322,7 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 
 **Entrega**: Tabla producto / nombre / fórmula / uso y un consejo.
 
-### Actividad 4.2. ¿Conduce la electricidad?
+### Actividad 5.2. ¿Conduce la electricidad?
 
 **Criterios**: 1.2, 2.1, 2.2, 2.3, 3.3 · Grupos de 3 · 40 min · laboratorio, con el profesor
 
@@ -261,7 +334,7 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 
 **Entrega**: Esquema, tabla de resultados y conclusión.
 
-### Actividad 4.3. El idioma de la química
+### Actividad 5.3. El idioma de la química
 
 **Criterios**: 4.1, 4.2, 6.1 · Parejas · 40 min · ordenador
 
@@ -271,7 +344,7 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 
 **Entrega**: Ficha comparando tres símbolos antiguos con los actuales.
 
-### Actividad 4.4. Dominó de fórmulas
+### Actividad 5.4. Dominó de fórmulas (principal)
 
 **Criterios**: 5.1, 5.2 · Grupos de 4 · 50 min
 
@@ -281,56 +354,7 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 
 **Entrega**: El dominó y una hoja con las soluciones.
 
-## UD 5. Los cambios de la materia
-
-**Criterios que faltan**
-
-- **1.3** Reconocer problemas reales y proponer iniciativas
-- **2.1** Emplear las metodologías de la ciencia
-- **2.2** Elegir cómo comprobar una hipótesis
-- **3.1** Interpretar y comunicar datos en distintos formatos
-- **3.2** Usar unidades, matemáticas y nomenclatura
-- **3.3** Cumplir las normas del laboratorio
-- **4.1** Usar recursos variados e interactuar con respeto
-- **4.2** Consultar fuentes fiables y crear contenidos
-- **5.1** Cooperar en equipo
-- **5.2** Emprender proyectos científicos guiados
-- **6.1** Valorar la historia de la ciencia
-
-### Actividad 5.1. Limpia el agua
-
-**Criterios**: 2.1, 2.2, 3.1, 3.2, 3.3, 5.1 · Grupos de 3 · 50 min · laboratorio
-
-1. Mezclad 100 mL de agua con 10 g de tierra.
-2. Comparad dos filtros (papel de filtro y algodón). Escribid cuál creéis que limpiará mejor y cómo lo vais a comprobar.
-3. Medid con una probeta los mL recogidos y el tiempo en segundos con cada filtro.
-4. Haced una tabla y un diagrama de barras con las unidades correctas.
-5. Importante: el agua filtrada no se bebe. Dejad limpio el sitio.
-
-**Entrega**: Tabla, gráfica y conclusión.
-
-### Actividad 5.2. María la Judía y la destilación
-
-**Criterios**: 4.1, 4.2, 6.1 · Parejas · 40 min · ordenador
-
-1. Buscad quién fue María la Judía y qué tiene que ver con el «baño maría» y con los aparatos de destilación.
-2. Buscad un uso actual de la destilación.
-3. Comparad dos fuentes y decid qué datos son seguros y cuáles son solo tradición.
-4. Intercambiad el trabajo con otra pareja y proponed una mejora.
-
-**Entrega**: Ficha «antes y ahora» con las fuentes.
-
-### Actividad 5.3. Separar para reciclar
-
-**Criterios**: 1.3, 5.2 · Grupos de 4 · 30 min y una semana de recogida
-
-1. Observad la papelera de clase (sin tocar la basura): ¿qué materiales se mezclan?
-2. Diseñad un sistema para separarlos y relacionadlo con un método de separación de la unidad.
-3. Probadlo una semana en clase y contad cuántos envases habéis separado.
-
-**Entrega**: Cartel de la papelera y recuento final.
-
-## UD 6. Las reacciones químicas
+## UD 6. Cambios y reacciones químicas
 
 **Criterios que faltan**
 
@@ -344,7 +368,7 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 - **5.1** Cooperar en equipo
 - **5.2** Emprender proyectos científicos guiados
 
-### Actividad 6.1. La pastilla que desaparece
+### Actividad 6.1. La pastilla que desaparece (principal)
 
 **Criterios**: 2.1, 2.2, 2.3, 3.1, 3.3, 5.1 · Grupos de 3 · 40 min · laboratorio
 
@@ -392,7 +416,7 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 - **6.1** Valorar la historia de la ciencia
 - **6.2** Detectar necesidades de la sociedad
 
-### Actividad 7.1. Carrera en el pasillo
+### Actividad 7.1. Carrera en el pasillo (principal)
 
 **Criterios**: 2.1, 2.2, 2.3, 3.3, 5.1 · Grupos de 4 · 50 min · pasillo, patio o laboratorio
 
@@ -414,7 +438,7 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 
 **Entrega**: Ficha «medir el tiempo: antes y ahora».
 
-### Actividad 7.3. ¿Van demasiado rápido?
+### Actividad 7.3. ¿Van demasiado rápido? (principal)
 
 **Criterios**: 1.3, 5.2, 6.2 · Grupos de 4 con una persona adulta · 30 min
 
@@ -440,7 +464,7 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 - **6.1** Valorar la historia de la ciencia
 - **6.2** Detectar necesidades de la sociedad
 
-### Actividad 8.1. ¿Cumple una goma la ley de Hooke?
+### Actividad 8.1. ¿Cumple una goma la ley de Hooke? (principal)
 
 **Criterios**: 2.1, 2.2, 2.3, 3.1, 3.3, 5.1 · Grupos de 3 · 50 min · laboratorio
 
@@ -462,7 +486,7 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 
 **Entrega**: Línea del tiempo con tres tarjetas y las fuentes.
 
-### Actividad 8.3. Cascos y cinturones
+### Actividad 8.3. Cascos y cinturones (principal)
 
 **Criterios**: 5.2, 6.2 · Grupos de 4 · una semana
 
@@ -498,7 +522,7 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 
 **Entrega**: Tabla, gráfica de enfriamiento y conclusión.
 
-### Actividad 9.2. De los molinos a los aerogeneradores
+### Actividad 9.2. De los molinos a los aerogeneradores (principal)
 
 **Criterios**: 4.1, 4.2, 6.1 · Parejas · 45 min · ordenador
 
@@ -508,7 +532,7 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 
 **Entrega**: Comparación en dos columnas con un dibujo de cada máquina.
 
-### Actividad 9.3. Patrulla de la energía
+### Actividad 9.3. Patrulla de la energía (principal)
 
 **Criterios**: 5.2 · Grupos de 4 · dos semanas (5 min al día)
 

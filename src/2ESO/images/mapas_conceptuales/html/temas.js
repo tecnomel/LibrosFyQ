@@ -88,8 +88,10 @@ TEMAS.U5 = {
 };
 
 TEMAS.U6 = {
-    titulo: 'Las reacciones químicas',
+    titulo: 'Cambios y reacciones químicas',
     ramas: [
+        { enlace: 'la materia sufre', t: 'Cambios físicos y químicos', sub: 'se distinguen',
+          hijos: ['Físicos: no aparecen sustancias nuevas', 'Químicos: aparecen sustancias nuevas', 'Pistas: gas, color, precipitado…'] },
         { enlace: 'transforman', t: 'Reactivos en productos', sub: 'se explica con',
           hijos: ['Choques entre partículas', 'Ruptura y formación de enlaces'] },
         { enlace: 'se representan con', t: 'Ecuaciones químicas', sub: 'cumplen',
@@ -233,8 +235,10 @@ TEMAS.U5_EN = {
 };
 
 TEMAS.U6_EN = {
-    titulo: 'Chemical Reactions',
+    titulo: 'Physical Changes and Chemical Reactions',
     ramas: [
+        { enlace: 'matter undergoes', t: 'Physical and chemical changes', sub: 'how to tell them apart',
+          hijos: ['Physical: no new substances appear', 'Chemical: new substances appear', 'Clues: gas, colour, precipitate…'] },
         { enlace: 'turn', t: 'Reactants into products', sub: 'explained by',
           hijos: ['Collisions between particles', 'Bonds break and form'] },
         { enlace: 'are written as', t: 'Chemical equations', sub: 'they follow',
@@ -293,5 +297,72 @@ TEMAS.U9_EN = {
           hijos: ['Electrical quantities', "Ohm's law", 'Series and parallel circuits'] },
         { enlace: 'its use has an', t: 'Environmental impact', sub: 'reduced by',
           hijos: ['Greenhouse effect and acid rain', 'Saving energy', 'Sustainable development'] },
+    ]
+};
+
+// ===================================================================== REPARTO DE 2.º Y 3.º ESO
+// Unidad 3 nueva (antigua UD 3 §1-2 + antigua UD 5 §2) y Unidad 4 (antigua UD 3 §3-4).
+// Las claves U3 y U5 (antiguas) se conservan, pero el libro ya no las usa.
+TEMAS.Mezclas = {
+    titulo: 'Mezclas y técnicas de separación',
+    ramas: [
+        { enlace: 'puede ser una', t: 'Sustancia pura', sub: 'tipos',
+          hijos: ['Elementos', 'Compuestos'] },
+        { enlace: 'o una', t: 'Mezcla', sub: 'puede ser',
+          hijos: ['Homogénea: disoluciones', 'Heterogénea', 'Coloides y emulsiones'] },
+        { enlace: 'en las disoluciones', t: 'Concentración', sub: 'se expresa en',
+          hijos: [F('g/L'), 'Porcentaje en masa', 'Porcentaje en volumen'] },
+        { enlace: 'en mezclas heterogéneas', t: 'Métodos de separación', sub: 'como',
+          hijos: ['Tamizado', 'Filtración', 'Decantación', 'Separación magnética', 'Centrifugación'] },
+        { enlace: 'en mezclas homogéneas', t: 'Métodos de separación', sub: 'como',
+          hijos: ['Evaporación y cristalización', 'Destilación', 'Cromatografía'] },
+        { enlace: 'se combinan en', t: 'Varias técnicas seguidas', sub: 'por ejemplo',
+          hijos: ['Arena, sal y hierro', 'Plantas desalinizadoras'] },
+    ]
+};
+
+TEMAS.Atomo = {
+    titulo: 'El átomo y la tabla periódica',
+    ramas: [
+        { enlace: 'se explica con', t: 'Modelos atómicos', sub: 'de',
+          hijos: ['Dalton', 'Thomson', 'Rutherford', 'Bohr'] },
+        { enlace: 'la materia está formada por', t: 'Átomos', sub: 'tienen',
+          hijos: ['Protones, neutrones y electrones', 'Núcleo y corteza', 'Número atómico y número másico', 'Isótopos'] },
+        { enlace: 'se unen y forman', t: 'Elementos, moléculas y cristales', sub: 'se representan con',
+          hijos: ['Símbolos y fórmulas'] },
+        { enlace: 'se ordenan en la', t: 'Tabla periódica', sub: 'tiene',
+          hijos: ['Grupos y periodos', 'Metales y no metales', 'Grupos importantes'] },
+    ]
+};
+
+TEMAS.Mezclas_EN = {
+    titulo: 'Mixtures and Separation Techniques',
+    ramas: [
+        { enlace: 'can be a', t: 'Pure substance', sub: 'types',
+          hijos: ['Elements', 'Compounds'] },
+        { enlace: 'or a', t: 'Mixture', sub: 'can be',
+          hijos: ['Homogeneous: solutions', 'Heterogeneous', 'Colloids and emulsions'] },
+        { enlace: 'in solutions', t: 'Concentration', sub: 'is given in',
+          hijos: [F('g/L'), 'Percentage by mass', 'Percentage by volume'] },
+        { enlace: 'in heterogeneous mixtures', t: 'Separation methods', sub: 'such as',
+          hijos: ['Sieving', 'Filtration', 'Decanting', 'Magnetic separation', 'Centrifugation'] },
+        { enlace: 'in homogeneous mixtures', t: 'Separation methods', sub: 'such as',
+          hijos: ['Evaporation and crystallisation', 'Distillation', 'Chromatography'] },
+        { enlace: 'are combined in', t: 'Several steps', sub: 'for example',
+          hijos: ['Sand, salt and iron', 'Desalination plants'] },
+    ]
+};
+
+TEMAS.Atomo_EN = {
+    titulo: 'The Atom and the Periodic Table',
+    ramas: [
+        { enlace: 'is explained by', t: 'Atomic models', sub: 'by',
+          hijos: ['Dalton', 'Thomson', 'Rutherford', 'Bohr'] },
+        { enlace: 'matter is made of', t: 'Atoms', sub: 'they have',
+          hijos: ['Protons, neutrons and electrons', 'Nucleus and shell', 'Atomic number and mass number', 'Isotopes'] },
+        { enlace: 'join and form', t: 'Elements, molecules and crystals', sub: 'are written with',
+          hijos: ['Symbols and formulas'] },
+        { enlace: 'are arranged in the', t: 'Periodic table', sub: 'it has',
+          hijos: ['Groups and periods', 'Metals and non-metals', 'Important groups'] },
     ]
 };

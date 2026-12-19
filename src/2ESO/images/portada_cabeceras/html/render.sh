@@ -20,6 +20,7 @@ cabecera_Math:cabecera.html?escena=matematicas
 cabecera_Unit1:cabecera.html?escena=medida
 cabecera_Unit2:cabecera.html?escena=estados
 cabecera_Unit3:cabecera.html?escena=mezclas
+cabecera_Atomo:cabecera.html?escena=atomo
 cabecera_Unit4:cabecera.html?escena=formulacion
 cabecera_Unit5:cabecera.html?escena=materia
 cabecera_Unit6:cabecera.html?escena=reacciones
