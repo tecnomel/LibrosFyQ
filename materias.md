@@ -17,8 +17,8 @@ Seguimiento de `INSTRUCCIONES_CLAUDE_CODE_2ESO_3ESO.md`. Estado: pendiente, en c
 
 | Curso | Unidad | Estado | Fecha |
 |---|---|---|---|
-| 2.º ESO | 1. La materia y su medida | pendiente | 2026-12-19 |
-| 2.º ESO | 2. Los estados de la materia | pendiente | 2026-12-19 |
+| 2.º ESO | 1. La materia y su medida | terminada | 2026-12-19 |
+| 2.º ESO | 2. Los estados de la materia | terminada | 2026-12-19 |
 | 2.º ESO | 3. Mezclas y técnicas de separación | pendiente | 2026-12-19 |
 | 2.º ESO | 4. El átomo y la tabla periódica | pendiente | 2026-12-19 |
 | 2.º ESO | 5. Formulación con prefijos | pendiente | 2026-12-19 |

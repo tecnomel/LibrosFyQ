@@ -12,8 +12,8 @@ Currículo de Castilla-La Mancha (DOCM n.º 134, 14 de julio de 2022).
 
 | | En el libro | Solo en parte | No aparecen |
 |---|---|---|---|
-| **Criterios** (15) | 9: 1.1, 1.2, 1.3, 2.3, 3.1, 3.2, 3.3, 6.1, 6.2 | — | 6: 2.1, 2.2, 4.1, 4.2, 5.1, 5.2 |
-| **Saberes** (25) | 19: A.2, A.3, A.4, A.5, A.6, A.7, B.1, B.2, B.3, C.1, C.2, C.3, C.4, D.1, D.2, D.3, E.1, E.2, E.4 | 5: B.4, B.5, C.5, D.4, E.3 | 1: A.1 |
+| **Criterios** (15) | 11: 1.1, 1.2, 1.3, 2.1, 2.2, 2.3, 3.1, 3.2, 3.3, 6.1, 6.2 | — | 4: 4.1, 4.2, 5.1, 5.2 |
+| **Saberes** (25) | 20: A.1, A.2, A.3, A.4, A.5, A.6, A.7, B.1, B.2, B.3, C.1, C.2, C.3, C.4, D.1, D.2, D.3, E.1, E.2, E.4 | 5: B.4, B.5, C.5, D.4, E.3 | — |
 
 ## 2. Saberes básicos de 2.º ESO
 
@@ -21,11 +21,11 @@ Entre paréntesis, los temas del libro en los que aparece cada uno.
 
 ### A. Las destrezas científicas básicas
 
-- **A.1** Metodologías de la investigación científica: identificación y formulación de cuestiones, elaboración de hipótesis y comprobación experimental de las mismas. *(ningún tema)*
+- **A.1** Metodologías de la investigación científica: identificación y formulación de cuestiones, elaboración de hipótesis y comprobación experimental de las mismas. *(temas: 1)*
 - **A.2** Trabajo experimental y proyectos de investigación: estrategias en la resolución de problemas y en el desarrollo de investigaciones mediante la indagación, la deducción, la búsqueda de evidencias y el razonamiento lógico-matemático, haciendo inferencias válidas de las observaciones y obteniendo conclusiones. *(temas: 1, 3)*
 - **A.3** Diversos entornos y recursos de aprendizaje científico como el laboratorio o los entornos virtuales: materiales, sustancias y herramientas tecnológicas. *(temas: 1, 3)*
 - **A.4** Normas de uso de cada espacio, asegurando y protegiendo así la salud propia y comunitaria, la seguridad en las redes y el respeto hacia el medio ambiente. *(temas: 1)*
-- **A.5** El lenguaje científico: unidades del Sistema Internacional y sus símbolos. Herramientas matemáticas básicas en diferentes escenarios científicos y de aprendizaje. *(temas: 0, 1, 2, 3, 6, 7, 8, 9)*
+- **A.5** El lenguaje científico: unidades del Sistema Internacional y sus símbolos. Herramientas matemáticas básicas en diferentes escenarios científicos y de aprendizaje. *(temas: 0, 1, 3, 6, 7, 8, 9)*
 - **A.6** Estrategias de interpretación y producción de información científica utilizando diferentes formatos y diferentes medios: desarrollo del criterio propio basado en lo que el pensamiento científico aporta a la mejora de la sociedad para hacerla más justa, equitativa e igualitaria. *(temas: 0, 1, 2, 7, 9)*
 - **A.7** Valoración de la cultura científica y del papel de científicos y científicas en los principales hitos históricos y actuales de la física y la química en el avance y la mejora de la sociedad. *(temas: 4, 6)*
 
@@ -66,15 +66,15 @@ Entre paréntesis, los temas del libro en los que aparece cada uno.
 Comprender y relacionar los motivos por los que ocurren los principales fenómenos fisicoquímicos del entorno, explicándolos en términos de las leyes y teorías científicas adecuadas, para resolver problemas con el fin de aplicarlas para mejorar la realidad cercana y la calidad de vida humana.
 
 - **1.1** Identificar, comprender y explicar los fenómenos fisicoquímicos cotidianos más relevantes a partir de los principios, teorías y leyes científicas adecuadas, expresándolos, de manera argumentada, utilizando diversidad de soportes y medios de comunicación. *(temas: 1, 2, 3, 4, 6, 7, 8, 9)*
-- **1.2** Resolver los problemas fisicoquímicos planteados utilizando las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar las soluciones y expresando adecuadamente los resultados. *(temas: 0, 1, 2, 3, 4, 6, 7, 8, 9)*
+- **1.2** Resolver los problemas fisicoquímicos planteados utilizando las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar las soluciones y expresando adecuadamente los resultados. *(temas: 0, 1, 3, 4, 6, 7, 8, 9)*
 - **1.3** Reconocer y describir en el entorno inmediato situaciones problemáticas reales de índole científica y emprender iniciativas en las que la ciencia, y en particular la física y la química, pueden contribuir a su solución, analizando críticamente su impacto en la sociedad. *(temas: 6, 8, 9)*
 
 ### Competencia específica 2. Preguntar, formular hipótesis y experimentar
 
 Expresar las observaciones realizadas por el alumnado en forma de preguntas, formulando hipótesis para explicarlas y demostrando dichas hipótesis a través de la experimentación científica, la indagación y la búsqueda de evidencias, para desarrollar los razonamientos propios del pensamiento científico y mejorar las destrezas en el uso de las metodologías científicas.
 
-- **2.1** Emplear las metodologías propias de la ciencia en la identificación y descripción de fenómenos a partir de cuestiones a las que se pueda dar respuesta a través de la indagación, la deducción, el trabajo experimental y el razonamiento lógico-matemático, diferenciándolas de aquellas pseudocientíficas que no admiten comprobación experimental. *(ningún tema)*
-- **2.2** Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada. *(ningún tema)*
+- **2.1** Emplear las metodologías propias de la ciencia en la identificación y descripción de fenómenos a partir de cuestiones a las que se pueda dar respuesta a través de la indagación, la deducción, el trabajo experimental y el razonamiento lógico-matemático, diferenciándolas de aquellas pseudocientíficas que no admiten comprobación experimental. *(temas: 1)*
+- **2.2** Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada. *(temas: 1)*
 - **2.3** Aplicar las leyes y teorías científicas conocidas al formular cuestiones e hipótesis, siendo coherente con el conocimiento científico existente y diseñando los procedimientos experimentales o deductivos necesarios para resolverlas o comprobarlas. *(temas: 2, 3, 4)*
 
 ### Competencia específica 3. Manejar el lenguaje y las normas de la ciencia
@@ -82,7 +82,7 @@ Expresar las observaciones realizadas por el alumnado en forma de preguntas, for
 Manejar con soltura las reglas y normas básicas de la física y la química en lo referente al lenguaje de la IUPAC, al lenguaje matemático, al empleo de unidades de medida correctas, al uso seguro del laboratorio y a la interpretación y producción de datos e información en diferentes formatos y fuentes, para reconocer el carácter universal y transversal del lenguaje científico y la necesidad de una comunicación fiable en investigación y ciencia entre diferentes países y culturas.
 
 - **3.1** Emplear datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto, relacionando entre sí lo que cada uno de ellos contiene, y extrayendo en cada caso lo más relevante para la resolución de un problema. *(temas: 0, 1, 2, 4, 7, 9)*
-- **3.2** Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso de unidades de medida, las herramientas matemáticas y las reglas de nomenclatura, consiguiendo una comunicación efectiva con toda la comunidad científica. *(temas: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9)*
+- **3.2** Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso de unidades de medida, las herramientas matemáticas y las reglas de nomenclatura, consiguiendo una comunicación efectiva con toda la comunidad científica. *(temas: 0, 1, 3, 4, 5, 6, 7, 8, 9)*
 - **3.3** Poner en práctica las normas de uso de los espacios específicos de la ciencia, como el laboratorio de física y química, asegurando la salud propia y colectiva, la conservación sostenible del medio ambiente y el cuidado de las instalaciones. *(temas: 1)*
 
 ### Competencia específica 4. Usar recursos y plataformas digitales
@@ -202,28 +202,31 @@ Archivos: `Unidad_1_Materia_Medida.tex`, `Unit_1_Matter_Measurement.tex`
 
 | Apartado | Saberes | Criterios |
 |---|---|---|
-| **1. La materia y sus propiedades** | B.2 | 1.1 |
-| &emsp;1.1. La física y la química | B.2, E.1 | 1.1 |
-| &emsp;1.2. Las propiedades de la materia | B.2 | 1.1 |
-| **2. La medida** | A.5 | 3.2 |
-| &emsp;2.1. El Sistema Internacional de Unidades (SI) | A.5 | 3.2 |
-| &emsp;2.2. Magnitudes fundamentales y derivadas | A.5 | 3.2 |
-| &emsp;2.3. Múltiplos y submúltiplos | A.5 | 3.2 |
-| &emsp;2.4. Cambio de unidades: factores de conversión | A.5 | 1.2, 3.2 |
-| &emsp;2.5. La notación científica | A.5 | 3.2 |
-| **3. La densidad y la flotación** | A.5, B.2 | 1.1, 1.2, 3.2 |
-| **4. Los instrumentos de medida** | A.3, A.5 | 1.1, 3.2 |
-| &emsp;4.1. Medida de la masa | A.3, A.5 | 1.1, 3.2 |
-| &emsp;4.2. Medida del volumen | A.3, A.5 | 1.1, 3.2 |
-| **5. Medidas indirectas** | A.2, A.5 | 1.2 |
-| &emsp;5.1. Medida de la densidad | A.2, A.3, A.5, B.2 | 1.2, 3.2 |
-| **6. El material de laboratorio y las normas de seguridad** | A.3, A.4 | 3.3 |
-| &emsp;6.1. Material de laboratorio habitual | A.3 | 3.3 |
-| &emsp;6.2. La seguridad en el laboratorio | A.4 | 3.3 |
-| &emsp;6.3. Pictogramas de peligrosidad (SGA) | A.4, A.6 | 3.1, 3.3 |
+| **1. El método científico** | A.1, A.2 | 2.1, 2.2 |
+| &emsp;1.1. Ciencia y pseudociencia | A.1 | 2.1 |
+| **2. La materia y sus propiedades** | B.2 | 1.1 |
+| &emsp;2.1. La física y la química | B.2, E.1 | 1.1 |
+| &emsp;2.2. Las propiedades de la materia | B.2 | 1.1 |
+| **3. La medida** | A.5 | 3.2 |
+| &emsp;3.1. El Sistema Internacional de Unidades (SI) | A.5 | 3.2 |
+| &emsp;3.2. Magnitudes fundamentales y derivadas | A.5 | 3.2 |
+| &emsp;3.3. Múltiplos y submúltiplos | A.5 | 3.2 |
+| &emsp;3.4. Cambio de unidades: factores de conversión | A.5 | 1.2, 3.2 |
+| &emsp;3.5. La notación científica | A.5 | 3.2 |
+| **4. La densidad y la flotación** | A.5, B.2 | 1.1, 1.2, 3.2 |
+| **5. Los instrumentos de medida** | A.3, A.5 | 1.1, 3.2 |
+| &emsp;5.1. Medida de la masa | A.3, A.5 | 1.1, 3.2 |
+| &emsp;5.2. Medida del volumen | A.3, A.5 | 1.1, 3.2 |
+| **6. Medidas indirectas** | A.2, A.5 | 1.2 |
+| &emsp;6.1. Medida de la densidad | A.2, A.3, A.5, B.2 | 1.2, 3.2 |
+| **7. El material de laboratorio y las normas de seguridad** | A.3, A.4 | 3.3 |
+| &emsp;7.1. Material de laboratorio habitual | A.3 | 3.3 |
+| &emsp;7.2. La seguridad en el laboratorio | A.4 | 3.3 |
+| &emsp;7.3. Pictogramas de peligrosidad (SGA) | A.4, A.6 | 3.1, 3.3 |
 
 **Saberes básicos**
 
+- **A.1**: Metodologías de la investigación científica: identificación y formulación de cuestiones, elaboración de hipótesis y comprobación experimental de las mismas.
 - **A.2**: Trabajo experimental y proyectos de investigación: estrategias en la resolución de problemas y en el desarrollo de investigaciones mediante la indagación, la deducción, la búsqueda de evidencias y el razonamiento lógico-matemático, haciendo inferencias válidas de las observaciones y obteniendo conclusiones.
 - **A.3**: Diversos entornos y recursos de aprendizaje científico como el laboratorio o los entornos virtuales: materiales, sustancias y herramientas tecnológicas.
 - **A.4**: Normas de uso de cada espacio, asegurando y protegiendo así la salud propia y comunitaria, la seguridad en las redes y el respeto hacia el medio ambiente.
@@ -236,11 +239,13 @@ Archivos: `Unidad_1_Materia_Medida.tex`, `Unit_1_Matter_Measurement.tex`
 
 - **1.1** Explicar fenómenos cotidianos
 - **1.2** Resolver problemas
+- **2.1** Emplear las metodologías de la ciencia
+- **2.2** Elegir cómo comprobar una hipótesis
 - **3.1** Interpretar y comunicar datos en distintos formatos
 - **3.2** Usar unidades, matemáticas y nomenclatura
 - **3.3** Cumplir las normas del laboratorio
 
-**Criterios que faltan**: 1.3, 2.1, 2.2, 2.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2
+**Criterios que faltan**: 1.3, 2.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2
 
 ### UD 2. Los estados de la materia
 
@@ -256,15 +261,9 @@ Archivos: `Unidad_2_Estados_Materia.tex`, `Unit_2_State_of_Matter.tex`
 | &emsp;1.1. El plasma: el cuarto estado de la materia | B.1, B.2 | 1.1 |
 | **2. Teoría cinética y estados de la materia** | B.1 | 1.1 |
 | &emsp;2.1. La teoría cinética explica fenómenos cotidianos | B.1, C.4 | 1.1, 2.3 |
-| **3. Leyes de los gases** | B.1 | 1.1, 1.2 |
+| **3. Leyes de los gases** | B.1 | 1.1 |
 | &emsp;3.1. La presión de un gas | B.1 | 1.1 |
-| &emsp;3.2. La escala Kelvin | A.5 | 3.2 |
-| &emsp;3.3. ¿Qué significan los números 1 y 2? | A.5 | 3.2 |
-| &emsp;3.4. Las tres leyes de los gases | B.1 | 1.1 |
-| &emsp;3.5. Ley de Boyle-Mariotte (temperatura constante) | A.5, B.1 | 1.1, 1.2 |
-| &emsp;3.6. Ley de Gay-Lussac (volumen constante) | A.5, B.1 | 1.1, 1.2 |
-| &emsp;3.7. Ley de Charles (presión constante) | A.5, B.1 | 1.1, 1.2 |
-| &emsp;3.8. Ejercicios de leyes de los gases | A.5, B.1 | 1.2, 3.2 |
+| &emsp;3.2. Qué ocurre al cambiar el volumen o la temperatura | B.1 | 1.1, 2.3 |
 | **4. Cambios de estado** | B.1, C.4 | 1.1, 3.1 |
 | &emsp;4.1. Curvas de calentamiento y calor latente | A.6, B.1, C.4 | 1.1, 3.1 |
 | &emsp;4.2. Curvas de enfriamiento | A.6, B.1, C.4 | 1.1, 3.1 |
@@ -273,14 +272,9 @@ Archivos: `Unidad_2_Estados_Materia.tex`, `Unit_2_State_of_Matter.tex`
 | &emsp;4.5. Efecto de la presión en la ebullición | A.6, B.1, C.4 | 1.1, 3.1 |
 | **5. Estados del agua y meteorología** | B.1, C.4 | 1.1 |
 | &emsp;5.1. El ciclo del agua | B.1, C.4, E.1 | 1.1 |
-| **7. Anexo: cómo despejar las magnitudes en las leyes de los gases** | A.5 | 3.2 |
-| &emsp;7.1. Cómo despejar cada magnitud en la ley de Boyle-Mariotte | A.5 | 1.2, 3.2 |
-| &emsp;7.2. Cómo despejar cada magnitud en la ley de Gay-Lussac | A.5 | 1.2, 3.2 |
-| &emsp;7.3. Cómo despejar cada magnitud en la ley de Charles | A.5 | 1.2, 3.2 |
 
 **Saberes básicos**
 
-- **A.5**: El lenguaje científico: unidades del Sistema Internacional y sus símbolos. Herramientas matemáticas básicas en diferentes escenarios científicos y de aprendizaje.
 - **A.6**: Estrategias de interpretación y producción de información científica utilizando diferentes formatos y diferentes medios: desarrollo del criterio propio basado en lo que el pensamiento científico aporta a la mejora de la sociedad para hacerla más justa, equitativa e igualitaria.
 - **B.1**: Teoría cinético-molecular: aplicación a observaciones sobre la materia explicando sus propiedades, los estados de agregación, los cambios de estado y la formación de mezclas y disoluciones.
 - **B.2**: Experimentos relacionados con los sistemas materiales: conocimiento y descripción de sus propiedades, su composición y su clasificación. Técnicas de separación de mezclas.
@@ -290,12 +284,10 @@ Archivos: `Unidad_2_Estados_Materia.tex`, `Unit_2_State_of_Matter.tex`
 **Criterios de evaluación**
 
 - **1.1** Explicar fenómenos cotidianos
-- **1.2** Resolver problemas
 - **2.3** Formular hipótesis con las leyes conocidas
 - **3.1** Interpretar y comunicar datos en distintos formatos
-- **3.2** Usar unidades, matemáticas y nomenclatura
 
-**Criterios que faltan**: 1.3, 2.1, 2.2, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2
+**Criterios que faltan**: 1.2, 1.3, 2.1, 2.2, 3.2, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2
 
 ### UD 3. Mezclas y técnicas de separación
 
@@ -579,13 +571,13 @@ Archivos: `Unidad_9_Energia.tex`, `Unit_9_Energy.tex`
 | Criterio | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | **1.1** Explicar fenómenos cotidianos |  | ✓ | ✓ | ✓ | ✓ |  | ✓ | ✓ | ✓ | ✓ |
-| **1.2** Resolver problemas | ✓ | ✓ | ✓ | ✓ | ✓ |  | ✓ | ✓ | ✓ | ✓ |
+| **1.2** Resolver problemas | ✓ | ✓ |  | ✓ | ✓ |  | ✓ | ✓ | ✓ | ✓ |
 | **1.3** Reconocer problemas reales y proponer iniciativas |  |  |  |  |  |  | ✓ |  | ✓ | ✓ |
-| **2.1** Emplear las metodologías de la ciencia |  |  |  |  |  |  |  |  |  |  |
-| **2.2** Elegir cómo comprobar una hipótesis |  |  |  |  |  |  |  |  |  |  |
+| **2.1** Emplear las metodologías de la ciencia |  | ✓ |  |  |  |  |  |  |  |  |
+| **2.2** Elegir cómo comprobar una hipótesis |  | ✓ |  |  |  |  |  |  |  |  |
 | **2.3** Formular hipótesis con las leyes conocidas |  |  | ✓ | ✓ | ✓ |  |  |  |  |  |
 | **3.1** Interpretar y comunicar datos en distintos formatos | ✓ | ✓ | ✓ |  | ✓ |  |  | ✓ |  | ✓ |
-| **3.2** Usar unidades, matemáticas y nomenclatura | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| **3.2** Usar unidades, matemáticas y nomenclatura | ✓ | ✓ |  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | **3.3** Cumplir las normas del laboratorio |  | ✓ |  |  |  |  |  |  |  |  |
 | **4.1** Usar recursos variados e interactuar con respeto |  |  |  |  |  |  |  |  |  |  |
 | **4.2** Consultar fuentes fiables y crear contenidos |  |  |  |  |  |  |  |  |  |  |
@@ -598,11 +590,11 @@ Archivos: `Unidad_9_Energia.tex`, `Unit_9_Energy.tex`
 
 | Saber | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| **A.1** Metodologías de la investigación científica |  |  |  |  |  |  |  |  |  |  |
+| **A.1** Metodologías de la investigación científica |  | ✓ |  |  |  |  |  |  |  |  |
 | **A.2** Trabajo experimental y proyectos de investigación |  | ✓ |  | ✓ |  |  |  |  |  |  |
 | **A.3** Entornos y recursos: laboratorio y entornos virtuales |  | ✓ |  | ✓ |  |  |  |  |  |  |
 | **A.4** Normas de uso y seguridad |  | ✓ |  |  |  |  |  |  |  |  |
-| **A.5** Lenguaje científico, SI y herramientas matemáticas | ✓ | ✓ | ✓ | ✓ |  |  | ✓ | ✓ | ✓ | ✓ |
+| **A.5** Lenguaje científico, SI y herramientas matemáticas | ✓ | ✓ |  | ✓ |  |  | ✓ | ✓ | ✓ | ✓ |
 | **A.6** Interpretación y producción de información científica | ✓ | ✓ | ✓ |  |  |  |  | ✓ |  | ✓ |
 | **A.7** Cultura científica y papel de científicos y científicas |  |  |  |  | ✓ |  | ✓ |  |  |  |
 | **B.1** Teoría cinético-molecular |  |  | ✓ | ✓ |  |  |  |  |  |  |
@@ -626,7 +618,6 @@ Archivos: `Unidad_9_Energia.tex`, `Unit_9_Energy.tex`
 
 ## 8. Saberes que el libro no trabaja o trabaja solo en parte
 
-- **A.1**: El método científico no aparece en el libro: está solo en el inglés (`Unit_1_Matter_Measurement.tex`) y comentado.
 - **B.4 (en parte)**: Faltan la masa atómica, la masa molecular y las aplicaciones de los compuestos.
 - **B.5 (en parte)**: Se nombran y formulan compuestos. Faltan las sustancias simples y los iones monoatómicos.
 - **C.5 (en parte)**: Se trabajan los circuitos, la ley de Ohm y el ahorro energético (Unidad 9). Falta la electrización de los cuerpos.

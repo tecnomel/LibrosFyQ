@@ -188,6 +188,26 @@ class Curriculo:
         return t2.replace('\n', nl)
 
 
+CF = 'criterios_que_faltan_2ESO.md'
+
+
+def regenerar_cf(c, texto):
+    """criterios_que_faltan: lista «no aparecen en ningún tema», tabla «Resumen» y «Criterios que faltan» de cada UD."""
+    nl = '\r\n' if '\r\n' in texto else '\n'
+    t = texto.replace('\r\n', '\n')
+    ninguno = [k for k in sorted(c.criterios, key=codigos_orden) if not c.temas(k, 'criterios')]
+    lista = '\n'.join(f'- **{k}** {c.criterios[k]}' for k in ninguno) or '- Ninguno: todos los criterios aparecen en algún tema.'
+    t = re.sub(r'(## Criterios que no aparecen en ningún tema\n\n).*?(\n\n)', lambda m: m.group(1) + lista + m.group(2), t, count=1, flags=re.S)
+    filas = '\n'.join(f'| UD {u["n"]}. {u["titulo"]} | {", ".join(c.faltan(u))} |' for u in c.unidades)
+    t = re.sub(r'(## Resumen\n\n\| Tema \| Criterios que faltan en el libro \|\n\|---\|---\|\n)(?:\|.*\|\n)+',
+               lambda m: m.group(1) + filas + '\n', t, count=1)
+    for u in c.unidades:
+        lst = '\n'.join(f'- **{k}** {c.crit_corto[k]}' for k in c.faltan(u))
+        t = re.sub(r'(## UD %d\. [^\n]*\n\n\*\*Criterios que faltan\*\*\n\n)(?:- .*\n)+' % u['n'],
+                   lambda m: m.group(1) + lst + '\n', t, count=1)
+    return t.replace('\n', nl)
+
+
 def main():
     escribir_cambios = '--escribir' in sys.argv
     c = Curriculo(leer(MD))
@@ -197,6 +217,13 @@ def main():
         cambios.append(MD)
         if escribir_cambios:
             escribir(MD, md_nuevo)
+    c = Curriculo(md_nuevo)
+    cf_viejo = leer(CF)
+    cf_nuevo = regenerar_cf(c, cf_viejo)
+    if cf_nuevo != cf_viejo:
+        cambios.append(CF)
+        if escribir_cambios:
+            escribir(CF, cf_nuevo)
     for ud in c.unidades:
         for a in ud['archivos']:
             nuevo = c.regenerar_tex(a, ud)

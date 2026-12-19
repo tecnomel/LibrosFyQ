@@ -6,8 +6,6 @@ El texto completo de los criterios y lo que se trabaja en cada apartado están e
 
 ## Criterios que no aparecen en ningún tema
 
-- **2.1** Emplear las metodologías propias de la ciencia en la identificación y descripción de fenómenos a partir de cuestiones a las que se pueda dar respuesta a través de la indagación, la deducción, el trabajo experimental y el razonamiento lógico-matemático, diferenciándolas de aquellas pseudocientíficas que no admiten comprobación experimental.
-- **2.2** Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada.
 - **4.1** Utilizar recursos variados, tradicionales y digitales, mejorando el aprendizaje autónomo y la interacción con otros miembros de la comunidad educativa, con respeto hacia docentes y estudiantes y analizando críticamente las aportaciones de cada participante.
 - **4.2** Trabajar de forma adecuada con medios variados, tradicionales y digitales, en la consulta de información y la creación de contenidos, seleccionando con criterio las fuentes más fiables y desechando las menos adecuadas y mejorando el aprendizaje propio y colectivo.
 - **5.1** Establecer interacciones constructivas y coeducativas, emprendiendo actividades de cooperación como forma de construir un medio de trabajo eficiente en la ciencia.
@@ -20,8 +18,8 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 | Tema | Criterios que faltan en el libro |
 |---|---|
 | UD 0. Herramientas matemáticas | 1.1, 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 |
-| UD 1. La materia y su medida | 1.3, 2.1, 2.2, 2.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 |
-| UD 2. Los estados de la materia | 1.3, 2.1, 2.2, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 |
+| UD 1. La materia y su medida | 1.3, 2.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 |
+| UD 2. Los estados de la materia | 1.2, 1.3, 2.1, 2.2, 3.2, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 |
 | UD 3. Mezclas y técnicas de separación | 1.3, 2.1, 2.2, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1 |
 | UD 4. El átomo y la tabla periódica | 1.3, 2.1, 2.2, 3.3, 4.1, 4.2, 5.1, 5.2, 6.2 |
 | UD 5. Formulación con prefijos | 1.1, 1.2, 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 |
@@ -77,8 +75,6 @@ La unidad 0 se imparte dentro de la unidad 1: sus actividades son ahora la 1.1, 
 **Criterios que faltan**
 
 - **1.3** Reconocer problemas reales y proponer iniciativas
-- **2.1** Emplear las metodologías de la ciencia
-- **2.2** Elegir cómo comprobar una hipótesis
 - **2.3** Formular hipótesis con las leyes conocidas
 - **4.1** Usar recursos variados e interactuar con respeto
 - **4.2** Consultar fuentes fiables y crear contenidos
@@ -156,9 +152,11 @@ La unidad 0 se imparte dentro de la unidad 1: sus actividades son ahora la 1.1, 
 
 **Criterios que faltan**
 
+- **1.2** Resolver problemas
 - **1.3** Reconocer problemas reales y proponer iniciativas
 - **2.1** Emplear las metodologías de la ciencia
 - **2.2** Elegir cómo comprobar una hipótesis
+- **3.2** Usar unidades, matemáticas y nomenclatura
 - **3.3** Cumplir las normas del laboratorio
 - **4.1** Usar recursos variados e interactuar con respeto
 - **4.2** Consultar fuentes fiables y crear contenidos
