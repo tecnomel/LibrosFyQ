@@ -24,7 +24,7 @@ Los nombres de las figuras son los mismos que tenían los PNG (`images/Unit_x/no
 
 | Unidad | Figuras |
 |---|---|
-| Unit 0 Math Tools (`MathTools.tex`) | 8 |
+| Unit 0 Math Tools (`Unit_0_Math_Tools.tex`) | 8 |
 | Unit 1 Matter and measurement | 32 |
 | Unit 2 States of matter | 26 |
 | Unit 3 Diversity of matter | 16 |

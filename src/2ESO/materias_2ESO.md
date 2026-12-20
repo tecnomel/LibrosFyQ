@@ -158,7 +158,7 @@ La misma información por competencia específica, con los temas de 2.º ESO en 
 
 ### UD 0. Herramientas matemáticas
 
-Archivos: `Unidad_0_Herramientas_Matematicas.tex`, `MathTools.tex`
+Archivos: `Unidad_0_Herramientas_Matematicas.tex`, `Unit_0_Math_Tools.tex`
 
 **Sesiones**: se imparte dentro de la unidad 1 (sus 15 sesiones incluyen esta unidad)
 
