@@ -4,7 +4,10 @@
 %
 % SABERES BÁSICOS QUE SE VEN EN ESTE TEMA
 %   A.5  El lenguaje científico: unidades del Sistema Internacional y sus símbolos. Herramientas matemáticas
-%        básicas en diferentes escenarios científicos y de aprendizaje. [Apartados: 2.3, 3]
+%        básicas en diferentes escenarios científicos y de aprendizaje. [Apartados: 3]
+%   A.6  Estrategias de interpretación y producción de información científica utilizando diferentes formatos y
+%        diferentes medios: desarrollo del criterio propio basado en lo que el pensamiento científico aporta a
+%        la mejora de la sociedad para hacerla más justa, equitativa e igualitaria. [Apartados: 3]
 %   D.2  Las fuerzas como agentes de cambio: relación de los efectos de las fuerzas, tanto en el estado de
 %        movimiento o de reposo de un cuerpo como produciendo deformaciones en los sistemas sobre los que
 %        actúan. [Apartados: 1, 2, 2.1, 3]
@@ -13,23 +16,32 @@
 %        los efectos de estas en situaciones cotidianas y de seguridad vial. [Apartados: 2, 2.2, 2.3, 2.4,
 %        2.5, 2.6]
 %   D.4  Fenómenos gravitatorios, eléctricos y magnéticos: experimentos sencillos que evidencian la relación
-%        con las fuerzas de la naturaleza. [Apartados: 2.5]
+%        con las fuerzas de la naturaleza. [Apartados: 2.5, 4]
 %
 % CRITERIOS DE EVALUACIÓN QUE SE PUEDEN EVALUAR EN ESTE TEMA
 %   1.1  Identificar, comprender y explicar los fenómenos fisicoquímicos cotidianos más relevantes a partir de
 %        los principios, teorías y leyes científicas adecuadas, expresándolos, de manera argumentada,
-%        utilizando diversidad de soportes y medios de comunicación. [Apartados: 1, 2, 2.1, 2.2, 2.4, 2.5,
-%        2.6, 3]
+%        utilizando diversidad de soportes y medios de comunicación. [Apartados: 1, 2, 2.1, 2.2, 2.3, 2.4,
+%        2.5, 2.6, 3, 4]
 %   1.2  Resolver los problemas fisicoquímicos planteados utilizando las leyes y teorías científicas
 %        adecuadas, razonando los procedimientos utilizados para encontrar las soluciones y expresando
-%        adecuadamente los resultados. [Apartados: 2.3, 2.5, 2.6, 3]
+%        adecuadamente los resultados. [Apartados: 2.5, 3]
 %   1.3  Reconocer y describir en el entorno inmediato situaciones problemáticas reales de índole científica y
 %        emprender iniciativas en las que la ciencia, y en particular la física y la química, pueden
 %        contribuir a su solución, analizando críticamente su impacto en la sociedad. [Apartados: 2.6]
-%   3.2  Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso de unidades de
-%        medida, las herramientas matemáticas y las reglas de nomenclatura, consiguiendo una comunicación
-%        efectiva con toda la comunidad científica. [Apartados: 2.3, 3]
+%   2.2  Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de
+%        comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de
+%        evidencias que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta
+%        formulada. [Apartados: 4]
+%   2.3  Aplicar las leyes y teorías científicas conocidas al formular cuestiones e hipótesis, siendo coherente
+%        con el conocimiento científico existente y diseñando los procedimientos experimentales o deductivos
+%        necesarios para resolverlas o comprobarlas. [Apartados: 2.3]
+%   3.1  Emplear datos en diferentes formatos para interpretar y comunicar información relativa a un proceso
+%        fisicoquímico concreto, relacionando entre sí lo que cada uno de ellos contiene, y extrayendo en cada
+%        caso lo más relevante para la resolución de un problema. [Apartados: 3]
 %
+% Ampliación al final de la unidad (no cuenta como trabajada): la constante elástica (A.5, D.2; 1.2, 3.2).
+% Los cálculos con F = m·a (antiguo 2.3 y un ejercicio de 2.6) están en src/3ESO/_desde_2ESO/segunda_ley_*.tex.
 % Los criterios que faltan y las actividades para trabajarlos están en criterios_que_faltan_2ESO.md.
 % ========================================================================================
 %
@@ -46,11 +58,12 @@
 %     las tres leyes de Newton se presentan con ejemplos cotidianos (patinadores, coches,
 %     cinturón de seguridad) y se añade un apartado específico de fricción y seguridad vial
 %     (distancia de frenado, cinturón de seguridad, airbag, distancia de seguridad).
-%   - Fenómenos gravitatorios: el peso como fuerza de atracción gravitatoria se relaciona con
-%     la masa y con las leyes de Newton (segunda ley aplicada a la caída libre).
+%   - Fenómenos gravitatorios y magnéticos: el peso como fuerza de atracción gravitatoria se
+%     relaciona con la masa (P = m·g); los imanes y la brújula, con una experiencia sencilla.
+%     La segunda ley de Newton es cualitativa (a más fuerza, más aceleración; a más masa, menos).
 %
 % A. Las destrezas científicas básicas
-%   - Unidades del Sistema Internacional: uso sistemático de \unit{} y \qty{} (N, N/m, m/s^2).
+%   - Unidades del Sistema Internacional: uso sistemático de \unit{} y \qty{} (N; N/m solo en la ampliación).
 %
 % (Unidad separada de la antigua «Forces and Motion»: la cinemática está en la Unidad 7, Motion.)
 
@@ -121,16 +134,12 @@ Bodies ``prefer'' to keep doing what they were doing: this tendency to resist ch
     \end{itemize}
 \end{example}
 
-% [CURRÍCULO 2.3] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas; D.3 Aplicación de las leyes de Newton
-%                Criterios: 1.2 Resolver problemas; 3.2 Usar unidades, matemáticas y nomenclatura
+% [CURRÍCULO 2.3] Saberes: D.3 Aplicación de las leyes de Newton
+%                Criterios: 1.1 Explicar fenómenos cotidianos; 2.3 Formular hipótesis con las leyes conocidas
 \subsection{Newton's second law: the fundamental law of dynamics}
 
 \begin{definition}[Newton's second law]
-    When a (net) force acts on a body, it produces an \textbf{acceleration} in the same direction as the force. The force is equal to the mass of the body multiplied by its acceleration:
-    \begin{equation*}
-        F = m \cdot a
-    \end{equation*}
-    where \(F\) is the force (\unit{\newton}), \(m\) the mass (\unit{\kg}) and \(a\) the acceleration (\unit{\mpss}).
+    When a (net) force acts on a body, it produces an \textbf{acceleration}: it changes the body's velocity in the direction of the force. This acceleration is \textbf{bigger} the bigger the force, and \textbf{smaller} the bigger the mass of the body.
 \end{definition}
 
 \begin{impt}
@@ -141,135 +150,27 @@ Bodies ``prefer'' to keep doing what they were doing: this tendency to resist ch
     \end{itemize}
 \end{impt}
 
-In the exercises we may be asked for the force, the mass or the acceleration. To calculate \(m\) or \(a\), we first \textbf{isolate} them, as we did with density and velocity:
-
-\begin{figure}[H]
-    \centering
-    % [FIGURA ORIGINAL] \includegraphics[width=\textwidth]{Unit_8/newton2_isolate}
-    \includegraphics[width=\textwidth]{FigurasSVG/Unit_8_Forces/pdf/newton2_isolate.pdf}
-    \caption{Isolating the mass and the acceleration in \(F = m \cdot a\), step by step.}
-    \label{fig:u8_newton2_isolate}
-\end{figure}
-
-\begin{itemize}
-    \item \textbf{Mass}: \(a\) is multiplying \(m\), so we divide both sides by \(a\):
-    \(\;\dfrac{F}{a} = \dfrac{m \cdot \cancelred{a}}{\cancelred{a}} \;\Rightarrow\; \textcolor{red}{m = \dfrac{F}{a}}\)
-    \item \textbf{Acceleration}: \(m\) is multiplying \(a\), so we divide both sides by \(m\):
-    \(\;\dfrac{F}{m} = \dfrac{\cancelred{m} \cdot a}{\cancelred{m}} \;\Rightarrow\; \textcolor{red}{a = \dfrac{F}{m}}\)
-\end{itemize}
-
-\begin{impt}
-    The three versions of Newton's second law:
-    \begin{equation*}
-        F = m \cdot a \qquad\qquad m = \dfrac{F}{a} \qquad\qquad a = \dfrac{F}{m}
-    \end{equation*}
-\end{impt}
-
-\begin{example}
-    \textbf{Calculating a force. What force is needed to give a \qty{50}{\kg} trolley an acceleration of \qty{2}{\mpss}?}
-    \begin{enumerate}[label=\numberballmDarkTeal]
-        \item Data: \(m = \qty{50}{\kg}\), \(a = \qty{2}{\mpss}\). Unknown: \(\underline{F}\).
-        \item Formula: \(F = m \cdot a\) (no need to isolate).
-        \item \(F = \qty{50}{\kg} \cdot \qty{2}{\mpss} = \textcolor{red}{\qty{100}{\newton}}\).
-    \end{enumerate}
-\end{example}
-
-\begin{example}
-    \textbf{Calculating a mass. A force of \qty{300}{\newton} gives a motorbike an acceleration of \qty{1.5}{\mpss}. What is the mass of the motorbike?}
-    \begin{enumerate}[label=\numberballmDarkTeal]
-        \item Data: \(F = \qty{300}{\newton}\), \(a = \qty{1.5}{\mpss}\). Unknown: \(\underline{m}\).
-        \item Formula: \(F = m \cdot a\). \(a\) is multiplying \(m\), so it goes to the other side dividing: \(m = \dfrac{F}{a}\).
-        \item \(m = \dfrac{\qty{300}{\newton}}{\qty{1.5}{\mpss}} = \textcolor{red}{\qty{200}{\kg}}\).
-    \end{enumerate}
-\end{example}
-
-\begin{example}
-    \textbf{Calculating an acceleration. A force of \qty{60}{\newton} pushes a \qty{12}{\kg} box. What acceleration does it get?}
-    \begin{enumerate}[label=\numberballmDarkTeal]
-        \item Data: \(F = \qty{60}{\newton}\), \(m = \qty{12}{\kg}\). Unknown: \(\underline{a}\).
-        \item Formula: \(F = m \cdot a\). \(m\) is multiplying \(a\), so it goes to the other side dividing: \(a = \dfrac{F}{m}\).
-        \item \(a = \dfrac{\qty{60}{\newton}}{\qty{12}{\kg}} = \textcolor{red}{\qty{5}{\mpss}}\).
-    \end{enumerate}
-\end{example}
-
 \begin{exercise}
-    \textbf{Calculate the force} in each case:
-    \begin{enumerate}[label=\letraminuscula]
-        \item A \qty{1200}{\kg} car accelerates at \qty{3}{\mpss}.
-        \item A \qty{0.45}{\kg} football is kicked and gets an acceleration of \qty{200}{\mpss}.
-        \item A \qty{70}{\kg} cyclist (with her bike) accelerates at \qty{0.5}{\mpss}.
-    \end{enumerate}
+    We push an empty shopping trolley and a full one with the same force. Which one speeds up more? Why?
     \begin{solu}
-        \begin{enumerate}[label=\alph*)]
-            \item \(F = m \cdot a = \qty{1200}{\kg} \cdot \qty{3}{\mpss} = \qty{3600}{\newton}\).
-            \item \(F = \qty{0.45}{\kg} \cdot \qty{200}{\mpss} = \qty{90}{\newton}\).
-            \item \(F = \qty{70}{\kg} \cdot \qty{0.5}{\mpss} = \qty{35}{\newton}\).
-        \end{enumerate}
+        \textcolor{blue}{With the same force, the body with less mass speeds up more.} \\
+        \textcolor{red}{The empty trolley.}
     \end{solu}
 \end{exercise}
 
 \begin{exercise}
-    \textbf{Calculate the mass} in each case:
-    \begin{enumerate}[label=\letraminuscula]
-        \item A force of \qty{20}{\newton} produces an acceleration of \qty{4}{\mpss}.
-        \item A force of \qty{4500}{\newton} gives a van an acceleration of \qty{1.5}{\mpss}.
-        \item A force of \qty{9}{\newton} gives a skateboard an acceleration of \qty{3}{\mpss}.
-    \end{enumerate}
+    A footballer kicks the same ball twice, the second time harder. Make a hypothesis: after which kick does the ball leave faster? Explain it with Newton's second law.
     \begin{solu}
-        \begin{enumerate}[label=\alph*)]
-            \item \(m = \dfrac{F}{a} = \dfrac{\qty{20}{\newton}}{\qty{4}{\mpss}} = \qty{5}{\kg}\).
-            \item \(m = \dfrac{\qty{4500}{\newton}}{\qty{1.5}{\mpss}} = \qty{3000}{\kg}\).
-            \item \(m = \dfrac{\qty{9}{\newton}}{\qty{3}{\mpss}} = \qty{3}{\kg}\).
-        \end{enumerate}
+        \textcolor{blue}{The mass of the ball is the same; more force means more acceleration.} \\
+        \textcolor{red}{After the second kick: the ball gains more speed.}
     \end{solu}
 \end{exercise}
 
 \begin{exercise}
-    \textbf{Calculate the acceleration} in each case:
-    \begin{enumerate}[label=\letraminuscula]
-        \item A force of \qty{40}{\newton} acts on a \qty{8}{\kg} sledge.
-        \item A force of \qty{2000}{\newton} acts on a \qty{500}{\kg} boat.
-        \item A force of \qty{15}{\newton} acts on a \qty{0.5}{\kg} ball.
-    \end{enumerate}
+    A loaded lorry and a motorbike pull away from traffic lights at the same time, and their engines produce the same force. Which one reaches \qty{50}{\kmph} first? What could the lorry do to speed up as fast as the motorbike?
     \begin{solu}
-        \begin{enumerate}[label=\alph*)]
-            \item \(a = \dfrac{F}{m} = \dfrac{\qty{40}{\newton}}{\qty{8}{\kg}} = \qty{5}{\mpss}\).
-            \item \(a = \dfrac{\qty{2000}{\newton}}{\qty{500}{\kg}} = \qty{4}{\mpss}\).
-            \item \(a = \dfrac{\qty{15}{\newton}}{\qty{0.5}{\kg}} = \qty{30}{\mpss}\).
-        \end{enumerate}
-    \end{solu}
-\end{exercise}
-
-\begin{exercise}
-    Calculate the acceleration produced on an object of mass \qty{2}{\kg} by a force of \qty{5}{\newton}.
-    \begin{enumerate}[label=\letraminuscula]
-        \item What force would we need to apply to a \qty{10}{\kg} object to produce the same acceleration?
-    \end{enumerate}
-    \begin{solu}
-        \(a = \dfrac{F}{m} = \dfrac{\qty{5}{\newton}}{\qty{2}{\kg}} = \qty{2.5}{\mpss}\). \\
-        For the same acceleration on \qty{10}{\kg}: \(F = m \cdot a = \qty{10}{\kg} \cdot \qty{2.5}{\mpss} = \qty{25}{\newton}\).
-    \end{solu}
-\end{exercise}
-
-\begin{exercise}
-    A car of mass \qty{1000}{\kg} has an engine force of \qty{2000}{\newton} and a frictional force of \qty{1500}{\newton} acting against it. Calculate its acceleration.
-    \begin{solu}
-        Net force \(= \qty{2000}{\newton} - \qty{1500}{\newton} = \qty{500}{\newton}\) (in the direction of motion). \\
-        \(a = \dfrac{F}{m} = \dfrac{\qty{500}{\newton}}{\qty{1000}{\kg}} = \qty{0.5}{\mpss}\).
-    \end{solu}
-\end{exercise}
-
-\begin{exercise}
-    A net force of \qty{12}{\newton} acting on an object produces an acceleration of \qty{3}{\mpss}.
-    \begin{enumerate}[label=\letraminuscula]
-        \item Calculate the mass of the object.
-        \item If the same object were pushed with a net force of \qty{24}{\newton}, what acceleration would it have?
-    \end{enumerate}
-    \begin{solu}
-        \begin{enumerate}[label=\alph*)]
-            \item \(m = \dfrac{F}{a} = \dfrac{\qty{12}{\newton}}{\qty{3}{\mpss}} = \qty{4}{\kg}\).
-            \item \(a = \dfrac{F}{m} = \dfrac{\qty{24}{\newton}}{\qty{4}{\kg}} = \qty{6}{\mpss}\).
-        \end{enumerate}
+        \textcolor{blue}{With the same force, the one with less mass speeds up more.} \\
+        \textcolor{red}{The motorbike. The lorry would need an engine producing a much bigger force (or a lighter load).}
     \end{solu}
 \end{exercise}
 
@@ -320,7 +221,7 @@ In the exercises we may be asked for the force, the mass or the acceleration. To
 \end{impt}
 
 \begin{definition}[Weight]
-    The weight of an object equals its mass times the acceleration due to gravity, applying Newton's second law:
+    The weight of an object equals its mass times the acceleration due to gravity, \(g\):
     \begin{equation*}
         W = m \cdot g
     \end{equation*}
@@ -449,7 +350,7 @@ In the exercises we may be asked for the force, the mass or the acceleration. To
 %\end{exercise}
 
 % [CURRÍCULO 2.6] Saberes: D.3 Aplicación de las leyes de Newton
-%                Criterios: 1.1 Explicar fenómenos cotidianos; 1.2 Resolver problemas; 1.3 Reconocer problemas reales y proponer iniciativas
+%                Criterios: 1.1 Explicar fenómenos cotidianos; 1.3 Reconocer problemas reales y proponer iniciativas
 \subsection{Newton's laws and road safety}
 
 \begin{impt}
@@ -482,41 +383,17 @@ In the exercises we may be asked for the force, the mass or the acceleration. To
 \end{exercise}
 
 \begin{exercise}
-    A car of mass \qty{1200}{\kg} braking on a dry road can produce a maximum frictional (braking) force of \qty{6000}{\newton}.
-    \begin{enumerate}[label=\letraminuscula]
-        \item Calculate the maximum deceleration (in absolute value) that this braking force can produce.
-        \item If the same road is wet and the maximum frictional force drops to \qty{3000}{\newton}, calculate the new maximum deceleration. Is the braking distance longer or shorter on the wet road, for the same initial speed?
-    \end{enumerate}
+    Explain, using Newton's second law, why a car needs a longer distance to stop on a wet road than on a dry one.
     \begin{solu}
-        \begin{enumerate}[label=\alph*)]
-            \item \(a = \dfrac{F}{m} = \dfrac{\qty{6000}{\newton}}{\qty{1200}{\kg}} = \qty{5}{\mpss}\).
-            \item \(a = \dfrac{\qty{3000}{\newton}}{\qty{1200}{\kg}} = \qty{2.5}{\mpss}\). \\
-            Since the deceleration is smaller on the wet road, the car takes \textbf{longer, and travels a greater distance,} to stop from the same speed: \textbf{the braking distance is longer}.
-        \end{enumerate}
-    \end{solu}
-\end{exercise}
-
-\begin{exercise}
-    A cyclist travelling at \qty{10}{\mps} takes \qty{0.5}{\s} to react before braking (during this time she keeps moving at constant speed). Once she brakes, she decelerates uniformly at \qty{4}{\mpss} until she stops.
-    \begin{enumerate}[label=\letraminuscula]
-        \item Calculate the distance travelled during the reaction time.
-        \item Calculate how long it takes her to stop once she starts braking, and the braking distance (using the triangle formula for the area under the speed-time graph).
-        \item Calculate the total stopping distance (reaction distance \(+\) braking distance).
-    \end{enumerate}
-    \begin{solu}
-        \begin{enumerate}[label=\alph*)]
-            \item Reaction distance \(= v \cdot t_{\text{reaction}} = \qty{10}{\mps} \cdot \qty{0.5}{\s} = \qty{5}{\m}\).
-            \item Time to stop: \(t = \dfrac{v_{\text{final}} - v_{\text{initial}}}{a} = \dfrac{0 - \qty{10}{\mps}}{\qty{-4}{\mpss}} = \qty{2.5}{\s}\). \\
-            Braking distance \(= \dfrac{v_{\text{initial}} \cdot t}{2} = \dfrac{\qty{10}{\mps} \cdot \qty{2.5}{\s}}{2} = \qty{12.5}{\m}\).
-            \item Total stopping distance \(= \qty{5}{\m} + \qty{12.5}{\m} = \qty{17.5}{\m}\): this is the minimum safety distance she should keep from the vehicle in front.
-        \end{enumerate}
+        \textcolor{blue}{On a wet road the friction between the tyres and the road is smaller: the force that slows the car down is smaller, and so is its (braking) acceleration.} \\
+        \textcolor{red}{The car loses speed more slowly and travels a longer distance before it stops.}
     \end{solu}
 \end{exercise}
 
 %----------------------------------------------------------------------------------------
 
-% [CURRÍCULO 3] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas; D.2 Las fuerzas como agentes de cambio
-%              Criterios: 1.1 Explicar fenómenos cotidianos; 1.2 Resolver problemas; 3.2 Usar unidades, matemáticas y nomenclatura
+% [CURRÍCULO 3] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas; A.6 Interpretación y producción de información científica; D.2 Las fuerzas como agentes de cambio
+%              Criterios: 1.1 Explicar fenómenos cotidianos; 1.2 Resolver problemas; 3.1 Interpretar y comunicar datos en distintos formatos
 \section{Forces and deformation}
 
 When a deforming force is applied, objects can behave in different ways:
@@ -535,6 +412,108 @@ When a deforming force is applied, objects can behave in different ways:
 
 Forces are measured with a \negsubro{dynamometer}: a calibrated spring that stretches, or compresses, in proportion to the force applied.
 
+\begin{definition}[Hooke's law]
+    The stretch of a spring, \(\Delta L\), is \textbf{directly proportional} to the force applied to it: if the force doubles, the stretch doubles; if it triples, the stretch triples (as long as the elastic limit is not exceeded).
+\end{definition}
+
+\begin{example}
+    \textbf{An experiment with a spring.} We hang bigger and bigger weights from a spring and measure with a ruler how much it stretches. These are the results:
+    \begin{table}[H]
+        \centering
+        \caption{Stretch of a spring}
+        \vspace{-5pt}
+        \begin{tabular}{@{}lccccc@{}}
+            \toprule
+            \textbf{Force (N)} & 0 & 1 & 2 & 3 & 4 \\
+            \midrule
+            \textbf{Stretch (cm)} & 0 & 2 & 4 & 6 & 8 \\
+            \bottomrule
+        \end{tabular}
+        \label{tab:u8_muelle}
+    \end{table}
+    Each extra newton stretches the spring \qty{2}{\cm} more. When we plot the data, the points lie on a \textbf{straight line through the origin}: this shows that the two quantities are proportional.
+\end{example}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\textwidth]{FigurasSVG/Unit_8_Forces/pdf/spring_graph.pdf}
+    \caption{Force-stretch graph of the spring in table~\ref{tab:u8_muelle}.}
+    \label{fig:u8_spring_graph}
+\end{figure}
+
+\begin{exercise}
+    Using the spring in table~\ref{tab:u8_muelle}: \textbf{a)} how much does it stretch with a force of \qty{5}{\newton}? \textbf{b)} What force is needed to stretch it \qty{3}{\cm}?
+    \begin{solu}
+        \textcolor{blue}{Each newton stretches the spring \qty{2}{\cm}.} \\
+        \textbf{a)} \textcolor{red}{\qty{10}{\cm}}; \textbf{b)} \textcolor{red}{\qty{1.5}{\newton}}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Complete the table for another spring and draw its force-stretch graph. Does it follow Hooke's law?
+    \begin{center}
+        \begin{tabular}{@{}lccccc@{}}
+            \toprule
+            \textbf{Force (N)} & 0 & 2 & 4 & & 10 \\
+            \midrule
+            \textbf{Stretch (cm)} & 0 & 3 & & 9 & \\
+            \bottomrule
+        \end{tabular}
+    \end{center}
+    \begin{solu}
+        \textcolor{blue}{Every \qty{2}{\newton} stretch the spring \qty{3}{\cm}.} \\
+        \textcolor{red}{With \qty{4}{\newton}, \qty{6}{\cm}; \qty{9}{\cm} with \qty{6}{\newton}; with \qty{10}{\newton}, \qty{15}{\cm}.} The graph is a straight line through the origin: yes, it follows Hooke's law.
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    We hang such a big weight from a spring that, when we take it off, the spring does not return to its length. What has happened? Would the force-stretch graph still be a straight line?
+    \begin{solu}
+        \textcolor{red}{The elastic limit has been exceeded: the spring is permanently deformed.} Beyond that limit the stretch is no longer proportional to the force and the graph stops being a straight line.
+    \end{solu}
+\end{exercise}
+
+%----------------------------------------------------------------------------------------
+
+% [CURRÍCULO 4] Saberes: D.4 Fenómenos gravitatorios, eléctricos y magnéticos
+%              Criterios: 1.1 Explicar fenómenos cotidianos; 2.2 Elegir cómo comprobar una hipótesis
+\section{Magnets and the compass}
+
+\textbf{Magnets} attract objects made of iron, nickel or cobalt without touching them: the magnetic force, like weight, acts \textbf{at a distance}. Every magnet has two \textbf{poles}, north and south:
+\begin{itemize}
+    \item \textbf{Like} poles \textbf{repel}; \textbf{unlike} poles \textbf{attract}.
+    \item If we break a magnet, we do not separate the poles: each piece is a new magnet with its own north and south poles.
+\end{itemize}
+
+The \textbf{Earth} behaves like a huge magnet. That is why a \textbf{compass}, a magnetised needle that can turn, always lines up in the north-south direction.
+
+\begin{example}
+    \textbf{Experiment: make a compass.} Stroke a sewing needle with a magnet about twenty times, always in the same direction. Push it through a piece of cork and float it on a plate of water, away from iron objects. The needle turns until it points north-south. If you bring a magnet close, the needle moves: the magnet's force is stronger than the Earth's.
+\end{example}
+
+\begin{exercise}
+    You have two identical metal bars and only one of them is a magnet. Without using anything else, how can you find out which one it is? Suggest a way to check it.
+    \begin{solu}
+        \textcolor{blue}{A magnet attracts iron at any point, but much more strongly at its ends (the poles) than at its middle.} \\
+        \textcolor{red}{Touch the middle of bar B with the end of bar A: if they attract strongly, A is the magnet; if not, the magnet is B.}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Why does a compass not work properly near a magnet or a large iron object?
+    \begin{solu}
+        \textcolor{red}{The compass needle is a magnet: the nearby magnet or iron attracts it more strongly than the Earth does, so it stops pointing north.}
+    \end{solu}
+\end{exercise}
+
+%----------------------------------------------------------------------------------------
+% AMPLIACIÓN (reparto de 2.º y 3.º ESO, fase A5): cálculos con la constante elástica (antiguo apartado 3).
+% Los cálculos con F = m·a están en src/3ESO/_desde_2ESO/segunda_ley_EN.tex. No cuenta como saber trabajado.
+\begin{ampliacion}
+
+\subsection{The constant of elasticity}
+
+Hooke's law can be written as a formula:
 \begin{definition}[Hooke's law]
     The deformation (stretch) of a spring, \(\Delta L\), is directly proportional to the force applied:
     \begin{equation*}
@@ -606,17 +585,18 @@ Forces are measured with a \negsubro{dynamometer}: a calibrated spring that stre
     \end{solu}
 \end{exercise}
 
-%----------------------------------------------------------------------------------------
+\end{ampliacion}
 
 %----------------------------------------------------------------------------------------
 
 \section*{Summary}
 
 \begin{itemize}
-    \item \textbf{Newton's laws}: 1st (inertia, no net force \(\to\) no change in motion); 2nd (\(F = m \cdot a\)); 3rd (action-reaction, on different objects).
+    \item \textbf{Newton's laws}: 1st (inertia, no net force \(\to\) no change in motion); 2nd (more force, more acceleration; more mass, less acceleration); 3rd (action-reaction, on different objects).
     \item \textbf{Weight vs.\ mass}: mass (\(m\), kg) does not change; weight (\(W = m \cdot g\), N) is a force and changes with \(g\).
     \item \textbf{Friction} opposes relative motion between surfaces; it is essential in road safety, together with seat belts, airbags and adequate braking/safety distances (applications of Newton's laws).
-    \item \textbf{Deformation}: rigid (no deformation), elastic (returns to shape), plastic (stays deformed). \textbf{Hooke's law}: \(F = k \cdot \Delta L\).
+    \item \textbf{Deformation}: rigid (no deformation), elastic (returns to shape), plastic (stays deformed). \textbf{Hooke's law}: the stretch of a spring is proportional to the force (its graph is a straight line through the origin).
+    \item \textbf{Magnets}: they have a north and a south pole; like poles repel and unlike poles attract. A compass is a magnetised needle that lines up north-south.
 \end{itemize}
 
 \section{Vocabulary}
@@ -659,4 +639,14 @@ Forces are measured with a \negsubro{dynamometer}: a calibrated spring that stre
 \begin{vocabulary}[Braking distance]
     The distance a vehicle travels between the moment the brakes are applied and the moment it stops. \newline
     \textbf{Translation to Spanish}: Distancia de frenado
+\end{vocabulary}
+
+\begin{vocabulary}[Magnet]
+    An object that attracts iron, nickel and cobalt. It has a north pole and a south pole. \newline
+    \textbf{Translation to Spanish}: Imán
+\end{vocabulary}
+
+\begin{vocabulary}[Compass]
+    A magnetised needle that can turn and lines up in the north-south direction. \newline
+    \textbf{Translation to Spanish}: Brújula
 \end{vocabulary}

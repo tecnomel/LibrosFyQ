@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Force and stretch of a spring</title>
+<link rel="stylesheet" href="style.css">
+<style>
+    body { width: 760px; }
+    svg text { font-family: "Segoe UI", Arial, sans-serif; }
+    .nota { font-size: 16px; color: var(--grey); margin-top: 8px; text-align: center; }
+</style>
+<script src="../../comun/pagina.js"></script>
+</head>
+<body>
+<div class="canvas">
+    <h1>Force and stretch of a spring</h1>
+    <svg id="gr" width="690" height="400"></svg>
+    <div class="nota">The points lie on a straight line through the origin: if the force doubles, the stretch doubles</div>
+</div>
+<script>
+    const NS = 'http://www.w3.org/2000/svg';
+    const s = document.getElementById('gr');
+    const add = (tag, a, t) => { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); if (t !== undefined) e.textContent = t; s.appendChild(e); return e; };
+    const X0 = 80, Y0 = 340, SX = 130, SY = 32;           // 1 N = 130 px; 1 cm = 32 px
+    const px = F => X0 + F * SX, py = L => Y0 - L * SY;
+    for (let F = 1; F <= 4; F++) add('line', { x1: px(F), y1: Y0, x2: px(F), y2: py(9), stroke: '#E3E6EE', 'stroke-width': 1.5 });
+    for (let L = 1; L <= 9; L++) add('line', { x1: X0, y1: py(L), x2: px(4.6), y2: py(L), stroke: '#E3E6EE', 'stroke-width': 1.5 });
+    add('line', { x1: X0, y1: Y0, x2: px(4.7), y2: Y0, stroke: '#23373B', 'stroke-width': 2.5 });
+    add('line', { x1: X0, y1: Y0, x2: X0, y2: py(9.6), stroke: '#23373B', 'stroke-width': 2.5 });
+    for (let F = 0; F <= 4; F++) add('text', { x: px(F), y: Y0 + 24, 'text-anchor': 'middle', 'font-size': 16 }, F);
+    for (let L = 0; L <= 8; L += 2) add('text', { x: X0 - 12, y: py(L) + 6, 'text-anchor': 'end', 'font-size': 16 }, L);
+    add('text', { x: px(4.7), y: Y0 + 52, 'text-anchor': 'end', 'font-size': 17, 'font-weight': 700 }, 'force F (N)');
+    add('text', { x: X0 - 50, y: py(9.6) - 10, 'font-size': 17, 'font-weight': 700 }, 'stretch ΔL (cm)');
+    add('line', { x1: px(0), y1: py(0), x2: px(4.4), y2: py(8.8), stroke: '#2471A3', 'stroke-width': 4 });
+    [[0,0],[1,2],[2,4],[3,6],[4,8]].forEach(([F, L]) => add('circle', { cx: px(F), cy: py(L), r: 8, fill: '#C0392B' }));
+</script>
+</body>
+</html>

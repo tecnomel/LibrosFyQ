@@ -1,0 +1,166 @@
+% ========================================================================================
+% MATERIAL APARTADO DE 2.º ESO PARA 3.º ESO · electricidad (español)
+% Procede de src/2ESO/Unidad_9_Energia.tex (reparto de 2.º y 3.º ESO, fase A5, 2026-12-20). No se incluye en ningún libro.
+% Contenido: antiguos apartados 4.2 (magnitudes eléctricas), 4.3 (ley de Ohm) y 4.4 (circuitos en serie y en
+% paralelo), completos con sus ejemplos y ejercicios, la línea del resumen y cuatro entradas del vocabulario.
+% En 2.º ESO queda el ahorro energético (apartado 7), que solo usa kW y kWh.
+% Figuras: src/2ESO/FigurasSVG/Unit_9_Energy/ (fuentes/*.html, pdf/, svg/): circuit, ohm_law y series_parallel
+% (sufijo _es en español). Rutas relativas a src/2ESO: al usarlo en 3.º ESO hay que copiar las figuras.
+% ========================================================================================
+
+% [CURRÍCULO 4.2] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas; C.5 Naturaleza eléctrica de la materia y ahorro energético
+%                Criterios: 1.1 Explicar fenómenos cotidianos; 1.2 Resolver problemas; 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Magnitudes eléctricas}
+
+Un generador produce una \textbf{corriente eléctrica} (cargas eléctricas que se mueven de forma ordenada) dentro de un \textbf{circuito eléctrico}.
+
+\begin{figure}[H]
+    \centering
+    % [FIGURA ORIGINAL] \includegraphics[width=\textwidth]{Unit_9/circuit}
+    \includegraphics[width=\textwidth]{FigurasSVG/Unit_9_Energy/pdf/circuit_es.pdf}
+    \caption{Un circuito eléctrico sencillo y las tres magnitudes eléctricas.}
+    \label{fig:u9_circuit}
+\end{figure}
+
+\begin{impt}
+    La \negsubro{intensidad de corriente} es la carga eléctrica que pasa por un conductor en cada segundo. Si la carga \(Q\) se mide en culombios (\unit{\coulomb}) y el tiempo \(t\) en segundos, la intensidad \(I\) se obtiene en amperios (\unit{\ampere}):
+    \begin{equation*}
+        I = \dfrac{Q}{t}
+    \end{equation*}
+\end{impt}
+
+\begin{exercise}
+    Nombra las partes básicas de un circuito eléctrico sencillo (con una pila y una bombilla) y explica la función de cada una.
+    \begin{solu}
+        \textbf{Generador} (p.\ ej., una pila): produce la corriente eléctrica. \\
+        \textbf{Cables o conectores}: son de un material conductor (p.\ ej., cobre) y transportan la corriente entre los componentes. \\
+        \textbf{Interruptor}: elemento de control que abre o cierra el circuito, es decir, corta o deja pasar la corriente. \\
+        \textbf{Receptor} (p.\ ej., una bombilla o un motor): transforma la energía eléctrica en otra forma de energía (luz, movimiento, etc.).
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Por un cable pasa una carga de \qty{15}{\coulomb} en \qty{5}{\second}. Calcula la intensidad de corriente.
+    \begin{solu}
+        \(I = \dfrac{Q}{t} = \dfrac{\qty{15}{\coulomb}}{\qty{5}{\s}} = \textbf{3 A}\).
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Indica qué magnitud eléctrica (intensidad de corriente, diferencia de potencial o resistencia) se describe en cada caso: a) se mide en voltios; b) se opone al paso de la corriente eléctrica; c) se mide con un amperímetro.
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item Diferencia de potencial.
+            \item Resistencia.
+            \item Intensidad de corriente.
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO 4.3] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas; C.5 Naturaleza eléctrica de la materia y ahorro energético
+%                Criterios: 1.2 Resolver problemas; 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Ley de Ohm}
+
+\begin{impt}
+    La \negsubro{ley de Ohm} relaciona las tres magnitudes eléctricas de un circuito:
+    \begin{equation*}
+        I = \dfrac{\Delta V}{R}
+    \end{equation*}
+    La intensidad de corriente que pasa por un conductor es directamente proporcional a la diferencia de potencial que se le aplica e inversamente proporcional a su resistencia.
+\end{impt}
+
+\begin{figure}[H]
+    \centering
+    % [FIGURA ORIGINAL] \includegraphics[width=\textwidth]{Unit_9/ohm_law}
+    \includegraphics[width=\textwidth]{FigurasSVG/Unit_9_Energy/pdf/ohm_law_es.pdf}
+    \caption{Ley de Ohm: el triángulo nos ayuda a despejar cada magnitud.}
+    \label{fig:u9_ohm_law}
+\end{figure}
+
+\begin{example}
+    \textbf{Una bombilla de resistencia \qty{60}{\ohm} se conecta a una batería de \qty{12}{\volt}. ¿Qué intensidad de corriente pasa por ella?}
+    \begin{equation*}
+        I = \dfrac{\Delta V}{R} = \dfrac{\qty{12}{\volt}}{\qty{60}{\ohm}} = \textbf{\num{0.2} A}
+    \end{equation*}
+\end{example}
+
+\begin{exercise}
+    Un secador de pelo conectado a la red de \qty{230}{\volt} tiene una resistencia de \qty{46}{\ohm}. Calcula la intensidad de corriente que pasa por él.
+    \begin{solu}
+        \(I = \dfrac{\Delta V}{R} = \dfrac{\qty{230}{\volt}}{\qty{46}{\ohm}} = \textbf{5 A}\).
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Por una resistencia conectada a una pila de \qty{9}{\volt} pasa una corriente de \qty{0.5}{\ampere}. Calcula el valor de la resistencia.
+    \begin{solu}
+        De la ley de Ohm, \(R = \dfrac{\Delta V}{I} = \dfrac{\qty{9}{\volt}}{\qty{0.5}{\ampere}} = \textbf{18}\ \Omega\).
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Una resistencia tiene un valor de \qty{25}{\ohm}. ¿Qué diferencia de potencial hay que aplicarle para que pase por ella una corriente de \qty{2}{\ampere}?
+    \begin{solu}
+        De la ley de Ohm, \(\Delta V = I \cdot R = \qty{2}{\ampere} \cdot \qty{25}{\ohm} = \textbf{50 V}\).
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO 4.4] Saberes: C.5 Naturaleza eléctrica de la materia y ahorro energético
+%                Criterios: 1.1 Explicar fenómenos cotidianos
+\subsection{Circuitos en serie y en paralelo}
+
+\begin{figure}[H]
+    \centering
+    % [FIGURA ORIGINAL] \includegraphics[width=\textwidth]{Unit_9/series_parallel}
+    \includegraphics[width=\textwidth]{FigurasSVG/Unit_9_Energy/pdf/series_parallel_es.pdf}
+    \caption{Bombillas conectadas en serie y en paralelo.}
+    \label{fig:u9_series_parallel}
+\end{figure}
+
+\begin{example}
+    Las luces de Navidad antiguas, conectadas \textbf{en serie}, se apagan todas si se rompe una sola bombilla. Las instalaciones eléctricas de las casas están conectadas \textbf{en paralelo}: si se apaga una lámpara o se rompe una bombilla, los demás aparatos conectados a la red siguen funcionando.
+\end{example}
+
+\begin{exercise}
+    Indica si los aparatos de cada situación están conectados en serie o en paralelo y justifica tu respuesta: a) al desenroscar una bombilla, se apagan también todas las demás; b) el frigorífico sigue funcionando aunque se apague una lámpara en otra habitación.
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \textbf{En serie}: hay un único camino para la corriente, así que al quitar una bombilla se interrumpe todo el circuito.
+            \item \textbf{En paralelo}: cada aparato está en su propia rama, así que funciona de forma independiente de los demás.
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Tres bombillas iguales están conectadas \textbf{en serie} a una batería de \qty{12}{\volt}. Si se funde una, ¿qué les pasa a las otras dos? Explícalo.
+    \begin{solu}
+        En un circuito en serie solo hay \textbf{un camino} para la corriente. Si se funde una bombilla, ese camino se interrumpe y la corriente no puede circular por ninguna parte del circuito: las \textbf{otras dos bombillas también se apagan}.
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Dos lámparas con resistencias distintas están conectadas \textbf{en paralelo} a la red de \qty{230}{\volt}. Explica por qué las dos tienen la misma diferencia de potencial y qué consecuencia tiene esto en su brillo.
+    \begin{solu}
+        En un circuito en paralelo, todas las ramas unen los mismos dos puntos, así que la diferencia de potencial en cada rama es igual a la de la red: las dos lámparas tienen \qty{230}{\volt}. Sin embargo, según la ley de Ohm (\(I = \Delta V / R\)), por la lámpara de \textbf{menor resistencia} pasa una \textbf{intensidad mayor}, así que \textbf{brillará más}, aunque las dos tengan la misma diferencia de potencial.
+    \end{solu}
+\end{exercise}
+
+% ---- Línea del resumen ----
+%    \item \textbf{Magnitudes eléctricas}: intensidad de corriente \(I\) (A), diferencia de potencial \(\Delta V\) (V) y resistencia \(R\) (\(\Omega\)), relacionadas por la \textbf{ley de Ohm}, \(I = \Delta V / R\). Los circuitos pueden ser \textbf{en serie} (un único camino) o \textbf{en paralelo} (ramas independientes).
+
+% ---- Vocabulario ----
+\begin{vocabulary}[Corriente eléctrica (\textit{electric current})]
+    Movimiento ordenado de cargas eléctricas a través de un conductor.
+\end{vocabulary}
+
+\begin{vocabulary}[Ley de Ohm (\textit{Ohm's law})]
+    Relación entre la intensidad de corriente, la diferencia de potencial y la resistencia en un circuito: \(I = \Delta V / R\).
+\end{vocabulary}
+
+\begin{vocabulary}[Circuito en serie (\textit{series circuit})]
+    Circuito en el que los componentes están conectados uno detrás de otro, en un único camino.
+\end{vocabulary}
+
+\begin{vocabulary}[Circuito en paralelo (\textit{parallel circuit})]
+    Circuito en el que los componentes están conectados en ramas distintas entre los mismos dos puntos.
+\end{vocabulary}

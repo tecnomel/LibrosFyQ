@@ -113,8 +113,8 @@ TEMAS.U7 = {
         { enlace: 'mide su rapidez la', t: 'Velocidad', sub: 'puede ser',
           hijos: [F('<i>v</i> = Δ<i>x</i>/Δ<i>t</i>'), 'Media', 'Instantánea'] },
         { enlace: 'si es constante', t: 'MRU', sub: 'se estudia con',
-          hijos: [F('<i>x</i> = <i>x</i><sub>0</sub> + <i>v</i>·<i>t</i>'), 'Gráficas posición-tiempo', 'Gráficas velocidad-tiempo'] },
-        { enlace: 'si cambia, hay', t: 'Aceleración', sub: 'da lugar al',
+          hijos: [F('<i>x</i> = <i>x</i><sub>0</sub> + <i>v</i>·<i>t</i>'), 'Gráficas posición-tiempo'] },
+        { enlace: 'si cambia, hay', t: 'Aceleración', sub: 'ampliación',
           hijos: [F('<i>a</i> = Δ<i>v</i>/Δ<i>t</i>'), 'MRUA'] },
     ]
 };
@@ -146,8 +146,6 @@ TEMAS.U9 = {
           hijos: ['Transforma y transfiere', 'Conserva', 'Degrada', 'Calor: dilatación y cambios de estado'] },
         { enlace: 'se obtiene de', t: 'Fuentes de energía', sub: 'pueden ser',
           hijos: ['Renovables', 'No renovables', 'Energía primaria y final'] },
-        { enlace: 'se transporta como', t: 'Electricidad', sub: 'se estudia',
-          hijos: ['Magnitudes eléctricas', 'Ley de Ohm', 'Circuitos en serie y en paralelo'] },
         { enlace: 'su uso tiene', t: 'Impacto ambiental', sub: 'se reduce con',
           hijos: ['Efecto invernadero y lluvia ácida', 'Ahorro energético', 'Desarrollo sostenible'] },
     ]
@@ -260,8 +258,8 @@ TEMAS.U7_EN = {
         { enlace: 'its speed is measured by', t: 'Velocity', sub: 'can be',
           hijos: [F('<i>v</i> = Δ<i>x</i>/Δ<i>t</i>'), 'Average', 'Instantaneous'] },
         { enlace: 'if constant', t: 'Uniform motion', sub: 'studied with',
-          hijos: [F('<i>x</i> = <i>x</i><sub>0</sub> + <i>v</i>·<i>t</i>'), 'Position-time graphs', 'Velocity-time graphs'] },
-        { enlace: 'if it changes, there is', t: 'Acceleration', sub: 'leads to',
+          hijos: [F('<i>x</i> = <i>x</i><sub>0</sub> + <i>v</i>·<i>t</i>'), 'Position-time graphs'] },
+        { enlace: 'if it changes, there is', t: 'Acceleration', sub: 'extension',
           hijos: [F('<i>a</i> = Δ<i>v</i>/Δ<i>t</i>'), 'Uniformly accelerated motion'] },
     ]
 };
@@ -293,8 +291,6 @@ TEMAS.U9_EN = {
           hijos: ['Transformed and transferred', 'Conserved', 'Degraded', 'Heat: expansion and changes of state'] },
         { enlace: 'comes from', t: 'Energy sources', sub: 'can be',
           hijos: ['Renewable', 'Non-renewable', 'Primary and final energy'] },
-        { enlace: 'is carried as', t: 'Electricity', sub: 'we study',
-          hijos: ['Electrical quantities', "Ohm's law", 'Series and parallel circuits'] },
         { enlace: 'its use has an', t: 'Environmental impact', sub: 'reduced by',
           hijos: ['Greenhouse effect and acid rain', 'Saving energy', 'Sustainable development'] },
     ]

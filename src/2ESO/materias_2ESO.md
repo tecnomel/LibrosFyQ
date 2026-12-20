@@ -26,7 +26,7 @@ Entre paréntesis, los temas del libro en los que aparece cada uno.
 - **A.3** Diversos entornos y recursos de aprendizaje científico como el laboratorio o los entornos virtuales: materiales, sustancias y herramientas tecnológicas. *(temas: 1, 3)*
 - **A.4** Normas de uso de cada espacio, asegurando y protegiendo así la salud propia y comunitaria, la seguridad en las redes y el respeto hacia el medio ambiente. *(temas: 1)*
 - **A.5** El lenguaje científico: unidades del Sistema Internacional y sus símbolos. Herramientas matemáticas básicas en diferentes escenarios científicos y de aprendizaje. *(temas: 0, 1, 3, 6, 7, 8, 9)*
-- **A.6** Estrategias de interpretación y producción de información científica utilizando diferentes formatos y diferentes medios: desarrollo del criterio propio basado en lo que el pensamiento científico aporta a la mejora de la sociedad para hacerla más justa, equitativa e igualitaria. *(temas: 0, 1, 2, 7, 9)*
+- **A.6** Estrategias de interpretación y producción de información científica utilizando diferentes formatos y diferentes medios: desarrollo del criterio propio basado en lo que el pensamiento científico aporta a la mejora de la sociedad para hacerla más justa, equitativa e igualitaria. *(temas: 0, 1, 2, 7, 8, 9)*
 - **A.7** Valoración de la cultura científica y del papel de científicos y científicas en los principales hitos históricos y actuales de la física y la química en el avance y la mejora de la sociedad. *(temas: 4, 6)*
 
 ### B. La materia
@@ -74,15 +74,15 @@ Comprender y relacionar los motivos por los que ocurren los principales fenómen
 Expresar las observaciones realizadas por el alumnado en forma de preguntas, formulando hipótesis para explicarlas y demostrando dichas hipótesis a través de la experimentación científica, la indagación y la búsqueda de evidencias, para desarrollar los razonamientos propios del pensamiento científico y mejorar las destrezas en el uso de las metodologías científicas.
 
 - **2.1** Emplear las metodologías propias de la ciencia en la identificación y descripción de fenómenos a partir de cuestiones a las que se pueda dar respuesta a través de la indagación, la deducción, el trabajo experimental y el razonamiento lógico-matemático, diferenciándolas de aquellas pseudocientíficas que no admiten comprobación experimental. *(temas: 1)*
-- **2.2** Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada. *(temas: 1)*
-- **2.3** Aplicar las leyes y teorías científicas conocidas al formular cuestiones e hipótesis, siendo coherente con el conocimiento científico existente y diseñando los procedimientos experimentales o deductivos necesarios para resolverlas o comprobarlas. *(temas: 2, 3, 4)*
+- **2.2** Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada. *(temas: 1, 8)*
+- **2.3** Aplicar las leyes y teorías científicas conocidas al formular cuestiones e hipótesis, siendo coherente con el conocimiento científico existente y diseñando los procedimientos experimentales o deductivos necesarios para resolverlas o comprobarlas. *(temas: 2, 3, 4, 8)*
 
 ### Competencia específica 3. Manejar el lenguaje y las normas de la ciencia
 
 Manejar con soltura las reglas y normas básicas de la física y la química en lo referente al lenguaje de la IUPAC, al lenguaje matemático, al empleo de unidades de medida correctas, al uso seguro del laboratorio y a la interpretación y producción de datos e información en diferentes formatos y fuentes, para reconocer el carácter universal y transversal del lenguaje científico y la necesidad de una comunicación fiable en investigación y ciencia entre diferentes países y culturas.
 
-- **3.1** Emplear datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto, relacionando entre sí lo que cada uno de ellos contiene, y extrayendo en cada caso lo más relevante para la resolución de un problema. *(temas: 0, 1, 2, 4, 7, 9)*
-- **3.2** Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso de unidades de medida, las herramientas matemáticas y las reglas de nomenclatura, consiguiendo una comunicación efectiva con toda la comunidad científica. *(temas: 0, 1, 3, 4, 5, 6, 7, 8, 9)*
+- **3.1** Emplear datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto, relacionando entre sí lo que cada uno de ellos contiene, y extrayendo en cada caso lo más relevante para la resolución de un problema. *(temas: 0, 1, 2, 4, 7, 8, 9)*
+- **3.2** Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso de unidades de medida, las herramientas matemáticas y las reglas de nomenclatura, consiguiendo una comunicación efectiva con toda la comunidad científica. *(temas: 0, 1, 3, 4, 5, 6, 7, 9)*
 - **3.3** Poner en práctica las normas de uso de los espacios específicos de la ciencia, como el laboratorio de física y química, asegurando la salud propia y colectiva, la conservación sostenible del medio ambiente y el cuidado de las instalaciones. *(temas: 1)*
 
 ### Competencia específica 4. Usar recursos y plataformas digitales
@@ -148,8 +148,8 @@ La misma información por competencia específica, con los temas de 2.º ESO en 
 | Competencia específica | Descriptores | Criterios y temas del libro |
 |---|---|---|
 | **1.** Explicar fenómenos y resolver problemas | CCL1, STEM1, STEM2, STEM4, CPSAA4 | **1.1**: 1, 2, 3, 5, 6, 7, 8, 9<br>**1.2**: 0, 1, 2, 3, 5, 6, 7, 8, 9<br>**1.3**: 6, 8, 9 |
-| **2.** Preguntar, formular hipótesis y experimentar | CCL1, CCL3, STEM1, STEM2, CD1, CPSAA4, CE1, CCEC3 | **2.1**: ningún tema<br>**2.2**: ningún tema<br>**2.3**: 2, 3, 5 |
-| **3.** Manejar el lenguaje y las normas de la ciencia | STEM4, STEM5, CD3, CPSAA2, CC1, CCEC2, CCEC4 | **3.1**: 0, 1, 2, 3, 7, 9<br>**3.2**: 0, 1, 2, 3, 4, 6, 7, 8, 9<br>**3.3**: 1 |
+| **2.** Preguntar, formular hipótesis y experimentar | CCL1, CCL3, STEM1, STEM2, CD1, CPSAA4, CE1, CCEC3 | **2.1**: ningún tema<br>**2.2**: 8<br>**2.3**: 2, 3, 5, 8 |
+| **3.** Manejar el lenguaje y las normas de la ciencia | STEM4, STEM5, CD3, CPSAA2, CC1, CCEC2, CCEC4 | **3.1**: 0, 1, 2, 3, 7, 8, 9<br>**3.2**: 0, 1, 2, 3, 4, 6, 7, 9<br>**3.3**: 1 |
 | **4.** Usar recursos y plataformas digitales | CCL2, CCL3, STEM4, CD1, CD2, CPSAA3, CE3, CCEC4 | **4.1**: ningún tema<br>**4.2**: ningún tema |
 | **5.** Trabajar en equipo | CCL5, CP3, STEM3, STEM5, CD3, CPSAA3, CC3, CE2 | **5.1**: ningún tema<br>**5.2**: ningún tema |
 | **6.** Valorar la ciencia como construcción colectiva | STEM2, STEM5, CD4, CPSAA1, CPSAA4, CC4, CCEC1 | **6.1**: 3, 6<br>**6.2**: 5, 6, 9 |
@@ -475,9 +475,8 @@ Archivos: `Unidad_7_Movimiento.tex`, `Unit_7_Motion.tex`
 | &emsp;4.1. Cálculo de la posición y del tiempo en el MRU | A.5, D.1 | 1.2, 3.2 |
 | &emsp;4.2. Gráficas posición-tiempo del MRU | A.6, D.1 | 1.2, 3.1 |
 | &emsp;4.3. Velocidad de un MRU a partir de una tabla o de una gráfica | A.6, D.1 | 1.2, 3.1 |
-| &emsp;4.4. Gráficas velocidad-tiempo del MRU | A.6, D.1 | 1.2, 3.1 |
-| **5. La aceleración** | A.5, D.1 | 1.2, 3.2 |
-| &emsp;5.1. Movimiento rectilíneo uniformemente acelerado (MRUA) | A.6, D.1 | 1.2, 3.1 |
+
+*(ampliación)* Al final de la unidad: idea de aceleración y de MRUA, sin ecuaciones de posición (A.5, D.1; 1.2). No cuenta como trabajado.
 
 **Saberes básicos**
 
@@ -508,15 +507,19 @@ Archivos: `Unidad_8_Fuerzas.tex`, `Unit_8_Forces.tex`
 | **2. Las fuerzas y el movimiento. Leyes de Newton** | D.2, D.3 | 1.1 |
 | &emsp;2.1. ¿Qué es una fuerza? | D.2 | 1.1 |
 | &emsp;2.2. Primera ley de Newton: ley de la inercia | D.3 | 1.1 |
-| &emsp;2.3. Segunda ley de Newton: ley fundamental de la dinámica | A.5, D.3 | 1.2, 3.2 |
+| &emsp;2.3. Segunda ley de Newton: ley fundamental de la dinámica | D.3 | 1.1, 2.3 |
 | &emsp;2.4. Tercera ley de Newton: acción y reacción | D.3 | 1.1 |
 | &emsp;2.5. Peso y masa | D.3, D.4 | 1.1, 1.2 |
-| &emsp;2.6. Las leyes de Newton y la seguridad vial | D.3 | 1.1, 1.2, 1.3 |
-| **3. Fuerzas y deformación** | A.5, D.2 | 1.1, 1.2, 3.2 |
+| &emsp;2.6. Las leyes de Newton y la seguridad vial | D.3 | 1.1, 1.3 |
+| **3. Fuerzas y deformación** | A.5, A.6, D.2 | 1.1, 1.2, 3.1 |
+| **4. Los imanes y la brújula** | D.4 | 1.1, 2.2 |
+
+*(ampliación)* Al final de la unidad: la constante elástica, cálculos con F = k · ΔL (A.5, D.2; 1.2, 3.2). No cuenta como trabajado. Los cálculos con F = m · a se han apartado para 3.º ESO (`src/3ESO/_desde_2ESO/segunda_ley_*.tex`).
 
 **Saberes básicos**
 
 - **A.5**: El lenguaje científico: unidades del Sistema Internacional y sus símbolos. Herramientas matemáticas básicas en diferentes escenarios científicos y de aprendizaje.
+- **A.6**: Estrategias de interpretación y producción de información científica utilizando diferentes formatos y diferentes medios: desarrollo del criterio propio basado en lo que el pensamiento científico aporta a la mejora de la sociedad para hacerla más justa, equitativa e igualitaria.
 - **D.2**: Las fuerzas como agentes de cambio: relación de los efectos de las fuerzas, tanto en el estado de movimiento o de reposo de un cuerpo como produciendo deformaciones en los sistemas sobre los que actúan.
 - **D.3**: Aplicación de las leyes de Newton: observación de situaciones cotidianas o de laboratorio que permiten entender cómo se comportan los sistemas materiales ante la acción de las fuerzas y predecir los efectos de estas en situaciones cotidianas y de seguridad vial.
 - **D.4**: Fenómenos gravitatorios, eléctricos y magnéticos: experimentos sencillos que evidencian la relación con las fuerzas de la naturaleza.
@@ -526,9 +529,11 @@ Archivos: `Unidad_8_Fuerzas.tex`, `Unit_8_Forces.tex`
 - **1.1** Explicar fenómenos cotidianos
 - **1.2** Resolver problemas
 - **1.3** Reconocer problemas reales y proponer iniciativas
-- **3.2** Usar unidades, matemáticas y nomenclatura
+- **2.2** Elegir cómo comprobar una hipótesis
+- **2.3** Formular hipótesis con las leyes conocidas
+- **3.1** Interpretar y comunicar datos en distintos formatos
 
-**Criterios que faltan**: 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2
+**Criterios que faltan**: 2.1, 3.2, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2
 
 ### UD 9. La energía
 
@@ -548,12 +553,11 @@ Archivos: `Unidad_9_Energia.tex`, `Unit_9_Energy.tex`
 | &emsp;3.2. Efectos del calor sobre la materia | A.5, C.4 | 1.1, 1.2 |
 | **4. Fuentes de energía** | C.3 | 1.1 |
 | &emsp;4.1. La energía eólica en Castilla-La Mancha | C.3 | 1.1, 1.2, 6.2 |
-| &emsp;4.2. Magnitudes eléctricas | A.5, C.5 | 1.1, 1.2, 3.2 |
-| &emsp;4.3. Ley de Ohm | A.5, C.5 | 1.2, 3.2 |
-| &emsp;4.4. Circuitos en serie y en paralelo | C.5 | 1.1 |
 | **5. El impacto ambiental de la energía** | C.3 | 1.1, 1.3, 6.2 |
 | **6. La energía que usamos** | A.6, C.3 | 1.2, 3.1 |
 | **7. Ahorro energético y desarrollo sostenible** | C.2, C.5 | 1.1, 1.2, 1.3, 6.2 |
+
+Los apartados 4.2 a 4.4 (magnitudes eléctricas, ley de Ohm y circuitos en serie y en paralelo) se han apartado para 3.º ESO (`src/3ESO/_desde_2ESO/electricidad_*.tex`).
 
 **Saberes básicos**
 
@@ -584,10 +588,10 @@ Archivos: `Unidad_9_Energia.tex`, `Unit_9_Energy.tex`
 | **1.2** Resolver problemas | ✓ | ✓ |  | ✓ | ✓ |  | ✓ | ✓ | ✓ | ✓ |
 | **1.3** Reconocer problemas reales y proponer iniciativas |  |  |  |  |  |  | ✓ |  | ✓ | ✓ |
 | **2.1** Emplear las metodologías de la ciencia |  | ✓ |  |  |  |  |  |  |  |  |
-| **2.2** Elegir cómo comprobar una hipótesis |  | ✓ |  |  |  |  |  |  |  |  |
-| **2.3** Formular hipótesis con las leyes conocidas |  |  | ✓ | ✓ | ✓ |  |  |  |  |  |
-| **3.1** Interpretar y comunicar datos en distintos formatos | ✓ | ✓ | ✓ |  | ✓ |  |  | ✓ |  | ✓ |
-| **3.2** Usar unidades, matemáticas y nomenclatura | ✓ | ✓ |  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| **2.2** Elegir cómo comprobar una hipótesis |  | ✓ |  |  |  |  |  |  | ✓ |  |
+| **2.3** Formular hipótesis con las leyes conocidas |  |  | ✓ | ✓ | ✓ |  |  |  | ✓ |  |
+| **3.1** Interpretar y comunicar datos en distintos formatos | ✓ | ✓ | ✓ |  | ✓ |  |  | ✓ | ✓ | ✓ |
+| **3.2** Usar unidades, matemáticas y nomenclatura | ✓ | ✓ |  | ✓ | ✓ | ✓ | ✓ | ✓ |  | ✓ |
 | **3.3** Cumplir las normas del laboratorio |  | ✓ |  |  |  |  |  |  |  |  |
 | **4.1** Usar recursos variados e interactuar con respeto |  |  |  |  |  |  |  |  |  |  |
 | **4.2** Consultar fuentes fiables y crear contenidos |  |  |  |  |  |  |  |  |  |  |
@@ -605,7 +609,7 @@ Archivos: `Unidad_9_Energia.tex`, `Unit_9_Energy.tex`
 | **A.3** Entornos y recursos: laboratorio y entornos virtuales |  | ✓ |  | ✓ |  |  |  |  |  |  |
 | **A.4** Normas de uso y seguridad |  | ✓ |  |  |  |  |  |  |  |  |
 | **A.5** Lenguaje científico, SI y herramientas matemáticas | ✓ | ✓ |  | ✓ |  |  | ✓ | ✓ | ✓ | ✓ |
-| **A.6** Interpretación y producción de información científica | ✓ | ✓ | ✓ |  |  |  |  | ✓ |  | ✓ |
+| **A.6** Interpretación y producción de información científica | ✓ | ✓ | ✓ |  |  |  |  | ✓ | ✓ | ✓ |
 | **A.7** Cultura científica y papel de científicos y científicas |  |  |  |  | ✓ |  | ✓ |  |  |  |
 | **B.1** Teoría cinético-molecular |  |  | ✓ | ✓ |  |  |  |  |  |  |
 | **B.2** Sistemas materiales y separación de mezclas |  | ✓ | ✓ | ✓ |  |  |  |  |  |  |
@@ -629,6 +633,6 @@ Archivos: `Unidad_9_Energia.tex`, `Unit_9_Energy.tex`
 ## 8. Saberes que el libro no trabaja o trabaja solo en parte
 
 - **B.4 (en parte)**: Faltan la masa atómica, la masa molecular y las aplicaciones de los compuestos.
-- **C.5 (en parte)**: Se trabajan los circuitos, la ley de Ohm y el ahorro energético (Unidad 9). Falta la electrización de los cuerpos.
-- **D.4 (en parte)**: Se trabaja el peso. Faltan los fenómenos eléctricos y magnéticos.
+- **C.5 (en parte)**: Solo se trabaja el ahorro energético (Unidad 9). Faltan la electrización de los cuerpos, los circuitos y la obtención de energía eléctrica (los circuitos y la ley de Ohm pasan a 3.º ESO).
+- **D.4 (en parte)**: Se trabajan el peso y los imanes y la brújula (Unidad 8). Faltan los fenómenos eléctricos.
 - **E.3 (en parte)**: Falta la ley de las proporciones definidas.

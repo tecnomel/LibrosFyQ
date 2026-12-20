@@ -1,0 +1,432 @@
+% ========================================================================================
+% MATERIAL APARTADO DE 2.º ESO PARA 3.º ESO · aceleración (inglés)
+% Procede de src/2ESO/Unit_7_Motion.tex (reparto de 2.º y 3.º ESO, fase A5, 2026-12-19). No se incluye en ningún libro.
+% Contenido: antiguo apartado 4.4 (gráficas velocidad-tiempo del MRU: teoría, ejemplo y un ejercicio; los otros tres
+% ejercicios de 4.4 eran de MRU con tablas y ecuaciones y se quedan en 2.º, al final de 4.3), el apartado 5 (aceleración)
+% y 5.1 (MRUA) completos, y la línea del resumen. En 2.º ESO queda una ampliación breve con la idea de aceleración y MRUA.
+% Figuras: src/2ESO/FigurasSVG/Unit_7_Motion/ (fuentes/*.html, pdf/, svg/): acceleration y uarm_graphs (sufijo _es en
+% español). Rutas relativas a src/2ESO: al usarlo en 3.º ESO hay que copiar las figuras. La etiqueta fig:u7_acceleration
+% la usa también la ampliación de 2.º ESO.
+% ========================================================================================
+
+% [CURRÍCULO 4.4] Saberes: A.6 Interpretación y producción de información científica; D.1 Predicción de movimientos sencillos (cinemática)
+%                Criterios: 1.2 Resolver problemas; 3.1 Interpretar y comunicar datos en distintos formatos
+\subsection{Velocity-time graphs in URM}
+
+Since the velocity of a URM is constant, its velocity-time graph is always a \textbf{horizontal line}.
+
+\begin{impt}
+    \negsubro{Distance travelled from a speed-time graph}: the distance travelled equals the \textbf{area} between the speed-time line and the time axis. In a URM this area is a rectangle: \(\text{distance} = v \cdot t\), which is the same equation we already use to calculate the speed.
+\end{impt}
+
+\begin{example}
+    \textbf{A cyclist moves at a constant \qty{4}{\mps} for \qty{15}{\s}. Find the distance travelled using the area under the speed-time graph.}
+
+    The speed-time graph is a horizontal line at \(v = \qty{4}{\mps}\), between \(t=0\) and \(t=\qty{15}{\s}\). The area underneath is a rectangle:
+    \begin{equation*}
+        \text{distance} = v \cdot t = \qty{4}{\mps} \cdot \qty{15}{\s} = \qty{60}{\m}
+    \end{equation*}
+\end{example}
+
+\begin{exercise}
+    A scooter moves at a constant \qty{3}{\mps} for \qty{20}{\s}, then stops for \qty{10}{\s}, and finally moves at a constant \qty{6}{\mps} for \qty{5}{\s}.
+    \begin{enumerate}[label=\letraminuscula]
+        \item Describe the shape of the speed-time graph in each of the three stages.
+        \item Calculate the distance travelled in each stage, using the area under the graph.
+        \item Calculate the average speed for the whole journey.
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item Stage 1: horizontal line at \(v=\qty{3}{\mps}\). Stage 2: horizontal line at \(v=\qty{0}{\mps}\) (on the time axis). Stage 3: horizontal line at \(v=\qty{6}{\mps}\).
+            \item Stage 1: \(d_1 = \qty{3}{\mps} \cdot \qty{20}{\s} = \qty{60}{\m}\). Stage 2: \(d_2 = \qty{0}{\m}\). Stage 3: \(d_3 = \qty{6}{\mps} \cdot \qty{5}{\s} = \qty{30}{\m}\).
+            \item Total distance \(= 60 + 0 + 30 = \qty{90}{\m}\); total time \(= 20+10+5 = \qty{35}{\s}\). \\
+            \(v_{\text{average}} = \dfrac{90}{35} \approx \qty{2.57}{\mps}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+
+% [CURRÍCULO 5] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas; D.1 Predicción de movimientos sencillos (cinemática)
+%              Criterios: 1.2 Resolver problemas; 3.2 Usar unidades, matemáticas y nomenclatura
+\section{Acceleration}
+
+The speed of a moving object almost never stays constant throughout a journey: it usually increases or decreases.
+
+\begin{definition}[Acceleration]
+    A quantity that measures the change in speed per unit of time.
+    \begin{equation*}
+        a = \dfrac{v_{\text{final}} - v_{\text{initial}}}{\text{time taken}}
+    \end{equation*}
+    In the SI, acceleration is measured in \unit{\mpss}.
+\end{definition}
+
+\begin{figure}[H]
+    \centering
+    % [FIGURA ORIGINAL] \includegraphics[width=\textwidth]{Unit_7/acceleration}
+    \includegraphics[width=\textwidth]{FigurasSVG/Unit_7_Motion/pdf/acceleration.pdf}
+    \caption{Positive acceleration: the speed increases. Negative acceleration: the speed decreases.}
+    \label{fig:u7_acceleration}
+\end{figure}
+
+\begin{itemize}
+    \item If \(a > 0\) (\textbf{positive}), the object speeds up.
+    \item If \(a < 0\) (\textbf{negative}), the object slows down.
+\end{itemize}
+
+\begin{example}
+    \textbf{The speed of a car goes from \qty{5}{\mps} to \qty{25}{\mps} in four seconds. Calculate its acceleration.}
+    \begin{equation*}
+        a = \dfrac{\qty{25}{\mps} - \qty{5}{\mps}}{\qty{4}{\s}} = \dfrac{\qty{20}{\mps}}{\qty{4}{\s}} = \qty{5}{\mpss}
+    \end{equation*}
+\end{example}
+
+\begin{exercise}
+    A ball rolling at \qty{12}{\mps} decelerates uniformly and comes to a stop after \qty{6}{\s}.
+    \begin{enumerate}[label=\letraminuscula]
+        \item Calculate its acceleration.
+        \item Is the sign of the acceleration what you expected? Explain.
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \(a = \dfrac{0 - \qty{12}{\mps}}{\qty{6}{\s}} = \qty{-2}{\mpss}\).
+            \item Yes: the acceleration is \textbf{negative} because the ball is slowing down (its speed decreases with time).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    An object's speed changes from \(\qty{-4}{\mps}\) to \(\qty{-12}{\mps}\) in \qty{4}{\s} (a negative speed means it is moving towards the origin).
+    \begin{enumerate}[label=\letraminuscula]
+        \item Calculate the acceleration.
+        \item Is the object speeding up or slowing down? Does this match the sign of the acceleration you found in (a)?
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \(a = \dfrac{\qty{-12}{\mps} - (\qty{-4}{\mps})}{\qty{4}{\s}} = \dfrac{\qty{-8}{\mps}}{\qty{4}{\s}} = \qty{-2}{\mpss}\).
+            \item The object is \textbf{speeding up} (its speed goes from \qty{4}{\mps} to \qty{12}{\mps} in absolute value), even though the acceleration is negative. This shows that the sign of the acceleration tells us the \textbf{direction} in which the speed is changing, not simply whether the object speeds up or slows down: here, both the speed and the acceleration point in the negative direction, so the object speeds up.
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO 5.1] Saberes: A.6 Interpretación y producción de información científica; D.1 Predicción de movimientos sencillos (cinemática)
+%                Criterios: 1.2 Resolver problemas; 3.1 Interpretar y comunicar datos en distintos formatos
+\subsection{Uniformly accelerated rectilinear motion (UARM)}
+
+\begin{definition}[UARM]
+    The motion of an object with a \textbf{straight} trajectory and a \textbf{constant} (non-zero) acceleration: its speed increases, or decreases, by the same amount every second.
+\end{definition}
+
+\begin{itemize}
+    \item \negsubro{Speed-time graph}: always a straight line. An \textbf{increasing} line means positive acceleration; a \textbf{decreasing} line means negative acceleration. The steeper the line, the greater the (absolute value of the) acceleration.
+    \item \negsubro{Distance travelled}: unlike in a URM, the distance travelled in each equal period of time is \textbf{not} the same in a UARM — it increases if \(a>0\), and decreases if \(a<0\).
+\end{itemize}
+
+\begin{impt}
+    \negsubro{Distance travelled from a speed-time graph, in a UARM}: as in a URM, the distance travelled equals the \textbf{area} between the speed-time line and the time axis. When the object starts from rest (\(v_0 = 0\)), this area is a triangle, so:
+    \begin{equation*}
+        \text{distance} = \dfrac{v_{\text{final}} \cdot t}{2}
+    \end{equation*}
+\end{impt}
+
+\begin{figure}[H]
+    \centering
+    % [FIGURA ORIGINAL] \includegraphics[width=\textwidth]{Unit_7/uarm_graphs}
+    \includegraphics[width=\textwidth]{FigurasSVG/Unit_7_Motion/pdf/uarm_graphs.pdf}
+    \caption{Graphs of a UARM: the area under the speed-time graph is the distance travelled.}
+    \label{fig:u7_uarm_graphs}
+\end{figure}
+
+\begin{example}
+    \textbf{A skateboarder starts from rest and speeds up to \qty{6}{\mps} in \qty{4}{\s}, with constant acceleration. Find the acceleration and the distance travelled.}
+    \begin{equation*}
+        a = \dfrac{\qty{6}{\mps} - 0}{\qty{4}{\s}} = \qty{1.5}{\mpss}
+    \end{equation*}
+    The speed-time graph is a triangle (a line from \((0,0)\) to \((4,6)\)), so:
+    \begin{equation*}
+        \text{distance} = \dfrac{v_{\text{final}} \cdot t}{2} = \dfrac{\qty{6}{\mps} \cdot \qty{4}{\s}}{2} = \qty{12}{\m}
+    \end{equation*}
+\end{example}
+
+\begin{exercise}
+    A car starts at \qty{5}{\mps} and accelerates uniformly to \qty{15}{\mps} in \qty{8}{\s}.
+    \begin{enumerate}[label=\letraminuscula]
+        \item Calculate its acceleration.
+        \item The area under its speed-time graph is a trapezium: a rectangle of height \(v_0\) plus a triangle of height \(v_{\text{final}} - v_0\), both with base \(t\). Calculate the distance travelled.
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \(a = \dfrac{\qty{15}{\mps} - \qty{5}{\mps}}{\qty{8}{\s}} = \qty{1.25}{\mpss}\).
+            \item Rectangle: \(v_0 \cdot t = \qty{5}{\mps} \cdot \qty{8}{\s} = \qty{40}{\m}\). \\
+            Triangle: \(\dfrac{(v_{\text{final}}-v_0)\cdot t}{2} = \dfrac{\qty{10}{\mps} \cdot \qty{8}{\s}}{2} = \qty{40}{\m}\). \\
+            Total distance \(= 40 + 40 = \qty{80}{\m}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    A cart starts from rest with a constant acceleration of \qty{2}{\mpss}.
+    \begin{enumerate}[label=\letraminuscula]
+        \item Complete a table with the speed every second, from \(t=0\) to \(t=4\) s.
+        \item Calculate the distance travelled in those \qty{4}{\s}, using the triangle formula.
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item Since \(v = a \cdot t\):
+            \begin{center}
+                \begin{tabular}{cccccc}
+                    \toprule
+                    \(t\) (s) & 0 & 1 & 2 & 3 & 4 \\
+                    \midrule
+                    \(v\) (m/s) & 0 & 2 & 4 & 6 & 8 \\
+                    \bottomrule
+                \end{tabular}
+            \end{center}
+            \item \(\text{distance} = \dfrac{v_{\text{final}} \cdot t}{2} = \dfrac{\qty{8}{\mps} \cdot \qty{4}{\s}}{2} = \qty{16}{\m}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+%\subsection{Free fall: a case of UARM}
+%
+%\begin{definition}[Free fall]
+%    The motion of an object that falls, starting from rest, only under the effect of gravity, with no other force (such as air resistance) acting on it.
+%\end{definition}
+%
+%\begin{figure}[H]
+%    \centering
+%    \includegraphics[width=0.95\textwidth]{Unit_7/free_fall}
+%    \caption{Free fall: the speed increases by about \qty{10}{\mps} every second.}
+%    \label{fig:u7_free_fall}
+%\end{figure}
+%
+%\begin{impt}
+%    Free fall is a \textbf{UARM} in the vertical direction. Near the Earth's surface, every falling object gains the same speed each second, regardless of its mass: the acceleration due to gravity is
+%    \begin{equation*}
+%        g \approx \qty{9.8}{\mpss} \quad (\text{often rounded to } \qty{10}{\mpss})
+%    \end{equation*}
+%    If air resistance is negligible, a heavier object does \textbf{not} fall faster than a lighter one.
+%\end{impt}
+%
+%\begin{example}
+%    \textbf{A stone is dropped from a bridge and falls for \qty{2}{\s} before hitting the water. Using \(g = \qty{10}{\mpss}\), find its speed on impact.}
+%    \begin{equation*}
+%        v = v_0 + g \cdot t = 0 + \qty{10}{\mpss} \cdot \qty{2}{\s} = \qty{20}{\mps}
+%    \end{equation*}
+%\end{example}
+%
+%\begin{exercise}
+%    A ball is dropped from rest from a window and takes \qty{1.5}{\s} to reach the ground. Using \(g = \qty{10}{\mpss}\), calculate its speed just before hitting the ground.
+%    \begin{solu}
+%        \(v = v_0 + g \cdot t = 0 + \qty{10}{\mpss} \cdot \qty{1.5}{\s} = \qty{15}{\mps}\).
+%    \end{solu}
+%\end{exercise}
+%
+%\begin{exercise}
+%    A motorbike starts from rest and accelerates at \qty{8}{\mpss} for the first five seconds.
+%    \begin{enumerate}[label=\letraminuscula]
+%        \item Make a table with the speed every second, from \(t=0\) to \(t=5\) s.
+%    \end{enumerate}
+%    \begin{solu}
+%        Since \(v = v_0 + a \cdot t\), with \(v_0 = 0\) and \(a = \qty{8}{\mpss}\):
+%        \begin{center}
+%            \begin{tabular}{ccccccc}
+%                \toprule
+%                \(t\) (s) & 0 & 1 & 2 & 3 & 4 & 5 \\
+%                \midrule
+%                \(v\) (m/s) & 0 & 8 & 16 & 24 & 32 & 40 \\
+%                \bottomrule
+%            \end{tabular}
+%        \end{center}
+%    \end{solu}
+%\end{exercise}
+%
+%\begin{exercise}
+%    A car travelling at \qty{90}{\kmph} brakes and comes to a stop in \qty{10}{\s}.
+%    \begin{enumerate}[label=\letraminuscula]
+%        \item What was its acceleration?
+%    \end{enumerate}
+%    \begin{solu}
+%        First convert the speed: \(\qty{90}{\kmph} = \qty{25}{\mps}\). \\
+%        \(a = \dfrac{v_{\text{final}} - v_{\text{initial}}}{t} = \dfrac{0 - \qty{25}{\mps}}{\qty{10}{\s}} = \qty{-2.5}{\mpss}\) (negative, since the car slows down).
+%    \end{solu}
+%\end{exercise}
+%
+%\begin{exercise}
+%    A cyclist moving at \qty{4}{\mps} accelerates uniformly at \qty{0.5}{\mpss} for \qty{6}{\s}.
+%    \begin{enumerate}[label=\letraminuscula]
+%        \item Calculate her final speed.
+%        \item Sketch, in words, the shape of her speed-time graph and the shape of her distance-time graph (increasing/decreasing, straight/curved).
+%    \end{enumerate}
+%    \begin{solu}
+%        \begin{enumerate}[label=\alph*)]
+%            \item \(v_{\text{final}} = v_{\text{initial}} + a \cdot t = \qty{4}{\mps} + \qty{0.5}{\mpss} \cdot \qty{6}{\s} = \qty{7}{\mps}\).
+%            \item The speed-time graph is a \textbf{straight, increasing} line (constant positive acceleration), starting at \(v=\qty{4}{\mps}\) instead of at zero. The position-time graph is \textbf{curved}, becoming steeper and steeper, because the speed (and therefore the distance covered per second) keeps increasing.
+%        \end{enumerate}
+%    \end{solu}
+%\end{exercise}
+%
+%\begin{exercise}
+%    A stone is dropped from rest and hits the ground after \qty{3}{\s}. Using \(g=\qty{10}{\mpss}\):
+%    \begin{enumerate}[label=\letraminuscula]
+%        \item Calculate its speed on impact.
+%        \item Calculate the height from which it was dropped, using the triangle formula for the distance travelled.
+%    \end{enumerate}
+%    \begin{solu}
+%        \begin{enumerate}[label=\alph*)]
+%            \item \(v = v_0 + g \cdot t = 0 + \qty{10}{\mpss} \cdot \qty{3}{\s} = \qty{30}{\mps}\).
+%            \item \(\text{height} = \dfrac{v_{\text{final}} \cdot t}{2} = \dfrac{\qty{30}{\mps} \cdot \qty{3}{\s}}{2} = \qty{45}{\m}\).
+%        \end{enumerate}
+%    \end{solu}
+%\end{exercise}
+%
+%%----------------------------------------------------------------------------------------
+%
+%\section{Uniform circular motion (UCM)}
+%
+%\begin{definition}[Uniform circular motion (UCM)]
+%    The motion of an object whose trajectory is a \textbf{circumference} and whose speed is \textbf{constant}.
+%\end{definition}
+%
+%A UCM is a \textbf{periodic} motion, since it repeats at regular intervals of time.
+%
+%\begin{itemize}
+%    \item \negsubro{Period}, \(T\): the time it takes the object to complete one full rotation.
+%    \item \negsubro{Frequency}, \(f\): the number of rotations completed in a certain time; it is the inverse of the period. The greater the period, the lower the frequency.
+%    \begin{equation*}
+%        f = \dfrac{1}{T}
+%    \end{equation*}
+%\end{itemize}
+%
+%\begin{example}
+%    The hour hand of a clock completes 1 rotation every 12 hours; the minute hand, 1 rotation every hour; the second hand, 1 rotation every minute. The hour hand has the \textbf{longest} period and the \textbf{lowest} frequency of the three.
+%\end{example}
+%
+%\begin{example}
+%    \textbf{The Earth rotates on its axis once a day. A point on the Equator (circumference length \qty{40077}{\km}) and a point on the Arctic Circle (circumference length \qty{15996}{\km}) both complete one rotation a day. Compare their periods, frequencies and speeds.}
+%
+%    Both points have the \textbf{same period} (\(T = \qty{24}{\hour}\)) and the \textbf{same frequency}, since they both complete one rotation per day. However, their \textbf{speeds} are different, because they travel different distances (different circumference lengths) in the same time:
+%    \begin{equation*}
+%        v_{\text{Equator}} = \dfrac{\qty{40077}{\km}}{\qty{24}{\hour}} \approx \qty{1670}{\kmph}
+%        \qquad
+%        v_{\text{Arctic Circle}} = \dfrac{\qty{15996}{\km}}{\qty{24}{\hour}} \approx \qty{666.5}{\kmph}
+%    \end{equation*}
+%\end{example}
+%
+%\begin{exercise}
+%    Order the hour hand, minute hand and second hand of a clock by their period, from shortest to longest.
+%    \begin{solu}
+%        Second hand (\(T = \qty{1}{\minute}\)) \(<\) minute hand (\(T = \qty{1}{\hour}\)) \(<\) hour hand (\(T = \qty{12}{\hour}\)).
+%    \end{solu}
+%\end{exercise}
+%
+%\begin{exercise}
+%    A fan blade completes 300 rotations per minute.
+%    \begin{enumerate}[label=\letraminuscula]
+%        \item Calculate its frequency, in \unit{\hertz}.
+%        \item Calculate its period.
+%    \end{enumerate}
+%    \begin{solu}
+%        \begin{enumerate}[label=\alph*)]
+%            \item \(f = \dfrac{300 \text{ rotations}}{\qty{60}{\s}} = \qty{5}{\hertz}\).
+%            \item \(T = \dfrac{1}{f} = \dfrac{1}{\qty{5}{\hertz}} = \qty{0.2}{\s}\).
+%        \end{enumerate}
+%    \end{solu}
+%\end{exercise}
+%
+%\begin{exercise}
+%    Wheel \(A\) has a period of \qty{0.5}{\s}. Wheel \(B\) completes 4 rotations every \qty{3}{\s}.
+%    \begin{enumerate}[label=\letraminuscula]
+%        \item Calculate the frequency of each wheel.
+%        \item Which wheel is rotating faster?
+%    \end{enumerate}
+%    \begin{solu}
+%        \begin{enumerate}[label=\alph*)]
+%            \item \(f_A = \dfrac{1}{T_A} = \dfrac{1}{\qty{0.5}{\s}} = \qty{2}{\hertz}\). \\
+%            \(f_B = \dfrac{4 \text{ rotations}}{\qty{3}{\s}} \approx \qty{1.33}{\hertz}\).
+%            \item Since \(f_A > f_B\), \textbf{wheel \(A\)} completes more rotations per second, so it is rotating faster.
+%        \end{enumerate}
+%    \end{solu}
+%\end{exercise}
+%
+%\subsection{Linear speed in UCM}
+%
+%\begin{definition}[Linear (tangential) speed in UCM]
+%    In one period, an object in UCM travels a distance equal to the circumference length, \(2\pi r\), where \(r\) is the radius of the circular trajectory. Its (constant) linear speed is therefore:
+%    \begin{equation*}
+%        v = \dfrac{2\pi r}{T} = 2\pi r \cdot f
+%    \end{equation*}
+%\end{definition}
+%
+%\begin{figure}[H]
+%    \centering
+%    \includegraphics[width=\textwidth]{Unit_7/ucm}
+%    \caption{Uniform circular motion: period, frequency and linear speed.}
+%    \label{fig:u7_ucm}
+%\end{figure}
+%
+%\begin{example}
+%    \textbf{A carousel horse moves in a circle of radius \qty{4}{\m}, completing one turn every \qty{8}{\s}. Calculate its linear speed.}
+%    \begin{equation*}
+%        v = \dfrac{2\pi \cdot \qty{4}{\m}}{\qty{8}{\s}} \approx \qty{3.14}{\mps}
+%    \end{equation*}
+%\end{example}
+%
+%\begin{exercise}
+%    A point on the rim of a bicycle wheel of radius \qty{0.35}{\m} completes 2 rotations per second.
+%    \begin{enumerate}[label=\letraminuscula]
+%        \item Calculate the period of its motion.
+%        \item Calculate its linear speed.
+%    \end{enumerate}
+%    \begin{solu}
+%        \begin{enumerate}[label=\alph*)]
+%            \item \(T = \dfrac{1}{f} = \dfrac{1}{\qty{2}{\hertz}} = \qty{0.5}{\s}\).
+%            \item \(v = 2\pi r \cdot f = 2\pi \cdot \qty{0.35}{\m} \cdot \qty{2}{\hertz} \approx \qty{4.4}{\mps}\).
+%        \end{enumerate}
+%    \end{solu}
+%\end{exercise}
+%
+%\begin{exercise}
+%    A satellite orbits the Earth in a circle of radius \qty{7000}{\km}, completing one orbit every \qty{2}{\hour}.
+%    \begin{enumerate}[label=\letraminuscula]
+%        \item Calculate its linear speed, in \unit{\kmph}.
+%    \end{enumerate}
+%    \begin{solu}
+%        \(v = \dfrac{2\pi r}{T} = \dfrac{2\pi \cdot \qty{7000}{\km}}{\qty{2}{\hour}} \approx \qty{21991}{\kmph}\).
+%    \end{solu}
+%\end{exercise}
+%
+%\begin{exercise}
+%    A point on a spinning disc of radius \qty{0.2}{\m} has a linear speed of \qty{4}{\mps}.
+%    \begin{enumerate}[label=\letraminuscula]
+%        \item Calculate its period.
+%        \item Calculate its frequency.
+%    \end{enumerate}
+%    \begin{solu}
+%        \begin{enumerate}[label=\alph*)]
+%            \item From \(v = \dfrac{2\pi r}{T}\), we get \(T = \dfrac{2\pi r}{v} = \dfrac{2\pi \cdot \qty{0.2}{\m}}{\qty{4}{\mps}} \approx \qty{0.31}{\s}\).
+%            \item \(f = \dfrac{1}{T} \approx \dfrac{1}{\qty{0.31}{\s}} \approx \qty{3.18}{\hertz}\).
+%        \end{enumerate}
+%    \end{solu}
+%\end{exercise}
+
+% ---- Línea del resumen de la unidad ----
+%\item \textbf{Acceleration} \(=\) change in speed / time (SI unit: \unit{\mpss}). \textbf{UARM}: constant acceleration, straight trajectory; the distance travelled per equal time interval changes; distance = area under the speed-time graph (a triangle, if starting from rest).
+
+% ---- De la unidad 8, apartado 2.6 (seguridad vial): distancia de detención con MRUA ----
+\begin{exercise}
+    A cyclist travelling at \qty{10}{\mps} takes \qty{0.5}{\s} to react before braking (during this time she keeps moving at constant speed). Once she brakes, she decelerates uniformly at \qty{4}{\mpss} until she stops.
+    \begin{enumerate}[label=\letraminuscula]
+        \item Calculate the distance travelled during the reaction time.
+        \item Calculate how long it takes her to stop once she starts braking, and the braking distance (using the triangle formula for the area under the speed-time graph).
+        \item Calculate the total stopping distance (reaction distance \(+\) braking distance).
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item Reaction distance \(= v \cdot t_{\text{reaction}} = \qty{10}{\mps} \cdot \qty{0.5}{\s} = \qty{5}{\m}\).
+            \item Time to stop: \(t = \dfrac{v_{\text{final}} - v_{\text{initial}}}{a} = \dfrac{0 - \qty{10}{\mps}}{\qty{-4}{\mpss}} = \qty{2.5}{\s}\). \\
+            Braking distance \(= \dfrac{v_{\text{initial}} \cdot t}{2} = \dfrac{\qty{10}{\mps} \cdot \qty{2.5}{\s}}{2} = \qty{12.5}{\m}\).
+            \item Total stopping distance \(= \qty{5}{\m} + \qty{12.5}{\m} = \qty{17.5}{\m}\): this is the minimum safety distance she should keep from the vehicle in front.
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+

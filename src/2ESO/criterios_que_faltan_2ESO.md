@@ -25,7 +25,7 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 | UD 5. Formulación con prefijos | 1.1, 1.2, 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 |
 | UD 6. Cambios y reacciones químicas | 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2 |
 | UD 7. El movimiento | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 |
-| UD 8. Las fuerzas | 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 |
+| UD 8. Las fuerzas | 2.1, 3.2, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 |
 | UD 9. La energía | 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1 |
 
 ## Cambio de numeración de las actividades (reparto de 2.º y 3.º ESO)
@@ -451,9 +451,7 @@ La unidad 0 se imparte dentro de la unidad 1: sus actividades son ahora la 1.1, 
 **Criterios que faltan**
 
 - **2.1** Emplear las metodologías de la ciencia
-- **2.2** Elegir cómo comprobar una hipótesis
-- **2.3** Formular hipótesis con las leyes conocidas
-- **3.1** Interpretar y comunicar datos en distintos formatos
+- **3.2** Usar unidades, matemáticas y nomenclatura
 - **3.3** Cumplir las normas del laboratorio
 - **4.1** Usar recursos variados e interactuar con respeto
 - **4.2** Consultar fuentes fiables y crear contenidos
@@ -461,6 +459,8 @@ La unidad 0 se imparte dentro de la unidad 1: sus actividades son ahora la 1.1, 
 - **5.2** Emprender proyectos científicos guiados
 - **6.1** Valorar la historia de la ciencia
 - **6.2** Detectar necesidades de la sociedad
+
+El 3.2 falta desde la fase A5 (los cálculos con F = m · a y con la constante elástica salen del tronco común) y ninguna actividad de este tema lo cubre. Las actividades 8.1 a 8.3 trabajan también 2.2, 2.3 y 3.1, que ya están en el libro.
 
 ### Actividad 8.1. ¿Cumple una goma la ley de Hooke? (principal)
 

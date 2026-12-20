@@ -1,0 +1,209 @@
+% ========================================================================================
+% MATERIAL APARTADO DE 2.º ESO PARA 3.º ESO · aceleración (español)
+% Procede de src/2ESO/Unidad_7_Movimiento.tex (reparto de 2.º y 3.º ESO, fase A5, 2026-12-19). No se incluye en ningún libro.
+% Contenido: antiguo apartado 4.4 (gráficas velocidad-tiempo del MRU: teoría, ejemplo y un ejercicio; los otros tres
+% ejercicios de 4.4 eran de MRU con tablas y ecuaciones y se quedan en 2.º, al final de 4.3), el apartado 5 (aceleración)
+% y 5.1 (MRUA) completos, y la línea del resumen. En 2.º ESO queda una ampliación breve con la idea de aceleración y MRUA.
+% Figuras: src/2ESO/FigurasSVG/Unit_7_Motion/ (fuentes/*.html, pdf/, svg/): acceleration y uarm_graphs (sufijo _es en
+% español). Rutas relativas a src/2ESO: al usarlo en 3.º ESO hay que copiar las figuras. La etiqueta fig:u7_acceleration
+% la usa también la ampliación de 2.º ESO.
+% ========================================================================================
+
+% [CURRÍCULO 4.4] Saberes: A.6 Interpretación y producción de información científica; D.1 Predicción de movimientos sencillos (cinemática)
+%                Criterios: 1.2 Resolver problemas; 3.1 Interpretar y comunicar datos en distintos formatos
+\subsection{Gráficas velocidad-tiempo del MRU}
+
+Como la velocidad de un MRU es constante, su gráfica velocidad-tiempo es siempre una \textbf{recta horizontal}.
+
+\begin{impt}
+    \negsubro{Distancia recorrida a partir de una gráfica velocidad-tiempo}: la distancia recorrida es igual al \textbf{área} comprendida entre la recta velocidad-tiempo y el eje del tiempo. En un MRU esa área es un rectángulo: \(\text{distancia} = v \cdot t\), que es la misma ecuación que ya usamos para calcular la velocidad.
+\end{impt}
+
+\begin{example}
+    \textbf{Un ciclista va a \qty{4}{\mps} constantes durante \qty{15}{\s}. Calcula la distancia recorrida usando el área bajo la gráfica velocidad-tiempo.}
+
+    La gráfica velocidad-tiempo es una recta horizontal en \(v = \qty{4}{\mps}\), entre \(t=0\) y \(t=\qty{15}{\s}\). El área que queda debajo es un rectángulo:
+    \begin{equation*}
+        \text{distancia} = v \cdot t = \qty{4}{\mps} \cdot \qty{15}{\s} = \qty{60}{\m}
+    \end{equation*}
+\end{example}
+
+\begin{exercise}
+    Un patinete va a \qty{3}{\mps} constantes durante \qty{20}{\s}, después se para \qty{10}{\s} y, por último, va a \qty{6}{\mps} constantes durante \qty{5}{\s}.
+    \begin{enumerate}[label=\letraminuscula]
+        \item Describe la forma de la gráfica velocidad-tiempo en cada una de las tres etapas.
+        \item Calcula la distancia recorrida en cada etapa usando el área bajo la gráfica.
+        \item Calcula la velocidad media de todo el recorrido.
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item Etapa 1: recta horizontal en \(v=\qty{3}{\mps}\). Etapa 2: recta horizontal en \(v=\qty{0}{\mps}\) (sobre el eje del tiempo). Etapa 3: recta horizontal en \(v=\qty{6}{\mps}\).
+            \item Etapa 1: \(d_1 = \qty{3}{\mps} \cdot \qty{20}{\s} = \qty{60}{\m}\). Etapa 2: \(d_2 = \qty{0}{\m}\). Etapa 3: \(d_3 = \qty{6}{\mps} \cdot \qty{5}{\s} = \qty{30}{\m}\).
+            \item Distancia total \(= 60 + 0 + 30 = \qty{90}{\m}\); tiempo total \(= 20+10+5 = \qty{35}{\s}\). \\
+            \(v_{\text{media}} = \dfrac{90}{35} \approx \qty{2.57}{\mps}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+
+% [CURRÍCULO 5] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas; D.1 Predicción de movimientos sencillos (cinemática)
+%              Criterios: 1.2 Resolver problemas; 3.2 Usar unidades, matemáticas y nomenclatura
+\section{La aceleración}
+
+La velocidad de un móvil casi nunca se mantiene constante durante todo el trayecto: normalmente aumenta o disminuye.
+
+\begin{definition}[Aceleración]
+    Es una magnitud que mide la variación de la velocidad por unidad de tiempo.
+    \begin{equation*}
+        a = \dfrac{v_{\text{final}} - v_{\text{inicial}}}{\text{tiempo empleado}}
+    \end{equation*}
+    En el SI, la aceleración se mide en \unit{\mpss}.
+\end{definition}
+
+\begin{figure}[H]
+    \centering
+    % [FIGURA ORIGINAL] \includegraphics[width=\textwidth]{Unit_7/acceleration}
+    \includegraphics[width=\textwidth]{FigurasSVG/Unit_7_Motion/pdf/acceleration_es.pdf}
+    \caption{Aceleración positiva: la velocidad aumenta. Aceleración negativa: la velocidad disminuye.}
+    \label{fig:u7_acceleration}
+\end{figure}
+
+\begin{itemize}
+    \item Si \(a > 0\) (\textbf{positiva}), el móvil acelera (va cada vez más deprisa).
+    \item Si \(a < 0\) (\textbf{negativa}), el móvil frena (va cada vez más despacio).
+\end{itemize}
+
+\begin{example}
+    \textbf{La velocidad de un coche pasa de \qty{5}{\mps} a \qty{25}{\mps} en cuatro segundos. Calcula su aceleración.}
+    \begin{equation*}
+        a = \dfrac{\qty{25}{\mps} - \qty{5}{\mps}}{\qty{4}{\s}} = \dfrac{\qty{20}{\mps}}{\qty{4}{\s}} = \qty{5}{\mpss}
+    \end{equation*}
+\end{example}
+
+\begin{exercise}
+    Una pelota que rueda a \qty{12}{\mps} frena de manera uniforme y se para al cabo de \qty{6}{\s}.
+    \begin{enumerate}[label=\letraminuscula]
+        \item Calcula su aceleración.
+        \item ¿El signo de la aceleración es el que esperabas? Explícalo.
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \(a = \dfrac{0 - \qty{12}{\mps}}{\qty{6}{\s}} = \qty{-2}{\mpss}\).
+            \item Sí: la aceleración es \textbf{negativa} porque la pelota está frenando (su velocidad disminuye con el tiempo).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    La velocidad de un móvil pasa de \(\qty{-4}{\mps}\) a \(\qty{-12}{\mps}\) en \qty{4}{\s} (una velocidad negativa significa que se mueve hacia el origen).
+    \begin{enumerate}[label=\letraminuscula]
+        \item Calcula la aceleración.
+        \item ¿El móvil va cada vez más deprisa o más despacio? ¿Coincide con el signo de la aceleración que has obtenido en a)?
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \(a = \dfrac{\qty{-12}{\mps} - (\qty{-4}{\mps})}{\qty{4}{\s}} = \dfrac{\qty{-8}{\mps}}{\qty{4}{\s}} = \qty{-2}{\mpss}\).
+            \item El móvil va \textbf{cada vez más deprisa} (su rapidez pasa de \qty{4}{\mps} a \qty{12}{\mps}), aunque la aceleración sea negativa. Esto muestra que el signo de la aceleración nos indica el \textbf{sentido} en el que cambia la velocidad, y no simplemente si el móvil acelera o frena: aquí la velocidad y la aceleración tienen las dos sentido negativo, así que el móvil va cada vez más deprisa.
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO 5.1] Saberes: A.6 Interpretación y producción de información científica; D.1 Predicción de movimientos sencillos (cinemática)
+%                Criterios: 1.2 Resolver problemas; 3.1 Interpretar y comunicar datos en distintos formatos
+\subsection{Movimiento rectilíneo uniformemente acelerado (MRUA)}
+
+\begin{definition}[MRUA]
+    Es el movimiento de un cuerpo con trayectoria \textbf{recta} y aceleración \textbf{constante} (distinta de cero): su velocidad aumenta, o disminuye, lo mismo cada segundo.
+\end{definition}
+
+\begin{itemize}
+    \item \negsubro{Gráfica velocidad-tiempo}: siempre es una línea recta. Una recta \textbf{creciente} indica aceleración positiva; una recta \textbf{decreciente}, aceleración negativa. Cuanto más inclinada está la recta, mayor es la aceleración (en valor absoluto).
+    \item \negsubro{Distancia recorrida}: a diferencia del MRU, en un MRUA la distancia recorrida en tiempos iguales \textbf{no} es la misma: aumenta si \(a>0\) y disminuye si \(a<0\).
+\end{itemize}
+
+\begin{impt}
+    \negsubro{Distancia recorrida a partir de una gráfica velocidad-tiempo, en un MRUA}: igual que en el MRU, la distancia recorrida es el \textbf{área} comprendida entre la recta velocidad-tiempo y el eje del tiempo. Cuando el móvil parte del reposo (\(v_0 = 0\)), esa área es un triángulo, así que:
+    \begin{equation*}
+        \text{distancia} = \dfrac{v_{\text{final}} \cdot t}{2}
+    \end{equation*}
+\end{impt}
+
+\begin{figure}[H]
+    \centering
+    % [FIGURA ORIGINAL] \includegraphics[width=\textwidth]{Unit_7/uarm_graphs}
+    \includegraphics[width=\textwidth]{FigurasSVG/Unit_7_Motion/pdf/uarm_graphs_es.pdf}
+    \caption{Gráficas de un MRUA: el área bajo la gráfica velocidad-tiempo es la distancia recorrida.}
+    \label{fig:u7_uarm_graphs}
+\end{figure}
+
+\begin{example}
+    \textbf{Una patinadora parte del reposo y alcanza \qty{6}{\mps} en \qty{4}{\s}, con aceleración constante. Calcula la aceleración y la distancia recorrida.}
+    \begin{equation*}
+        a = \dfrac{\qty{6}{\mps} - 0}{\qty{4}{\s}} = \qty{1.5}{\mpss}
+    \end{equation*}
+    La gráfica velocidad-tiempo forma un triángulo (una recta de \((0,0)\) a \((4,6)\)), así que:
+    \begin{equation*}
+        \text{distancia} = \dfrac{v_{\text{final}} \cdot t}{2} = \dfrac{\qty{6}{\mps} \cdot \qty{4}{\s}}{2} = \qty{12}{\m}
+    \end{equation*}
+\end{example}
+
+\begin{exercise}
+    Un coche va a \qty{5}{\mps} y acelera de manera uniforme hasta \qty{15}{\mps} en \qty{8}{\s}.
+    \begin{enumerate}[label=\letraminuscula]
+        \item Calcula su aceleración.
+        \item El área bajo su gráfica velocidad-tiempo es un trapecio: un rectángulo de altura \(v_0\) más un triángulo de altura \(v_{\text{final}} - v_0\), los dos de base \(t\). Calcula la distancia recorrida.
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \(a = \dfrac{\qty{15}{\mps} - \qty{5}{\mps}}{\qty{8}{\s}} = \qty{1.25}{\mpss}\).
+            \item Rectángulo: \(v_0 \cdot t = \qty{5}{\mps} \cdot \qty{8}{\s} = \qty{40}{\m}\). \\
+            Triángulo: \(\dfrac{(v_{\text{final}}-v_0)\cdot t}{2} = \dfrac{\qty{10}{\mps} \cdot \qty{8}{\s}}{2} = \qty{40}{\m}\). \\
+            Distancia total \(= 40 + 40 = \qty{80}{\m}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Un carrito parte del reposo con una aceleración constante de \qty{2}{\mpss}.
+    \begin{enumerate}[label=\letraminuscula]
+        \item Completa una tabla con la velocidad cada segundo, desde \(t=0\) hasta \(t=4\) s.
+        \item Calcula la distancia recorrida en esos \qty{4}{\s} con la fórmula del triángulo.
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item Como \(v = a \cdot t\):
+            \begin{center}
+                \begin{tabular}{cccccc}
+                    \toprule
+                    \(t\) (s) & 0 & 1 & 2 & 3 & 4 \\
+                    \midrule
+                    \(v\) (m/s) & 0 & 2 & 4 & 6 & 8 \\
+                    \bottomrule
+                \end{tabular}
+            \end{center}
+            \item \(\text{distancia} = \dfrac{v_{\text{final}} \cdot t}{2} = \dfrac{\qty{8}{\mps} \cdot \qty{4}{\s}}{2} = \qty{16}{\m}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+% ---- Línea del resumen de la unidad ----
+%\item \textbf{Aceleración} \(=\) variación de la velocidad / tiempo (unidad del SI: \unit{\mpss}). \textbf{MRUA}: aceleración constante y trayectoria recta; la distancia recorrida en tiempos iguales cambia; distancia = área bajo la gráfica velocidad-tiempo (un triángulo, si parte del reposo).
+
+% ---- De la unidad 8, apartado 2.6 (seguridad vial): distancia de detención con MRUA ----
+\begin{exercise}
+    Una ciclista que va a \qty{10}{\mps} tarda \qty{0.5}{\s} en reaccionar antes de frenar (durante ese tiempo sigue moviéndose a velocidad constante). Cuando frena, decelera de manera uniforme a \qty{4}{\mpss} hasta pararse.
+    \begin{enumerate}[label=\letraminuscula]
+        \item Calcula la distancia que recorre durante el tiempo de reacción.
+        \item Calcula cuánto tarda en pararse desde que empieza a frenar, y la distancia de frenado (con la fórmula del área del triángulo bajo la gráfica velocidad-tiempo).
+        \item Calcula la distancia total de detención (distancia de reacción \(+\) distancia de frenado).
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item Distancia de reacción \(= v \cdot t_{\text{reacción}} = \qty{10}{\mps} \cdot \qty{0.5}{\s} = \qty{5}{\m}\).
+            \item Tiempo para pararse: \(t = \dfrac{v_{\text{final}} - v_{\text{inicial}}}{a} = \dfrac{0 - \qty{10}{\mps}}{\qty{-4}{\mpss}} = \qty{2.5}{\s}\). \\
+            Distancia de frenado \(= \dfrac{v_{\text{inicial}} \cdot t}{2} = \dfrac{\qty{10}{\mps} \cdot \qty{2.5}{\s}}{2} = \qty{12.5}{\m}\).
+            \item Distancia total de detención \(= \qty{5}{\m} + \qty{12.5}{\m} = \qty{17.5}{\m}\): es la distancia de seguridad mínima que debe mantener con el vehículo de delante.
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
