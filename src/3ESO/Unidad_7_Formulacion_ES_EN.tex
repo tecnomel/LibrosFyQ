@@ -1,0 +1,1968 @@
+% ========================================================================================
+% CURRÍCULO DE 3.º ESO (LOMLOE, Castilla-La Mancha) · Unidad 7. Formulación inorgánica
+% Los códigos están definidos en el materias_3ESO.md de esta carpeta. Los \subsubsection comparten los de su apartado.
+%
+% SABERES BÁSICOS QUE SE VEN EN ESTE TEMA
+%   B.4  Principales compuestos químicos: su formación y sus propiedades físicas y químicas, valoración de sus
+%        aplicaciones. Masa atómica y masa molecular. [Apartados: 6, 7, 8, 9, 10, 11]
+%   B.5  Nomenclatura: participación de un lenguaje científico común y universal formulando y nombrando
+%        sustancias simples, iones monoatómicos y compuestos binarios mediante las reglas de nomenclatura de
+%        la IUPAC. [Apartados: todos (1 a 14)]
+%
+% CRITERIOS DE EVALUACIÓN QUE SE PUEDEN EVALUAR EN ESTE TEMA
+%   3.2  Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso de unidades de
+%        medida, las herramientas matemáticas y las reglas de nomenclatura, consiguiendo una comunicación
+%        efectiva con toda la comunidad científica. [Apartados: todos (1 a 14)]
+%
+% Los criterios que faltan y las actividades para trabajarlos están en criterios_que_faltan_3ESO.md.
+% ========================================================================================
+%
+% Unidad 7. Formulación inorgánica, versión para el libro en ESPAÑOL (Libro_3_ESO_ES.tex): explicación en español;
+% reglas en dos columnas, español a la izquierda e inglés a la derecha; ejemplos y ejercicios en los dos idiomas.
+% La versión del libro en inglés es Unit_7_Nomenclature_EN_ES.tex: si se cambia algo aquí, hay que cambiarlo allí.
+% Base: la unidad de 2.º ESO (src/2ESO/Unidad_4_nomenclatura_ES_EN.tex, nomenclatura con prefijos) más lo de
+% 3.º que había en inorganica_apuntes_3_ESO_claude_Libro.tex (estados de oxidación, nomenclatura con estados de
+% oxidación, peróxidos, hidróxidos, tablas de compuestos). Ese fichero se conserva (lo puede usar 4.º ESO).
+% Novedades frente a 2.º: estados de oxidación (apartado 4), cationes y aniones (5.2-5.4), peróxidos (7),
+% nomenclatura con estados de oxidación en cada tipo de compuesto e hidróxidos en el tronco común (11).
+% Figuras: Figuras_SVG_Formulacion/pdf (generadas desde html/figuras_inorganica.html con html/exportar_figuras.py;
+% las inglesas llevan el sufijo -en). Es una copia de las de 2.º ESO con las figuras nuevas de 3.º.
+
+% --- Comandos propios de esta unidad ---
+% Esquema de una regla de nomenclatura (figura vectorial generada desde HTML)
+\newcommand{\esquemafig}[2][0.85]{\begin{center}\includegraphics[width=#1\textwidth]{Figuras_SVG_Formulacion/pdf/#2.pdf}\end{center}}
+% Cabecera de los apartados "¿Cómo se formulan / nombran?"
+\newcommand{\formulan}{\vspace*{2mm}\noindent\xmybox{\bfseries ¿Cómo se formulan? / \textit{From name to formula}}\par\smallskip}
+\newcommand{\nombran}{\vspace*{2mm}\noindent\xmybox{\bfseries ¿Cómo se nombran? / \textit{How are they named?}}\par\smallskip}
+\newcommand{\ejemplos}{\par\noindent\textbf{\uline{Ejemplos / \textit{Examples}}}:\par}
+% Nombre incorrecto (tachado en rojo)
+\newcommand{\mal}[1]{\textcolor{red}{\sout{#1}}}
+% Texto en inglés dentro de una frase en español
+\newcommand{\en}[1]{\textit{#1}}
+% Figura generada desde HTML (sin figure[H]: tras las columnas de paracol, [H] puede salirse por el pie de la página)
+\newcommand{\figura}[2][0.95]{\par\begin{center}\includegraphics[width=#1\textwidth]{Figuras_SVG_Formulacion/pdf/#2.pdf}\end{center}}
+% Reglas en dos columnas: español a la izquierda, inglés a la derecha (\ingles cambia de columna)
+\newcommand{\cabcol}[1]{\raggedright\noindent{\sffamily\bfseries\color{ocre}#1}\par\smallskip}
+\newenvironment{reglas}{%
+    \par\medskip\setlength{\columnseprule}{0.4pt}%
+    \begin{paracol}{2}\cabcol{Español}%
+}{%
+    \end{paracol}\medskip%
+}
+\newcommand{\ingles}{\switchcolumn\cabcol{English}}
+
+\spacing{1.3}
+\raggedbottom % pages with large figures end where the text ends (no stretched gaps between boxes)
+
+% Mapa conceptual del tema (fuente en Images/mapas_conceptuales/html/temas.js)
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{Images/mapas_conceptuales/mapa_U7}
+\end{figure}
+
+%=====================================================================
+% [CURRÍCULO 1] Saberes: B.5 Nomenclatura IUPAC
+%              Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\section{¿Qué vamos a aprender?}
+%=====================================================================
+
+Cada sustancia química tiene un \negrita{nombre} y una \negrita{fórmula}. En 2.º ESO aprendiste a pasar de uno a otro con los \negrita{prefijos} (mono, di, tri…). Este curso repasaremos esa forma de nombrar y añadiremos otra: la de los \negrita{estados de oxidación}, que además explica \negrita{por qué} cada fórmula es como es.
+
+\begin{itemize}
+    \item \negrita{Formular} (\en{write the formula}): del nombre a la fórmula. \quad óxido de hierro(III) / \en{iron(III) oxide} \(\to\) \ch{Fe2O3}
+    \item \negrita{Nombrar} (\en{name}): de la fórmula al nombre. \quad \ch{Fe2O3} \(\to\) trióxido de dihierro / \en{diiron trioxide}
+\end{itemize}
+
+Seguiremos las normas internacionales de la \negrita{IUPAC}, en español y en inglés. Además de los compuestos de 2.º (óxidos, hidruros, sales binarias), veremos los \negrita{peróxidos}, los \negrita{hidróxidos} y los \negrita{iones}.
+
+\begin{marker}
+    \negrita{La fórmula es la misma en todos los idiomas}: \ch{CO2} es \ch{CO2} en español, en inglés o en chino. Lo que cambia es el \negrita{nombre}, y en inglés las palabras van en \negrita{otro orden}: dióxido de carbono \(\leftrightarrow\) \en{carbon dioxide}.
+\end{marker}
+
+\figura{fig2-formula}
+
+\begin{exercise}
+    ¿Cuántos átomos de cada elemento hay? / \en{How many atoms of each element are there?} \textbf{a)} \ch{H2O}; \textbf{b)} \ch{CO2}; \textbf{c)} \ch{NH3}; \textbf{d)} \ch{Fe2O3}; \textbf{e)} \ch{Ca(OH)2}; \textbf{f)} \ch{Al2S3}.
+    \begin{solu}
+        \textcolor{blue}{El subíndice indica el número de átomos; si no hay número, hay 1. El subíndice de un paréntesis multiplica todo lo que hay dentro.}\\
+        \textbf{a)} \textcolor{red}{2 H y 1 O}; \textbf{b)} \textcolor{red}{1 C y 2 O}; \textbf{c)} \textcolor{red}{1 N y 3 H}; \textbf{d)} \textcolor{red}{2 Fe y 3 O}; \textbf{e)} \textcolor{red}{1 Ca, 2 O y 2 H}; \textbf{f)} \textcolor{red}{2 Al y 3 S}
+    \end{solu}
+\end{exercise}
+
+%=====================================================================
+% [CURRÍCULO 2] Saberes: B.5 Nomenclatura IUPAC
+%              Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\section{Lo que necesitas antes de empezar}
+%=====================================================================
+
+% [CURRÍCULO 2.1] Saberes: B.5 Nomenclatura IUPAC
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Metales y no metales / \en{Metals and non-metals}}
+
+Para formular hay que saber \negrita{si cada elemento es un metal o un no metal}: de eso depende qué elemento va a la izquierda, qué tipo de compuesto es y cómo se nombra. Búscalo siempre en la tabla periódica:
+
+\figura{fig-metales}
+
+\begin{reglas}
+    \begin{itemize}
+        \item Los \negrita{metales} están a la \negrita{izquierda} y en el centro de la tabla, antes de la línea en escalera. Son la mayoría: Na, Ca, Fe, Cu, Al…
+        \item Los \negrita{no metales} están a la \negrita{derecha} de la escalera: C, N, O, F, P, S, Cl, Br, I…
+        \item El \negrita{hidrógeno} es un \negrita{no metal}, aunque esté a la izquierda.
+        \item Los \negrita{gases nobles} (grupo 18) casi no forman compuestos.
+        \item B, Si, As, Sb y Te son \negrita{semimetales}; aquí los tratamos como no metales.
+    \end{itemize}
+    \ingles
+    \begin{itemize}
+        \item \negrita{Metals} are on the \negrita{left} and in the middle of the table, before the staircase line. Most elements are metals: Na, Ca, Fe, Cu, Al…
+        \item \negrita{Non-metals} are to the \negrita{right} of the staircase: C, N, O, F, P, S, Cl, Br, I…
+        \item \negrita{Hydrogen} is a \negrita{non-metal}, even though it is on the left.
+        \item The \negrita{noble gases} (group 18) hardly form any compounds.
+        \item B, Si, As, Sb and Te are \negrita{metalloids}; here we treat them as non-metals.
+    \end{itemize}
+\end{reglas}
+
+\begin{exercise}
+    ¿Metal o no metal? / \en{Metal or non-metal?} \textbf{a)} Na; \textbf{b)} S; \textbf{c)} Fe; \textbf{d)} H; \textbf{e)} Al; \textbf{f)} Cl; \textbf{g)} Pb; \textbf{h)} P; \textbf{i)} Ag; \textbf{j)} Si.
+    \begin{solu}
+        \textcolor{blue}{Los metales están a la izquierda de la escalera; el hidrógeno es un no metal.}\\
+        \textbf{a)} \textcolor{red}{metal}; \textbf{b)} \textcolor{red}{no metal}; \textbf{c)} \textcolor{red}{metal}; \textbf{d)} \textcolor{red}{no metal}; \textbf{e)} \textcolor{red}{metal}; \textbf{f)} \textcolor{red}{no metal}; \textbf{g)} \textcolor{red}{metal}; \textbf{h)} \textcolor{red}{no metal}; \textbf{i)} \textcolor{red}{metal}; \textbf{j)} \textcolor{red}{no metal (semimetal)}
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO 2.2] Saberes: B.5 Nomenclatura IUPAC
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Los prefijos / \en{Prefixes}}
+
+Los prefijos son \negrita{los mismos en español y en inglés}: mono, di, tri, tetra, penta, hexa, hepta…
+
+\figura[0.85]{fig2-prefijos}
+
+\subsubsection*{El prefijo mono- casi nunca se escribe / \en{The prefix mono- is hardly ever written}}
+
+\begin{reglas}
+    El prefijo \negrita{mono-} (1) \negrita{normalmente se omite}: si no hay prefijo, hay un solo átomo.
+    \begin{enumerate}[label=\numberballgreen]
+        \item El elemento que se nombra \negrita{al final} nunca lleva mono: \ch{NaCl} cloruro de sodio, no \mal{cloruro de monosodio}.
+        \item El otro, normalmente tampoco: \ch{CaO} óxido de calcio.
+        \item Se mantiene si los mismos dos elementos forman \negrita{varios compuestos}: \ch{CO} \negrita{monóxido} de carbono (existe el \ch{CO2}).
+    \end{enumerate}
+    \ingles
+    The prefix \negrita{mono-} (1) is \negrita{usually left out}: if there is no prefix, there is only one atom.
+    \begin{enumerate}[label=\numberballgreen]
+        \item The element named \negrita{first} never takes mono: \ch{NaCl} sodium chloride, not \mal{monosodium chloride}.
+        \item The other one usually does not either: \ch{CaO} calcium oxide.
+        \item It is kept when the same two elements form \negrita{several compounds}: \ch{CO} carbon \negrita{monoxide} (\ch{CO2} also exists).
+    \end{enumerate}
+\end{reglas}
+
+\begin{table}[H]
+    \centering
+    \caption{Casos más representativos en los que sí se escribe mono}
+    \vspace{-5pt}
+    \begin{tabular}{@{}clll@{}}
+        \toprule
+        \textbf{Fórmula} & \textbf{Nombre} & \textbf{\en{Name}} & \textbf{¿Por qué? / \en{Why?}} \\
+        \midrule
+        \ch{CO} & \negrita{monóxido} de carbono & \en{carbon \negrita{monoxide}} & existe / \en{there is} \ch{CO2} \\[3pt]
+        \ch{NO} & \negrita{monóxido} de nitrógeno & \en{nitrogen \negrita{monoxide}} & existe / \en{there is} \ch{NO2} \\[3pt]
+        \ch{N2O} & \negrita{monóxido} de dinitrógeno & \en{dinitrogen \negrita{monoxide}} & \ch{NO}, \ch{N2O3}, \ch{N2O5}… \\[3pt]
+        \ch{FeO} & \negrita{monóxido} de hierro & \en{iron \negrita{monoxide}} & existe / \en{there is} \ch{Fe2O3} \\[3pt]
+        \ch{FeS} & \negrita{mono}sulfuro de hierro & \en{iron \negrita{mono}sulfide} & existe / \en{there is} \ch{FeS2} \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:u4_mono}
+\end{table}
+
+\begin{marker}
+    \negrita{mono + óxido = monóxido} y \en{\negrita{mono + oxide = monoxide}}: se pierde una o. Con los demás prefijos la IUPAC no quita ninguna vocal: di\negrita{ó}xido, penta\negrita{ó}xido / \en{penta\negrita{o}xide, tetra\negrita{o}xide}. En muchos libros en inglés verás también \en{pentoxide} o \en{tetroxide}: significan lo mismo.
+\end{marker}
+
+\begin{exercise}
+    \textbf{1.} Escribe el prefijo / \en{Write the prefix}: \textbf{a)} 2; \textbf{b)} 3; \textbf{c)} 4; \textbf{d)} 5; \textbf{e)} 6; \textbf{f)} 7.\\
+    \textbf{2.} ¿Qué número indica? / \en{Which number does it mean?} \textbf{a)} penta; \textbf{b)} hexa; \textbf{c)} di; \textbf{d)} tri.
+    \begin{solu}
+        \textcolor{blue}{Los prefijos son iguales en los dos idiomas.}\\
+        \textbf{1. a)} \textcolor{red}{di}; \textbf{b)} \textcolor{red}{tri}; \textbf{c)} \textcolor{red}{tetra}; \textbf{d)} \textcolor{red}{penta}; \textbf{e)} \textcolor{red}{hexa}; \textbf{f)} \textcolor{red}{hepta}\\
+        \textbf{2. a)} \textcolor{red}{5}; \textbf{b)} \textcolor{red}{6}; \textbf{c)} \textcolor{red}{2}; \textbf{d)} \textcolor{red}{3}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    ¿Lleva mono o no? Nombra en español y en inglés / \en{Mono or not? Name in Spanish and in English}: \textbf{a)} \ch{CO}; \textbf{b)} \ch{KCl}; \textbf{c)} \ch{NO}; \textbf{d)} \ch{MgO}; \textbf{e)} \ch{N2O}; \textbf{f)} \ch{LiH}.
+    \begin{solu}
+        \textcolor{blue}{Mono solo se mantiene en los casos de la tabla.}\\
+        \textbf{a)} \textcolor{red}{monóxido de carbono} · \textcolor{red}{\en{carbon monoxide}}; \textbf{b)} \textcolor{red}{cloruro de potasio} · \textcolor{red}{\en{potassium chloride}}; \textbf{c)} \textcolor{red}{monóxido de nitrógeno} · \textcolor{red}{\en{nitrogen monoxide}}; \textbf{d)} \textcolor{red}{óxido de magnesio} · \textcolor{red}{\en{magnesium oxide}}; \textbf{e)} \textcolor{red}{monóxido de dinitrógeno} · \textcolor{red}{\en{dinitrogen monoxide}}; \textbf{f)} \textcolor{red}{hidruro de litio} · \textcolor{red}{\en{lithium hydride}}
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO 2.3] Saberes: B.5 Nomenclatura IUPAC
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{¿Qué elemento se escribe a la derecha? / \en{Which element is written on the right?}}
+
+La fórmula se escribe igual en los dos idiomas, así que esta regla también es la misma:
+
+\begin{reglas}
+    \begin{itemize}
+        \item Los \negrita{metales} se escriben siempre a la \negrita{izquierda}.
+        \item Entre dos no metales, el que está \negrita{más a la derecha} en la fila de abajo se escribe a la \negrita{derecha}.
+        \item \negrita{Al leer el nombre en español}: el elemento que se nombra \negrita{primero} va a la \negrita{derecha} de la fórmula y el \negrita{segundo}, a la \negrita{izquierda}. Clor\negrita{uro} de sodio \(\to\) \ch{NaCl}.
+    \end{itemize}
+    \ingles
+    \begin{itemize}
+        \item \negrita{Metals} are always written on the \negrita{left}.
+        \item Between two non-metals, the one \negrita{further to the right} in the row below is written on the \negrita{right}.
+        \item \negrita{When you read the name in English}: the element named \negrita{first} goes on the \negrita{left} of the formula and the \negrita{second} one on the \negrita{right}. Sodium chlor\negrita{ide} \(\to\) \ch{NaCl}.
+    \end{itemize}
+\end{reglas}
+
+\figura{fig-secuencia}
+
+\ejemplos
+\ballnumber{1} : Na y Cl \(\to\) \ch{NaCl} \quad \ballnumber{2} : C y O \(\to\) \ch{CO2} \quad \ballnumber{3} : N y H \(\to\) \ch{NH3} \quad \ballnumber{4} : H y Cl \(\to\) \ch{HCl}
+
+\begin{exercise}
+    ¿Qué elemento se escribe a la derecha? / \en{Which element is written on the right?} \textbf{a)} Na y Br; \textbf{b)} S y O; \textbf{c)} H y S; \textbf{d)} N y H; \textbf{e)} Cl y O; \textbf{f)} O y F.
+    \begin{solu}
+        \textbf{a)} \textcolor{red}{Br} (el Na es un metal); \textbf{b)} \textcolor{red}{O}; \textbf{c)} \textcolor{red}{S}; \textbf{d)} \textcolor{red}{H}; \textbf{e)} \textcolor{red}{Cl} (los halógenos van a la derecha del oxígeno); \textbf{f)} \textcolor{red}{F}
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO 2.4] Saberes: B.5 Nomenclatura IUPAC
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Los nombres de los elementos en inglés / \en{Element names in English}}
+
+Para nombrar en inglés necesitas saber cómo se llama cada elemento. Muchos se parecen al español (\en{sodium}, \en{calcium}, \en{carbon}), pero otros son muy distintos: \negrita{hierro} es \en{iron}, \negrita{plomo} es \en{lead}, \negrita{estaño} es \en{tin} y \negrita{azufre} es \en{sulfur}.
+
+\begin{table}[H]
+    \centering
+    \caption{Nombres de los metales en español y en inglés}
+    \vspace{-5pt}
+    \small
+    \begin{tabular}{@{}cll@{\hspace{1cm}}cll@{}}
+        \toprule
+        \textbf{Símbolo} & \textbf{Español} & \textbf{\en{English}} & \textbf{Símbolo} & \textbf{Español} & \textbf{\en{English}} \\
+        \midrule
+        Li & litio & \en{lithium} & Mn & manganeso & \en{manganese} \\[3pt]
+        Na & sodio & \en{sodium} & Fe & hierro & \en{iron} \\[3pt]
+        K & potasio & \en{potassium} & Co & cobalto & \en{cobalt} \\[3pt]
+        Cs & cesio & \en{caesium} (EE.\,UU.: \en{cesium}) & Ni & níquel & \en{nickel} \\[3pt]
+        Be & berilio & \en{beryllium} & Cu & cobre & \en{copper} \\[3pt]
+        Mg & magnesio & \en{magnesium} & Ag & plata & \en{silver} \\[3pt]
+        Ca & calcio & \en{calcium} & Au & oro & \en{gold} \\[3pt]
+        Sr & estroncio & \en{strontium} & Zn & cinc & \en{zinc} \\[3pt]
+        Ba & bario & \en{barium} & Cd & cadmio & \en{cadmium} \\[3pt]
+        Al & aluminio & \en{aluminium} (EE.\,UU.: \en{aluminum}) & Hg & mercurio & \en{mercury} \\[3pt]
+        Cr & cromo & \en{chromium} & Sn & estaño & \en{tin} \\[3pt]
+        Pt & platino & \en{platinum} & Pb & plomo & \en{lead} \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:u4_metales_en}
+\end{table}
+
+\begin{table}[H]
+    \centering
+    \caption{Nombres de los no metales y su forma terminada en -uro / \en{-ide}}
+    \vspace{-5pt}
+    \begin{tabular}{@{}cllll@{}}
+        \toprule
+        \textbf{Símbolo} & \textbf{Español} & \textbf{\en{English}} & \textbf{-uro} & \textbf{\en{-ide}} \\
+        \midrule
+        H & hidrógeno & \en{hydrogen} & hidruro & \en{hydride} \\[3pt]
+        O & oxígeno & \en{oxygen} & óxido & \en{oxide} \\[3pt]
+        F & flúor & \en{fluorine} & fluoruro & \en{fluoride} \\[3pt]
+        Cl & cloro & \en{chlorine} & cloruro & \en{chloride} \\[3pt]
+        Br & bromo & \en{bromine} & bromuro & \en{bromide} \\[3pt]
+        I & yodo & \en{iodine} & yoduro & \en{iodide} \\[3pt]
+        S & azufre & \en{sulfur} (R.\,Unido: \en{sulphur}) & sulfuro & \en{sulfide} \\[3pt]
+        Se & selenio & \en{selenium} & seleniuro & \en{selenide} \\[3pt]
+        Te & teluro & \en{tellurium} & telururo & \en{telluride} \\[3pt]
+        N & nitrógeno & \en{nitrogen} & nitruro & \en{nitride} \\[3pt]
+        P & fósforo & \en{phosphorus} & fosfuro & \en{phosphide} \\[3pt]
+        C & carbono & \en{carbon} & carburo & \en{carbide} \\[3pt]
+        Si & silicio & \en{silicon} & siliciuro & \en{silicide} \\[3pt]
+        B & boro & \en{boron} & boruro & \en{boride} \\[3pt]
+        As & arsénico & \en{arsenic} & --- & --- \\[3pt]
+        Sb & antimonio & \en{antimony} & --- & --- \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:u4_nometales_en}
+\end{table}
+
+% [CURRÍCULO 2.5] Saberes: B.5 Nomenclatura IUPAC
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{La raíz del nombre: -uro en español, \en{-ide} en inglés}
+
+El elemento de la derecha se nombra con la \negrita{raíz} de su nombre seguida de una terminación: \negrita{-uro} en español y \negrita{\en{-ide}} en inglés. La forma de obtener la raíz es parecida, pero \negrita{en inglés se parte del nombre inglés del elemento}:
+
+\begin{reglas}
+    \begin{enumerate}[label=\numberballgreen]
+        \item Escribe el nombre del elemento y \negrita{tacha la terminación}: clor\mal{o}, nitr\mal{ógeno}, carb\mal{ono}, fósf\mal{oro}.
+        \item Lo que queda es la \negrita{raíz} (sin tilde): clor, nitr, carb, fosf.
+        \item Añade \negrita{-uro}: cloruro, nitruro, carburo, fosfuro.
+    \end{enumerate}
+    Casos especiales: el \negrita{azufre} usa una raíz latina (\negrita{sulf}uro) y el \negrita{oxígeno} no lleva -uro: se dice \negrita{óxido}.
+    \ingles
+    \begin{enumerate}[label=\numberballgreen]
+        \item Write the English name and \negrita{cross out the ending}: chlor\mal{ine}, nitr\mal{ogen}, carb\mal{on}, phosph\mal{orus}.
+        \item What is left is the \negrita{root}: chlor, nitr, carb, phosph.
+        \item Add \negrita{-ide}: chloride, nitride, carbide, phosphide.
+    \end{enumerate}
+    No exceptions here: sulf\mal{ur} \(\to\) \negrita{sulfide} and ox\mal{ygen} \(\to\) \negrita{oxide} follow the same rule.
+\end{reglas}
+
+Las terminaciones que se quitan en inglés son casi siempre \negrita{-ine} (halógenos), \negrita{-ogen}/\negrita{-ygen}, \negrita{-on}, \negrita{-orus}, \negrita{-ur} e \negrita{-ium}. Fíjate en que el oxígeno, que en español es una excepción (óxido), en inglés sigue la regla: \en{ox + ide = oxide}.
+
+\begin{impt}[title={¡Atención! / \en{Watch out!}}, width=\textwidth, left=4mm, right=4mm]
+    \centering
+    \begin{tabular}{@{}lll@{\hspace{4mm}}lll@{}}
+        \toprule
+        \multicolumn{3}{@{}c}{\textbf{Español}} & \multicolumn{3}{c@{}}{\textbf{\en{English}}} \\
+        \midrule
+        hidrógeno & \(\to\) & \negrita{hidruro} \quad (\mal{hidrogenuro}) & \en{hydrogen} & \(\to\) & \negrita{\en{hydride}} \quad (\mal{\en{hydrogenide}}) \\[3pt]
+        oxígeno & \(\to\) & \negrita{óxido} \quad (\mal{oxigenuro}) & \en{oxygen} & \(\to\) & \negrita{\en{oxide}} \quad (\mal{\en{oxygenide}}) \\
+        \bottomrule
+    \end{tabular}
+    \par\smallskip\raggedright
+    El hidrógeno \negrita{no} pasa a ser «hidrogenuro», sino \negrita{hidruro}, y el oxígeno \negrita{no} pasa a ser «oxigenuro», sino \negrita{óxido}. / \en{Hydrogen becomes \negrita{hydride} and oxygen becomes \negrita{oxide}.}
+\end{impt}
+
+\figura{fig-raiz}
+
+\figura{fig-raiz-en}
+
+\figura[0.85]{fig2-uro}
+
+\figura[0.85]{fig2-uro-en}
+
+\begin{exercise}
+    Escribe la raíz y el nombre terminado en -uro y en \en{-ide} / \en{Write the root and the name ending in -uro and in -ide}: \textbf{a)} cloro / \en{chlorine}; \textbf{b)} azufre / \en{sulfur}; \textbf{c)} nitrógeno / \en{nitrogen}; \textbf{d)} fósforo / \en{phosphorus}; \textbf{e)} bromo / \en{bromine}; \textbf{f)} carbono / \en{carbon}; \textbf{g)} oxígeno / \en{oxygen}; \textbf{h)} yodo / \en{iodine}.
+    \begin{solu}
+        \textbf{a)} clor \(\to\) \textcolor{red}{cloruro} · \en{chlor} \(\to\) \textcolor{red}{\en{chloride}}; \textbf{b)} sulf \(\to\) \textcolor{red}{sulfuro} · \en{sulf} \(\to\) \textcolor{red}{\en{sulfide}}; \textbf{c)} nitr \(\to\) \textcolor{red}{nitruro} · \en{nitr} \(\to\) \textcolor{red}{\en{nitride}}; \textbf{d)} fosf \(\to\) \textcolor{red}{fosfuro} · \en{phosph} \(\to\) \textcolor{red}{\en{phosphide}}; \textbf{e)} brom \(\to\) \textcolor{red}{bromuro} · \en{brom} \(\to\) \textcolor{red}{\en{bromide}}; \textbf{f)} carb \(\to\) \textcolor{red}{carburo} · \en{carb} \(\to\) \textcolor{red}{\en{carbide}}; \textbf{g)} \textcolor{red}{óxido} (excepción) · \en{ox} \(\to\) \textcolor{red}{\en{oxide}} (en inglés sigue la regla); \textbf{h)} yod \(\to\) \textcolor{red}{yoduro} · \en{iod} \(\to\) \textcolor{red}{\en{iodide}}
+    \end{solu}
+\end{exercise}
+
+%=====================================================================
+% [CURRÍCULO 3] Saberes: B.5 Nomenclatura IUPAC
+%              Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\section{La receta para nombrar y formular}
+%=====================================================================
+
+Todos los compuestos de este tema tienen \negrita{dos partes} y se nombran con la misma receta. Pero \negrita{el orden de las palabras cambia} de un idioma a otro.
+
+% [CURRÍCULO 3.1] Saberes: B.5 Nomenclatura IUPAC
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Nombrar: de la fórmula al nombre / \en{From formula to name}}
+
+\begin{reglas}
+    Se lee la fórmula de \negrita{derecha a izquierda}:
+    \begin{enumerate}[label=\numberballgreen]
+        \item Raíz del elemento de la \negrita{derecha} + \negrita{-uro} (si es el oxígeno, \negrita{óxido}), con el prefijo de su número de átomos delante.
+        \item Escribe \negrita{de}.
+        \item Prefijo del elemento de la \negrita{izquierda} (si solo hay 1, nada) y su nombre.
+    \end{enumerate}
+    \ch{Al2S3}: \negrita{tri}sulfuro \negrita{de} \negrita{di}aluminio
+    \ingles
+    Read the formula from \negrita{left to right}:
+    \begin{enumerate}[label=\numberballgreen]
+        \item Prefix for the element on the \negrita{left} (nothing if there is only 1) and its name.
+        \item Prefix for the element on the \negrita{right} + its root + \negrita{-ide}.
+        \item There is \negrita{no} word in between: never write \mal{of}.
+    \end{enumerate}
+    \ch{Al2S3}: \negrita{di}aluminium \negrita{tri}sulfide
+\end{reglas}
+
+\esquemafig{esq-binario}
+
+\esquemafig{esq-binario-en}
+
+\figura{fig-receta}
+
+\figura{fig-receta-en}
+
+\begin{marker}
+    \negrita{La gran diferencia es el orden}. En español se nombra primero lo de la derecha y se une con \negrita{de}; en inglés se nombra en el mismo orden que la fórmula y no hay ninguna palabra en medio:
+    \begin{center}
+        \ch{NaCl}: cloruro \negrita{de} sodio \(\leftrightarrow\) \en{sodium chloride} \qquad \ch{CO2}: dióxido \negrita{de} carbono \(\leftrightarrow\) \en{carbon dioxide}
+    \end{center}
+\end{marker}
+
+% [CURRÍCULO 3.2] Saberes: B.5 Nomenclatura IUPAC
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Formular: del nombre a la fórmula / \en{From name to formula}}
+
+\begin{reglas}
+    \begin{enumerate}[label=\numberballgreen]
+        \item Corta el nombre por \negrita{de}.
+        \item Traduce los prefijos a números.
+        \item Escribe \negrita{al revés}: primero lo que va después de «de».
+    \end{enumerate}
+    trióxido de dihierro \(\to\) \ch{Fe2O3}
+    \ingles
+    \begin{enumerate}[label=\numberballgreen]
+        \item Split the name into its \negrita{two words}.
+        \item Turn the prefixes into numbers.
+        \item Write them \negrita{in the same order}: the first word goes on the left.
+    \end{enumerate}
+    diiron trioxide \(\to\) \ch{Fe2O3}
+\end{reglas}
+
+\figura{fig2-formular}
+
+\figura{fig2-formular-en}
+
+\begin{marker}
+    \negrita{No simplifiques nunca / \en{Never simplify}.} La fórmula se escribe tal y como dice el nombre: tetraóxido de dinitrógeno / \en{dinitrogen tetraoxide} es \ch{N2O4} (no \mal{\ch{NO2}}, que es otra sustancia).
+\end{marker}
+
+% [CURRÍCULO 3.3] Saberes: B.5 Nomenclatura IUPAC
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{¿Qué tipo de compuesto es? / \en{What type of compound is it?}}
+
+\figura{fig2-identificar}
+
+\figura{fig2-identificar-en}
+
+\begin{exercise}
+    Indica de qué tipo es cada compuesto, en español y en inglés / \en{Say what type of compound it is, in Spanish and in English}: \textbf{a)} \ch{SO2}; \textbf{b)} \ch{KH}; \textbf{c)} \ch{CaO}; \textbf{d)} \ch{HBr}; \textbf{e)} \ch{KBr}; \textbf{f)} \ch{NH3}.
+    \begin{solu}
+        \textbf{a)} \textcolor{red}{óxido} · \textcolor{red}{\en{oxide}}; \textbf{b)} \textcolor{red}{hidruro} · \textcolor{red}{\en{hydride}}; \textbf{c)} \textcolor{red}{óxido} · \textcolor{red}{\en{oxide}}; \textbf{d)} \textcolor{red}{hidrógeno + no metal} · \textcolor{red}{\en{hydrogen + non-metal}} (bromuro de hidrógeno · \en{hydrogen bromide}); \textbf{e)} \textcolor{red}{sal binaria} · \textcolor{red}{\en{binary salt}} (bromuro de potasio · \en{potassium bromide}); \textbf{f)} \textcolor{red}{nombre especial}: amoniaco · \en{ammonia}
+    \end{solu}
+\end{exercise}
+
+%=====================================================================
+% [CURRÍCULO 4] Saberes: B.5 Nomenclatura IUPAC
+%              Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\section{Los estados de oxidación / \en{Oxidation states}}
+%=====================================================================
+
+Con los prefijos solo contamos átomos, pero no sabemos \negrita{por qué} el cloruro de sodio es \ch{NaCl} y el de calcio es \ch{CaCl2}. La respuesta está en los \negrita{estados de oxidación} (también llamados \negrita{números de oxidación}). Son la clave de la formulación de este curso.
+
+% [CURRÍCULO 4.1] Saberes: B.5 Nomenclatura IUPAC
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{¿Qué es el estado de oxidación? / \en{What is the oxidation state?}}
+
+Cuando dos elementos se unen, uno de ellos \negrita{cede} electrones y el otro los \negrita{recibe} (o, al menos, los atrae más hacia sí). El estado de oxidación es la \negrita{carga} que tendría cada átomo si esos electrones pasaran del todo de un átomo a otro.
+
+\begin{definition}[Estado de oxidación / \en{Oxidation state}]
+    Número que indica cuántos electrones \negrita{cede} (signo \negrita{+}) o \negrita{recibe} (signo \negrita{\(-\)}) un átomo al unirse a otro para formar un compuesto. / \en{Number of electrons an atom \negrita{gives} (+) or \negrita{takes} (\(-\)) when it bonds to another atom.}
+\end{definition}
+
+\begin{example}
+    \negrita{Sodio y cloro / \en{Sodium and chlorine}.} El sodio (grupo 1) tiene 1 electrón en su última capa y lo cede: su estado de oxidación es \textcolor{blue}{+1}. El cloro (grupo 17) necesita 1 electrón para completar su última capa y lo recibe: su estado de oxidación es \textcolor{red}{\(-1\)}. Un Na da justo el electrón que necesita un Cl \(\to\) \ch{NaCl}.
+
+    \negrita{Calcio y cloro / \en{Calcium and chlorine}.} El calcio (grupo 2) cede 2 electrones: \textcolor{blue}{+2}. Cada cloro solo acepta 1 (\textcolor{red}{\(-1\)}), así que hacen falta \negrita{dos} cloros \(\to\) \ch{CaCl2}.
+
+    \negrita{Cobre y oxígeno / \en{Copper and oxygen}.} El cobre puede ceder 1 electrón (\textcolor{blue}{+1}) o 2 (\textcolor{blue}{+2}); el oxígeno siempre recibe 2 (\textcolor{red}{\(-2\)}). Por eso hay dos óxidos de cobre: \ch{Cu2O} (cobre +1) y \ch{CuO} (cobre +2).
+\end{example}
+
+\begin{reglas}
+    \begin{enumerate}[label=\numberballgreen]
+        \item El elemento con estado de oxidación \negrita{positivo} se escribe a la \negrita{izquierda}; el \negrita{negativo}, a la \negrita{derecha}.
+        \item Los \negrita{metales} siempre tienen estados de oxidación \negrita{positivos}: ceden electrones.
+        \item Algunos elementos tienen \negrita{un solo} estado de oxidación (Na +1, Ca +2, Al +3); otros tienen \negrita{varios} (Fe +2 y +3, Cu +1 y +2). Por eso, a veces, el nombre tiene que decir cuál usa.
+        \item En un \negrita{ion} de un solo átomo, el estado de oxidación es su \negrita{carga}: \ch{Fe^3+} \(\to\) +3.
+        \item Un elemento \negrita{solo}, sin unirse a otro (\ch{Fe}, \ch{O2}), tiene estado de oxidación \negrita{0}.
+    \end{enumerate}
+    \ingles
+    \begin{enumerate}[label=\numberballgreen]
+        \item The element with the \negrita{positive} oxidation state is written on the \negrita{left}; the \negrita{negative} one, on the \negrita{right}.
+        \item \negrita{Metals} always have \negrita{positive} oxidation states: they give electrons.
+        \item Some elements have \negrita{only one} oxidation state (Na +1, Ca +2, Al +3); others have \negrita{several} (Fe +2 and +3, Cu +1 and +2). That is why the name sometimes has to say which one is used.
+        \item In a \negrita{monatomic ion}, the oxidation state is its \negrita{charge}: \ch{Fe^3+} \(\to\) +3.
+        \item An element \negrita{on its own}, not bonded to another (\ch{Fe}, \ch{O2}), has oxidation state \negrita{0}.
+    \end{enumerate}
+\end{reglas}
+
+% [CURRÍCULO 4.2] Saberes: B.5 Nomenclatura IUPAC
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Los estados de oxidación que necesitas / \en{The oxidation states you need}}
+
+No hace falta memorizar tablas enteras. Con la posición en la tabla periódica se deducen casi todos:
+
+\figura{fig-tabla-eo}
+
+\figura{fig-tabla-eo-en}
+
+Los metales de transición (el centro de la tabla) pueden tener \negrita{varios} estados de oxidación. Estos son los que usaremos:
+
+\begin{table}[H]
+    \centering
+    \caption{Estados de oxidación más comunes / \en{Most common oxidation states}}
+    \vspace{-5pt}
+    \begin{tabular}{@{}lc@{\hspace{8mm}}l L{5.4cm}@{}}
+        \toprule
+        \multicolumn{2}{@{}c}{\textbf{Metales / \en{Metals}}} & \multicolumn{2}{c@{}}{\textbf{No metales / \en{Non-metals}}} \\
+        \midrule
+        Li, Na, K, Rb, Cs, Ag & +1 & F & \(-1\) \\[3pt]
+        Be, Mg, Ca, Sr, Ba, Zn, Cd & +2 & Cl, Br, I & \(-1\) (con O: +1, +3, +5, +7) \\[3pt]
+        Al & +3 & O & \(-2\) (peróxidos: \(-1\)) \\[3pt]
+        Cu, Hg & +1, +2 & S, Se, Te & \(-2\) (con O: +2, +4, +6) \\[3pt]
+        Au & +1, +3 & N, P, As, Sb & \(-3\) (con O: +3, +5; el N, de +1 a +5) \\[3pt]
+        Fe, Co, Ni & +2, +3 & C, Si & \(-4\) (con O: +2, +4) \\[3pt]
+        Cr & +2, +3 & B & \(-3\) (con O: +3) \\[3pt]
+        Mn & +2, +3, +4 & H & +1 (con no metales), \(-1\) (con metales) \\[3pt]
+        Sn, Pb, Pt & +2, +4 & & \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:u7_estados_oxidacion}
+\end{table}
+
+\begin{marker}
+    \negrita{Truco / \en{Tip}.} Los no metales usan su estado de oxidación \negrita{negativo} (\negrita{grupo \(-\) 18}) cuando están a la derecha de la fórmula: Cl (17) \(\to\) \(-1\); S (16) \(\to\) \(-2\); N (15) \(\to\) \(-3\). Los \negrita{positivos} solo los usan cuando se unen al oxígeno (\ch{SO3}, \ch{N2O5}). / \en{Non-metals on the right of the formula use their negative state (group \(-\) 18).}
+\end{marker}
+
+% [CURRÍCULO 4.3] Saberes: B.5 Nomenclatura IUPAC
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{La regla de la suma cero / \en{The zero-sum rule}}
+
+Un compuesto no tiene carga: los electrones que ceden unos átomos son los mismos que reciben los otros. Por eso:
+
+\begin{reglas}
+    En un compuesto, la \negrita{suma} de los estados de oxidación de \negrita{todos} los átomos es \negrita{cero}. En un ion, es igual a su carga.
+    \[ \textstyle\sum (\text{nº de átomos} \times \text{estado}) = 0 \]
+    \ch{Al2O3}: \(2 \cdot (+3) + 3 \cdot (-2) = +6 - 6 = 0\) \checkmark
+    \ingles
+    In a compound, the oxidation states of \negrita{all} the atoms \negrita{add up to zero}. In an ion, they add up to its charge.
+    \[ \textstyle\sum (\text{no. of atoms} \times \text{state}) = 0 \]
+    \ch{Al2O3}: \(2 \cdot (+3) + 3 \cdot (-2) = +6 - 6 = 0\) \checkmark
+\end{reglas}
+
+\figura{fig-suma-cero}
+
+\figura{fig-suma-cero-en}
+
+\begin{exercise}
+    Comprueba que la suma de los estados de oxidación es cero / \en{Check that the oxidation states add up to zero}: \textbf{a)} \ch{Na2O}; \textbf{b)} \ch{CaCl2}; \textbf{c)} \ch{Fe2O3}; \textbf{d)} \ch{AlCl3}; \textbf{e)} \ch{Mg3N2}.
+    \begin{solu}
+        \textcolor{blue}{Se multiplica el número de átomos de cada elemento por su estado de oxidación y se suma.}\\
+        \textbf{a)} \(2 \cdot (+1) + 1 \cdot (-2) = \textcolor{red}{0}\); \textbf{b)} \(1 \cdot (+2) + 2 \cdot (-1) = \textcolor{red}{0}\); \textbf{c)} \(2 \cdot (+3) + 3 \cdot (-2) = \textcolor{red}{0}\); \textbf{d)} \(1 \cdot (+3) + 3 \cdot (-1) = \textcolor{red}{0}\); \textbf{e)} \(3 \cdot (+2) + 2 \cdot (-3) = \textcolor{red}{0}\)
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO 4.4] Saberes: B.5 Nomenclatura IUPAC
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Formular con los estados de oxidación / \en{Writing formulas with oxidation states}}
+
+Para que la suma dé cero basta con \negrita{intercambiar} los estados de oxidación (sin el signo): el número de uno pasa a ser el subíndice del otro.
+
+\begin{reglas}
+    \begin{enumerate}[label=\numberballgreen]
+        \item Escribe el elemento \negrita{positivo} a la izquierda y el \negrita{negativo} a la derecha, con su estado de oxidación encima.
+        \item \negrita{Intercambia} los números, sin el signo: cada uno pasa a ser el \negrita{subíndice} del otro elemento.
+        \item \negrita{Simplifica} si los dos subíndices se pueden dividir entre el mismo número.
+        \item El subíndice 1 no se escribe.
+        \item \negrita{Comprueba} con la regla de la suma cero.
+    \end{enumerate}
+    \ingles
+    \begin{enumerate}[label=\numberballgreen]
+        \item Write the \negrita{positive} element on the left and the \negrita{negative} one on the right, with its oxidation state above it.
+        \item \negrita{Swap} the numbers, without the sign: each one becomes the \negrita{subscript} of the other element.
+        \item \negrita{Simplify} if both subscripts can be divided by the same number.
+        \item The subscript 1 is not written.
+        \item \negrita{Check} with the zero-sum rule.
+    \end{enumerate}
+\end{reglas}
+
+\begin{example}
+    \begin{center}
+        \begin{tabular}{@{}cccl@{}}
+            \toprule
+            \textbf{Elementos / \en{Elements}} & \textbf{Estados / \en{States}} & \textbf{Intercambio / \en{Swap}} & \textbf{Fórmula / \en{Formula}} \\
+            \midrule
+            Na, O & \eo{blue}{+1}{Na} \eo{red}{-2}{O} & \ch{Na2O1} & \ch{Na2O} \\[3pt]
+            Al, O & \eo{blue}{+3}{Al} \eo{red}{-2}{O} & \ch{Al2O3} & \ch{Al2O3} \\[3pt]
+            Ca, O & \eo{blue}{+2}{Ca} \eo{red}{-2}{O} & \ch{Ca2O2} & \ch{CaO} (simplif.) \\[3pt]
+            Pb (+4), O & \eo{blue}{+4}{Pb} \eo{red}{-2}{O} & \ch{Pb2O4} & \ch{PbO2} (simplif.) \\
+            \bottomrule
+        \end{tabular}
+    \end{center}
+\end{example}
+
+\begin{marker}
+    \negrita{¿Cuándo NO se simplifica? / \en{When do you NOT simplify?}} \textbf{1)} Cuando el nombre lleva \negrita{prefijos}: la fórmula se escribe tal y como dice el nombre (tetraóxido de dinitrógeno es \ch{N2O4}, no \mal{\ch{NO2}}). \textbf{2)} En los \negrita{peróxidos}: el \ch{O2} va siempre junto (\ch{Na2O2}, no \mal{\ch{NaO}}). / \en{Never simplify a formula given with prefixes, nor a peroxide.}
+\end{marker}
+
+\begin{exercise}
+    Escribe la fórmula del compuesto que forman / \en{Write the formula of the compound formed by}: \textbf{a)} K (+1) y S (\(-2\)); \textbf{b)} Mg (+2) y N (\(-3\)); \textbf{c)} Fe (+3) y O (\(-2\)); \textbf{d)} Sn (+4) y O (\(-2\)); \textbf{e)} Ca (+2) y Cl (\(-1\)); \textbf{f)} Al (+3) y Cl (\(-1\)); \textbf{g)} Pb (+2) y S (\(-2\)); \textbf{h)} Cu (+1) y O (\(-2\)).
+    \begin{solu}
+        \textcolor{blue}{Se intercambian los estados de oxidación (sin signo) y se simplifica si se puede.}\\
+        \textbf{a)} \textcolor{red}{\ch{K2S}}; \textbf{b)} \textcolor{red}{\ch{Mg3N2}}; \textbf{c)} \textcolor{red}{\ch{Fe2O3}}; \textbf{d)} \ch{Sn2O4} \(\to\) \textcolor{red}{\ch{SnO2}}; \textbf{e)} \textcolor{red}{\ch{CaCl2}}; \textbf{f)} \textcolor{red}{\ch{AlCl3}}; \textbf{g)} \ch{Pb2S2} \(\to\) \textcolor{red}{\ch{PbS}}; \textbf{h)} \textcolor{red}{\ch{Cu2O}}
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO 4.5] Saberes: B.5 Nomenclatura IUPAC
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Calcular el estado de oxidación a partir de la fórmula / \en{Finding the oxidation state from the formula}}
+
+Para nombrar con estados de oxidación hay que saber cuál usa el metal en esa fórmula. Se calcula con la regla de la suma cero, a partir del elemento de la derecha, que tiene un estado de oxidación fijo:
+
+\begin{reglas}
+    \begin{enumerate}[label=\numberballgreen]
+        \item Llama \(x\) al estado de oxidación que buscas.
+        \item Pon el del elemento de la derecha: O \(-2\), Cl \(-1\), S \(-2\)…
+        \item Plantea la suma cero y despeja \(x\).
+    \end{enumerate}
+    \ch{FeCl3}: \(x + 3 \cdot (-1) = 0 \to x = +3\)\\
+    \ch{Cu2O}: \(2x + 1 \cdot (-2) = 0 \to x = +1\)
+    \ingles
+    \begin{enumerate}[label=\numberballgreen]
+        \item Call \(x\) the oxidation state you are looking for.
+        \item Write the one of the element on the right: O \(-2\), Cl \(-1\), S \(-2\)…
+        \item Write the zero sum and solve for \(x\).
+    \end{enumerate}
+    \ch{FeCl3}: \(x + 3 \cdot (-1) = 0 \to x = +3\)\\
+    \ch{Cu2O}: \(2x + 1 \cdot (-2) = 0 \to x = +1\)
+\end{reglas}
+
+\begin{marker}
+    \negrita{¡No «descruces» sin pensar! / \en{Do not just «uncross»!}} En \ch{PbO2} parece que el plomo es +2, pero la fórmula está simplificada: \(x + 2 \cdot (-2) = 0 \to x = \negrita{+4}\). Usa siempre la suma cero. / \en{In \ch{PbO2} lead is +4, not +2: the formula has been simplified.}
+\end{marker}
+
+\begin{exercise}
+    Calcula el estado de oxidación del metal / \en{Work out the oxidation state of the metal}: \textbf{a)} \ch{FeO}; \textbf{b)} \ch{Fe2O3}; \textbf{c)} \ch{CuCl2}; \textbf{d)} \ch{SnO2}; \textbf{e)} \ch{Co2S3}; \textbf{f)} \ch{PbCl4}; \textbf{g)} \ch{Ni2O3}; \textbf{h)} \ch{Cu2S}; \textbf{i)} \ch{MnO2}; \textbf{j)} \ch{HgO}.
+    \begin{solu}
+        \textcolor{blue}{Suma cero con O \(-2\), Cl \(-1\) y S \(-2\).}\\
+        \textbf{a)} \(x - 2 = 0\): \textcolor{red}{+2}; \textbf{b)} \(2x - 6 = 0\): \textcolor{red}{+3}; \textbf{c)} \(x - 2 = 0\): \textcolor{red}{+2}; \textbf{d)} \(x - 4 = 0\): \textcolor{red}{+4}; \textbf{e)} \(2x - 6 = 0\): \textcolor{red}{+3}; \textbf{f)} \(x - 4 = 0\): \textcolor{red}{+4}; \textbf{g)} \(2x - 6 = 0\): \textcolor{red}{+3}; \textbf{h)} \(2x - 2 = 0\): \textcolor{red}{+1}; \textbf{i)} \(x - 4 = 0\): \textcolor{red}{+4}; \textbf{j)} \(x - 2 = 0\): \textcolor{red}{+2}
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO 4.6] Saberes: B.5 Nomenclatura IUPAC
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Dos formas de nombrar / \en{Two ways of naming}}
+
+La IUPAC admite las dos nomenclaturas. Desde ahora nombraremos cada compuesto de las dos formas:
+
+\begin{reglas}
+    \begin{enumerate}[label=\numberballgreen]
+        \item \negrita{Con prefijos}: dicen cuántos átomos hay. \ch{Fe2O3} \negrita{tri}óxido de \negrita{di}hierro.
+        \item \negrita{Con estados de oxidación}: no hay prefijos; detrás del nombre del metal va su estado de oxidación en \negrita{números romanos}, entre paréntesis y \negrita{sin espacio}. \ch{Fe2O3} óxido de hierro\negrita{(III)}.
+        \item Si el elemento tiene \negrita{un solo} estado de oxidación, \negrita{no} se pone: \ch{Na2O} óxido de sodio.
+    \end{enumerate}
+    \ingles
+    \begin{enumerate}[label=\numberballgreen]
+        \item \negrita{With prefixes}: they say how many atoms there are. \ch{Fe2O3} \negrita{di}iron \negrita{tri}oxide.
+        \item \negrita{With oxidation states}: no prefixes; the oxidation state goes after the name of the metal in \negrita{Roman numerals}, in brackets and \negrita{with no space}. \ch{Fe2O3} iron\negrita{(III)} oxide.
+        \item If the element has \negrita{only one} oxidation state, it is \negrita{not} written: \ch{Na2O} sodium oxide.
+    \end{enumerate}
+\end{reglas}
+
+\begin{table}[H]
+    \centering
+    \caption{Las dos nomenclaturas / \en{The two nomenclatures}}
+    \small
+    \vspace{-5pt}
+    \begin{tabular}{@{}cllll@{}}
+        \toprule
+        \textbf{Fórmula} & \textbf{Prefijos} & \textbf{Estados de oxidación} & \textbf{\en{Prefixes}} & \textbf{\en{Oxidation states}} \\
+        \midrule
+        \ch{FeO} & óxido de hierro & óxido de hierro(II) & \en{iron oxide} & \en{iron(II) oxide} \\[3pt]
+        \ch{Fe2O3} & trióxido de dihierro & óxido de hierro(III) & \en{diiron trioxide} & \en{iron(III) oxide} \\[3pt]
+        \ch{CuCl2} & dicloruro de cobre & cloruro de cobre(II) & \en{copper dichloride} & \en{copper(II) chloride} \\[3pt]
+        \ch{PbH4} & tetrahidruro de plomo & hidruro de plomo(IV) & \en{lead tetrahydride} & \en{lead(IV) hydride} \\[3pt]
+        \ch{CaCl2} & dicloruro de calcio & cloruro de calcio & \en{calcium dichloride} & \en{calcium chloride} \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:u7_dos_nomenclaturas}
+\end{table}
+
+\begin{marker}
+    \negrita{Romanos / \en{Roman numerals}}: I = 1, II = 2, III = 3, IV = 4, V = 5, VI = 6, VII = 7. Se escribe hierro(III), no \mal{hierro(3)}, \mal{hierro(+3)} ni \mal{hierro (III)}. En los compuestos de dos no metales (\ch{CO2}, \ch{PCl5}) se usan casi siempre los prefijos.
+\end{marker}
+
+\begin{exercise}
+    Nombra de las dos formas, en español y en inglés / \en{Name in both ways, in Spanish and in English}: \textbf{a)} \ch{Fe2O3}; \textbf{b)} \ch{CuO}; \textbf{c)} \ch{SnCl4}; \textbf{d)} \ch{CaH2}.
+    \begin{solu}
+        \textcolor{blue}{Prefijos: se cuentan los átomos. Estados de oxidación: se calcula el del metal con la suma cero.}\\
+        \textbf{a)} \textcolor{red}{trióxido de dihierro · óxido de hierro(III)} · \textcolor{red}{\en{diiron trioxide · iron(III) oxide}}\\
+        \textbf{b)} \textcolor{red}{óxido de cobre · óxido de cobre(II)} · \textcolor{red}{\en{copper oxide · copper(II) oxide}}\\
+        \textbf{c)} \textcolor{red}{tetracloruro de estaño · cloruro de estaño(IV)} · \textcolor{red}{\en{tin tetrachloride · tin(IV) chloride}}\\
+        \textbf{d)} \textcolor{red}{dihidruro de calcio · hidruro de calcio} · \textcolor{red}{\en{calcium dihydride · calcium hydride}} (el Ca solo tiene +2)
+    \end{solu}
+\end{exercise}
+
+%=====================================================================
+% [CURRÍCULO 5] Saberes: B.5 Nomenclatura IUPAC
+%              Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\section{Sustancias simples e iones / \en{Simple substances and ions}}
+%=====================================================================
+
+Antes de los compuestos veremos los casos más sencillos: las sustancias formadas por un \negrita{solo elemento} y los \negrita{iones}, que ya conoces de la unidad anterior. Un ion monoatómico tiene como carga su estado de oxidación.
+
+% [CURRÍCULO 5.1] Saberes: B.5 Nomenclatura IUPAC
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Sustancias simples / \en{Simple substances}}
+
+\begin{reglas}
+    \negrita{Sustancia simple}: formada por átomos de un \negrita{solo elemento}.
+    \begin{enumerate}[label=\numberballgreen]
+        \item Si forma \negrita{moléculas}, el subíndice dice cuántos átomos tiene cada una: prefijo + nombre del elemento. \ch{O2} \negrita{di}oxígeno.
+        \item Los \negrita{metales} y los \negrita{gases nobles} se escriben solo con el símbolo y se nombran con el nombre del elemento: \ch{Fe} hierro, \ch{He} helio.
+    \end{enumerate}
+    \ingles
+    \negrita{Simple substance}: made of atoms of \negrita{one element only}.
+    \begin{enumerate}[label=\numberballgreen]
+        \item If it forms \negrita{molecules}, the subscript says how many atoms each one has: prefix + name of the element. \ch{O2} \negrita{di}oxygen.
+        \item \negrita{Metals} and \negrita{noble gases} are written with the symbol only and take the name of the element: \ch{Fe} iron, \ch{He} helium.
+    \end{enumerate}
+\end{reglas}
+
+\ejemplos
+\begin{center}
+    \begin{tabular}{@{}cll@{}}
+        \toprule
+        \textbf{Fórmula} & \textbf{Nombre} & \textbf{\en{Name}} \\
+        \midrule
+        \ch{H2} & dihidrógeno & \en{dihydrogen} \\[3pt]
+        \ch{O2} & dioxígeno & \en{dioxygen} \\[3pt]
+        \ch{O3} & trioxígeno (ozono) & \en{trioxygen (ozone)} \\[3pt]
+        \ch{N2} & dinitrógeno & \en{dinitrogen} \\[3pt]
+        \ch{Cl2} & dicloro & \en{dichlorine} \\[3pt]
+        \ch{P4} & tetrafósforo & \en{tetraphosphorus} \\[3pt]
+        \ch{S8} & octaazufre & \en{octasulfur} \\[3pt]
+        \ch{Fe}, \ch{Na}, \ch{He} & hierro, sodio, helio & \en{iron, sodium, helium} \\
+        \bottomrule
+    \end{tabular}
+\end{center}
+
+\begin{marker}
+    El oxígeno del aire es \ch{O2} (dioxígeno) y el ozono es \ch{O3} (trioxígeno): son \negrita{dos sustancias distintas} formadas por el mismo elemento. / \en{The oxygen in the air is \ch{O2} and ozone is \ch{O3}: two different substances made of the same element.}
+\end{marker}
+
+\begin{exercise}
+    \textbf{1.} Nombra en español y en inglés / \en{Name in Spanish and in English}: \textbf{a)} \ch{N2}; \textbf{b)} \ch{O3}; \textbf{c)} \ch{Br2}; \textbf{d)} \ch{S8}; \textbf{e)} \ch{K}; \textbf{f)} \ch{Ne}.\\
+    \textbf{2.} Formula / \en{Write the formula}: \textbf{a)} dioxígeno; \textbf{b)} \en{diiodine}; \textbf{c)} tetrafósforo; \textbf{d)} \en{difluorine}; \textbf{e)} cobre; \textbf{f)} \en{argon}.
+    \begin{solu}
+        \textcolor{blue}{El subíndice da el prefijo; los metales y los gases nobles solo llevan el símbolo.}\\
+        \textbf{1. a)} \textcolor{red}{dinitrógeno} · \textcolor{red}{\en{dinitrogen}}; \textbf{b)} \textcolor{red}{trioxígeno (ozono)} · \textcolor{red}{\en{trioxygen (ozone)}}; \textbf{c)} \textcolor{red}{dibromo} · \textcolor{red}{\en{dibromine}}; \textbf{d)} \textcolor{red}{octaazufre} · \textcolor{red}{\en{octasulfur}}; \textbf{e)} \textcolor{red}{potasio} · \textcolor{red}{\en{potassium}}; \textbf{f)} \textcolor{red}{neón} · \textcolor{red}{\en{neon}}\\
+        \textbf{2. a)} \textcolor{red}{\ch{O2}}; \textbf{b)} \textcolor{red}{\ch{I2}}; \textbf{c)} \textcolor{red}{\ch{P4}}; \textbf{d)} \textcolor{red}{\ch{F2}}; \textbf{e)} \textcolor{red}{\ch{Cu}}; \textbf{f)} \textcolor{red}{\ch{Ar}}
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO 5.2] Saberes: B.5 Nomenclatura IUPAC
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Cationes / \en{Cations}}
+
+Un \negrita{catión} es un ion con carga \negrita{positiva}: un átomo (o grupo de átomos) que ha perdido electrones. Los metales forman cationes.
+
+\begin{reglas}
+    \negrita{ion} + nombre del elemento. La carga se escribe arriba a la derecha: \ch{Na+}, \ch{Ca^2+}.
+    \begin{enumerate}[label=\numberballgreen]
+        \item Si el metal tiene \negrita{un solo} estado de oxidación: \ch{Na+} ion sodio, \ch{Al^3+} ion aluminio.
+        \item Si tiene \negrita{varios}, se añade la carga en \negrita{romanos}, sin espacio: \ch{Fe^2+} ion hierro(II), \ch{Fe^3+} ion hierro(III).
+    \end{enumerate}
+    \ingles
+    Name of the element + \negrita{ion}. The charge is written at the top right: \ch{Na+}, \ch{Ca^2+}.
+    \begin{enumerate}[label=\numberballgreen]
+        \item If the metal has \negrita{only one} oxidation state: \ch{Na+} sodium ion, \ch{Al^3+} aluminium ion.
+        \item If it has \negrita{several}, add the charge in \negrita{Roman numerals}, with no space: \ch{Fe^2+} iron(II) ion, \ch{Fe^3+} iron(III) ion.
+    \end{enumerate}
+\end{reglas}
+
+\esquemafig{esq-cation}
+
+\esquemafig{esq-cation-en}
+
+Hay tres cationes de \negrita{varios átomos} que conviene conocer: \ch{NH4+} ion \negrita{amonio} / \en{\negrita{ammonium} ion}; \ch{H3O+} ion \negrita{oxonio} / \en{\negrita{oxonium} ion}; y \ch{H+} ion \negrita{hidrón} / \en{\negrita{hydron}} (el ion hidrógeno).
+
+% [CURRÍCULO 5.3] Saberes: B.5 Nomenclatura IUPAC
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Aniones / \en{Anions}}
+
+Un \negrita{anión} es un ion con carga \negrita{negativa}: ha ganado electrones. Los no metales forman aniones, y su carga es \negrita{grupo \(-\) 18}: \ch{Cl-} (17), \ch{S^2-} (16), \ch{N^3-} (15).
+
+\begin{reglas}
+    \negrita{ion} + raíz del elemento + \negrita{-uro}. \ch{Cl-} ion clor\negrita{uro}, \ch{S^2-} ion sulf\negrita{uro}.
+    \begin{enumerate}[label=\numberballgreen]
+        \item Excepciones: \ch{O^2-} ion \negrita{óxido} y \ch{H-} ion \negrita{hidruro}.
+        \item Aniones de varios átomos: \ch{OH-} ion \negrita{hidróxido} y \ch{O2^2-} ion \negrita{peróxido}.
+    \end{enumerate}
+    \ingles
+    Root of the element + \negrita{-ide} + \negrita{ion}. \ch{Cl-} chlor\negrita{ide} ion, \ch{S^2-} sulf\negrita{ide} ion.
+    \begin{enumerate}[label=\numberballgreen]
+        \item Also: \ch{O^2-} \negrita{oxide} ion and \ch{H-} \negrita{hydride} ion.
+        \item Anions with several atoms: \ch{OH-} \negrita{hydroxide} ion and \ch{O2^2-} \negrita{peroxide} ion.
+    \end{enumerate}
+\end{reglas}
+
+\esquemafig{esq-anion}
+
+\esquemafig{esq-anion-en}
+
+\ejemplos
+\begin{center}
+    \begin{tabular}{@{}cllcll@{}}
+        \toprule
+        \textbf{Catión} & \textbf{Nombre} & \textbf{\en{Name}} & \textbf{Anión} & \textbf{Nombre} & \textbf{\en{Name}} \\
+        \midrule
+        \ch{Na+} & ion sodio & \en{sodium ion} & \ch{Cl-} & ion cloruro & \en{chloride ion} \\[3pt]
+        \ch{Mg^2+} & ion magnesio & \en{magnesium ion} & \ch{S^2-} & ion sulfuro & \en{sulfide ion} \\[3pt]
+        \ch{Al^3+} & ion aluminio & \en{aluminium ion} & \ch{N^3-} & ion nitruro & \en{nitride ion} \\[3pt]
+        \ch{Cu+} & ion cobre(I) & \en{copper(I) ion} & \ch{O^2-} & ion óxido & \en{oxide ion} \\[3pt]
+        \ch{Cu^2+} & ion cobre(II) & \en{copper(II) ion} & \ch{H-} & ion hidruro & \en{hydride ion} \\[3pt]
+        \ch{Pb^4+} & ion plomo(IV) & \en{lead(IV) ion} & \ch{OH-} & ion hidróxido & \en{hydroxide ion} \\[3pt]
+        \ch{NH4+} & ion amonio & \en{ammonium ion} & \ch{O2^2-} & ion peróxido & \en{peroxide ion} \\
+        \bottomrule
+    \end{tabular}
+\end{center}
+
+% [CURRÍCULO 5.4] Saberes: B.5 Nomenclatura IUPAC
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{De los iones al compuesto / \en{From ions to compounds}}
+
+Un compuesto formado por iones es \negrita{neutro}: las cargas positivas del catión compensan las negativas del anión. La fórmula se obtiene igual que con los estados de oxidación: se \negrita{intercambian las cargas} (sin signo), se simplifica si se puede y el catión va a la izquierda. El nombre es el del anión + de + el del catión.
+
+\ejemplos
+\ballnumber{1} : \ch{Al^3+} y \ch{O^2-} \(\to\) \ch{Al2O3} óxido de aluminio / \en{aluminium oxide}
+
+\ballnumber{2} : \ch{Fe^3+} y \ch{OH-} \(\to\) \ch{Fe(OH)3} hidróxido de hierro(III) / \en{iron(III) hydroxide}
+
+\ballnumber{3} : \ch{NH4+} y \ch{Cl-} \(\to\) \ch{NH4Cl} cloruro de amonio / \en{ammonium chloride}
+
+\begin{exercise}
+    \textbf{1.} Nombra en español y en inglés / \en{Name in Spanish and in English}: \textbf{a)} \ch{Fe^2+}; \textbf{b)} \ch{Cu+}; \textbf{c)} \ch{K+}; \textbf{d)} \ch{S^2-}; \textbf{e)} \ch{OH-}; \textbf{f)} \ch{NH4+}; \textbf{g)} \ch{Sn^4+}; \textbf{h)} \ch{H-}; \textbf{i)} \ch{O2^2-}; \textbf{j)} \ch{Br-}.\\
+    \textbf{2.} Formula / \en{Write the formula}: \textbf{a)} ion estaño(II); \textbf{b)} \en{iron(III) ion}; \textbf{c)} ion nitruro; \textbf{d)} \en{oxide ion}; \textbf{e)} ion oxonio; \textbf{f)} \en{cobalt(II) ion}.
+    \begin{solu}
+        \textbf{1. a)} \textcolor{red}{ion hierro(II)} · \textcolor{red}{\en{iron(II) ion}}; \textbf{b)} \textcolor{red}{ion cobre(I)} · \textcolor{red}{\en{copper(I) ion}}; \textbf{c)} \textcolor{red}{ion potasio} · \textcolor{red}{\en{potassium ion}}; \textbf{d)} \textcolor{red}{ion sulfuro} · \textcolor{red}{\en{sulfide ion}}; \textbf{e)} \textcolor{red}{ion hidróxido} · \textcolor{red}{\en{hydroxide ion}}; \textbf{f)} \textcolor{red}{ion amonio} · \textcolor{red}{\en{ammonium ion}}; \textbf{g)} \textcolor{red}{ion estaño(IV)} · \textcolor{red}{\en{tin(IV) ion}}; \textbf{h)} \textcolor{red}{ion hidruro} · \textcolor{red}{\en{hydride ion}}; \textbf{i)} \textcolor{red}{ion peróxido} · \textcolor{red}{\en{peroxide ion}}; \textbf{j)} \textcolor{red}{ion bromuro} · \textcolor{red}{\en{bromide ion}}\\
+        \textbf{2. a)} \textcolor{red}{\ch{Sn^2+}}; \textbf{b)} \textcolor{red}{\ch{Fe^3+}}; \textbf{c)} \textcolor{red}{\ch{N^3-}}; \textbf{d)} \textcolor{red}{\ch{O^2-}}; \textbf{e)} \textcolor{red}{\ch{H3O+}}; \textbf{f)} \textcolor{red}{\ch{Co^2+}}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Escribe la fórmula y el nombre del compuesto que forman estos iones / \en{Write the formula and the name of the compound formed by these ions}: \textbf{a)} \ch{Fe^3+} y \ch{Cl-}; \textbf{b)} \ch{Ca^2+} y \ch{OH-}; \textbf{c)} \ch{Al^3+} y \ch{S^2-}; \textbf{d)} \ch{Cu^2+} y \ch{O^2-}; \textbf{e)} \ch{NH4+} y \ch{Br-}.
+    \begin{solu}
+        \textcolor{blue}{Se intercambian las cargas sin el signo y se simplifica si se puede.}\\
+        \textbf{a)} \textcolor{red}{\ch{FeCl3}}: \textcolor{red}{cloruro de hierro(III)} · \textcolor{red}{\en{iron(III) chloride}}; \textbf{b)} \textcolor{red}{\ch{Ca(OH)2}}: \textcolor{red}{hidróxido de calcio} · \textcolor{red}{\en{calcium hydroxide}}; \textbf{c)} \textcolor{red}{\ch{Al2S3}}: \textcolor{red}{sulfuro de aluminio} · \textcolor{red}{\en{aluminium sulfide}}; \textbf{d)} \ch{Cu2O2} \(\to\) \textcolor{red}{\ch{CuO}}: \textcolor{red}{óxido de cobre(II)} · \textcolor{red}{\en{copper(II) oxide}}; \textbf{e)} \textcolor{red}{\ch{NH4Br}}: \textcolor{red}{bromuro de amonio} · \textcolor{red}{\en{ammonium bromide}}
+    \end{solu}
+\end{exercise}
+
+%=====================================================================
+% [CURRÍCULO 6] Saberes: B.4 Principales compuestos químicos; B.5 Nomenclatura IUPAC
+%              Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\section{Óxidos / \en{Oxides}}
+%=====================================================================
+
+% [CURRÍCULO 6.1] Saberes: B.4 Principales compuestos químicos; B.5 Nomenclatura IUPAC
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Óxidos con prefijos / \en{Oxides with prefixes}}
+
+
+\begin{reglas}
+    \negrita{Óxido}: compuesto de \negrita{oxígeno} y otro elemento. El oxígeno se escribe a la \negrita{derecha}.
+    \begin{enumerate}[label=\numberballgreen]
+        \item Prefijo del nº de oxígenos + \negrita{óxido}.
+        \item \negrita{de}.
+        \item Prefijo del nº de átomos del otro elemento + su nombre.
+    \end{enumerate}
+    \ch{Fe2O3}: \negrita{tri}óxido de \negrita{di}hierro
+    \ingles
+    \negrita{Oxide}: a compound of \negrita{oxygen} and another element. Oxygen is written on the \negrita{right}.
+    \begin{enumerate}[label=\numberballgreen]
+        \item Prefix for the number of atoms of the element + its name.
+        \item Prefix for the number of oxygens + \negrita{oxide}.
+    \end{enumerate}
+    \ch{Fe2O3}: \negrita{di}iron \negrita{tri}oxide
+\end{reglas}
+
+\nombran
+\esquemafig{esq-oxido-pref}
+
+\esquemafig{esq-oxido-pref-en}
+
+\ejemplos
+\begin{center}
+    \begin{tabular}{@{}cll@{}}
+        \toprule
+        \textbf{Fórmula} & \textbf{Nombre} & \textbf{\en{Name}} \\
+        \midrule
+        \ch{CO} & monóxido de carbono & \en{carbon monoxide} \\[3pt]
+        \ch{CO2} & dióxido de carbono & \en{carbon dioxide} \\[3pt]
+        \ch{SO3} & trióxido de azufre & \en{sulfur trioxide} \\[3pt]
+        \ch{Na2O} & óxido de disodio & \en{disodium oxide} \\[3pt]
+        \ch{Fe2O3} & trióxido de dihierro & \en{diiron trioxide} \\[3pt]
+        \ch{N2O5} & pentaóxido de dinitrógeno & \en{dinitrogen pentaoxide} \\[3pt]
+        \ch{CaO} & óxido de calcio & \en{calcium oxide} \\
+        \bottomrule
+    \end{tabular}
+\end{center}
+
+\formulan
+\ballnumber{1} : dióxido de azufre / \en{sulfur dioxide} \(\to\) 2 O y 1 S \(\to\) \ch{SO2}
+
+\ballnumber{2} : óxido de disodio / \en{disodium oxide} \(\to\) 1 O y 2 Na \(\to\) \ch{Na2O}
+
+\ballnumber{3} : pentaóxido de difósforo / \en{diphosphorus pentaoxide} \(\to\) 5 O y 2 P \(\to\) \ch{P2O5}
+
+\begin{marker}
+    \negrita{¡Cuidado con los halógenos! / \en{Watch out for the halogens!}} Con F, Cl, Br e I el oxígeno va a la \negrita{izquierda} y el halógeno se nombra con raíz + uro / \en{root + ide}: \ch{OF2} \negrita{difluoruro de oxígeno} / \en{\negrita{oxygen difluoride}}, \ch{OCl2} \negrita{dicloruro de oxígeno} / \en{\negrita{oxygen dichloride}}. No son óxidos: no escribas \mal{\ch{Cl2O}} ni digas \mal{óxido de dicloro} / \mal{\en{dichlorine oxide}}.
+\end{marker}
+\esquemafig{esq-halogenuro-oxigeno}
+
+\esquemafig{esq-halogenuro-oxigeno-en}
+
+\begin{exercise}
+    Nombra en español y en inglés / \en{Name in Spanish and in English}: \textbf{a)} \ch{CO2}; \textbf{b)} \ch{SO2}; \textbf{c)} \ch{CaO}; \textbf{d)} \ch{K2O}; \textbf{e)} \ch{Al2O3}; \textbf{f)} \ch{N2O3}; \textbf{g)} \ch{PbO2}; \textbf{h)} \ch{SiO2}; \textbf{i)} \ch{OCl2}.
+    \begin{solu}
+        \textbf{a)} \textcolor{red}{dióxido de carbono} · \textcolor{red}{\en{carbon dioxide}}; \textbf{b)} \textcolor{red}{dióxido de azufre} · \textcolor{red}{\en{sulfur dioxide}}; \textbf{c)} \textcolor{red}{óxido de calcio} · \textcolor{red}{\en{calcium oxide}}; \textbf{d)} \textcolor{red}{óxido de dipotasio} · \textcolor{red}{\en{dipotassium oxide}}; \textbf{e)} \textcolor{red}{trióxido de dialuminio} · \textcolor{red}{\en{dialuminium trioxide}}; \textbf{f)} \textcolor{red}{trióxido de dinitrógeno} · \textcolor{red}{\en{dinitrogen trioxide}}; \textbf{g)} \textcolor{red}{dióxido de plomo} · \textcolor{red}{\en{lead dioxide}}; \textbf{h)} \textcolor{red}{dióxido de silicio} · \textcolor{red}{\en{silicon dioxide}}; \textbf{i)} \textcolor{red}{dicloruro de oxígeno} · \textcolor{red}{\en{oxygen dichloride}} (no es un óxido)
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Formula / \en{Write the formula}: \textbf{a)} monóxido de carbono; \textbf{b)} \en{sulfur trioxide}; \textbf{c)} óxido de dilitio; \textbf{d)} \en{iron monoxide}; \textbf{e)} pentaóxido de dinitrógeno; \textbf{f)} \en{magnesium oxide}.
+    \begin{solu}
+        \textbf{a)} \textcolor{red}{\ch{CO}}; \textbf{b)} \textcolor{red}{\ch{SO3}}; \textbf{c)} \textcolor{red}{\ch{Li2O}}; \textbf{d)} \textcolor{red}{\ch{FeO}}; \textbf{e)} \textcolor{red}{\ch{N2O5}}; \textbf{f)} \textcolor{red}{\ch{MgO}}
+    \end{solu}
+\end{exercise}
+
+
+% [CURRÍCULO 6.2] Saberes: B.4 Principales compuestos químicos; B.5 Nomenclatura IUPAC
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Óxidos con estados de oxidación / \en{Oxides with oxidation states}}
+
+\begin{reglas}
+    \negrita{óxido} + \negrita{de} + nombre del elemento + (estado de oxidación en romanos). Si el elemento tiene un solo estado de oxidación, no se pone.
+    \begin{enumerate}[label=\numberballgreen]
+        \item \negrita{Nombrar}: calcula el estado de oxidación del elemento con la suma cero (el O es \(-2\)).
+        \item \negrita{Formular}: intercambia los estados de oxidación y simplifica.
+    \end{enumerate}
+    \ch{Fe2O3}: \(2x - 6 = 0\), \(x = +3\) \(\to\) óxido de hierro(III)
+    \ingles
+    Name of the element + (oxidation state in Roman numerals) + \negrita{oxide}. If the element has only one oxidation state, leave it out.
+    \begin{enumerate}[label=\numberballgreen]
+        \item \negrita{Naming}: work out the oxidation state of the element with the zero sum (O is \(-2\)).
+        \item \negrita{Formula}: swap the oxidation states and simplify.
+    \end{enumerate}
+    \ch{Fe2O3}: \(2x - 6 = 0\), \(x = +3\) \(\to\) iron(III) oxide
+\end{reglas}
+
+\nombran
+\esquemafig{esq-oxido-eo}
+
+\esquemafig{esq-oxido-eo-en}
+
+\ejemplos
+\begin{center}
+    \small
+    \begin{tabular}{@{}clll@{}}
+        \toprule
+        \textbf{Fórmula} & \textbf{Prefijos / \en{Prefixes}} & \textbf{Estados de oxidación} & \textbf{\en{Oxidation states}} \\
+        \midrule
+        \ch{FeO} & monóxido de hierro / \en{iron monoxide} & óxido de hierro(II) & \en{iron(II) oxide} \\[3pt]
+        \ch{Fe2O3} & trióxido de dihierro / \en{diiron trioxide} & óxido de hierro(III) & \en{iron(III) oxide} \\[3pt]
+        \ch{Cu2O} & óxido de dicobre / \en{dicopper oxide} & óxido de cobre(I) & \en{copper(I) oxide} \\[3pt]
+        \ch{PbO2} & dióxido de plomo / \en{lead dioxide} & óxido de plomo(IV) & \en{lead(IV) oxide} \\[3pt]
+        \ch{Al2O3} & trióxido de dialuminio / \en{dialuminium trioxide} & óxido de aluminio & \en{aluminium oxide} \\[3pt]
+        \ch{SO3} & trióxido de azufre / \en{sulfur trioxide} & óxido de azufre(VI) & \en{sulfur(VI) oxide} \\
+        \bottomrule
+    \end{tabular}
+\end{center}
+
+\formulan
+\ballnumber{1} : óxido de cobre(I) / \en{copper(I) oxide} \(\to\) \eo{blue}{+1}{Cu} \eo{red}{-2}{O} \(\to\) \ch{Cu2O}
+
+\ballnumber{2} : óxido de estaño(IV) / \en{tin(IV) oxide} \(\to\) \eo{blue}{+4}{Sn} \eo{red}{-2}{O} \(\to\) \ch{Sn2O4} \(\to\) \ch{SnO2}
+
+\begin{exercise}
+    \textbf{1.} Nombra con estados de oxidación, en español y en inglés / \en{Name with oxidation states, in Spanish and in English}: \textbf{a)} \ch{FeO}; \textbf{b)} \ch{Cu2O}; \textbf{c)} \ch{SnO2}; \textbf{d)} \ch{MgO}; \textbf{e)} \ch{Cr2O3}; \textbf{f)} \ch{SO2}; \textbf{g)} \ch{N2O5}; \textbf{h)} \ch{Ag2O}.\\
+    \textbf{2.} Formula / \en{Write the formula}: \textbf{a)} óxido de hierro(III); \textbf{b)} \en{lead(II) oxide}; \textbf{c)} óxido de cobalto(II); \textbf{d)} \en{nickel(III) oxide}; \textbf{e)} óxido de estaño(II); \textbf{f)} \en{manganese(IV) oxide}; \textbf{g)} óxido de potasio; \textbf{h)} \en{gold(III) oxide}.
+    \begin{solu}
+        \textcolor{blue}{Suma cero con el O a \(-2\); si el elemento solo tiene un estado de oxidación, no se pone.}\\
+        \textbf{1. a)} \textcolor{red}{óxido de hierro(II)} · \textcolor{red}{\en{iron(II) oxide}}; \textbf{b)} \textcolor{red}{óxido de cobre(I)} · \textcolor{red}{\en{copper(I) oxide}}; \textbf{c)} \textcolor{red}{óxido de estaño(IV)} · \textcolor{red}{\en{tin(IV) oxide}}; \textbf{d)} \textcolor{red}{óxido de magnesio} · \textcolor{red}{\en{magnesium oxide}}; \textbf{e)} \textcolor{red}{óxido de cromo(III)} · \textcolor{red}{\en{chromium(III) oxide}}; \textbf{f)} \textcolor{red}{óxido de azufre(IV)} · \textcolor{red}{\en{sulfur(IV) oxide}}; \textbf{g)} \textcolor{red}{óxido de nitrógeno(V)} · \textcolor{red}{\en{nitrogen(V) oxide}}; \textbf{h)} \textcolor{red}{óxido de plata} · \textcolor{red}{\en{silver oxide}}\\
+        \textbf{2. a)} \textcolor{red}{\ch{Fe2O3}}; \textbf{b)} \ch{Pb2O2} \(\to\) \textcolor{red}{\ch{PbO}}; \textbf{c)} \textcolor{red}{\ch{CoO}}; \textbf{d)} \textcolor{red}{\ch{Ni2O3}}; \textbf{e)} \textcolor{red}{\ch{SnO}}; \textbf{f)} \ch{Mn2O4} \(\to\) \textcolor{red}{\ch{MnO2}}; \textbf{g)} \textcolor{red}{\ch{K2O}}; \textbf{h)} \textcolor{red}{\ch{Au2O3}}
+    \end{solu}
+\end{exercise}
+
+%=====================================================================
+% [CURRÍCULO 7] Saberes: B.4 Principales compuestos químicos; B.5 Nomenclatura IUPAC
+%              Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\section{Peróxidos / \en{Peroxides}}
+%=====================================================================
+
+Los peróxidos se parecen a los óxidos, pero en ellos los dos oxígenos están unidos formando el grupo \ch{O2^2-} (ion peróxido), en el que cada oxígeno tiene estado de oxidación \(-1\). Los forman sobre todo los metales de los grupos 1 y 2, y el hidrógeno (\ch{H2O2}, el agua oxigenada).
+
+\begin{reglas}
+    \negrita{Peróxido}: metal + grupo \ch{O2}. Ese \ch{O2} \negrita{nunca se simplifica}.
+    \begin{enumerate}[label=\numberballgreen]
+        \item Grupo 1 (+1): \ch{M2O2}. \ch{Na2O2} peróxido de sodio.
+        \item Grupo 2 (+2): \ch{MO2}. \ch{CaO2} peróxido de calcio.
+        \item Nombre: \negrita{peróxido de} + nombre del metal (con romanos si tiene varios estados de oxidación).
+    \end{enumerate}
+    \ingles
+    \negrita{Peroxide}: metal + \ch{O2} group. That \ch{O2} is \negrita{never simplified}.
+    \begin{enumerate}[label=\numberballgreen]
+        \item Group 1 (+1): \ch{M2O2}. \ch{Na2O2} sodium peroxide.
+        \item Group 2 (+2): \ch{MO2}. \ch{CaO2} calcium peroxide.
+        \item Name: name of the metal + \negrita{peroxide} (with Roman numerals if it has several oxidation states).
+    \end{enumerate}
+\end{reglas}
+
+\esquemafig{esq-peroxido}
+
+\esquemafig{esq-peroxido-en}
+
+\ejemplos
+\begin{center}
+    \small
+    \begin{tabular}{@{}clll@{}}
+        \toprule
+        \textbf{Fórmula} & \textbf{Nombre} & \textbf{\en{Name}} & \textbf{Prefijos / \en{Prefixes}} \\
+        \midrule
+        \ch{H2O2} & peróxido de hidrógeno (agua oxigenada) & \en{hydrogen peroxide} & dióxido de dihidrógeno \\[3pt]
+        \ch{Na2O2} & peróxido de sodio & \en{sodium peroxide} & dióxido de disodio \\[3pt]
+        \ch{K2O2} & peróxido de potasio & \en{potassium peroxide} & dióxido de dipotasio \\[3pt]
+        \ch{BaO2} & peróxido de bario & \en{barium peroxide} & dióxido de bario \\
+        \bottomrule
+    \end{tabular}
+\end{center}
+
+\formulan
+peróxido de litio / \en{lithium peroxide}: Li es del grupo 1 \(\to\) \ch{Li2O2} (¡sin simplificar!) \quad peróxido de berilio / \en{beryllium peroxide}: Be es del grupo 2 \(\to\) \ch{BeO2}
+
+\begin{marker}
+    \negrita{¿Óxido o peróxido? / \en{Oxide or peroxide?}} Calcula el estado de oxidación del metal suponiendo que el O es \(-2\). Si sale un valor \negrita{imposible} para ese metal, es un peróxido. \ch{CaO2}: \(x - 4 = 0 \to x = +4\), pero el calcio solo puede ser +2 \(\to\) \negrita{peróxido}. \ch{CO2}: el carbono sí puede ser +4 \(\to\) óxido.
+\end{marker}
+
+\begin{exercise}
+    \textbf{1.} Nombra en español y en inglés / \en{Name in Spanish and in English}: \textbf{a)} \ch{K2O2}; \textbf{b)} \ch{MgO2}; \textbf{c)} \ch{Li2O2}; \textbf{d)} \ch{SrO2}; \textbf{e)} \ch{H2O2}.\\
+    \textbf{2.} Formula / \en{Write the formula}: \textbf{a)} peróxido de sodio; \textbf{b)} \en{calcium peroxide}; \textbf{c)} peróxido de bario; \textbf{d)} \en{caesium peroxide}; \textbf{e)} peróxido de cinc.\\
+    \textbf{3.} ¿Óxido o peróxido? / \en{Oxide or peroxide?} \textbf{a)} \ch{Na2O}; \textbf{b)} \ch{BaO2}; \textbf{c)} \ch{CaO}; \textbf{d)} \ch{Li2O2}; \textbf{e)} \ch{SnO2}.
+    \begin{solu}
+        \textbf{1. a)} \textcolor{red}{peróxido de potasio} · \textcolor{red}{\en{potassium peroxide}}; \textbf{b)} \textcolor{red}{peróxido de magnesio} · \textcolor{red}{\en{magnesium peroxide}}; \textbf{c)} \textcolor{red}{peróxido de litio} · \textcolor{red}{\en{lithium peroxide}}; \textbf{d)} \textcolor{red}{peróxido de estroncio} · \textcolor{red}{\en{strontium peroxide}}; \textbf{e)} \textcolor{red}{peróxido de hidrógeno} · \textcolor{red}{\en{hydrogen peroxide}}\\
+        \textbf{2. a)} \textcolor{red}{\ch{Na2O2}}; \textbf{b)} \textcolor{red}{\ch{CaO2}}; \textbf{c)} \textcolor{red}{\ch{BaO2}}; \textbf{d)} \textcolor{red}{\ch{Cs2O2}}; \textbf{e)} \textcolor{red}{\ch{ZnO2}} (el Zn es +2)\\
+        \textbf{3.} \textcolor{blue}{Se supone el O a \(-2\) y se mira si el estado del metal es posible.} \textbf{a)} Na +1: \textcolor{red}{óxido}; \textbf{b)} Ba +4, imposible: \textcolor{red}{peróxido}; \textbf{c)} Ca +2: \textcolor{red}{óxido}; \textbf{d)} Li +2, imposible: \textcolor{red}{peróxido}; \textbf{e)} Sn +4, posible: \textcolor{red}{óxido} (óxido de estaño(IV))
+    \end{solu}
+\end{exercise}
+
+%=====================================================================
+% [CURRÍCULO 8] Saberes: B.4 Principales compuestos químicos; B.5 Nomenclatura IUPAC
+%              Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\section{Hidruros: metal + hidrógeno / \en{Hydrides: metal + hydrogen}}
+%=====================================================================
+
+% [CURRÍCULO 8.1] Saberes: B.4 Principales compuestos químicos; B.5 Nomenclatura IUPAC
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Hidruros con prefijos / \en{Hydrides with prefixes}}
+
+
+\begin{reglas}
+    \negrita{Hidruro}: compuesto de un \negrita{metal} y \negrita{hidrógeno}. El hidrógeno se escribe a la \negrita{derecha}.
+    \begin{enumerate}[label=\numberballgreen]
+        \item Prefijo del nº de hidrógenos + \negrita{hidruro}.
+        \item \negrita{de} + nombre del metal (sin prefijo: siempre hay un solo átomo).
+    \end{enumerate}
+    \ch{CoH3}: \negrita{tri}hidruro de cobalto
+    \ingles
+    \negrita{Hydride}: a compound of a \negrita{metal} and \negrita{hydrogen}. Hydrogen is written on the \negrita{right}.
+    \begin{enumerate}[label=\numberballgreen]
+        \item Name of the metal (no prefix: there is always one atom).
+        \item Prefix for the number of hydrogens + \negrita{hydride}.
+    \end{enumerate}
+    \ch{CoH3}: cobalt \negrita{tri}hydride
+\end{reglas}
+
+\nombran
+\esquemafig{esq-hidruro-pref}
+
+\esquemafig{esq-hidruro-pref-en}
+
+\ejemplos
+\begin{center}
+    \begin{tabular}{@{}cll@{}}
+        \toprule
+        \textbf{Fórmula} & \textbf{Nombre} & \textbf{\en{Name}} \\
+        \midrule
+        \ch{NaH} & hidruro de sodio & \en{sodium hydride} \\[3pt]
+        \ch{CaH2} & dihidruro de calcio & \en{calcium dihydride} \\[3pt]
+        \ch{AlH3} & trihidruro de aluminio & \en{aluminium trihydride} \\
+        \bottomrule
+    \end{tabular}
+\end{center}
+
+\formulan
+\ballnumber{1} : dihidruro de hierro / \en{iron dihydride} \(\to\) 1 Fe y 2 H \(\to\) \ch{FeH2} \quad \ballnumber{2} : hidruro de litio / \en{lithium hydride} \(\to\) \ch{LiH}
+
+\begin{exercise}
+    \textbf{1.} Nombra en español y en inglés / \en{Name in Spanish and in English}: \textbf{a)} \ch{KH}; \textbf{b)} \ch{MgH2}; \textbf{c)} \ch{FeH3}; \textbf{d)} \ch{PbH4}; \textbf{e)} \ch{CuH}.\\
+    \textbf{2.} Formula / \en{Write the formula}: \textbf{a)} hidruro de sodio; \textbf{b)} \en{barium dihydride}; \textbf{c)} trihidruro de cobalto; \textbf{d)} \en{tin tetrahydride}.
+    \begin{solu}
+        \textbf{1. a)} \textcolor{red}{hidruro de potasio} · \textcolor{red}{\en{potassium hydride}}; \textbf{b)} \textcolor{red}{dihidruro de magnesio} · \textcolor{red}{\en{magnesium dihydride}}; \textbf{c)} \textcolor{red}{trihidruro de hierro} · \textcolor{red}{\en{iron trihydride}}; \textbf{d)} \textcolor{red}{tetrahidruro de plomo} · \textcolor{red}{\en{lead tetrahydride}}; \textbf{e)} \textcolor{red}{hidruro de cobre} · \textcolor{red}{\en{copper hydride}}\\
+        \textbf{2. a)} \textcolor{red}{\ch{NaH}}; \textbf{b)} \textcolor{red}{\ch{BaH2}}; \textbf{c)} \textcolor{red}{\ch{CoH3}}; \textbf{d)} \textcolor{red}{\ch{SnH4}}
+    \end{solu}
+\end{exercise}
+
+
+% [CURRÍCULO 8.2] Saberes: B.4 Principales compuestos químicos; B.5 Nomenclatura IUPAC
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Hidruros con estados de oxidación / \en{Hydrides with oxidation states}}
+
+En los hidruros metálicos el hidrógeno tiene estado de oxidación \(-1\), así que el \negrita{número de hidrógenos es el estado de oxidación del metal}.
+
+\begin{reglas}
+    \negrita{hidruro de} + nombre del metal + (estado de oxidación en romanos, si tiene varios).\\
+    \ch{FeH3}: 3 H \(\to\) Fe +3 \(\to\) hidruro de hierro(III)
+    \ingles
+    Name of the metal + (oxidation state in Roman numerals, if it has several) + \negrita{hydride}.\\
+    \ch{FeH3}: 3 H \(\to\) Fe +3 \(\to\) iron(III) hydride
+\end{reglas}
+
+\esquemafig{esq-hidruro-eo}
+
+\esquemafig{esq-hidruro-eo-en}
+
+\ejemplos
+\ballnumber{1} : \ch{CuH}: hidruro de cobre(I) / \en{copper(I) hydride} \quad \ballnumber{2} : \ch{PbH4}: hidruro de plomo(IV) / \en{lead(IV) hydride} \quad \ballnumber{3} : \ch{NaH}: hidruro de sodio / \en{sodium hydride}
+
+\formulan
+hidruro de cobalto(II) / \en{cobalt(II) hydride} \(\to\) \eo{blue}{+2}{Co} \eo{red}{-1}{H} \(\to\) \ch{CoH2}
+
+\begin{exercise}
+    \textbf{1.} Nombra con estados de oxidación, en español y en inglés / \en{Name with oxidation states, in Spanish and in English}: \textbf{a)} \ch{CoH2}; \textbf{b)} \ch{SnH4}; \textbf{c)} \ch{KH}; \textbf{d)} \ch{CuH2}; \textbf{e)} \ch{NiH3}; \textbf{f)} \ch{CaH2}.\\
+    \textbf{2.} Formula / \en{Write the formula}: \textbf{a)} hidruro de plomo(II); \textbf{b)} \en{gold(III) hydride}; \textbf{c)} hidruro de manganeso(II); \textbf{d)} \en{chromium(III) hydride}; \textbf{e)} hidruro de litio; \textbf{f)} \en{platinum(IV) hydride}.
+    \begin{solu}
+        \textcolor{blue}{El número de hidrógenos es el estado de oxidación del metal.}\\
+        \textbf{1. a)} \textcolor{red}{hidruro de cobalto(II)} · \textcolor{red}{\en{cobalt(II) hydride}}; \textbf{b)} \textcolor{red}{hidruro de estaño(IV)} · \textcolor{red}{\en{tin(IV) hydride}}; \textbf{c)} \textcolor{red}{hidruro de potasio} · \textcolor{red}{\en{potassium hydride}}; \textbf{d)} \textcolor{red}{hidruro de cobre(II)} · \textcolor{red}{\en{copper(II) hydride}}; \textbf{e)} \textcolor{red}{hidruro de níquel(III)} · \textcolor{red}{\en{nickel(III) hydride}}; \textbf{f)} \textcolor{red}{hidruro de calcio} · \textcolor{red}{\en{calcium hydride}}\\
+        \textbf{2. a)} \textcolor{red}{\ch{PbH2}}; \textbf{b)} \textcolor{red}{\ch{AuH3}}; \textbf{c)} \textcolor{red}{\ch{MnH2}}; \textbf{d)} \textcolor{red}{\ch{CrH3}}; \textbf{e)} \textcolor{red}{\ch{LiH}}; \textbf{f)} \textcolor{red}{\ch{PtH4}}
+    \end{solu}
+\end{exercise}
+
+%=====================================================================
+% [CURRÍCULO 9] Saberes: B.4 Principales compuestos químicos; B.5 Nomenclatura IUPAC
+%              Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\section{Hidrógeno + no metal / \en{Hydrogen + non-metal}}
+%=====================================================================
+
+% [CURRÍCULO 9.1] Saberes: B.4 Principales compuestos químicos; B.5 Nomenclatura IUPAC
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Con los grupos 16 (S, Se, Te) y 17 (F, Cl, Br, I): el hidrógeno va a la izquierda}
+
+\begin{reglas}
+    Con estos no metales el hidrógeno se escribe a la \negrita{izquierda}.
+    \begin{enumerate}[label=\numberballgreen]
+        \item Raíz del no metal + \negrita{-uro}.
+        \item \negrita{de} + prefijo del nº de hidrógenos + \negrita{hidrógeno}.
+    \end{enumerate}
+    \ch{H2S}: sulfuro de \negrita{di}hidrógeno
+    \ingles
+    With these non-metals hydrogen is written on the \negrita{left}.
+    \begin{enumerate}[label=\numberballgreen]
+        \item Prefix for the number of hydrogens + \negrita{hydrogen}.
+        \item Root of the non-metal + \negrita{-ide}.
+    \end{enumerate}
+    \ch{H2S}: \negrita{di}hydrogen sulfide
+\end{reglas}
+
+\esquemafig{esq-hidrogeno-nm}
+
+\esquemafig{esq-hidrogeno-nm-en}
+
+\ejemplos
+\ballnumber{1} : \ch{HF}: fluoruro de hidrógeno / \en{hydrogen fluoride} \quad \ballnumber{2} : \ch{HCl}: cloruro de hidrógeno / \en{hydrogen chloride} \quad \ballnumber{3} : \ch{H2S}: sulfuro de dihidrógeno / \en{dihydrogen sulfide}
+
+\begin{marker}
+    \negrita{¿Y el «ácido clorhídrico» / \en{hydrochloric acid}?} Es el nombre tradicional de la mezcla de cloruro de hidrógeno (\ch{HCl}) con agua. No es un nombre de la IUPAC: el compuesto \ch{HCl} se llama siempre \negrita{cloruro de hidrógeno} / \en{\negrita{hydrogen chloride}}.
+\end{marker}
+
+% [CURRÍCULO 9.2] Saberes: B.4 Principales compuestos químicos; B.5 Nomenclatura IUPAC
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Tres nombres especiales: agua, amoniaco y metano / \en{water, ammonia and methane}}
+
+Algunas sustancias muy conocidas tienen un \negrita{nombre propio} que la IUPAC acepta. Hay que aprenderlos de memoria, en los dos idiomas:
+
+\begin{center}
+    \begin{tabular}{@{}cccl@{}}
+        \toprule
+        \textbf{Fórmula} & \textbf{Nombre especial} & \textbf{\en{Special name}} & \textbf{Con prefijos / \en{With prefixes}} \\
+        \midrule
+        \ch{H2O} & \negrita{agua} & \en{\negrita{water}} & --- \\[3pt]
+        \ch{NH3} & \negrita{amoniaco} & \en{\negrita{ammonia}} & trihidruro de nitrógeno / \en{nitrogen trihydride} \\[3pt]
+        \ch{CH4} & \negrita{metano} & \en{\negrita{methane}} & tetrahidruro de carbono / \en{carbon tetrahydride} \\
+        \bottomrule
+    \end{tabular}
+\end{center}
+
+Fíjate: con el N y el C el hidrógeno va a la \negrita{derecha} (\ch{NH3}, \ch{CH4}).
+
+\begin{exercise}
+    \textbf{1.} Nombra en español y en inglés / \en{Name in Spanish and in English}: \textbf{a)} \ch{HBr}; \textbf{b)} \ch{HI}; \textbf{c)} \ch{H2S}; \textbf{d)} \ch{H2O}; \textbf{e)} \ch{NH3}; \textbf{f)} \ch{CH4}.\\
+    \textbf{2.} Formula / \en{Write the formula}: \textbf{a)} cloruro de hidrógeno; \textbf{b)} \en{hydrogen fluoride}; \textbf{c)} sulfuro de dihidrógeno; \textbf{d)} \en{ammonia}; \textbf{e)} metano; \textbf{f)} \en{water}.
+    \begin{solu}
+        \textbf{1. a)} \textcolor{red}{bromuro de hidrógeno} · \textcolor{red}{\en{hydrogen bromide}}; \textbf{b)} \textcolor{red}{yoduro de hidrógeno} · \textcolor{red}{\en{hydrogen iodide}}; \textbf{c)} \textcolor{red}{sulfuro de dihidrógeno} · \textcolor{red}{\en{dihydrogen sulfide}}; \textbf{d)} \textcolor{red}{agua} · \textcolor{red}{\en{water}}; \textbf{e)} \textcolor{red}{amoniaco} · \textcolor{red}{\en{ammonia}}; \textbf{f)} \textcolor{red}{metano} · \textcolor{red}{\en{methane}}\\
+        \textbf{2. a)} \textcolor{red}{\ch{HCl}}; \textbf{b)} \textcolor{red}{\ch{HF}}; \textbf{c)} \textcolor{red}{\ch{H2S}}; \textbf{d)} \textcolor{red}{\ch{NH3}}; \textbf{e)} \textcolor{red}{\ch{CH4}}; \textbf{f)} \textcolor{red}{\ch{H2O}}
+    \end{solu}
+\end{exercise}
+
+
+% [CURRÍCULO 9.3] Saberes: B.4 Principales compuestos químicos; B.5 Nomenclatura IUPAC
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Estados de oxidación y disoluciones en agua / \en{Oxidation states and solutions in water}}
+
+Con los no metales, el hidrógeno tiene estado de oxidación \negrita{+1} y el no metal usa su estado negativo (grupo \(-\) 18). Como cada uno tiene un solo estado de oxidación, \negrita{no se ponen romanos}: \ch{H2S} es sulfuro de hidrógeno (o de dihidrógeno).
+
+\begin{reglas}
+    \begin{itemize}
+        \item Grupos 16 y 17: el H va a la \negrita{izquierda}. \ch{HCl}, \ch{H2S}.
+        \item Grupos 13, 14 y 15: el H va a la \negrita{derecha} y se nombran como hidruros: \ch{PH3} trihidruro de fósforo (salvo \ch{NH3} amoniaco y \ch{CH4} metano).
+        \item \negrita{Disueltos en agua} se añade \negrita{(ac)}: \ch{HCl(ac)}. El nombre \negrita{no cambia}.
+    \end{itemize}
+    \ingles
+    \begin{itemize}
+        \item Groups 16 and 17: H goes on the \negrita{left}. \ch{HCl}, \ch{H2S}.
+        \item Groups 13, 14 and 15: H goes on the \negrita{right} and they are named as hydrides: \ch{PH3} phosphorus trihydride (except \ch{NH3} ammonia and \ch{CH4} methane).
+        \item \negrita{Dissolved in water}, add \negrita{(aq)}: \ch{HCl(aq)}. The name \negrita{does not change}.
+    \end{itemize}
+\end{reglas}
+
+\begin{exercise}
+    \textbf{1.} Indica el estado de oxidación de cada elemento / \en{Give the oxidation state of each element}: \textbf{a)} \ch{HBr}; \textbf{b)} \ch{H2S}; \textbf{c)} \ch{NH3}; \textbf{d)} \ch{CH4}; \textbf{e)} \ch{H2O}; \textbf{f)} \ch{NaH}.\\
+    \textbf{2.} Nombra en español y en inglés / \en{Name in Spanish and in English}: \textbf{a)} \ch{HI(ac)}; \textbf{b)} \ch{H2Se}; \textbf{c)} \ch{SiH4}; \textbf{d)} \ch{HF}.
+    \begin{solu}
+        \textbf{1.} \textcolor{blue}{Con no metales el H es +1; con metales, \(-1\).} \textbf{a)} \textcolor{red}{H +1, Br \(-1\)}; \textbf{b)} \textcolor{red}{H +1, S \(-2\)}; \textbf{c)} \textcolor{red}{N \(-3\), H +1}; \textbf{d)} \textcolor{red}{C \(-4\), H +1}; \textbf{e)} \textcolor{red}{H +1, O \(-2\)}; \textbf{f)} \textcolor{red}{Na +1, H \(-1\)}\\
+        \textbf{2. a)} \textcolor{red}{yoduro de hidrógeno (disuelto en agua)} · \textcolor{red}{\en{hydrogen iodide (in water)}}; \textbf{b)} \textcolor{red}{seleniuro de dihidrógeno} · \textcolor{red}{\en{dihydrogen selenide}}; \textbf{c)} \textcolor{red}{tetrahidruro de silicio} · \textcolor{red}{\en{silicon tetrahydride}}; \textbf{d)} \textcolor{red}{fluoruro de hidrógeno} · \textcolor{red}{\en{hydrogen fluoride}}
+    \end{solu}
+\end{exercise}
+
+%=====================================================================
+% [CURRÍCULO 10] Saberes: B.4 Principales compuestos químicos; B.5 Nomenclatura IUPAC
+%              Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\section{Sales binarias / \en{Binary salts}}
+%=====================================================================
+
+% [CURRÍCULO 10.1] Saberes: B.4 Principales compuestos químicos; B.5 Nomenclatura IUPAC
+%                 Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Sales binarias con prefijos / \en{Binary salts with prefixes}}
+
+
+\begin{reglas}
+    \negrita{Sal binaria}: dos elementos; el de la \negrita{derecha} es un no metal (pero no el O ni el H). Hay \negrita{dos tipos}, según el elemento de la izquierda:
+    \begin{itemize}
+        \item[\textbf{A}] \negrita{metal + no metal}: \ch{NaCl}, \ch{CaF2}, \ch{Al2S3}.
+        \item[\textbf{B}] \negrita{no metal + no metal}: los \negrita{dos} elementos son no metales; a la derecha va el que está más a la derecha en la secuencia. \ch{PCl3}, \ch{CCl4}, \ch{SF6}.
+    \end{itemize}
+    Los dos tipos se nombran igual:
+    \begin{enumerate}[label=\numberballgreen]
+        \item Prefijo + raíz del no metal de la derecha + \negrita{-uro}.
+        \item \negrita{de}.
+        \item Prefijo + nombre del elemento de la izquierda.
+    \end{enumerate}
+    \ch{Ca3P2}: \negrita{di}fosfuro de \negrita{tri}calcio
+    \ingles
+    \negrita{Binary salt}: two elements; the one on the \negrita{right} is a non-metal (but not O or H). There are \negrita{two types}, depending on the element on the left:
+    \begin{itemize}
+        \item[\textbf{A}] \negrita{metal + non-metal}: \ch{NaCl}, \ch{CaF2}, \ch{Al2S3}.
+        \item[\textbf{B}] \negrita{non-metal + non-metal}: \negrita{both} elements are non-metals; the one further to the right in the sequence goes on the right. \ch{PCl3}, \ch{CCl4}, \ch{SF6}.
+    \end{itemize}
+    Both types are named in the same way:
+    \begin{enumerate}[label=\numberballgreen]
+        \item Prefix + name of the element on the left.
+        \item Prefix + root of the non-metal on the right + \negrita{-ide}.
+    \end{enumerate}
+    \ch{Ca3P2}: \negrita{tri}calcium \negrita{di}phosphide
+\end{reglas}
+
+\begin{marker}
+    \negrita{Dos tipos de sales binarias / \en{Two types of binary salts}}: \textbf{A)} \negrita{metal + no metal} (\ch{KBr} bromuro de potasio / \en{potassium bromide}); \textbf{B)} \negrita{no metal + no metal}, los dos elementos son no metales (\ch{NCl3} tricloruro de nitrógeno / \en{nitrogen trichloride}). Para saber de qué tipo es, mira en la tabla periódica si el elemento de la izquierda es un metal o un no metal.
+\end{marker}
+
+\nombran
+\esquemafig{esq-sal-pref}
+
+\esquemafig{esq-sal-pref-en}
+
+\ejemplos
+\begin{center}
+    \begin{tabular}{@{}cll@{}}
+        \toprule
+        \textbf{Fórmula} & \textbf{Nombre} & \textbf{\en{Name}} \\
+        \midrule
+        \multicolumn{3}{@{}l}{\textbf{A}\quad\textit{Metal + no metal / Metal + non-metal}} \\[3pt]
+        \ch{NaCl} & cloruro de sodio & \en{sodium chloride} \\[3pt]
+        \ch{CaF2} & difluoruro de calcio & \en{calcium difluoride} \\[3pt]
+        \ch{FeS} & monosulfuro de hierro & \en{iron monosulfide} \\[3pt]
+        \ch{Al2S3} & trisulfuro de dialuminio & \en{dialuminium trisulfide} \\[3pt]
+        \multicolumn{3}{@{}l}{\textbf{B}\quad\textit{No metal + no metal / Non-metal + non-metal}} \\[3pt]
+        \ch{PCl3} & tricloruro de fósforo & \en{phosphorus trichloride} \\[3pt]
+        \ch{CCl4} & tetracloruro de carbono & \en{carbon tetrachloride} \\[3pt]
+        \ch{SF6} & hexafluoruro de azufre & \en{sulfur hexafluoride} \\[3pt]
+        \ch{CS2} & disulfuro de carbono & \en{carbon disulfide} \\
+        \bottomrule
+    \end{tabular}
+\end{center}
+
+\formulan
+\ballnumber{1} : difosfuro de tricalcio / \en{tricalcium diphosphide} \(\to\) 3 Ca y 2 P \(\to\) \ch{Ca3P2} \quad \ballnumber{2} : pentacloruro de fósforo / \en{phosphorus pentachloride} \(\to\) \ch{PCl5}
+
+\begin{exercise}
+    \textbf{1.} Nombra en español y en inglés / \en{Name in Spanish and in English}: \textbf{a)} \ch{KCl}; \textbf{b)} \ch{MgBr2}; \textbf{c)} \ch{Na2S}; \textbf{d)} \ch{AgI}; \textbf{e)} \ch{FeCl3}; \textbf{f)} \ch{NCl3}; \textbf{g)} \ch{PBr5}.\\
+    \textbf{2.} Formula / \en{Write the formula}: \textbf{a)} bromuro de sodio; \textbf{b)} \en{zinc dichloride}; \textbf{c)} sulfuro de dipotasio; \textbf{d)} \en{trilithium nitride}; \textbf{e)} tetrafluoruro de silicio; \textbf{f)} \en{boron trifluoride}.
+    \begin{solu}
+        \textbf{1. a)} \textcolor{red}{cloruro de potasio} · \textcolor{red}{\en{potassium chloride}}; \textbf{b)} \textcolor{red}{dibromuro de magnesio} · \textcolor{red}{\en{magnesium dibromide}}; \textbf{c)} \textcolor{red}{sulfuro de disodio} · \textcolor{red}{\en{disodium sulfide}}; \textbf{d)} \textcolor{red}{yoduro de plata} · \textcolor{red}{\en{silver iodide}}; \textbf{e)} \textcolor{red}{tricloruro de hierro} · \textcolor{red}{\en{iron trichloride}}; \textbf{f)} \textcolor{red}{tricloruro de nitrógeno} · \textcolor{red}{\en{nitrogen trichloride}}; \textbf{g)} \textcolor{red}{pentabromuro de fósforo} · \textcolor{red}{\en{phosphorus pentabromide}}\\
+        \textbf{2. a)} \textcolor{red}{\ch{NaBr}}; \textbf{b)} \textcolor{red}{\ch{ZnCl2}}; \textbf{c)} \textcolor{red}{\ch{K2S}}; \textbf{d)} \textcolor{red}{\ch{Li3N}}; \textbf{e)} \textcolor{red}{\ch{SiF4}}; \textbf{f)} \textcolor{red}{\ch{BF3}}
+    \end{solu}
+\end{exercise}
+
+
+% [CURRÍCULO 10.2] Saberes: B.4 Principales compuestos químicos; B.5 Nomenclatura IUPAC
+%                 Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Sales binarias con estados de oxidación / \en{Binary salts with oxidation states}}
+
+En las sales de tipo \textbf{A} (metal + no metal), el no metal usa su estado de oxidación \negrita{negativo}: F, Cl, Br, I \(-1\); S, Se, Te \(-2\); N, P \(-3\); C \(-4\). En las de tipo \textbf{B} (no metal + no metal) usaremos siempre los \negrita{prefijos}.
+
+\begin{reglas}
+    Raíz del no metal + \negrita{-uro} + \negrita{de} + metal + (estado de oxidación en romanos, si tiene varios).\\
+    \ch{PbS2}: \(x + 2 \cdot (-2) = 0\), \(x = +4\) \(\to\) sulfuro de plomo(IV)
+    \ingles
+    Metal + (oxidation state in Roman numerals, if it has several) + root of the non-metal + \negrita{-ide}.\\
+    \ch{PbS2}: \(x + 2 \cdot (-2) = 0\), \(x = +4\) \(\to\) lead(IV) sulfide
+\end{reglas}
+
+\esquemafig{esq-sal-eo}
+
+\esquemafig{esq-sal-eo-en}
+
+\ejemplos
+\begin{center}
+    \small
+    \begin{tabular}{@{}clll@{}}
+        \toprule
+        \textbf{Fórmula} & \textbf{Prefijos / \en{Prefixes}} & \textbf{Estados de oxidación} & \textbf{\en{Oxidation states}} \\
+        \midrule
+        \ch{FeCl2} & dicloruro de hierro / \en{iron dichloride} & cloruro de hierro(II) & \en{iron(II) chloride} \\[3pt]
+        \ch{FeCl3} & tricloruro de hierro / \en{iron trichloride} & cloruro de hierro(III) & \en{iron(III) chloride} \\[3pt]
+        \ch{CuBr} & bromuro de cobre / \en{copper bromide} & bromuro de cobre(I) & \en{copper(I) bromide} \\[3pt]
+        \ch{NaCl} & cloruro de sodio / \en{sodium chloride} & cloruro de sodio & \en{sodium chloride} \\[3pt]
+        \ch{Al2S3} & trisulfuro de dialuminio / \en{dialuminium trisulfide} & sulfuro de aluminio & \en{aluminium sulfide} \\
+        \bottomrule
+    \end{tabular}
+\end{center}
+
+\formulan
+sulfuro de hierro(III) / \en{iron(III) sulfide} \(\to\) \eo{blue}{+3}{Fe} \eo{red}{-2}{S} \(\to\) \ch{Fe2S3} \quad sulfuro de estaño(IV) / \en{tin(IV) sulfide} \(\to\) \ch{Sn2S4} \(\to\) \ch{SnS2}
+
+\begin{exercise}
+    \textbf{1.} Nombra con estados de oxidación, en español y en inglés / \en{Name with oxidation states, in Spanish and in English}: \textbf{a)} \ch{CuCl}; \textbf{b)} \ch{FeS}; \textbf{c)} \ch{CoBr3}; \textbf{d)} \ch{SnI4}; \textbf{e)} \ch{KF}; \textbf{f)} \ch{Ni2S3}; \textbf{g)} \ch{HgCl2}; \textbf{h)} \ch{CaS}.\\
+    \textbf{2.} Formula / \en{Write the formula}: \textbf{a)} bromuro de hierro(III); \textbf{b)} \en{copper(II) sulfide}; \textbf{c)} cloruro de plomo(II); \textbf{d)} \en{tin(II) fluoride}; \textbf{e)} sulfuro de plomo(IV); \textbf{f)} \en{gold(I) chloride}; \textbf{g)} nitruro de magnesio; \textbf{h)} \en{aluminium bromide}.
+    \begin{solu}
+        \textcolor{blue}{Suma cero con el no metal en su estado negativo.}\\
+        \textbf{1. a)} \textcolor{red}{cloruro de cobre(I)} · \textcolor{red}{\en{copper(I) chloride}}; \textbf{b)} \textcolor{red}{sulfuro de hierro(II)} · \textcolor{red}{\en{iron(II) sulfide}}; \textbf{c)} \textcolor{red}{bromuro de cobalto(III)} · \textcolor{red}{\en{cobalt(III) bromide}}; \textbf{d)} \textcolor{red}{yoduro de estaño(IV)} · \textcolor{red}{\en{tin(IV) iodide}}; \textbf{e)} \textcolor{red}{fluoruro de potasio} · \textcolor{red}{\en{potassium fluoride}}; \textbf{f)} \textcolor{red}{sulfuro de níquel(III)} · \textcolor{red}{\en{nickel(III) sulfide}}; \textbf{g)} \textcolor{red}{cloruro de mercurio(II)} · \textcolor{red}{\en{mercury(II) chloride}}; \textbf{h)} \textcolor{red}{sulfuro de calcio} · \textcolor{red}{\en{calcium sulfide}}\\
+        \textbf{2. a)} \textcolor{red}{\ch{FeBr3}}; \textbf{b)} \ch{Cu2S2} \(\to\) \textcolor{red}{\ch{CuS}}; \textbf{c)} \textcolor{red}{\ch{PbCl2}}; \textbf{d)} \textcolor{red}{\ch{SnF2}}; \textbf{e)} \ch{Pb2S4} \(\to\) \textcolor{red}{\ch{PbS2}}; \textbf{f)} \textcolor{red}{\ch{AuCl}}; \textbf{g)} \textcolor{red}{\ch{Mg3N2}}; \textbf{h)} \textcolor{red}{\ch{AlBr3}}
+    \end{solu}
+\end{exercise}
+
+%=====================================================================
+% [CURRÍCULO 11] Saberes: B.4 Principales compuestos químicos; B.5 Nomenclatura IUPAC
+%               Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\section{Hidróxidos / \en{Hydroxides}}
+%=====================================================================
+
+Los hidróxidos son compuestos de \negrita{tres} elementos: un metal (catión) y el ion hidróxido, \ch{OH-}. Son las bases más conocidas: el hidróxido de sodio (\ch{NaOH}, sosa cáustica) desatasca tuberías y el de calcio (\ch{Ca(OH)2}, cal apagada) se usa en la construcción.
+
+% [CURRÍCULO 11.1] Saberes: B.4 Principales compuestos químicos; B.5 Nomenclatura IUPAC
+%                 Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Hidróxidos con prefijos / \en{Hydroxides with prefixes}}
+
+\begin{reglas}
+    \negrita{Hidróxido}: un \negrita{metal} y uno o varios grupos \negrita{OH}. El grupo \ch{OH} es un bloque que no se separa.
+    \begin{enumerate}[label=\numberballgreen]
+        \item Prefijo del nº de grupos OH + \negrita{hidróxido}.
+        \item \negrita{de} + nombre del metal.
+    \end{enumerate}
+    Si hay más de un OH, va entre \negrita{paréntesis}: \ch{Ca(OH)2} \negrita{di}hidróxido de calcio
+    \ingles
+    \negrita{Hydroxide}: a \negrita{metal} and one or more \negrita{OH} groups. The \ch{OH} group is a block that is never split.
+    \begin{enumerate}[label=\numberballgreen]
+        \item Name of the metal.
+        \item Prefix for the number of OH groups + \negrita{hydroxide}.
+    \end{enumerate}
+    If there is more than one OH, use \negrita{brackets}: \ch{Ca(OH)2} calcium \negrita{di}hydroxide
+\end{reglas}
+
+\nombran
+\esquemafig{esq-hidroxido-pref}
+
+\esquemafig{esq-hidroxido-pref-en}
+
+\ejemplos
+\begin{center}
+    \begin{tabular}{@{}cll@{}}
+        \toprule
+        \textbf{Fórmula} & \textbf{Nombre} & \textbf{\en{Name}} \\
+        \midrule
+        \ch{NaOH} & hidróxido de sodio & \en{sodium hydroxide} \\[3pt]
+        \ch{Ca(OH)2} & dihidróxido de calcio & \en{calcium dihydroxide} \\[3pt]
+        \ch{Al(OH)3} & trihidróxido de aluminio & \en{aluminium trihydroxide} \\
+        \bottomrule
+    \end{tabular}
+\end{center}
+
+\formulan
+dihidróxido de hierro / \en{iron dihydroxide} \(\to\) 1 Fe y 2 OH \(\to\) \ch{Fe(OH)2}
+
+\begin{marker}
+    El paréntesis es obligatorio / \en{Brackets are compulsory}: \ch{Ca(OH)2} y no \mal{\ch{CaOH2}} ni \mal{\ch{CaO2H2}}.
+\end{marker}
+
+\begin{exercise}
+    \textbf{1.} Nombra en español y en inglés / \en{Name in Spanish and in English}: \textbf{a)} \ch{KOH}; \textbf{b)} \ch{LiOH}; \textbf{c)} \ch{Mg(OH)2}; \textbf{d)} \ch{Fe(OH)3}; \textbf{e)} \ch{Pb(OH)4}.\\
+    \textbf{2.} Formula / \en{Write the formula}: \textbf{a)} hidróxido de sodio; \textbf{b)} \en{barium dihydroxide}; \textbf{c)} dihidróxido de cinc; \textbf{d)} \en{aluminium trihydroxide}.
+    \begin{solu}
+        \textbf{1. a)} \textcolor{red}{hidróxido de potasio} · \textcolor{red}{\en{potassium hydroxide}}; \textbf{b)} \textcolor{red}{hidróxido de litio} · \textcolor{red}{\en{lithium hydroxide}}; \textbf{c)} \textcolor{red}{dihidróxido de magnesio} · \textcolor{red}{\en{magnesium dihydroxide}}; \textbf{d)} \textcolor{red}{trihidróxido de hierro} · \textcolor{red}{\en{iron trihydroxide}}; \textbf{e)} \textcolor{red}{tetrahidróxido de plomo} · \textcolor{red}{\en{lead tetrahydroxide}}\\
+        \textbf{2. a)} \textcolor{red}{\ch{NaOH}}; \textbf{b)} \textcolor{red}{\ch{Ba(OH)2}}; \textbf{c)} \textcolor{red}{\ch{Zn(OH)2}}; \textbf{d)} \textcolor{red}{\ch{Al(OH)3}}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    \textbf{1.} \textbf{a)} ¿De qué tipo es el compuesto \ch{KOH}? / \en{What type of compound is} \ch{KOH}? \textbf{b)} Nombra en español y en inglés / \en{Name in Spanish and in English}: \ch{Cu(OH)2}.\\
+    \textbf{2.} Formula / \en{Write the formula}: \en{iron trihydroxide}. \\
+    \textbf{3.} ¿Qué error hay en la fórmula \ch{CaOH2}? / \en{What is wrong with the formula} \ch{CaOH2}?
+    \begin{solu}
+        \textbf{1. a)} \textcolor{red}{hidróxido} · \textcolor{red}{\en{hydroxide}}; \textbf{b)} \textcolor{red}{dihidróxido de cobre} · \textcolor{red}{\en{copper dihydroxide}}\\
+        \textbf{2.} \textcolor{red}{\ch{Fe(OH)3}}\\
+        \textbf{3.} \textcolor{blue}{El grupo \ch{OH} no se separa: si hay más de uno, va entre paréntesis.} \textcolor{red}{\ch{Ca(OH)2}}
+    \end{solu}
+\end{exercise}
+
+
+% [CURRÍCULO 11.2] Saberes: B.4 Principales compuestos químicos; B.5 Nomenclatura IUPAC
+%                 Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Hidróxidos con estados de oxidación / \en{Hydroxides with oxidation states}}
+
+El grupo \ch{OH} tiene carga \(-1\) (ion hidróxido, \ch{OH-}), así que el \negrita{número de grupos OH es el estado de oxidación del metal}.
+
+\begin{reglas}
+    \negrita{hidróxido de} + nombre del metal + (estado de oxidación en romanos, si tiene varios).\\
+    \ch{Fe(OH)2}: 2 OH \(\to\) Fe +2 \(\to\) hidróxido de hierro(II)
+    \ingles
+    Name of the metal + (oxidation state in Roman numerals, if it has several) + \negrita{hydroxide}.\\
+    \ch{Fe(OH)2}: 2 OH \(\to\) Fe +2 \(\to\) iron(II) hydroxide
+\end{reglas}
+
+\esquemafig{esq-hidroxido-eo}
+
+\esquemafig{esq-hidroxido-eo-en}
+
+\formulan
+hidróxido de plomo(IV) / \en{lead(IV) hydroxide} \(\to\) \eo{blue}{+4}{Pb} \eo{red}{-1}{(OH)} \(\to\) \ch{Pb(OH)4} \quad hidróxido de cobre(I) / \en{copper(I) hydroxide} \(\to\) \ch{CuOH}
+
+\begin{exercise}
+    \textbf{1.} Nombra con estados de oxidación, en español y en inglés / \en{Name with oxidation states, in Spanish and in English}: \textbf{a)} \ch{Ni(OH)2}; \textbf{b)} \ch{Cu(OH)2}; \textbf{c)} \ch{Sn(OH)4}; \textbf{d)} \ch{KOH}; \textbf{e)} \ch{Co(OH)3}; \textbf{f)} \ch{Al(OH)3}.\\
+    \textbf{2.} Formula / \en{Write the formula}: \textbf{a)} hidróxido de hierro(III); \textbf{b)} \en{lead(II) hydroxide}; \textbf{c)} hidróxido de bario; \textbf{d)} \en{gold(I) hydroxide}; \textbf{e)} hidróxido de cromo(III); \textbf{f)} \en{mercury(II) hydroxide}.
+    \begin{solu}
+        \textcolor{blue}{Número de OH = estado de oxidación del metal; si hay más de uno, entre paréntesis.}\\
+        \textbf{1. a)} \textcolor{red}{hidróxido de níquel(II)} · \textcolor{red}{\en{nickel(II) hydroxide}}; \textbf{b)} \textcolor{red}{hidróxido de cobre(II)} · \textcolor{red}{\en{copper(II) hydroxide}}; \textbf{c)} \textcolor{red}{hidróxido de estaño(IV)} · \textcolor{red}{\en{tin(IV) hydroxide}}; \textbf{d)} \textcolor{red}{hidróxido de potasio} · \textcolor{red}{\en{potassium hydroxide}}; \textbf{e)} \textcolor{red}{hidróxido de cobalto(III)} · \textcolor{red}{\en{cobalt(III) hydroxide}}; \textbf{f)} \textcolor{red}{hidróxido de aluminio} · \textcolor{red}{\en{aluminium hydroxide}}\\
+        \textbf{2. a)} \textcolor{red}{\ch{Fe(OH)3}}; \textbf{b)} \textcolor{red}{\ch{Pb(OH)2}}; \textbf{c)} \textcolor{red}{\ch{Ba(OH)2}}; \textbf{d)} \textcolor{red}{\ch{AuOH}}; \textbf{e)} \textcolor{red}{\ch{Cr(OH)3}}; \textbf{f)} \textcolor{red}{\ch{Hg(OH)2}}
+    \end{solu}
+\end{exercise}
+
+%=====================================================================
+% [CURRÍCULO 12] Saberes: B.5 Nomenclatura IUPAC
+%              Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\section{Errores frecuentes / \en{Common mistakes}}
+%=====================================================================
+
+\begin{table}[H]
+    \centering
+    \caption{Errores frecuentes en español}
+    \vspace{-5pt}
+    \small
+    \begin{tabular}{@{}l L{0.32\linewidth} L{0.32\linewidth}@{}}
+        \toprule
+        \textbf{Error} & \textbf{Incorrecto} & \textbf{Correcto} \\
+        \midrule
+        Poner mono sin necesidad & \mal{monocloruro de monosodio} & cloruro de sodio \\[3pt]
+        Olvidar el -uro & \mal{cloro de sodio} & cloruro de sodio \\[3pt]
+        Simplificar la fórmula & \mal{\ch{NO2}} para el tetraóxido de dinitrógeno & \ch{N2O4} \\[3pt]
+        Cambiar el orden & \mal{\ch{Cl2O}} (\mal{óxido de dicloro}) & \ch{OCl2} (dicloruro de oxígeno) \\[3pt]
+        Confundir compuesto y mezcla & \ch{HCl}: \mal{ácido clorhídrico} & \ch{HCl}: cloruro de hidrógeno \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:u4_errores_es}
+\end{table}
+
+\begin{table}[H]
+    \centering
+    \caption{Errores frecuentes al pasar al inglés / \en{Common mistakes in English}}
+    \vspace{-5pt}
+    \begin{tabular}{@{}L{0.3\linewidth} L{0.3\linewidth} L{0.3\linewidth}@{}}
+        \toprule
+        \textbf{Error} & \textbf{\en{Wrong}} & \textbf{\en{Right}} \\
+        \midrule
+        Usar el orden del español & \mal{\en{chloride sodium}} & \en{sodium chloride} \\[3pt]
+        Traducir el «de» & \mal{\en{chloride of sodium}} & \en{sodium chloride} \\[3pt]
+        Usar la raíz española & \mal{\en{sodium clorure}}, \mal{\en{iron sulfure}} & \en{sodium chloride}, \en{iron sulfide} \\[3pt]
+        Traducir mal el elemento & \ch{PbO2}: \mal{\en{plomb dioxide}} & \en{lead dioxide} \\[3pt]
+        Poner mono al primer elemento & \mal{\en{monocarbon monoxide}} & \en{carbon monoxide} \\[3pt]
+        Escribir el óxido con «y» & \mal{\en{oxyde}} & \en{oxide} \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:u4_errores_en}
+\end{table}
+
+
+\begin{table}[H]
+    \centering
+    \caption{Errores con los estados de oxidación y los compuestos nuevos / \en{Mistakes with oxidation states and the new compounds}}
+    \vspace{-5pt}
+    \begin{tabular}{@{}L{0.3\linewidth} L{0.3\linewidth} L{0.3\linewidth}@{}}
+        \toprule
+        \textbf{Error} & \textbf{Incorrecto / \en{Wrong}} & \textbf{Correcto / \en{Right}} \\
+        \midrule
+        Escribir mal el estado de oxidación & \mal{hierro(3)}, \mal{hierro(+3)}, \mal{hierro (III)} & hierro(III) / \en{iron(III)} \\[3pt]
+        Poner romanos si solo hay un estado & \mal{óxido de sodio(I)} & óxido de sodio / \en{sodium oxide} \\[3pt]
+        «Descruzar» una fórmula simplificada & \ch{PbO2}: \mal{óxido de plomo(II)} & óxido de plomo(IV) / \en{lead(IV) oxide} \\[3pt]
+        Mezclar las dos nomenclaturas & \mal{trióxido de hierro(III)} & trióxido de dihierro u óxido de hierro(III) \\[3pt]
+        Simplificar un peróxido & \mal{\ch{NaO}} & \ch{Na2O2} \\[3pt]
+        Olvidar el paréntesis del OH & \mal{\ch{CaOH2}} & \ch{Ca(OH)2} \\[3pt]
+        Confundir hidruro e hidróxido & \ch{NaOH}: \mal{hidruro de sodio} & \ch{NaOH} hidróxido de sodio; \ch{NaH} hidruro de sodio \\[3pt]
+        En inglés, poner el estado al final & \mal{\en{oxide iron(III)}} & \en{iron(III) oxide} \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:u7_errores_eo}
+\end{table}
+
+%=====================================================================
+% [CURRÍCULO 13] Saberes: B.5 Nomenclatura IUPAC
+%               Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\section{Resumen / \en{Summary}}
+%=====================================================================
+
+\begin{table}[H]
+    \centering
+    \caption{Resumen de los compuestos de la unidad / \en{Summary of the compounds in this unit}}
+    \vspace{-5pt}
+    {\small
+    \begin{tabular}{@{}L{2.1cm} C{1.5cm} C{1.2cm} L{2.6cm} L{2.6cm} L{2.6cm}@{}}
+        \toprule
+        \textbf{Tipo / \en{Type}} & \makecell{\textbf{Fórmula} \\ \textbf{general}} & \textbf{Ejemplo} & \textbf{Prefijos} & \textbf{Estados de oxidación} & \textbf{\en{English}} \\
+        \midrule
+        Óxido / \en{oxide} & \ch{E_xO_y} & \ch{Fe2O3} & trióxido de dihierro & óxido de hierro(III) & \en{diiron trioxide} · \en{iron(III) oxide} \\[3pt]
+        Peróxido / \en{peroxide} & \ch{M2O2}, \ch{MO2} & \ch{Na2O2} & dióxido de disodio & peróxido de sodio & \en{sodium peroxide} \\[3pt]
+        Hidruro metálico / \en{metal hydride} & \ch{MH_n} & \ch{CuH2} & dihidruro de cobre & hidruro de cobre(II) & \en{copper dihydride} · \en{copper(II) hydride} \\[3pt]
+        H + no metal (grupos 16, 17) & \ch{H_nX} & \ch{H2S} & sulfuro de dihidrógeno & sulfuro de hidrógeno & \en{dihydrogen sulfide} \\[3pt]
+        Sal binaria / \en{binary salt} & \ch{M_xX_y} & \ch{FeCl3} & tricloruro de hierro & cloruro de hierro(III) & \en{iron trichloride} · \en{iron(III) chloride} \\[3pt]
+        Hidróxido / \en{hydroxide} & \ch{M(OH)_n} & \ch{Ca(OH)2} & dihidróxido de calcio & hidróxido de calcio & \en{calcium dihydroxide} · \en{calcium hydroxide} \\
+        \bottomrule
+    \end{tabular}
+    }
+    \label{tab:u7_resumen}
+\end{table}
+
+E = cualquier elemento / \en{any element}; M = metal; X = no metal / \en{non-metal}; \(n\) = estado de oxidación del metal / \en{oxidation state of the metal}.
+
+%=====================================================================
+% [CURRÍCULO 14] Saberes: B.5 Nomenclatura IUPAC
+%               Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\section{Repaso final: tablas de compuestos / \en{Final review: tables of compounds}}
+%=====================================================================
+
+Para terminar, completa las dos tablas: en cada fila falta la fórmula o alguno de los nombres (con prefijos y con estados de oxidación). La primera está en español y la segunda, en inglés. 
+
+\newpage
+\pagestyle{empty}
+
+\newgeometry{
+    top=0.75cm,
+    bottom=0.5cm,
+    left=0.5cm,
+    right=0.5cm
+}
+
+\DefTblrTemplate{contfoot-text}{normal}{Continúa en la siguiente página}
+    \SetTblrTemplate{contfoot-text}{normal}
+    \DefTblrTemplate{conthead-text}{normal}{(Continuación)}
+    \SetTblrTemplate{conthead-text}{normal}
+
+    \setcounter{numeroformula}{0}
+
+    \begin{landscape}
+
+        \begin{exercise}
+            
+                Completa la Tabla~\ref{tab:compuestos_binarios}: escribe la fórmula o los nombres que faltan (multiplicadores y estado de oxidación) de cada compuesto.
+            
+            \begin{solu}
+                \input{Soluciones_formulacion_3ESO_compuestos_binarios_ES}
+            \end{solu}
+        \end{exercise}
+        \setcounter{numeroformula}{0}
+        
+        \begin{longtable}{@{}c C{2cm} C{12cm} C{12cm}@{}}
+            \caption{Compuestos binarios}\label{tab:compuestos_binarios} \\
+            \toprule
+            \textbf{nº} & \textbf{Fórmula} & \textbf{Multiplicadores} & \textbf{Estado de Oxidación} \\
+            \midrule
+            \endfirsthead
+            \toprule
+            \textbf{nº} & \textbf{Fórmula} & \textbf{Multiplicadores} & \textbf{Estado de Oxidación} \\
+            \midrule
+            \endhead
+            \bottomrule
+            \endlastfoot
+            \multicolumn{4}{c}{\textbf{Óxidos}} \\[3pt]
+            \myorder{} & \ch{Na2O} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{Co2O3} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{CuO} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{Ag2O} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{CdO} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{NO} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{CO2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{As2O5} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{SO3} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{O5I2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{O7Br2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Óxido de dilitio & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Óxido de magnesio \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Óxido de potasio \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Óxido de estroncio \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & óxido de hierro(II) \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Dióxido de plomo & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & óxido de oro(III) \\[3pt]
+            \myorder{} & \rojo{\ch{}} & trióxido de dialuminio & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & óxido de estaño(II) \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & óxido de cinc \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & óxido de mercurio(II) \\[3pt]
+            \myorder{} & \rojo{\ch{}} & tetraóxido de dinitrógeno & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & óxido de cobalto(III) \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Pentóxido de dinitrógeno & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & óxido de bario \\[3pt]
+            \myorder{} & \rojo{\ch{}} & trióxido de azufre & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & trióxido de dicromo & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & óxido de manganeso(IV) \\[3pt]
+            \myorder{} & \rojo{\ch{}} & monóxido de dinitrógeno & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & óxido de platino(IV) \\[3pt]
+            \myorder{} & \rojo{\ch{}} & dibromuro de trioxígeno & \rojo{} \\[3pt]
+            \multicolumn{4}{c}{\textbf{Hidruros}} \\[3pt]
+            \myorder{} & \ch{NaH} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{CaH2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{CoH2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{CuH2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{AgH} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{AlH3} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{NH3} & \rojo{} &  \\[3pt]
+            \myorder{} & \ch{CdH2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{AuH3} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{MnH3} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{PtH2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & dihidruro de níquel & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & hidruro de níquel  (III) \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & hidruro de sodio \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & hidruro de calcio \\[3pt]
+            \myorder{} & \rojo{\ch{}} & dihidruro de magnesio & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & hidruro de mercurio(II) \\[3pt]
+            \myorder{} & \rojo{\ch{}} & dihidruro de hierro & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & hidruro de cinc \\[3pt]
+            \myorder{} & \rojo{\ch{}} & dihidruro de cobre & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & hidruro de plomo(IV) \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & hidruro de estaño(II) \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & hidruro de níquel(III) \\[3pt]
+            \myorder{} & \rojo{\ch{}} & trihidruro de cromo & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & hidruro de cromo(II) \\[3pt]
+            \myorder{} & \ch{PH3} &  &  \\[3pt]
+            \myorder{} & \ch{AsH3} &  &  \\[3pt]
+            \myorder{} & \ch{SbH3} &  &  \\[3pt]
+            \myorder{} & \ch{BH3} &  &  \\[3pt]
+            \myorder{} & \ch{SiH4} &  &  \\[3pt]
+            \myorder{} & \ch{CH4} &  &  \\[3pt]
+            \myorder{} & \ch{H2O} &  &  \\[3pt]
+            \myorder{} & \ch{H2S} &  &  \\[3pt]
+            \myorder{} & \ch{H2Se} &  &  \\[3pt]
+            \myorder{} & \ch{H2Te} &  &  \\[3pt]
+            \myorder{} & \ch{HF} &  &  \\[3pt]
+            \myorder{} & \ch{HCl} &  &  \\[3pt]
+            \myorder{} & \ch{HBr} &  &  \\[3pt]
+            \myorder{} & \ch{HI} &  &  \\[3pt]
+            \multicolumn{4}{c}{\textbf{Sales binarias}} \\[3pt]
+            \myorder{} & \ch{NaCl} &  & \rojo{} \\[3pt]
+            \myorder{} & \ch{MgI2} &  & \rojo{} \\[3pt]
+            \myorder{} & \ch{BeBr2} &  & \rojo{} \\[3pt]
+            \myorder{} & \ch{K2S} &  & \rojo{} \\[3pt]
+            \myorder{} & \ch{FeF2} &  & \rojo{} \\[3pt]
+            \myorder{} & \ch{PbCl4} &  & \rojo{} \\[3pt]
+            \myorder{} & \ch{Au2S3} &  & \rojo{} \\[3pt]
+            \myorder{} & \ch{SnS} &  & \rojo{} \\[3pt]
+            \myorder{} & \ch{ZnBr2} &  & \rojo{} \\[3pt]
+            \myorder{} & \ch{HgTe} &  & \rojo{} \\[3pt]
+            \myorder{} & \ch{CoI2} &  & \rojo{} \\[3pt]
+            \myorder{} & \ch{CaCl2} &  & \rojo{} \\[3pt]
+            \myorder{} & \ch{Al2S3} &  & \rojo{} \\[3pt]
+            \myorder{} & \ch{Cr2S3} &  & \rojo{} \\[3pt]
+            \myorder{} & \ch{MnBr2} &  & \rojo{} \\[3pt]
+            \myorder{} & \ch{Na2Te} &  & \rojo{} \\[3pt]
+            \myorder{} & \ch{ZnCl2} &  & \rojo{} \\[3pt]
+            \myorder{} & \ch{Ag2S} &  & \rojo{} \\[3pt]
+            \myorder{} & \ch{CI4} &  & \rojo{} \\[3pt]
+            \myorder{} & \ch{NF3} &  & \rojo{} \\[3pt]
+            \myorder{} & \ch{IBr} & \rojo{} &  \\[3pt]
+            \myorder{} & \ch{SeBr4} &  & \rojo{} \\[3pt]
+            \myorder{} & \ch{SeCl6} &  & \rojo{} \\[3pt]
+            \myorder{} & \ch{AsF5} &  &  \\[3pt]
+            \myorder{} & \ch{CCl4} &  & \rojo{} \\[3pt]
+            \myorder{} & \ch{SiF4} &  & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} &  & cloruro de litio \\[3pt]
+            \myorder{} & \rojo{\ch{}} & diyoduro de magnesio & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & bromuro de berilio \\[3pt]
+            \myorder{} & \rojo{\ch{}} & sulfuro de dipotasio & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & fluoruro de hierro(II) \\[3pt]
+            \myorder{} & \rojo{\ch{}} & tetracloruro de plomo & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & sulfuro de oro(III) \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & sulfuro de estaño(II) \\[3pt]
+            \myorder{} & \rojo{\ch{}} & dibromuro de cinc & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & telururo de mercurio(II) \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & yoduro de cobalto(II) \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & cloruro de calcio \\[3pt]
+            \myorder{} & \rojo{\ch{}} & trisulfuro de dialuminio & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & trisulfuro de dicromo & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & bromuro de manganeso(II) \\[3pt]
+            \myorder{} & \rojo{\ch{}} & telururo de disodio & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & cloruro de cinc \\[3pt]
+            \myorder{} & \rojo{\ch{}} & sulfuro de diplata & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & trifluoruro de bromo & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & cloruro de bromo(I) \\[3pt]
+            \myorder{} & \rojo{\ch{}} & hexafluoruro de azufre & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & sulfuro de carbono(IV) \\[3pt]
+            \multicolumn{4}{c}{\textbf{Hidróxidos}} \\[3pt]
+            \myorder{} & \ch{CsOH} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{KOH} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{Be(OH)2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{Fe(OH)3} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{AgOH} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{Al(OH)3} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{NH4OH} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{Cd(OH)2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{Au(OH)3} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{Mn(OH)3} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{Pt(OH)2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & dihidróxido de níquel & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & hidróxido de níquel  (III) \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & hidróxido de sodio \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & hidróxido de calcio \\[3pt]
+            \myorder{} & \rojo{\ch{}} & dihidróxido de magnesio & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & hidróxido de mercurio(II) \\[3pt]
+            \myorder{} & \rojo{\ch{}} & dihidróxido de hierro & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & hidróxido de cinc \\[3pt]
+            \myorder{} & \rojo{\ch{}} & dihidróxido de cobre & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & hidróxido de plomo(IV) \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & hidróxido de estaño(II) \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & hidróxido de níquel(III) \\[3pt]
+            \myorder{} & \rojo{\ch{}} & trihidróxido de cromo & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & hidróxido de cromo(II) \\[3pt]
+            \multicolumn{4}{c}{\makecell{\textbf{Peróxidos}. \\ En este caso solo hemos dado la nomenclatura de los peróxidos.       \\ Podéis poner su nombre en la casilla de multiplicadores dejando el resto en blanco}} \\[3pt]
+            \myorder{} & \ch{Na2O2} & \rojo{} & -- \\[3pt]
+            \myorder{} & \ch{K2O2} & \rojo{} & -- \\[3pt]
+            \myorder{} & \ch{SrO2} & \rojo{} & -- \\[3pt]
+            \myorder{} & \ch{CaO2} & \rojo{} & -- \\[3pt]
+            \myorder{} & \ch{Rb2O2} & \rojo{} & -- \\[3pt]
+            \myorder{} & \ch{CuO2} & \rojo{} & -- \\[3pt]
+            \myorder{} & \ch{MgO2} & \rojo{} & -- \\[3pt]
+            \myorder{} & \ch{BaO2} & \rojo{} & -- \\[3pt]
+            \multicolumn{4}{c}{\makecell{\textbf{Hidruros grupos 16 y 17 en disolución acuosa}. Solo hemos dado una nomenclatura.       \\ Podéis poner su nombre en la casilla de multiplicadores dejando el resto en blanco}} \\[3pt]
+            \myorder{} & \ch{HCl_{(aq)}} & \rojo{} &  \\[3pt]
+            \myorder{} & \ch{HBr_\acu} & \rojo{} &  \\[3pt]
+            \myorder{} & \ch{HI_\acu} & \rojo{} &  \\[3pt]
+            \myorder{} & \ch{HF_\acu} & \rojo{} &  \\[3pt]
+            \myorder{} & \ch{H2S_\acu} & \rojo{} &  \\[3pt]
+            \myorder{} & \ch{H2Te_\acu} & \rojo{} &  \\[3pt]
+            \myorder{} & \ch{H2Se_\acu} & \rojo{} &  \\
+        \end{longtable}
+        
+
+    \end{landscape}
+
+\newpage
+\DefTblrTemplate{contfoot-text}{normal}{Continued on next page}
+    \SetTblrTemplate{contfoot-text}{normal}
+    \DefTblrTemplate{conthead-text}{normal}{(Continued)}
+    \SetTblrTemplate{conthead-text}{normal}
+
+    \setcounter{numeroformula}{0}
+
+    \begin{landscape}
+
+        \begin{exercise}
+            
+                Completa la Tabla~\ref{tab:binary_compounds}: escribe la fórmula o los nombres que faltan (multiplicadores y estado de oxidación) de cada compuesto.
+            
+            \begin{solu}
+                \input{Soluciones_formulacion_3ESO_ES}
+            \end{solu}
+        \end{exercise}
+        \setcounter{numeroformula}{0}
+        \begin{longtable}{@{}c C{2cm} C{12cm} C{12cm}@{}}
+            \caption{Binary compounds}\label{tab:binary_compounds} \\
+            \toprule
+            \textbf{No.} & \textbf{Formula} & \textbf{Multipliers} & \textbf{Oxidation State} \\
+            \midrule
+            \endfirsthead
+            \toprule
+            \textbf{No.} & \textbf{Formula} & \textbf{Multipliers} & \textbf{Oxidation State} \\
+            \midrule
+            \endhead
+            \bottomrule
+            \endlastfoot
+            \multicolumn{4}{c}{\textbf{Oxides}} \\[3pt]
+            \myorder{} & \ch{Na2O} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{Co2O3} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{CuO} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{Ag2O} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{CdO} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{NO} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{CO2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{As2O5} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{SO3} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{O5I2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{O7Br2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Dilithium oxide & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Magnesium oxide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Potassium oxide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Strontium oxide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Iron(II) oxide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Lead dioxide & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Gold(III) oxide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Dialuminium trioxide & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Tin(II) oxide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Zinc oxide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Mercury(II) oxide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Dinitrogen tetraoxide & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Cobalt(III) oxide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Dinitrogen pentoxide & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Barium oxide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Sulfur trioxide & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Dichromium trioxide & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Manganese(IV) oxide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Dinitrogen monoxide & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Platinum(IV) oxide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Trioxygen dibromide & \rojo{} \\[3pt]
+            \multicolumn{4}{c}{\textbf{Hydrides}} \\[3pt]
+            \myorder{} & \ch{NaH} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{CaH2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{CoH2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{CuH2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{SnH4} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{LiH} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{HgH2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{NiH3} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{AlH3} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{H4Pb} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{H3Mn} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Magnesium hydride \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Sodium hydride \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Strontium hydride \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Chromium(II) hydride \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Iron trihydride & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Lead(IV) hydride \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Zinc dihydride & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Cadmium hydride \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Copper(I) hydride \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Gold(III) hydride \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Tin(II) hydride \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Potassium hydride & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Cobalt(II) hydride \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Platinum(IV) hydride \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Barium dihydride & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Silver hydride & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Gold(I) hydride \\[3pt]
+            \multicolumn{4}{c}{\textbf{Acids}} \\[3pt]
+            \myorder{} & \ch{HCl} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{HBr} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{HI} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{HF} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{H2S} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{H2Te} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{H2Se} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Hydrogen chloride &  \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Hydrogen bromide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Hydrogen iodide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Hydrogen fluoride \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Dihydrogen sulfide & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Hydrogen telluride \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Hydrogen selenide \\[3pt]
+            \multicolumn{4}{c}{\textbf{Binary salts}} \\[3pt]
+            \myorder{} & \ch{MgCl2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{BaBr2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{Na3N} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{K2S} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{CaI2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{FeBr3} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{PbS2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{Au2S3} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{HgF2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{AlCl3} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{SnBr2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{CuI} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{CI4} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{NF3} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{IBr} & \rojo{} &  \\[3pt]
+            \myorder{} & \ch{SeBr4} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{SeCl6} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{AsF5} & \rojo{} &  \\[3pt]
+            \myorder{} & \ch{CCl4} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{SiF4} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Lithium chloride \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Magnesium diiodide & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Beryllium bromide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Dipotassium sulfide & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Iron(II) fluoride \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Lead tetrachloride & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Gold(III) sulfide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Tin(II) sulfide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Zinc dibromide & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Mercury(II) telluride \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Cobalt(II) iodide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Calcium chloride \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Dialuminium trisulfide & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Dichromium trisulfide & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Manganese(II) bromide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Disodium telluride & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Zinc chloride \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Disilver sulfide & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Bromine trifluoride & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Bromine(I) chloride \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Sulfur hexafluoride & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Carbon(IV) sulfide \\[3pt]
+            \multicolumn{4}{c}{\textbf{Hydroxides}} \\[3pt]
+            \myorder{} & \ch{CsOH} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{KOH} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{Be(OH)2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{Fe(OH)3} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{AgOH} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{Al(OH)3} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{NH4OH} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{Cd(OH)2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{Au(OH)3} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{Mn(OH)3} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \ch{Pt(OH)2} & \rojo{} & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Nickel dihydroxide &  \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Nickel(III) hydroxide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Sodium hydroxide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Calcium hydroxide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Magnesium dihydroxide & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Mercury(II) hydroxide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Iron dihydroxide & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Zinc hydroxide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Copper dihydroxide & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Lead(IV) hydroxide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Tin(II) hydroxide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Nickel(III) hydroxide \\[3pt]
+            \myorder{} & \rojo{\ch{}} & Chromium trihydroxide & \rojo{} \\[3pt]
+            \myorder{} & \rojo{\ch{}} & \rojo{} & Chromium(II) hydroxide \\[3pt]
+            \multicolumn{4}{c}{\makecell{\textbf{Peroxides}. \\ In this case we have only given the nomenclature for peroxides.       \\ You can write their name in the multipliers column leaving the rest blank}} \\[3pt]
+            \myorder{} & \ch{Na2O2} & \rojo{} & -- \\[3pt]
+            \myorder{} & \ch{K2O2} & \rojo{} & -- \\[3pt]
+            \myorder{} & \ch{SrO2} & \rojo{} & -- \\[3pt]
+            \myorder{} & \ch{CaO2} & \rojo{} & -- \\[3pt]
+            \myorder{} & \ch{Rb2O2} & \rojo{} & -- \\[3pt]
+            \myorder{} & \ch{CuO2} &  & -- \\[3pt]
+            \myorder{} & \ch{MgO2} &  & -- \\[3pt]
+            \myorder{} & \ch{BaO2} &  & -- \\[3pt]
+            \multicolumn{4}{c}{\makecell{\textbf{Hydrides from groups 16 and 17 in aqueous solution}. Only one nomenclature has been given.       \\ You can write their name in the multipliers column leaving the rest blank}} \\[3pt]
+            \myorder{} & \ch{HCl_{(aq)}} & \rojo{} &  \\[3pt]
+            \myorder{} & \ch{HBr_\acu} & \rojo{} &  \\[3pt]
+            \myorder{} & \ch{HI_\acu} & \rojo{} &  \\[3pt]
+            \myorder{} & \ch{HF_\acu} & \rojo{} &  \\[3pt]
+            \myorder{} & \ch{H2S_\acu} & \rojo{} &  \\[3pt]
+            \myorder{} & \ch{H2Te_\acu} & \rojo{} &  \\[3pt]
+            \myorder{} & \ch{H2Se_\acu} & \rojo{} &  \\
+        \end{longtable}
+    \end{landscape}
+% Restaurar los márgenes originales
+\restoregeometry
+
+\pagestyle{fancy}

@@ -14,7 +14,7 @@
 <style>
   :root{
     --azul:#000070; --azul2:#027FDF; --verde:#007F00; --naranja:#DD3A12;
-    --rojo:#C00000; --gris:#6b7280; --fondo:#ffffff; --suave:#f4f6fb;
+    --rojo:#C00000; --gris:#6b7280; --libro:#1F8A52; --libro-suave:#E4F3EA; --fondo:#ffffff; --suave:#f4f6fb;
     --metal:#cfe3ff; --nometal:#ffe2c6; --oxi:#ffd0d0; --hal:#e3f7d4; --h:#fff3a6;
   }
   *{box-sizing:border-box}
@@ -52,8 +52,18 @@
   .c-f{background:#f3c6ff}.c-x{background:#c9f0b0}
   .leyenda{display:grid;grid-template-columns:1fr 1fr;gap:6px 22px;margin-top:16px;font-size:16px}
   .leyenda span.sw{display:inline-block;width:18px;height:18px;border-radius:4px;vertical-align:-3px;margin-right:8px;border:1px solid #0003}
-  .nota{margin-top:14px;padding:10px 14px;border-left:6px solid var(--naranja);background:#fff4ee;font-size:16px}
+  .nota{margin-top:14px;padding:10px 14px;border-left:6px solid var(--libro);background:var(--libro-suave);font-size:16px}
 
+  /* ---------- Metales y no metales ---------- */
+  .ptm{display:grid;grid-template-columns:repeat(18,1fr);gap:3px}
+  .ptm .el{color:#111;font-size:18px;height:48px}
+  .el.met{background:#8fbfff;border-color:#2c6fb7}
+  .el.nom{background:#ffb877;border-color:#c25e00}
+  .el.nob{background:#e4e4e4;color:#777}
+  .el.semi{background-image:repeating-linear-gradient(135deg,#0000 0 6px,#ffffff80 6px 9px)}
+  .el.esc-r{border-right:4px solid #111}.el.esc-l{border-left:4px solid #111}.el.esc-b{border-bottom:4px solid #111}
+  .leyenda3{display:flex;gap:26px;margin-top:16px;font-size:18px;justify-content:center}
+  .leyenda3 span.sw{display:inline-block;width:22px;height:22px;border-radius:4px;vertical-align:-5px;margin-right:8px;border:1px solid #0004}
   /* ---------- 3. Receta ---------- */
   .receta{display:flex;align-items:stretch;justify-content:center;gap:0;font-size:24px}
   .pieza{padding:14px 18px;text-align:center;border:3px solid;border-radius:12px;margin:0 6px;min-width:150px}
@@ -108,7 +118,7 @@
   .l1{height:64%;background:#4a90d9}.l2{height:76%;background:#2c6fb7}
   .l3{height:88%;background:#14508f}.l4{height:100%;background:#000070}
   .nemo{margin-top:16px;display:flex;gap:14px}
-  .nemo div{flex:1;background:#fff4ee;border-left:6px solid var(--naranja);border-radius:6px;padding:10px 14px;font-size:17px}
+  .nemo div{flex:1;background:var(--libro-suave);border-left:6px solid var(--libro);border-radius:6px;padding:10px 14px;font-size:17px}
 
   /* ---------- 8. Del ácido a la sal ---------- */
   .flujo{display:flex;align-items:center;justify-content:center;gap:10px}
@@ -209,7 +219,7 @@
   .g-m .gh{background:#2c6fb7}.g-a .gh{background:#5b8fd6}.g-13 .gh{background:#7a2bb5}
   .g-14 .gh{background:#555}.g-15 .gh{background:#007F00}.g-16 .gh{background:#DD3A12}.g-17 .gh{background:#000070}
   .reglas{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
-  .reglas div{background:var(--suave);border-left:6px solid var(--naranja);border-radius:8px;padding:8px 12px;font-size:16px}
+  .reglas div{background:var(--suave);border-left:6px solid var(--libro);border-radius:8px;padding:8px 12px;font-size:16px}
   .reglas b{color:var(--naranja)}
 
   /* ---------- 12. Raíz del nombre ---------- */
@@ -679,6 +689,31 @@
   <div class="especiales"><div><b>H<sub>2</sub>O</b> water</div><div><b>NH<sub>3</sub></b> ammonia</div><div><b>CH<sub>4</sub></b> methane</div><div>These three have their own names!</div></div>
 </section>
 
+<!-- ===================================================== Metales y no metales -->
+<section class="fig" id="fig-metales">
+  <h2>Metales y no metales en la tabla periódica</h2>
+  <p class="sub">La línea en escalera separa los metales (a la izquierda) de los no metales (a la derecha)</p>
+  <div class="ptm" data-pt="es"></div>
+  <div class="leyenda3">
+    <div><span class="sw" style="background:#8fbfff"></span><b>Metales</b> (la mayoría)</div>
+    <div><span class="sw" style="background:#ffb877"></span><b>No metales</b></div>
+    <div><span class="sw" style="background:#e4e4e4"></span><b>Gases nobles</b> (no forman compuestos)</div>
+  </div>
+  <div class="nota">① El <b>hidrógeno (H)</b> es un <b>no metal</b>, aunque esté arriba a la izquierda. &nbsp;② Los rayados que tocan la escalera (<b>B, Si, As, Sb, Te</b>) son <b>semimetales</b>: en formulación los tratamos como <b>no metales</b>. &nbsp;③ El <b>Al</b> y el <b>Ge</b> son metales.</div>
+</section>
+
+<section class="fig" id="fig-metales-en">
+  <h2>Metals and non-metals in the periodic table</h2>
+  <p class="sub">The staircase line separates the metals (on the left) from the non-metals (on the right)</p>
+  <div class="ptm" data-pt="en"></div>
+  <div class="leyenda3">
+    <div><span class="sw" style="background:#8fbfff"></span><b>Metals</b> (most elements)</div>
+    <div><span class="sw" style="background:#ffb877"></span><b>Non-metals</b></div>
+    <div><span class="sw" style="background:#e4e4e4"></span><b>Noble gases</b> (they do not form compounds)</div>
+  </div>
+  <div class="nota">① <b>Hydrogen (H)</b> is a <b>non-metal</b>, even though it is at the top left. &nbsp;② The striped elements next to the staircase (<b>B, Si, As, Sb, Te</b>) are <b>metalloids</b>: in nomenclature we treat them as <b>non-metals</b>. &nbsp;③ <b>Al</b> and <b>Ge</b> are metals.</div>
+</section>
+
 <script>
 // Construcción de la tabla periódica (periodos 1-6, sin lantánidos)
 const filas = [
@@ -705,6 +740,27 @@ for (const fila of filas){
     if(clase[s]){ d.classList.add("k",clase[s][0]); d.innerHTML=s+"<small>"+clase[s][1]+"</small>"; }
     else d.textContent=s;
     pt.appendChild(d);
+  }
+}
+
+// Tablas de metales y no metales (fig-metales y fig-metales-en)
+const noMetales=["H","B","C","N","O","F","Si","P","S","Cl","As","Se","Br","Sb","Te","I","At"];
+const nobles=["He","Ne","Ar","Kr","Xe","Rn"], semi=["B","Si","As","Sb","Te"];
+// Escalera: borde derecho de la última casilla metálica de cada fila y borde inferior donde baja
+const escR={Al:1,Ge:1,Sn:1,Po:1}, escB={B:1,Si:1,Sb:1,Te:1}, escL={B:1};
+for (const cont of document.querySelectorAll(".ptm")){
+  for (let g=1; g<=18; g++){ const d=document.createElement("div"); d.className="gnum"; d.textContent=g; cont.appendChild(d); }
+  for (const fila of filas){
+    for (let i=0;i<18;i++){
+      const s=fila[i]; const d=document.createElement("div");
+      if(!s){ cont.appendChild(d); continue; }
+      d.className="el "+(nobles.includes(s)?"nob":noMetales.includes(s)?"nom":"met");
+      if(semi.includes(s)) d.classList.add("semi");
+      if(escR[s]) d.classList.add("esc-r");
+      if(escB[s]) d.classList.add("esc-b");
+      if(escL[s]) d.classList.add("esc-l");
+      d.textContent=s; cont.appendChild(d);
+    }
   }
 }
 

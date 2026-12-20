@@ -1,6 +1,6 @@
 // Datos de los mapas conceptuales de 3.º ESO (formato: ver mapa.js).
-// Claves U1…U8 = libro en español (Libro_3_ESO_ES); U1_EN…U8_EN = libro en inglés (Libro_3_ESO_ENG).
-// El capítulo de formulación inorgánica no lleva mapa.
+// Claves U1…U9 = libro en español (Libro_3_ESO_ES); U1_EN…U9_EN = libro en inglés (Libro_3_ESO_ENG).
+// U7 = formulación inorgánica.
 // Fórmulas: variables en <i>, y la fórmula entera en <span class="m"> para que no se parta de línea.
 const COLOR = '#F36619'; // ocre del libro (sin redefinir): \definecolor{ocre}{RGB}{243,102,25}
 const TEMAS = {};
@@ -100,6 +100,22 @@ TEMAS.U6 = {
 };
 
 TEMAS.U7 = {
+    titulo: 'Formulación inorgánica',
+    ramas: [
+        { enlace: 'sigue las normas de la', t: 'Nomenclatura IUPAC', sub: 'de dos formas',
+          hijos: ['Con prefijos (mono, di, tri…)', 'Con estados de oxidación (romanos)', 'En español y en inglés'] },
+        { enlace: 'se basa en los', t: 'Estados de oxidación', sub: 'se usan con',
+          hijos: ['Metales: positivos', 'No metales: negativos', 'Regla de la suma cero', 'Intercambiar y simplificar'] },
+        { enlace: 'nombra', t: 'Sustancias simples e iones', sub: 'como',
+          hijos: [F('O<sub>2</sub>') + ', ' + F('Fe'), 'Cationes: ' + F('Fe<sup>3+</sup>'), 'Aniones: ' + F('Cl<sup>−</sup>')] },
+        { enlace: 'forma', t: 'Compuestos binarios', sub: 'son',
+          hijos: ['Óxidos y peróxidos', 'Hidruros', 'Hidrógeno + no metal', 'Sales binarias'] },
+        { enlace: 'y también', t: 'Hidróxidos', sub: 'son',
+          hijos: ['Metal + grupo ' + F('OH'), F('M(OH)<sub><i>n</i></sub>')] },
+    ]
+};
+
+TEMAS.U8 = {
     titulo: 'Elementos y compuestos',
     ramas: [
         { enlace: 'los elementos forman', t: 'Compuestos químicos', sub: 'por sus',
@@ -115,7 +131,7 @@ TEMAS.U7 = {
     ]
 };
 
-TEMAS.U8 = {
+TEMAS.U9 = {
     titulo: 'Las reacciones químicas',
     ramas: [
         { enlace: 'transforman', t: 'Reactivos en productos', sub: 'se explica con',
@@ -223,6 +239,22 @@ TEMAS.U6_EN = {
 };
 
 TEMAS.U7_EN = {
+    titulo: 'Inorganic nomenclature',
+    ramas: [
+        { enlace: 'follows the rules of', t: 'IUPAC nomenclature', sub: 'in two ways',
+          hijos: ['With prefixes (mono, di, tri…)', 'With oxidation states (Roman numerals)', 'In English and in Spanish'] },
+        { enlace: 'is based on', t: 'Oxidation states', sub: 'used with',
+          hijos: ['Metals: positive', 'Non-metals: negative', 'Zero-sum rule', 'Swap and simplify'] },
+        { enlace: 'names', t: 'Simple substances and ions', sub: 'such as',
+          hijos: [F('O<sub>2</sub>') + ', ' + F('Fe'), 'Cations: ' + F('Fe<sup>3+</sup>'), 'Anions: ' + F('Cl<sup>−</sup>')] },
+        { enlace: 'forms', t: 'Binary compounds', sub: 'they are',
+          hijos: ['Oxides and peroxides', 'Hydrides', 'Hydrogen + non-metal', 'Binary salts'] },
+        { enlace: 'and also', t: 'Hydroxides', sub: 'they are',
+          hijos: ['Metal + ' + F('OH') + ' group', F('M(OH)<sub><i>n</i></sub>')] },
+    ]
+};
+
+TEMAS.U8_EN = {
     titulo: 'Elements and Compounds',
     ramas: [
         { enlace: 'elements form', t: 'Chemical compounds', sub: 'because of their',
@@ -238,7 +270,7 @@ TEMAS.U7_EN = {
     ]
 };
 
-TEMAS.U8_EN = {
+TEMAS.U9_EN = {
     titulo: 'Chemical Reactions',
     ramas: [
         { enlace: 'turn', t: 'Reactants into products', sub: 'explained by',

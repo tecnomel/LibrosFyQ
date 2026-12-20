@@ -29,9 +29,9 @@ En `Situaciones_Aprendizaje.tex` ya hay una situación de aprendizaje por tema q
 | UD 4. Energía | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 5.1, 5.2, 6.1, 6.2 | 2.1, 2.2, 2.3, 3.3, 4.1, 6.1 |
 | UD 5. Sistemas materiales | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.3, 2.1, 2.3, 3.3, 4.1, 5.2, 6.1, 6.2 |
 | UD 6. El átomo y la tabla periódica | 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.2 | 1.3, 2.2, 2.3, 3.3, 4.1, 5.2, 6.2 |
-| Formulación inorgánica | 1.1, 1.2, 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.2, 2.1, 2.2, 2.3, 3.1, 6.1, 6.2 |
-| UD 7. Elementos y compuestos | 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.3, 2.1, 2.2, 2.3, 3.3, 6.1 |
-| UD 8. Reacciones químicas | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.3, 2.1, 2.2, 2.3, 3.3, 6.1 |
+| UD 7. Formulación inorgánica | 1.1, 1.2, 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.2, 2.1, 2.2, 2.3, 3.1, 6.1, 6.2 |
+| UD 8. Elementos y compuestos | 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.3, 2.1, 2.2, 2.3, 3.3, 6.1 |
+| UD 9. Reacciones químicas | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.3, 2.1, 2.2, 2.3, 3.3, 6.1 |
 
 ## UD 1. Método científico
 
@@ -335,7 +335,7 @@ La situación de aprendizaje «Detectives atómicos» ya trabaja: 2.1, 3.1, 4.2,
 
 **Entrega**: Cartel con el recuento y la dirección del punto limpio.
 
-## Formulación inorgánica
+## UD 7. Formulación inorgánica
 
 **Criterios que faltan**
 
@@ -399,7 +399,7 @@ La situación de aprendizaje «Lo que dice la etiqueta» ya trabaja: 1.1, 1.3, 3
 
 **Entrega**: El juego, con instrucciones y soluciones, para que lo use otra clase.
 
-## UD 7. Elementos y compuestos
+## UD 8. Elementos y compuestos
 
 **Criterios que faltan**
 
@@ -450,7 +450,7 @@ La situación de aprendizaje «¿Cuántas moléculas de agua se pierden?» ya tr
 
 **Entrega**: Gráfica de barras y cartel con el horario de ventilación.
 
-## UD 8. Reacciones químicas
+## UD 9. Reacciones químicas
 
 **Criterios que faltan**
 

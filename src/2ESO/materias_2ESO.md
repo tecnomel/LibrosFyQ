@@ -376,10 +376,11 @@ Archivos: `Unidad_4_nomenclatura_ES_EN.tex` (libro en español), `Unit_4_nomencl
 |---|---|---|
 | **1. ¿Qué vamos a aprender?** | B.5 | 3.2 |
 | **2. Lo que necesitas antes de empezar** | B.5 | 3.2 |
-| &emsp;2.1. Los prefijos | B.5 | 3.2 |
-| &emsp;2.2. ¿Qué elemento se escribe a la derecha? | B.5 | 3.2 |
-| &emsp;2.3. Los nombres de los elementos en inglés | B.5 | 3.2 |
-| &emsp;2.4. La raíz del nombre: -uro en español, -ide en inglés | B.5 | 3.2 |
+| &emsp;2.1. Metales y no metales | B.5 | 3.2 |
+| &emsp;2.2. Los prefijos | B.5 | 3.2 |
+| &emsp;2.3. ¿Qué elemento se escribe a la derecha? | B.5 | 3.2 |
+| &emsp;2.4. Los nombres de los elementos en inglés | B.5 | 3.2 |
+| &emsp;2.5. La raíz del nombre: -uro en español, -ide en inglés | B.5 | 3.2 |
 | **3. La receta para nombrar y formular** | B.5 | 3.2 |
 | &emsp;3.1. Nombrar: de la fórmula al nombre | B.5 | 3.2 |
 | &emsp;3.2. Formular: del nombre a la fórmula | B.5 | 3.2 |

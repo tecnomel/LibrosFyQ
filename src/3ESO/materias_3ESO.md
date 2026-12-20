@@ -375,49 +375,55 @@ Archivos: `Unidad_6_Tabla_periodica_atomo.tex`, `Unit_6_PT_Atom_Libro.tex`
 
 **Criterios que faltan**: 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.2
 
-### Formulación inorgánica
+### UD 7. Formulación inorgánica
 
-En el libro va entre la UD 6 y la UD 7.
-
-Archivos: `inorganica_apuntes_3_ESO_claude_Libro.tex`
+Archivos: `Unidad_7_Formulacion_ES_EN.tex` (libro en español), `Unit_7_Nomenclature_EN_ES.tex` (libro en inglés); los dos son bilingües y solo cambia la lengua de la explicación. Parten de la unidad de 2.º ESO (`src/2ESO/Unidad_4_nomenclatura_ES_EN.tex`) más lo de 3.º de `inorganica_apuntes_3_ESO_claude_Libro.tex` (que se conserva, sin incluirse en el libro). Figuras en `Figuras_SVG_Formulacion/`.
 
 | Apartado | Saberes | Criterios |
 |---|---|---|
-| **1. Consideraciones previas** | B.5 | 3.2 |
-| &emsp;1.1. Conceptos básicos | B.5 | 3.2 |
-| &emsp;1.2. Estados de oxidación: la clave de la formulación | B.5 | 3.2 |
-| &emsp;1.3. Cómo usar los estados de oxidación para formular | B.5 | 3.2 |
-| &emsp;1.4. Prefijos multiplicadores | B.5 | 3.2 |
-| &emsp;1.5. Tipos de nomenclatura | B.5 | 3.2 |
-| **2. Óxidos** | B.5 | 3.2 |
-| &emsp;2.1. ¿Qué son los óxidos? | B.4, B.5 | 3.2 |
-| &emsp;2.2. Nomenclatura de multiplicadores | B.5 | 3.2 |
-| &emsp;2.3. Nomenclatura con estados de oxidación | B.5 | 3.2 |
-| &emsp;2.4. Cómo formular óxidos | B.5 | 3.2 |
-| **3. Hidruros** | B.5 | 3.2 |
-| &emsp;3.1. ¿Qué son los hidruros? | B.4, B.5 | 3.2 |
-| &emsp;3.2. Hidruros metálicos | B.5 | 3.2 |
-| &emsp;3.3. Hidruros no metálicos (hidrógeno con los grupos 16 y 17) | B.5 | 3.2 |
-| **4. Sales binarias (combinaciones de metal y no metal)** | B.5 | 3.2 |
-| &emsp;4.1. ¿Qué son las sales binarias? | B.4, B.5 | 3.2 |
-| &emsp;4.2. Nomenclatura de multiplicadores | B.5 | 3.2 |
-| &emsp;4.3. Nomenclatura con estados de oxidación | B.5 | 3.2 |
-| &emsp;4.4. Cómo formular sales binarias | B.5 | 3.2 |
-| **5. Hidróxidos** | B.5 | 3.2 |
-| &emsp;5.1. ¿Qué son los hidróxidos? | B.4, B.5 | 3.2 |
-| &emsp;5.2. Nomenclatura de multiplicadores | B.5 | 3.2 |
-| &emsp;5.3. Nomenclatura con estados de oxidación | B.5 | 3.2 |
-| &emsp;5.4. Cómo formular hidróxidos | B.5 | 3.2 |
-| **6. Peróxidos** | B.5 | 3.2 |
-| &emsp;6.1. ¿Qué son los peróxidos? | B.4, B.5 | 3.2 |
-| &emsp;6.2. Nomenclatura de peróxidos | B.5 | 3.2 |
-| &emsp;6.3. Cómo formular peróxidos | B.5 | 3.2 |
-| **7. Trucos y consejos para no equivocarte** | B.5 | 3.2 |
-| &emsp;7.1. Errores más comunes | B.5 | 3.2 |
-| &emsp;7.2. Reglas nemotécnicas | B.5 | 3.2 |
-| **8. Tablas de interés** | B.5 | 3.2 |
-| &emsp;8.1. Tabla de estados de oxidación más comunes | B.5 | 3.2 |
-| &emsp;8.2. Tabla resumen de todos los compuestos | B.5 | 3.2 |
+| **1. ¿Qué vamos a aprender?** | B.5 | 3.2 |
+| **2. Lo que necesitas antes de empezar** | B.5 | 3.2 |
+| &emsp;2.1. Metales y no metales | B.5 | 3.2 |
+| &emsp;2.2. Los prefijos | B.5 | 3.2 |
+| &emsp;2.3. ¿Qué elemento se escribe a la derecha? | B.5 | 3.2 |
+| &emsp;2.4. Los nombres de los elementos en inglés | B.5 | 3.2 |
+| &emsp;2.5. La raíz del nombre: -uro en español, -ide en inglés | B.5 | 3.2 |
+| **3. La receta para nombrar y formular** | B.5 | 3.2 |
+| &emsp;3.1. Nombrar: de la fórmula al nombre | B.5 | 3.2 |
+| &emsp;3.2. Formular: del nombre a la fórmula | B.5 | 3.2 |
+| &emsp;3.3. ¿Qué tipo de compuesto es? | B.5 | 3.2 |
+| **4. Los estados de oxidación** | B.5 | 3.2 |
+| &emsp;4.1. ¿Qué es el estado de oxidación? | B.5 | 3.2 |
+| &emsp;4.2. Los estados de oxidación que necesitas | B.5 | 3.2 |
+| &emsp;4.3. La regla de la suma cero | B.5 | 3.2 |
+| &emsp;4.4. Formular con los estados de oxidación | B.5 | 3.2 |
+| &emsp;4.5. Calcular el estado de oxidación a partir de la fórmula | B.5 | 3.2 |
+| &emsp;4.6. Dos formas de nombrar | B.5 | 3.2 |
+| **5. Sustancias simples e iones** | B.5 | 3.2 |
+| &emsp;5.1. Sustancias simples | B.5 | 3.2 |
+| &emsp;5.2. Cationes | B.5 | 3.2 |
+| &emsp;5.3. Aniones | B.5 | 3.2 |
+| &emsp;5.4. De los iones al compuesto | B.5 | 3.2 |
+| **6. Óxidos** | B.4, B.5 | 3.2 |
+| &emsp;6.1. Óxidos con prefijos | B.4, B.5 | 3.2 |
+| &emsp;6.2. Óxidos con estados de oxidación | B.4, B.5 | 3.2 |
+| **7. Peróxidos** | B.4, B.5 | 3.2 |
+| **8. Hidruros: metal + hidrógeno** | B.4, B.5 | 3.2 |
+| &emsp;8.1. Hidruros con prefijos | B.4, B.5 | 3.2 |
+| &emsp;8.2. Hidruros con estados de oxidación | B.4, B.5 | 3.2 |
+| **9. Hidrógeno + no metal** | B.4, B.5 | 3.2 |
+| &emsp;9.1. Con los grupos 16 y 17: el hidrógeno va a la izquierda | B.4, B.5 | 3.2 |
+| &emsp;9.2. Tres nombres especiales: agua, amoniaco y metano | B.4, B.5 | 3.2 |
+| &emsp;9.3. Estados de oxidación y disoluciones en agua | B.4, B.5 | 3.2 |
+| **10. Sales binarias** | B.4, B.5 | 3.2 |
+| &emsp;10.1. Sales binarias con prefijos | B.4, B.5 | 3.2 |
+| &emsp;10.2. Sales binarias con estados de oxidación | B.4, B.5 | 3.2 |
+| **11. Hidróxidos** (ya no es ampliación) | B.4, B.5 | 3.2 |
+| &emsp;11.1. Hidróxidos con prefijos | B.4, B.5 | 3.2 |
+| &emsp;11.2. Hidróxidos con estados de oxidación | B.4, B.5 | 3.2 |
+| **12. Errores frecuentes** | B.5 | 3.2 |
+| **13. Resumen** | B.5 | 3.2 |
+| **14. Repaso final: tablas de compuestos** | B.5 | 3.2 |
 
 **Saberes básicos**
 
@@ -430,9 +436,9 @@ Archivos: `inorganica_apuntes_3_ESO_claude_Libro.tex`
 
 **Criterios que faltan**: 1.1, 1.2, 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2
 
-### UD 7. Elementos y compuestos
+### UD 8. Elementos y compuestos
 
-Archivos: `Unidad_7_Elementos_compuestos.tex`, `Unit_7_Elements_Compounds_Libro.tex`
+Archivos: `Unidad_8_Elementos_compuestos.tex`, `Unit_8_Elements_Compounds_Libro.tex`
 
 | Apartado | Saberes | Criterios |
 |---|---|---|
@@ -460,9 +466,9 @@ Archivos: `Unidad_7_Elementos_compuestos.tex`, `Unit_7_Elements_Compounds_Libro.
 
 **Criterios que faltan**: 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2
 
-### UD 8. Reacciones químicas
+### UD 9. Reacciones químicas
 
-Archivos: `Unidad_8_Reacciones_quimicas.tex`, `Unit_8_Chemical_Reactions_Libro.tex`
+Archivos: `Unidad_9_Reacciones_quimicas.tex`, `Unit_9_Chemical_Reactions_Libro.tex`
 
 | Apartado | Saberes | Criterios |
 |---|---|---|
@@ -495,7 +501,7 @@ Archivos: `Unidad_8_Reacciones_quimicas.tex`, `Unit_8_Chemical_Reactions_Libro.t
 
 ## 6. Resumen: criterios por tema
 
-| Criterio | 1 | 2 | 3 | 4 | 5 | 6 | Form. | 7 | 8 |
+| Criterio | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | **1.1** Explicar fenómenos cotidianos |  | ✓ | ✓ | ✓ | ✓ | ✓ |  | ✓ | ✓ |
 | **1.2** Resolver problemas | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |  | ✓ | ✓ |
@@ -515,7 +521,7 @@ Archivos: `Unidad_8_Reacciones_quimicas.tex`, `Unit_8_Chemical_Reactions_Libro.t
 
 ## 7. Resumen: saberes por tema
 
-| Saber | 1 | 2 | 3 | 4 | 5 | 6 | Form. | 7 | 8 |
+| Saber | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | **A.1** Metodologías de la investigación científica | ✓ |  |  |  |  |  |  |  |  |
 | **A.2** Trabajo experimental y proyectos de investigación |  |  | ✓ |  |  |  |  |  |  |
@@ -546,7 +552,7 @@ Archivos: `Unidad_8_Reacciones_quimicas.tex`, `Unit_8_Chemical_Reactions_Libro.t
 ## 8. Saberes que el libro no trabaja o trabaja solo en parte
 
 - **A.4**: No hay normas de laboratorio ni de seguridad en la red.
-- **B.1 (en parte)**: Solo se trabajan los gases ideales (Unidad 7). Falta la teoría cinético-molecular de los estados, los cambios de estado y las disoluciones.
+- **B.1 (en parte)**: Solo se trabajan los gases ideales (Unidad 8). Falta la teoría cinético-molecular de los estados, los cambios de estado y las disoluciones.
 - **B.2 (en parte)**: Faltan las técnicas de separación de mezclas.
 - **B.3 (en parte)**: Falta el desarrollo histórico de los modelos atómicos (Dalton, Thomson, Rutherford, Bohr).
 - **B.4 (en parte)**: Faltan las aplicaciones de los compuestos.
