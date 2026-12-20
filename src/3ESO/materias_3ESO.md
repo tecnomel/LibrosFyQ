@@ -12,7 +12,7 @@ Currículo de Castilla-La Mancha (DOCM n.º 134, 14 de julio de 2022).
 
 | | En el libro | Solo en parte | No aparecen |
 |---|---|---|---|
-| **Criterios** (15) | 9: 1.1, 1.2, 2.1, 3.1, 3.2, 3.3, 4.2, 6.1, 6.2 | — | 6: 1.3, 2.2, 2.3, 4.1, 5.1, 5.2 |
+| **Criterios** (15) | 10: 1.1, 1.2, 1.3, 2.1, 3.1, 3.2, 3.3, 4.2, 6.1, 6.2 | — | 5: 2.2, 2.3, 4.1, 5.1, 5.2 |
 | **Saberes** (25) | 19: A.1, A.2, A.3, A.4, A.5, A.6, A.7, B.3, B.4, B.5, C.1, C.2, D.1, D.2, D.3, E.1, E.2, E.3, E.4 | 6: B.1, B.2, C.3, C.4, C.5, D.4 | 0: — |
 
 ## 2. Saberes básicos de 3.º ESO
@@ -67,7 +67,7 @@ Comprender y relacionar los motivos por los que ocurren los principales fenómen
 
 - **1.1** Identificar, comprender y explicar los fenómenos fisicoquímicos cotidianos más relevantes a partir de los principios, teorías y leyes científicas adecuadas, expresándolos, de manera argumentada, utilizando diversidad de soportes y medios de comunicación. *(temas: 2, 3, 5, 6, 7, 8, 9, 10)*
 - **1.2** Resolver los problemas fisicoquímicos planteados utilizando las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar las soluciones y expresando adecuadamente los resultados. *(temas: 1, 2, 3, 5, 6, 7, 8, 9, 10)*
-- **1.3** Reconocer y describir en el entorno inmediato situaciones problemáticas reales de índole científica y emprender iniciativas en las que la ciencia, y en particular la física y la química, pueden contribuir a su solución, analizando críticamente su impacto en la sociedad. *(ningún tema)*
+- **1.3** Reconocer y describir en el entorno inmediato situaciones problemáticas reales de índole científica y emprender iniciativas en las que la ciencia, y en particular la física y la química, pueden contribuir a su solución, analizando críticamente su impacto en la sociedad. *(temas: 8)*
 
 ### Competencia específica 2. Preguntar, formular hipótesis y experimentar
 
@@ -147,7 +147,7 @@ La misma información por competencia específica, con los temas de 3.º ESO en 
 
 | Competencia específica | Descriptores | Criterios y temas del libro |
 |---|---|---|
-| **1.** Explicar fenómenos y resolver problemas | CCL1, STEM1, STEM2, STEM4, CPSAA4 | **1.1**: 2, 3, 5, 6, 7, 8, 9, 10<br>**1.2**: 1, 2, 3, 5, 6, 7, 8, 9, 10<br>**1.3**: ningún tema |
+| **1.** Explicar fenómenos y resolver problemas | CCL1, STEM1, STEM2, STEM4, CPSAA4 | **1.1**: 2, 3, 5, 6, 7, 8, 9, 10<br>**1.2**: 1, 2, 3, 5, 6, 7, 8, 9, 10<br>**1.3**: 8 |
 | **2.** Preguntar, formular hipótesis y experimentar | CCL1, CCL3, STEM1, STEM2, CD1, CPSAA4, CE1, CCEC3 | **2.1**: 1<br>**2.2**: ningún tema<br>**2.3**: ningún tema |
 | **3.** Manejar el lenguaje y las normas de la ciencia | STEM4, STEM5, CD3, CPSAA2, CC1, CCEC2, CCEC4 | **3.1**: 1, 2, 5, 6, 7, 8, 10<br>**3.2**: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10<br>**3.3**: 1 |
 | **4.** Usar recursos y plataformas digitales | CCL2, CCL3, STEM4, CD1, CD2, CPSAA3, CE3, CCEC4 | **4.1**: ningún tema<br>**4.2**: 1, 10 |
@@ -466,7 +466,7 @@ Antes del reparto: UD 9. Reacciones químicas.
 
 ### UD 7. Cinemática
 
-Archivos: `Unidad_2_cinetica.tex`, `Unit_2_Kinematics_Libro.tex`
+Archivos: `Unidad_2_cinetica.tex`, `Unit_2_Kinematics_Libro.tex`. En la fase B5 la ecuación de la posición del MRUA y sus siete ejercicios pasaron a la ampliación, y se añadieron el signo de la aceleración (apartado 4) y el apartado 7.1, con figuras de 2.º en `FigurasSVG/Unit_7_Motion/`.
 
 Antes del reparto: UD 2. Cinemática.
 
@@ -479,12 +479,15 @@ Antes del reparto: UD 2. Cinemática.
 | **1. Cinemática** | D.1 | 1.1 |
 | **2. Magnitudes que describen el movimiento** | D.1 | 1.1, 1.2 |
 | **3. Velocidad** | A.5, D.1 | 1.1, 3.2 |
-| **4. Aceleración** | A.5, D.1 | 1.1, 3.2 |
+| **4. Aceleración** | A.5, D.1 | 1.1, 1.2, 3.2 |
 | **5. Movimiento Rectilíneo** | D.1 | 1.1, 1.2 |
 | &emsp;5.1. Movimiento Rectilíneo Uniforme (MRU) | A.5, A.6, D.1 | 1.2, 3.1, 3.2 |
 | &emsp;5.2. Movimiento Rectilíneo Uniformemente Acelerado (MRUA) | A.5, A.6, D.1 | 1.2, 3.1, 3.2 |
 | **6. Gráficas Posición-Tiempo** | A.6, D.1 | 3.1 |
 | **7. Gráficas Velocidad-Tiempo** | A.6, D.1 | 1.2, 3.1 |
+| &emsp;7.1. Distancia recorrida: el área bajo la gráfica velocidad-tiempo | A.5, A.6, D.1 | 1.2, 3.1 |
+
+*(ampliación)* Al final de la unidad: ecuación de la posición del MRUA, con siete ejercicios (A.5, D.1; 1.2). No cuenta como trabajado.
 
 **Saberes básicos**
 
@@ -503,7 +506,7 @@ Antes del reparto: UD 2. Cinemática.
 
 ### UD 8. Fuerzas y leyes de Newton
 
-Archivos: `Unidad_3_Dinamica_fuerzas.tex`, `Unit_3_Dynamic_Forces_Libro.tex`
+Archivos: `Unidad_3_Dinamica_fuerzas.tex`, `Unit_3_Dynamic_Forces_Libro.tex`. En la fase B5 se añadieron las tres formas de la segunda ley (3.2), el rozamiento (3.4) y la seguridad vial (3.5), con la figura de 2.º en `FigurasSVG/Unit_8_Forces/`. No hay fuerzas oblicuas que descomponer (las perpendiculares se suman con Pitágoras y se quedan en el tronco común).
 
 Antes del reparto: UD 3. Dinámica.
 
@@ -523,6 +526,8 @@ Antes del reparto: UD 3. Dinámica.
 | &emsp;3.1. Primera ley de Newton: Ley de la inercia | D.3 | 1.1 |
 | &emsp;3.2. Segunda ley de Newton: Principio fundamental de la dinámica | A.5, D.3 | 1.2, 3.2 |
 | &emsp;3.3. Tercera ley de Newton: Ley de acción y reacción | D.3 | 1.1 |
+| &emsp;3.4. La fuerza de rozamiento | D.2, D.3 | 1.1, 1.2 |
+| &emsp;3.5. Las leyes de Newton y la seguridad vial | D.3 | 1.1, 1.2, 1.3 |
 | **4. Fuerza gravitatoria** | D.4 | 1.1, 3.2 |
 | &emsp;4.1. Gravedad o campo gravitatorio | D.4 | 1.1 |
 | &emsp;4.2. Fuerza peso (p o w) | A.5, D.4 | 1.2, 3.2 |
@@ -541,10 +546,11 @@ Antes del reparto: UD 3. Dinámica.
 
 - **1.1** Explicar fenómenos cotidianos
 - **1.2** Resolver problemas
+- **1.3** Reconocer problemas reales y proponer iniciativas
 - **3.1** Interpretar y comunicar datos en distintos formatos
 - **3.2** Usar unidades, matemáticas y nomenclatura
 
-**Criterios que faltan**: 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2
+**Criterios que faltan**: 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2
 
 ### UD 9. Electricidad y magnetismo
 
@@ -627,7 +633,7 @@ Antes del reparto: UD 4. Energía.
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | **1.1** Explicar fenómenos cotidianos |   | ✓ | ✓ |   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | **1.2** Resolver problemas | ✓ | ✓ | ✓ |   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| **1.3** Reconocer problemas reales y proponer iniciativas |   |   |   |   |   |   |   |   |   |   |
+| **1.3** Reconocer problemas reales y proponer iniciativas |   |   |   |   |   |   |   | ✓ |   |   |
 | **2.1** Emplear las metodologías de la ciencia | ✓ |   |   |   |   |   |   |   |   |   |
 | **2.2** Elegir cómo comprobar una hipótesis |   |   |   |   |   |   |   |   |   |   |
 | **2.3** Formular hipótesis con las leyes conocidas |   |   |   |   |   |   |   |   |   |   |

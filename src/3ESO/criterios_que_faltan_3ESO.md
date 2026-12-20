@@ -6,14 +6,13 @@ El texto completo de los criterios y lo que se trabaja en cada apartado están e
 
 ## Criterios que no aparecen en ningún tema
 
-- **1.3** Reconocer y describir en el entorno inmediato situaciones problemáticas reales de índole científica y emprender iniciativas en las que la ciencia, y en particular la física y la química, pueden contribuir a su solución, analizando críticamente su impacto en la sociedad.
 - **2.2** Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada.
 - **2.3** Aplicar las leyes y teorías científicas conocidas al formular cuestiones e hipótesis, siendo coherente con el conocimiento científico existente y diseñando los procedimientos experimentales o deductivos necesarios para resolverlas o comprobarlas.
 - **4.1** Utilizar recursos variados, tradicionales y digitales, mejorando el aprendizaje autónomo y la interacción con otros miembros de la comunidad educativa, con respeto hacia docentes y estudiantes y analizando críticamente las aportaciones de cada participante.
 - **5.1** Establecer interacciones constructivas y coeducativas, emprendiendo actividades de cooperación como forma de construir un medio de trabajo eficiente en la ciencia.
 - **5.2** Emprender, de forma guiada y de acuerdo a la metodología adecuada, proyectos científicos que involucren al alumnado en la mejora de la sociedad y que creen valor para el individuo y para la comunidad.
 
-El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por ellos. El 3.3 (normas del laboratorio) salió de esta lista en la fase B2, al añadir la seguridad en el laboratorio a la UD 1, y el 6.2 (necesidades de la sociedad) en la fase B4, con el apartado de química, medio ambiente y sociedad de la UD 6.
+El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por ellos. El 3.3 (normas del laboratorio) salió de esta lista en la fase B2, al añadir la seguridad en el laboratorio a la UD 1, el 6.2 (necesidades de la sociedad) en la fase B4, con el apartado de química, medio ambiente y sociedad de la UD 6, y el 1.3 (problemas reales e iniciativas) en la fase B5, con el apartado de seguridad vial de la UD 8.
 
 En `Situaciones_Aprendizaje.tex` ya hay una situación de aprendizaje por tema que trabaja parte de estos criterios. En cada tema se indica cuáles cubre.
 
@@ -30,7 +29,7 @@ Orden del reparto de 2.º y 3.º ESO (fase B1, 2026-12-20): la UD 1, la química
 | UD 5. Compuestos, mol y gases ideales | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.3, 2.1, 2.2, 2.3, 3.3, 6.1 |
 | UD 6. Las reacciones químicas | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1 | 1.3, 2.1, 2.2, 2.3, 3.3, 6.1 |
 | UD 7. Cinemática | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 2.3, 3.3, 6.1 |
-| UD 8. Fuerzas y leyes de Newton | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 2.3, 6.1 |
+| UD 8. Fuerzas y leyes de Newton | 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 2.3, 6.1 |
 | UD 9. Electricidad y magnetismo | 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 (sin situación de aprendizaje) |
 | UD 10. La energía y su uso | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 5.1, 5.2, 6.1, 6.2 | 2.1, 2.2, 2.3, 3.3, 4.1, 6.1 |
 
@@ -396,7 +395,6 @@ La situación de aprendizaje «Ruta segura al instituto» ya trabaja: 1.3, 2.1, 
 
 **Criterios que faltan**
 
-- **1.3** Reconocer problemas reales y proponer iniciativas
 - **2.1** Emplear las metodologías de la ciencia
 - **2.2** Elegir cómo comprobar una hipótesis
 - **2.3** Formular hipótesis con las leyes conocidas
@@ -407,6 +405,8 @@ La situación de aprendizaje «Ruta segura al instituto» ya trabaja: 1.3, 2.1, 
 - **5.2** Emprender proyectos científicos guiados
 - **6.1** Valorar la historia de la ciencia
 - **6.2** Detectar necesidades de la sociedad
+
+Desde la fase B5 el libro trabaja también el 1.3 (apartado 3.5, las leyes de Newton y la seguridad vial).
 
 La situación de aprendizaje «Diseñamos una atracción de feria segura» ya trabaja: 1.3, 2.1, 2.2, 3.3, 4.1, 4.2, 5.1, 5.2, 6.2.
 
