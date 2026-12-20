@@ -28,7 +28,7 @@ Los nombres de las figuras son los mismos que tenían los PNG (`images/Unit_x/no
 | Unit 1 Matter and measurement | 32 |
 | Unit 2 States of matter | 26 |
 | Unit 3 Diversity of matter | 16 |
-| Unit 4 Nomenclature (`Unit_4_nomenclature_EN_ES.tex`) | 27 (ver nota) |
+| Unit 4 Nomenclature (`Unidad_4_nomenclatura_ES_EN.tex` en ES, `Unit_4_nomenclature_EN_ES.tex` en ENG) | 30 (ver nota) |
 | Unit 5 Change of matter | 17 |
 | Unit 6 Chemical reactions | 8 |
 | Unit 7 Motion | 11 |

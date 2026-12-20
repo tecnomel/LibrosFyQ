@@ -366,7 +366,7 @@ Archivos: `Unidad_3_Diversidad_Materia.tex`, `Unit_3_Diversity_of_Matter.tex`
 
 ### UD 5. Formulación con prefijos
 
-Archivos: `Unit_4_nomenclature_EN_ES.tex`
+Archivos: `Unidad_4_nomenclatura_ES_EN.tex` (libro en español), `Unit_4_nomenclature_EN_ES.tex` (libro en inglés); los dos son bilingües y solo cambia la lengua de la explicación
 
 **Criterios que se evalúan**: 3.2, 5.1, 6.2
 
