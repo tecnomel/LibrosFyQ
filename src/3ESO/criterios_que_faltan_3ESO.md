@@ -21,19 +21,22 @@ En `Situaciones_Aprendizaje.tex` ya hay una situación de aprendizaje por tema q
 
 ## Resumen
 
+Orden del reparto de 2.º y 3.º ESO (fase B1, 2026-12-20): la UD 1, la química (UD 2-6) y la física (UD 7-10). Las actividades se han renumerado con la unidad nueva («antes» indica su número anterior); «(principal)» marca las de la tabla final del reparto y las demás son opcionales.
+
 | Tema | Criterios que faltan en el libro | Siguen faltando con la situación de aprendizaje |
 |---|---|---|
-| UD 1. Método científico | 1.1, 1.3, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 2.3, 3.3, 6.1 |
-| UD 2. Cinemática | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 2.3, 3.3, 6.1 |
-| UD 3. Dinámica | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 2.3, 6.1 |
-| UD 4. Energía | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 5.1, 5.2, 6.1, 6.2 | 2.1, 2.2, 2.3, 3.3, 4.1, 6.1 |
-| UD 5. Sistemas materiales | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.3, 2.1, 2.3, 3.3, 4.1, 5.2, 6.1, 6.2 |
-| UD 6. El átomo y la tabla periódica | 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.2 | 1.3, 2.2, 2.3, 3.3, 4.1, 5.2, 6.2 |
-| UD 7. Formulación inorgánica | 1.1, 1.2, 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.2, 2.1, 2.2, 2.3, 3.1, 6.1, 6.2 |
-| UD 8. Elementos y compuestos | 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.3, 2.1, 2.2, 2.3, 3.3, 6.1 |
-| UD 9. Reacciones químicas | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.3, 2.1, 2.2, 2.3, 3.3, 6.1 |
+| UD 1. Método científico y medida | 1.1, 1.3, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 2.3, 3.3, 6.1 |
+| UD 2. Leyes de los gases y disoluciones | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.3, 2.1, 2.3, 3.3, 4.1, 5.2, 6.1, 6.2 |
+| UD 3. El átomo y el sistema periódico | 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.2 | 1.3, 2.2, 2.3, 3.3, 4.1, 5.2, 6.2 |
+| UD 4. Formulación inorgánica | 1.1, 1.2, 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.2, 2.1, 2.2, 2.3, 3.1, 6.1, 6.2 |
+| UD 5. Compuestos, mol y gases ideales | 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.3, 2.1, 2.2, 2.3, 3.3, 6.1 |
+| UD 6. Las reacciones químicas | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.3, 2.1, 2.2, 2.3, 3.3, 6.1 |
+| UD 7. Cinemática | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 2.3, 3.3, 6.1 |
+| UD 8. Fuerzas y leyes de Newton | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 2.3, 6.1 |
+| UD 9. Electricidad y magnetismo | 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 (sin situación de aprendizaje) |
+| UD 10. La energía y su uso | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 5.1, 5.2, 6.1, 6.2 | 2.1, 2.2, 2.3, 3.3, 4.1, 6.1 |
 
-## UD 1. Método científico
+## UD 1. Método científico y medida
 
 **Criterios que faltan**
 
@@ -51,7 +54,7 @@ En `Situaciones_Aprendizaje.tex` ya hay una situación de aprendizaje por tema q
 
 La situación de aprendizaje «¿Cuánta agua gastamos realmente?» ya trabaja: 1.1, 1.3, 2.2, 4.1, 4.2, 5.1, 5.2, 6.2.
 
-### Actividad 1.1. El péndulo: del dato a la conclusión
+### Actividad 1.1. El péndulo: del dato a la conclusión (principal) (antes 1.1)
 
 **Criterios**: 1.1, 2.2, 2.3, 3.3, 5.1 · Grupos de 3 · 50 min · laboratorio
 
@@ -63,7 +66,7 @@ La situación de aprendizaje «¿Cuánta agua gastamos realmente?» ya trabaja: 
 
 **Entrega**: Informe de una página con las etapas del método científico y una explicación de lo observado.
 
-### Actividad 1.2. Anuncios con «ciencia»
+### Actividad 1.2. Anuncios con «ciencia» (antes 1.2)
 
 **Criterios**: 1.3, 4.1, 4.2, 6.1 · Parejas · 45 min · ordenador
 
@@ -74,7 +77,7 @@ La situación de aprendizaje «¿Cuánta agua gastamos realmente?» ya trabaja: 
 
 **Entrega**: Ficha «me lo creo / no me lo creo» con las fuentes y un consejo para no caer en bulos.
 
-### Actividad 1.3. Medimos el ruido del instituto
+### Actividad 1.3. Medimos el ruido del instituto (antes 1.3)
 
 **Criterios**: 5.2, 6.2 · Grupos de 4 · dos recreos
 
@@ -84,157 +87,7 @@ La situación de aprendizaje «¿Cuánta agua gastamos realmente?» ya trabaja: 
 
 **Entrega**: Plano del ruido y propuesta de tres líneas para el centro.
 
-## UD 2. Cinemática
-
-**Criterios que faltan**
-
-- **1.3** Reconocer problemas reales y proponer iniciativas
-- **2.1** Emplear las metodologías de la ciencia
-- **2.2** Elegir cómo comprobar una hipótesis
-- **2.3** Formular hipótesis con las leyes conocidas
-- **3.3** Cumplir las normas del laboratorio
-- **4.1** Usar recursos variados e interactuar con respeto
-- **4.2** Consultar fuentes fiables y crear contenidos
-- **5.1** Cooperar en equipo
-- **5.2** Emprender proyectos científicos guiados
-- **6.1** Valorar la historia de la ciencia
-- **6.2** Detectar necesidades de la sociedad
-
-La situación de aprendizaje «Ruta segura al instituto» ya trabaja: 1.3, 2.1, 2.2, 4.1, 4.2, 5.1, 5.2, 6.2.
-
-### Actividad 2.1. La canica que rueda
-
-**Criterios**: 2.1, 2.2, 2.3, 3.3, 5.1 · Grupos de 3 · 50 min · aula, patio o laboratorio
-
-1. Dejad rodar una canica por un carril recto poco inclinado, con marcas cada 20 cm.
-2. Hipótesis: ¿será MRU o MRUA? Usad las ecuaciones para decir qué forma tendrá la gráfica.
-3. Elegid cómo medir el tiempo (cronómetro o vídeo a cámara lenta, sin grabar caras).
-4. Tomad los datos, representadlos y decidid si se cumple la hipótesis.
-5. Recoged las canicas para que nadie resbale.
-
-**Entrega**: Tabla, gráfica posición-tiempo y conclusión.
-
-### Actividad 2.2. Aristóteles contra Galileo
-
-**Criterios**: 4.1, 4.2, 6.1 · Parejas · 45 min · ordenador
-
-1. Buscad qué decía Aristóteles sobre la caída de los cuerpos y cómo lo discutió Galileo.
-2. Buscad el experimento del martillo y la pluma en la Luna (Apolo 15).
-3. Elegid dos fuentes fiables y descartad una, explicando el motivo.
-4. Explicad el resultado a otra pareja y aceptad una mejora.
-
-**Entrega**: Diálogo de 10 líneas entre los dos personajes, con las fuentes al final.
-
-### Actividad 2.3. Distancia de seguridad
-
-**Criterios**: 1.3, 5.2, 6.2 · Grupos de 4 · 50 min
-
-1. Medid el tiempo de reacción: una persona suelta una regla y la otra la coge. El profesor os da la tabla que relaciona los centímetros con el tiempo.
-2. Calculad cuántos metros avanza en ese tiempo un patinete a 25 km/h y un coche a 50 km/h.
-3. Buscad un punto cercano al instituto donde esto sea un problema y proponed una solución.
-
-**Entrega**: Cartel de seguridad vial con vuestros cálculos.
-
-## UD 3. Dinámica
-
-**Criterios que faltan**
-
-- **1.3** Reconocer problemas reales y proponer iniciativas
-- **2.1** Emplear las metodologías de la ciencia
-- **2.2** Elegir cómo comprobar una hipótesis
-- **2.3** Formular hipótesis con las leyes conocidas
-- **3.3** Cumplir las normas del laboratorio
-- **4.1** Usar recursos variados e interactuar con respeto
-- **4.2** Consultar fuentes fiables y crear contenidos
-- **5.1** Cooperar en equipo
-- **5.2** Emprender proyectos científicos guiados
-- **6.1** Valorar la historia de la ciencia
-- **6.2** Detectar necesidades de la sociedad
-
-La situación de aprendizaje «Diseñamos una atracción de feria segura» ya trabaja: 1.3, 2.1, 2.2, 3.3, 4.1, 4.2, 5.1, 5.2, 6.2.
-
-### Actividad 3.1. ¿De qué depende el rozamiento?
-
-**Criterios**: 2.1, 2.2, 2.3, 3.3, 5.1 · Grupos de 3 · 50 min · laboratorio
-
-1. Vais a arrastrar un estuche con un dinamómetro sobre la mesa, sobre papel de lija y sobre tela.
-2. Antes, escribid una hipótesis: ¿dónde hará falta más fuerza? Justificadla con las leyes de Newton.
-3. Decidid qué no debe cambiar y cuántas veces vais a medir.
-4. Comprobad la hipótesis sin estirar el dinamómetro más de lo que marca su escala.
-
-**Entrega**: Tabla con medias, dibujo de las fuerzas y conclusión.
-
-### Actividad 3.2. Imanes y electroimanes
-
-**Criterios**: 4.1, 4.2, 6.1 · Parejas · 45 min · ordenador
-
-1. Buscad qué descubrió Oersted con una brújula y una corriente, y qué hizo después Faraday.
-2. Buscad un aparato actual que funcione gracias a ello.
-3. Anotad dos fuentes fiables y comentad el trabajo de otra pareja.
-
-**Entrega**: Esquema «descubrimiento → aparato». (También trabaja la parte magnética del saber D.4, que no está en el libro.)
-
-### Actividad 3.3. La mochila pesa demasiado
-
-**Criterios**: 1.3, 5.2, 6.2 · Grupos de 4 · 40 min
-
-1. Pesad las mochilas de quien quiera participar y calculad su peso en newtons.
-2. Buscad qué peso máximo recomiendan los pediatras. Cada uno hace su comparación en privado.
-3. Proponed soluciones realistas: taquillas, horario, libros digitales.
-
-**Entrega**: Gráfica anónima y una propuesta para el consejo escolar.
-
-## UD 4. Energía
-
-**Criterios que faltan**
-
-- **1.3** Reconocer problemas reales y proponer iniciativas
-- **2.1** Emplear las metodologías de la ciencia
-- **2.2** Elegir cómo comprobar una hipótesis
-- **2.3** Formular hipótesis con las leyes conocidas
-- **3.3** Cumplir las normas del laboratorio
-- **4.1** Usar recursos variados e interactuar con respeto
-- **5.1** Cooperar en equipo
-- **5.2** Emprender proyectos científicos guiados
-- **6.1** Valorar la historia de la ciencia
-- **6.2** Detectar necesidades de la sociedad
-
-La situación de aprendizaje «¿Cuánto cuesta encender el instituto?» ya trabaja: 1.3, 5.1, 5.2, 6.2.
-
-### Actividad 4.1. La pelota que pierde altura
-
-**Criterios**: 2.1, 2.2, 2.3, 3.3, 5.1 · Grupos de 3 · 45 min
-
-1. Vais a dejar caer una pelota desde 1 m y a medir hasta dónde sube en cada bote.
-2. Antes, usad la conservación de la energía para escribir una hipótesis: ¿volverá a 1 m?
-3. Pensad cómo medir la altura con precisión (vídeo, regla en la pared) y repetid tres veces.
-4. Calculad qué porcentaje de energía potencial se conserva en cada bote.
-5. Haced la prueba en un espacio despejado y recoged el material.
-
-**Entrega**: Tabla, cálculo del porcentaje y explicación de adónde va la energía.
-
-### Actividad 4.2. Émilie du Châtelet y la energía
-
-**Criterios**: 4.1, 6.1 · Parejas · 40 min · ordenador
-
-1. Buscad qué aportó Émilie du Châtelet a la idea de energía cinética y qué experimento con bolas y arcilla analizó.
-2. Relacionadlo con la fórmula de la unidad: ¿por qué la velocidad va al cuadrado?
-3. Explicádselo a otra pareja y apuntad una pregunta suya.
-
-**Entrega**: Ficha con un dibujo del experimento y las fuentes.
-
-### Actividad 4.3. ¿Ponemos un parque eólico?
-
-**Criterios**: 1.3, 5.2, 6.2 · Grupos de 4 · 50 min
-
-1. Buscad en la web de Red Eléctrica qué parte de la electricidad de Castilla-La Mancha es eólica.
-2. Haced una lista de tres ventajas y tres inconvenientes de instalar un parque eólico cerca de vuestro pueblo.
-3. Representad un pleno: vecinos, ayuntamiento, empresa y grupo ecologista.
-4. Acordad una propuesta que tenga en cuenta a todos.
-
-**Entrega**: Acta de media página con la decisión y los motivos. (También completa el saber C.3.)
-
-## UD 5. Sistemas materiales
+## UD 2. Leyes de los gases y disoluciones
 
 **Criterios que faltan**
 
@@ -252,7 +105,7 @@ La situación de aprendizaje «¿Cuánto cuesta encender el instituto?» ya trab
 
 La situación de aprendizaje «El laboratorio del suero casero» ya trabaja: 2.2, 4.2, 5.1.
 
-### Actividad 5.1. Cristales de sal
+### Actividad 2.1. Cristales de sal (principal) (antes 5.1)
 
 **Criterios**: 2.1, 2.2, 2.3, 3.3, 5.1 · Grupos de 3 · 30 min y observación durante una semana
 
@@ -263,7 +116,7 @@ La situación de aprendizaje «El laboratorio del suero casero» ya trabaja: 2.2
 
 **Entrega**: Fotos o dibujos con fecha, medidas y conclusión.
 
-### Actividad 5.2. Agua potable desde el mar
+### Actividad 2.2. Agua potable desde el mar (antes 5.2)
 
 **Criterios**: 4.1, 4.2, 6.1, 6.2 · Parejas · 45 min · ordenador
 
@@ -273,7 +126,7 @@ La situación de aprendizaje «El laboratorio del suero casero» ya trabaja: 2.2
 
 **Entrega**: Esquema de una desalinizadora con dos ventajas y dos inconvenientes.
 
-### Actividad 5.3. ¿Qué agua bebemos?
+### Actividad 2.3. ¿Qué agua bebemos? (antes 5.3)
 
 **Criterios**: 1.3, 5.2 · Grupos de 4 · 50 min
 
@@ -284,7 +137,7 @@ La situación de aprendizaje «El laboratorio del suero casero» ya trabaja: 2.2
 
 **Entrega**: Tabla comparativa y cartel para animar a usar cantimplora.
 
-## UD 6. El átomo y la tabla periódica
+## UD 3. El átomo y el sistema periódico
 
 **Criterios que faltan**
 
@@ -302,18 +155,7 @@ La situación de aprendizaje «El laboratorio del suero casero» ya trabaja: 2.2
 
 La situación de aprendizaje «Detectives atómicos» ya trabaja: 2.1, 3.1, 4.2, 5.1.
 
-### Actividad 6.1. La prueba del globo
-
-**Criterios**: 2.1, 2.2, 2.3, 3.3, 5.1 · Grupos de 3 · 30 min
-
-1. Frotad un globo con lana y acercadlo a trocitos de papel, sal y un hilo de agua.
-2. Usad lo que sabéis de los electrones para escribir una hipótesis: ¿qué partículas pasan de un cuerpo a otro?
-3. Diseñad una prueba para ver si importa el tiempo de frotado. Cambiad solo eso.
-4. Secad el agua del suelo y recoged los papeles.
-
-**Entrega**: Tabla de observaciones y dibujo con las cargas. (También trabaja los saberes C.5 y D.4.)
-
-### Actividad 6.2. Mural de elementos
+### Actividad 3.1. Mural de elementos (principal) (antes 6.2)
 
 **Criterios**: 3.1, 4.1, 4.2 · Grupos de 4 · 50 min · ordenador o biblioteca
 
@@ -324,7 +166,7 @@ La situación de aprendizaje «Detectives atómicos» ya trabaja: 2.1, 3.1, 4.2,
 
 **Entrega**: Mural y tres frases con lo que se deduce al comparar las fichas.
 
-### Actividad 6.3. Los elementos de tu móvil
+### Actividad 3.2. Los elementos de tu móvil (principal) (antes 6.3)
 
 **Criterios**: 1.3, 5.2, 6.2 · Grupos de 4 · una o dos semanas
 
@@ -335,7 +177,7 @@ La situación de aprendizaje «Detectives atómicos» ya trabaja: 2.1, 3.1, 4.2,
 
 **Entrega**: Cartel con el recuento y la dirección del punto limpio.
 
-## UD 7. Formulación inorgánica
+## UD 4. Formulación inorgánica
 
 **Criterios que faltan**
 
@@ -356,7 +198,7 @@ La situación de aprendizaje «Detectives atómicos» ya trabaja: 2.1, 3.1, 4.2,
 
 La situación de aprendizaje «Lo que dice la etiqueta» ya trabaja: 1.1, 1.3, 3.3, 4.1, 4.2, 5.1, 5.2.
 
-### Actividad F.1. La etiqueta habla
+### Actividad 4.1. La etiqueta habla (antes F.1)
 
 **Criterios**: 1.1, 1.3, 3.1, 6.2 · Individual en casa · 30 min
 
@@ -367,7 +209,7 @@ La situación de aprendizaje «Lo que dice la etiqueta» ya trabaja: 1.1, 1.3, 3
 
 **Entrega**: Tabla de cuatro columnas y la propuesta.
 
-### Actividad F.2. La cal y el dióxido de carbono
+### Actividad 4.2. La cal y el dióxido de carbono (antes F.2)
 
 **Criterios**: 1.2, 2.1, 2.2, 2.3, 3.3, 5.1 · Grupos de 3 · 40 min · laboratorio, con el profesor
 
@@ -379,7 +221,7 @@ La situación de aprendizaje «Lo que dice la etiqueta» ya trabaja: 1.1, 1.3, 3
 
 **Entrega**: Dibujo del montaje, observaciones, fórmulas con su nombre y conclusión.
 
-### Actividad F.3. De la alquimia a la IUPAC
+### Actividad 4.3. De la alquimia a la IUPAC (antes F.3)
 
 **Criterios**: 4.1, 4.2, 6.1 · Parejas · 40 min · ordenador
 
@@ -389,7 +231,7 @@ La situación de aprendizaje «Lo que dice la etiqueta» ya trabaja: 1.1, 1.3, 3
 
 **Entrega**: Tabla nombre antiguo / nombre actual / fórmula, con las fuentes.
 
-### Actividad F.4. Juego de formulación para la biblioteca
+### Actividad 4.4. Juego de formulación para la biblioteca (principal) (antes F.4)
 
 **Criterios**: 5.2 · Grupos de 4 · 50 min
 
@@ -399,7 +241,7 @@ La situación de aprendizaje «Lo que dice la etiqueta» ya trabaja: 1.1, 1.3, 3
 
 **Entrega**: El juego, con instrucciones y soluciones, para que lo use otra clase.
 
-## UD 8. Elementos y compuestos
+## UD 5. Compuestos, mol y gases ideales
 
 **Criterios que faltan**
 
@@ -418,7 +260,7 @@ La situación de aprendizaje «Lo que dice la etiqueta» ya trabaja: 1.1, 1.3, 3
 
 La situación de aprendizaje «¿Cuántas moléculas de agua se pierden?» ya trabaja: 3.1, 4.1, 4.2, 5.1, 5.2, 6.2.
 
-### Actividad 7.1. ¿Iónico o covalente?
+### Actividad 5.1. ¿Iónico o covalente? (principal) (antes 7.1)
 
 **Criterios**: 2.1, 2.2, 2.3, 3.1, 3.3, 5.1 · Grupos de 3 · 45 min · laboratorio, con el profesor
 
@@ -430,7 +272,7 @@ La situación de aprendizaje «¿Cuántas moléculas de agua se pierden?» ya tr
 
 **Entrega**: Tabla de propiedades y clasificación razonada.
 
-### Actividad 7.2. Rosalind Franklin, más allá del ADN
+### Actividad 5.2. Rosalind Franklin, más allá del ADN (antes 7.2)
 
 **Criterios**: 4.1, 4.2, 6.1 · Parejas · 40 min · ordenador
 
@@ -440,7 +282,7 @@ La situación de aprendizaje «¿Cuántas moléculas de agua se pierden?» ya tr
 
 **Entrega**: Ficha biográfica de media página con las fuentes.
 
-### Actividad 7.3. Dióxido de carbono en clase
+### Actividad 5.3. Dióxido de carbono en clase (antes 7.3)
 
 **Criterios**: 1.3, 5.2, 6.2 · Grupos de 4 · una semana
 
@@ -450,7 +292,7 @@ La situación de aprendizaje «¿Cuántas moléculas de agua se pierden?» ya tr
 
 **Entrega**: Gráfica de barras y cartel con el horario de ventilación.
 
-## UD 9. Reacciones químicas
+## UD 6. Las reacciones químicas
 
 **Criterios que faltan**
 
@@ -468,7 +310,7 @@ La situación de aprendizaje «¿Cuántas moléculas de agua se pierden?» ya tr
 
 La situación de aprendizaje «De la cantera a la casa» ya trabaja: 4.1, 4.2, 5.1, 5.2, 6.2.
 
-### Actividad 8.1. Más rápido, más lento
+### Actividad 6.1. Más rápido, más lento (principal) (antes 8.1)
 
 **Criterios**: 2.1, 2.2, 2.3, 3.3, 5.1 · Grupos de 3 · 50 min · laboratorio
 
@@ -479,7 +321,7 @@ La situación de aprendizaje «De la cantera a la casa» ya trabaja: 4.1, 4.2, 5
 
 **Entrega**: Informe corto con gráfica.
 
-### Actividad 8.2. El amoniaco que alimenta al mundo
+### Actividad 6.2. El amoniaco que alimenta al mundo (antes 8.2)
 
 **Criterios**: 4.1, 4.2, 6.1 · Parejas · 45 min · ordenador
 
@@ -489,7 +331,7 @@ La situación de aprendizaje «De la cantera a la casa» ya trabaja: 4.1, 4.2, 5
 
 **Entrega**: Texto de 10 líneas con un argumento a favor y otro en contra.
 
-### Actividad 8.3. Lluvia ácida y capa de ozono
+### Actividad 6.3. Lluvia ácida y capa de ozono (principal) (antes 8.3)
 
 **Criterios**: 1.3, 5.2, 6.2 · Grupos de 4 · 50 min
 
@@ -498,3 +340,183 @@ La situación de aprendizaje «De la cantera a la casa» ya trabaja: 4.1, 4.2, 5
 3. Buscad un problema parecido cercano y proponed una acción que pueda hacer vuestra clase.
 
 **Entrega**: Infografía con una reacción ajustada y la acción propuesta. (También completa el saber E.2.)
+
+## UD 7. Cinemática
+
+**Criterios que faltan**
+
+- **1.3** Reconocer problemas reales y proponer iniciativas
+- **2.1** Emplear las metodologías de la ciencia
+- **2.2** Elegir cómo comprobar una hipótesis
+- **2.3** Formular hipótesis con las leyes conocidas
+- **3.3** Cumplir las normas del laboratorio
+- **4.1** Usar recursos variados e interactuar con respeto
+- **4.2** Consultar fuentes fiables y crear contenidos
+- **5.1** Cooperar en equipo
+- **5.2** Emprender proyectos científicos guiados
+- **6.1** Valorar la historia de la ciencia
+- **6.2** Detectar necesidades de la sociedad
+
+La situación de aprendizaje «Ruta segura al instituto» ya trabaja: 1.3, 2.1, 2.2, 4.1, 4.2, 5.1, 5.2, 6.2.
+
+### Actividad 7.1. La canica que rueda (principal) (antes 2.1)
+
+**Criterios**: 2.1, 2.2, 2.3, 3.3, 5.1 · Grupos de 3 · 50 min · aula, patio o laboratorio
+
+1. Dejad rodar una canica por un carril recto poco inclinado, con marcas cada 20 cm.
+2. Hipótesis: ¿será MRU o MRUA? Usad las ecuaciones para decir qué forma tendrá la gráfica.
+3. Elegid cómo medir el tiempo (cronómetro o vídeo a cámara lenta, sin grabar caras).
+4. Tomad los datos, representadlos y decidid si se cumple la hipótesis.
+5. Recoged las canicas para que nadie resbale.
+
+**Entrega**: Tabla, gráfica posición-tiempo y conclusión.
+
+### Actividad 7.2. Aristóteles contra Galileo (antes 2.2)
+
+**Criterios**: 4.1, 4.2, 6.1 · Parejas · 45 min · ordenador
+
+1. Buscad qué decía Aristóteles sobre la caída de los cuerpos y cómo lo discutió Galileo.
+2. Buscad el experimento del martillo y la pluma en la Luna (Apolo 15).
+3. Elegid dos fuentes fiables y descartad una, explicando el motivo.
+4. Explicad el resultado a otra pareja y aceptad una mejora.
+
+**Entrega**: Diálogo de 10 líneas entre los dos personajes, con las fuentes al final.
+
+### Actividad 7.3. Distancia de seguridad (antes 2.3)
+
+**Criterios**: 1.3, 5.2, 6.2 · Grupos de 4 · 50 min
+
+1. Medid el tiempo de reacción: una persona suelta una regla y la otra la coge. El profesor os da la tabla que relaciona los centímetros con el tiempo.
+2. Calculad cuántos metros avanza en ese tiempo un patinete a 25 km/h y un coche a 50 km/h.
+3. Buscad un punto cercano al instituto donde esto sea un problema y proponed una solución.
+
+**Entrega**: Cartel de seguridad vial con vuestros cálculos.
+
+## UD 8. Fuerzas y leyes de Newton
+
+**Criterios que faltan**
+
+- **1.3** Reconocer problemas reales y proponer iniciativas
+- **2.1** Emplear las metodologías de la ciencia
+- **2.2** Elegir cómo comprobar una hipótesis
+- **2.3** Formular hipótesis con las leyes conocidas
+- **3.3** Cumplir las normas del laboratorio
+- **4.1** Usar recursos variados e interactuar con respeto
+- **4.2** Consultar fuentes fiables y crear contenidos
+- **5.1** Cooperar en equipo
+- **5.2** Emprender proyectos científicos guiados
+- **6.1** Valorar la historia de la ciencia
+- **6.2** Detectar necesidades de la sociedad
+
+La situación de aprendizaje «Diseñamos una atracción de feria segura» ya trabaja: 1.3, 2.1, 2.2, 3.3, 4.1, 4.2, 5.1, 5.2, 6.2.
+
+### Actividad 8.1. ¿De qué depende el rozamiento? (principal) (antes 3.1)
+
+**Criterios**: 2.1, 2.2, 2.3, 3.3, 5.1 · Grupos de 3 · 50 min · laboratorio
+
+1. Vais a arrastrar un estuche con un dinamómetro sobre la mesa, sobre papel de lija y sobre tela.
+2. Antes, escribid una hipótesis: ¿dónde hará falta más fuerza? Justificadla con las leyes de Newton.
+3. Decidid qué no debe cambiar y cuántas veces vais a medir.
+4. Comprobad la hipótesis sin estirar el dinamómetro más de lo que marca su escala.
+
+**Entrega**: Tabla con medias, dibujo de las fuerzas y conclusión.
+
+### Actividad 8.2. La mochila pesa demasiado (antes 3.3)
+
+**Criterios**: 1.3, 5.2, 6.2 · Grupos de 4 · 40 min
+
+1. Pesad las mochilas de quien quiera participar y calculad su peso en newtons.
+2. Buscad qué peso máximo recomiendan los pediatras. Cada uno hace su comparación en privado.
+3. Proponed soluciones realistas: taquillas, horario, libros digitales.
+
+**Entrega**: Gráfica anónima y una propuesta para el consejo escolar.
+
+## UD 9. Electricidad y magnetismo
+
+**Criterios que faltan**
+
+- **1.3** Reconocer problemas reales y proponer iniciativas
+- **2.1** Emplear las metodologías de la ciencia
+- **2.2** Elegir cómo comprobar una hipótesis
+- **2.3** Formular hipótesis con las leyes conocidas
+- **3.1** Interpretar y comunicar datos en distintos formatos
+- **3.3** Cumplir las normas del laboratorio
+- **4.1** Usar recursos variados e interactuar con respeto
+- **4.2** Consultar fuentes fiables y crear contenidos
+- **5.1** Cooperar en equipo
+- **5.2** Emprender proyectos científicos guiados
+- **6.1** Valorar la historia de la ciencia
+- **6.2** Detectar necesidades de la sociedad
+
+Unidad nueva del reparto (fuerza eléctrica de la antigua unidad de dinámica y circuitos de 2.º ESO). Todavía no tiene situación de aprendizaje. Sus actividades venían de las antiguas UD 3 y UD 6.
+
+### Actividad 9.1. Imanes y electroimanes (principal) (antes 3.2)
+
+**Criterios**: 4.1, 4.2, 6.1 · Parejas · 45 min · ordenador
+
+1. Buscad qué descubrió Oersted con una brújula y una corriente, y qué hizo después Faraday.
+2. Buscad un aparato actual que funcione gracias a ello.
+3. Anotad dos fuentes fiables y comentad el trabajo de otra pareja.
+
+**Entrega**: Esquema «descubrimiento → aparato». (También trabaja la parte magnética del saber D.4, que no está en el libro.)
+
+### Actividad 9.2. La prueba del globo (principal) (antes 6.1)
+
+**Criterios**: 2.1, 2.2, 2.3, 3.3, 5.1 · Grupos de 3 · 30 min
+
+1. Frotad un globo con lana y acercadlo a trocitos de papel, sal y un hilo de agua.
+2. Usad lo que sabéis de los electrones para escribir una hipótesis: ¿qué partículas pasan de un cuerpo a otro?
+3. Diseñad una prueba para ver si importa el tiempo de frotado. Cambiad solo eso.
+4. Secad el agua del suelo y recoged los papeles.
+
+**Entrega**: Tabla de observaciones y dibujo con las cargas. (También trabaja los saberes C.5 y D.4.)
+
+## UD 10. La energía y su uso
+
+**Criterios que faltan**
+
+- **1.3** Reconocer problemas reales y proponer iniciativas
+- **2.1** Emplear las metodologías de la ciencia
+- **2.2** Elegir cómo comprobar una hipótesis
+- **2.3** Formular hipótesis con las leyes conocidas
+- **3.3** Cumplir las normas del laboratorio
+- **4.1** Usar recursos variados e interactuar con respeto
+- **5.1** Cooperar en equipo
+- **5.2** Emprender proyectos científicos guiados
+- **6.1** Valorar la historia de la ciencia
+- **6.2** Detectar necesidades de la sociedad
+
+La situación de aprendizaje «¿Cuánto cuesta encender el instituto?» ya trabaja: 1.3, 5.1, 5.2, 6.2.
+
+### Actividad 10.1. La pelota que pierde altura (principal) (antes 4.1)
+
+**Criterios**: 2.1, 2.2, 2.3, 3.3, 5.1 · Grupos de 3 · 45 min
+
+1. Vais a dejar caer una pelota desde 1 m y a medir hasta dónde sube en cada bote.
+2. Antes, usad la conservación de la energía para escribir una hipótesis: ¿volverá a 1 m?
+3. Pensad cómo medir la altura con precisión (vídeo, regla en la pared) y repetid tres veces.
+4. Calculad qué porcentaje de energía potencial se conserva en cada bote.
+5. Haced la prueba en un espacio despejado y recoged el material.
+
+**Entrega**: Tabla, cálculo del porcentaje y explicación de adónde va la energía.
+
+### Actividad 10.2. Émilie du Châtelet y la energía (antes 4.2)
+
+**Criterios**: 4.1, 6.1 · Parejas · 40 min · ordenador
+
+1. Buscad qué aportó Émilie du Châtelet a la idea de energía cinética y qué experimento con bolas y arcilla analizó.
+2. Relacionadlo con la fórmula de la unidad: ¿por qué la velocidad va al cuadrado?
+3. Explicádselo a otra pareja y apuntad una pregunta suya.
+
+**Entrega**: Ficha con un dibujo del experimento y las fuentes.
+
+### Actividad 10.3. ¿Ponemos un parque eólico? (principal) (antes 4.3)
+
+**Criterios**: 1.3, 5.2, 6.2 · Grupos de 4 · 50 min
+
+1. Buscad en la web de Red Eléctrica qué parte de la electricidad de Castilla-La Mancha es eólica.
+2. Haced una lista de tres ventajas y tres inconvenientes de instalar un parque eólico cerca de vuestro pueblo.
+3. Representad un pleno: vecinos, ayuntamiento, empresa y grupo ecologista.
+4. Acordad una propuesta que tenga en cuenta a todos.
+
+**Entrega**: Acta de media página con la decisión y los motivos. (También completa el saber C.3.)
