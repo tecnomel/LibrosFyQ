@@ -9,13 +9,12 @@ El texto completo de los criterios y lo que se trabaja en cada apartado están e
 - **1.3** Reconocer y describir en el entorno inmediato situaciones problemáticas reales de índole científica y emprender iniciativas en las que la ciencia, y en particular la física y la química, pueden contribuir a su solución, analizando críticamente su impacto en la sociedad.
 - **2.2** Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada.
 - **2.3** Aplicar las leyes y teorías científicas conocidas al formular cuestiones e hipótesis, siendo coherente con el conocimiento científico existente y diseñando los procedimientos experimentales o deductivos necesarios para resolverlas o comprobarlas.
-- **3.3** Poner en práctica las normas de uso de los espacios específicos de la ciencia, como el laboratorio de física y química, asegurando la salud propia y colectiva, la conservación sostenible del medio ambiente y el cuidado de las instalaciones.
 - **4.1** Utilizar recursos variados, tradicionales y digitales, mejorando el aprendizaje autónomo y la interacción con otros miembros de la comunidad educativa, con respeto hacia docentes y estudiantes y analizando críticamente las aportaciones de cada participante.
 - **5.1** Establecer interacciones constructivas y coeducativas, emprendiendo actividades de cooperación como forma de construir un medio de trabajo eficiente en la ciencia.
 - **5.2** Emprender, de forma guiada y de acuerdo a la metodología adecuada, proyectos científicos que involucren al alumnado en la mejora de la sociedad y que creen valor para el individuo y para la comunidad.
 - **6.2** Detectar en el entorno las necesidades tecnológicas, ambientales, económicas y sociales más importantes que demanda la sociedad, entendiendo la capacidad de la ciencia para darles solución sostenible a través de la implicación de todos los ciudadanos.
 
-El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por ellos.
+El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por ellos. El 3.3 (normas del laboratorio) salió de esta lista en la fase B2, al añadir la seguridad en el laboratorio a la UD 1.
 
 En `Situaciones_Aprendizaje.tex` ya hay una situación de aprendizaje por tema que trabaja parte de estos criterios. En cada tema se indica cuáles cubre.
 
@@ -25,7 +24,7 @@ Orden del reparto de 2.º y 3.º ESO (fase B1, 2026-12-20): la UD 1, la química
 
 | Tema | Criterios que faltan en el libro | Siguen faltando con la situación de aprendizaje |
 |---|---|---|
-| UD 1. Método científico y medida | 1.1, 1.3, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 2.3, 3.3, 6.1 |
+| UD 1. Método científico y medida | 1.1, 1.3, 2.2, 2.3, 4.1, 5.1, 5.2, 6.1, 6.2 | 2.3, 6.1 |
 | UD 2. Leyes de los gases y disoluciones | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.3, 2.1, 2.3, 3.3, 4.1, 5.2, 6.1, 6.2 |
 | UD 3. El átomo y el sistema periódico | 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.2 | 1.3, 2.2, 2.3, 3.3, 4.1, 5.2, 6.2 |
 | UD 4. Formulación inorgánica | 1.1, 1.2, 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.2, 2.1, 2.2, 2.3, 3.1, 6.1, 6.2 |
@@ -44,13 +43,13 @@ Orden del reparto de 2.º y 3.º ESO (fase B1, 2026-12-20): la UD 1, la química
 - **1.3** Reconocer problemas reales y proponer iniciativas
 - **2.2** Elegir cómo comprobar una hipótesis
 - **2.3** Formular hipótesis con las leyes conocidas
-- **3.3** Cumplir las normas del laboratorio
 - **4.1** Usar recursos variados e interactuar con respeto
-- **4.2** Consultar fuentes fiables y crear contenidos
 - **5.1** Cooperar en equipo
 - **5.2** Emprender proyectos científicos guiados
 - **6.1** Valorar la historia de la ciencia
 - **6.2** Detectar necesidades de la sociedad
+
+Desde la fase B2 el libro trabaja también el 3.3 (apartado 2, normas del laboratorio y pictogramas) y el 4.2 (apartado 2.3, seguridad en la red).
 
 La situación de aprendizaje «¿Cuánta agua gastamos realmente?» ya trabaja: 1.1, 1.3, 2.2, 4.1, 4.2, 5.1, 5.2, 6.2.
 

@@ -12,8 +12,8 @@ Currículo de Castilla-La Mancha (DOCM n.º 134, 14 de julio de 2022).
 
 | | En el libro | Solo en parte | No aparecen |
 |---|---|---|---|
-| **Criterios** (15) | 7: 1.1, 1.2, 2.1, 3.1, 3.2, 4.2, 6.1 | — | 8: 1.3, 2.2, 2.3, 3.3, 4.1, 5.1, 5.2, 6.2 |
-| **Saberes** (25) | 12: A.1, A.2, A.3, A.5, A.6, A.7, C.1, C.2, D.1, D.2, D.3, E.4 | 11: B.1, B.2, B.3, B.4, B.5, C.3, C.4, C.5, D.4, E.2, E.3 | 2: A.4, E.1 |
+| **Criterios** (15) | 8: 1.1, 1.2, 2.1, 3.1, 3.2, 3.3, 4.2, 6.1 | — | 7: 1.3, 2.2, 2.3, 4.1, 5.1, 5.2, 6.2 |
+| **Saberes** (25) | 13: A.1, A.2, A.3, A.4, A.5, A.6, A.7, C.1, C.2, D.1, D.2, D.3, E.4 | 11: B.1, B.2, B.3, B.4, B.5, C.3, C.4, C.5, D.4, E.2, E.3 | 1: E.1 |
 
 ## 2. Saberes básicos de 3.º ESO
 
@@ -23,8 +23,8 @@ Entre paréntesis, los temas del libro en los que aparece cada uno.
 
 - **A.1** Metodologías de la investigación científica: identificación y formulación de cuestiones, elaboración de hipótesis y comprobación experimental de las mismas. *(temas: 1)*
 - **A.2** Trabajo experimental y proyectos de investigación: estrategias en la resolución de problemas y en el desarrollo de investigaciones mediante la indagación, la deducción, la búsqueda de evidencias y el razonamiento lógico-matemático, haciendo inferencias válidas de las observaciones y obteniendo conclusiones. *(temas: 8)*
-- **A.3** Diversos entornos y recursos de aprendizaje científico como el laboratorio o los entornos virtuales: materiales, sustancias y herramientas tecnológicas. *(temas: 8)*
-- **A.4** Normas de uso de cada espacio, asegurando y protegiendo así la salud propia y comunitaria, la seguridad en las redes y el respeto hacia el medio ambiente. *(ningún tema)*
+- **A.3** Diversos entornos y recursos de aprendizaje científico como el laboratorio o los entornos virtuales: materiales, sustancias y herramientas tecnológicas. *(temas: 1, 8)*
+- **A.4** Normas de uso de cada espacio, asegurando y protegiendo así la salud propia y comunitaria, la seguridad en las redes y el respeto hacia el medio ambiente. *(temas: 1)*
 - **A.5** El lenguaje científico: unidades del Sistema Internacional y sus símbolos. Herramientas matemáticas básicas en diferentes escenarios científicos y de aprendizaje. *(temas: 1, 2, 5, 6, 7, 8, 9, 10)*
 - **A.6** Estrategias de interpretación y producción de información científica utilizando diferentes formatos y diferentes medios: desarrollo del criterio propio basado en lo que el pensamiento científico aporta a la mejora de la sociedad para hacerla más justa, equitativa e igualitaria. *(temas: 1, 2, 7, 8, 10)*
 - **A.7** Valoración de la cultura científica y del papel de científicos y científicas en los principales hitos históricos y actuales de la física y la química en el avance y la mejora de la sociedad. *(temas: 3)*
@@ -83,14 +83,14 @@ Manejar con soltura las reglas y normas básicas de la física y la química en 
 
 - **3.1** Emplear datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto, relacionando entre sí lo que cada uno de ellos contiene, y extrayendo en cada caso lo más relevante para la resolución de un problema. *(temas: 1, 2, 6, 7, 8, 10)*
 - **3.2** Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso de unidades de medida, las herramientas matemáticas y las reglas de nomenclatura, consiguiendo una comunicación efectiva con toda la comunidad científica. *(temas: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10)*
-- **3.3** Poner en práctica las normas de uso de los espacios específicos de la ciencia, como el laboratorio de física y química, asegurando la salud propia y colectiva, la conservación sostenible del medio ambiente y el cuidado de las instalaciones. *(ningún tema)*
+- **3.3** Poner en práctica las normas de uso de los espacios específicos de la ciencia, como el laboratorio de física y química, asegurando la salud propia y colectiva, la conservación sostenible del medio ambiente y el cuidado de las instalaciones. *(temas: 1)*
 
 ### Competencia específica 4. Usar recursos y plataformas digitales
 
 Utilizar de forma crítica, eficiente y segura plataformas digitales y recursos variados, tanto para el trabajo individual como en equipo, para fomentar la creatividad, el desarrollo personal y el aprendizaje individual y social, mediante la consulta de información, la creación de materiales y la comunicación efectiva en los diferentes entornos de aprendizaje.
 
 - **4.1** Utilizar recursos variados, tradicionales y digitales, mejorando el aprendizaje autónomo y la interacción con otros miembros de la comunidad educativa, con respeto hacia docentes y estudiantes y analizando críticamente las aportaciones de cada participante. *(ningún tema)*
-- **4.2** Trabajar de forma adecuada con medios variados, tradicionales y digitales, en la consulta de información y la creación de contenidos, seleccionando con criterio las fuentes más fiables y desechando las menos adecuadas y mejorando el aprendizaje propio y colectivo. *(temas: 10)*
+- **4.2** Trabajar de forma adecuada con medios variados, tradicionales y digitales, en la consulta de información y la creación de contenidos, seleccionando con criterio las fuentes más fiables y desechando las menos adecuadas y mejorando el aprendizaje propio y colectivo. *(temas: 1, 10)*
 
 ### Competencia específica 5. Trabajar en equipo
 
@@ -149,8 +149,8 @@ La misma información por competencia específica, con los temas de 3.º ESO en 
 |---|---|---|
 | **1.** Explicar fenómenos y resolver problemas | CCL1, STEM1, STEM2, STEM4, CPSAA4 | **1.1**: 2, 3, 5, 6, 7, 8, 9, 10<br>**1.2**: 1, 2, 3, 5, 6, 7, 8, 9, 10<br>**1.3**: ningún tema |
 | **2.** Preguntar, formular hipótesis y experimentar | CCL1, CCL3, STEM1, STEM2, CD1, CPSAA4, CE1, CCEC3 | **2.1**: 1<br>**2.2**: ningún tema<br>**2.3**: ningún tema |
-| **3.** Manejar el lenguaje y las normas de la ciencia | STEM4, STEM5, CD3, CPSAA2, CC1, CCEC2, CCEC4 | **3.1**: 1, 2, 6, 7, 8, 10<br>**3.2**: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10<br>**3.3**: ningún tema |
-| **4.** Usar recursos y plataformas digitales | CCL2, CCL3, STEM4, CD1, CD2, CPSAA3, CE3, CCEC4 | **4.1**: ningún tema<br>**4.2**: 10 |
+| **3.** Manejar el lenguaje y las normas de la ciencia | STEM4, STEM5, CD3, CPSAA2, CC1, CCEC2, CCEC4 | **3.1**: 1, 2, 6, 7, 8, 10<br>**3.2**: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10<br>**3.3**: 1 |
+| **4.** Usar recursos y plataformas digitales | CCL2, CCL3, STEM4, CD1, CD2, CPSAA3, CE3, CCEC4 | **4.1**: ningún tema<br>**4.2**: 1, 10 |
 | **5.** Trabajar en equipo | CCL5, CP3, STEM3, STEM5, CD3, CPSAA3, CC3, CE2 | **5.1**: ningún tema<br>**5.2**: ningún tema |
 | **6.** Valorar la ciencia como construcción colectiva | STEM2, STEM5, CD4, CPSAA1, CPSAA4, CC4, CCEC1 | **6.1**: 3<br>**6.2**: ningún tema |
 
@@ -160,7 +160,7 @@ Orden del reparto de 2.º y 3.º ESO (fase B1, 2026-12-20): la UD 1, los temas d
 
 ### UD 1. Método científico y medida
 
-Archivos: `Unidad_1_Metodo_cientifico.tex`, `Unit_1_Scientific_Method_Libro.tex`
+Archivos: `Unidad_1_Metodo_cientifico.tex`, `Unit_1_Scientific_Method_Libro.tex`. La seguridad (apartado 2) y el despeje (apartado 6) se añadieron en la fase B2 a partir de 2.º ESO (UD 1 y UD 0); figuras en `FigurasSVG/Unit_1_Matter_Measurement/` y `FigurasSVG/Unit_0_Math_Tools/`.
 
 Antes del reparto: UD 1. Método científico.
 
@@ -171,22 +171,29 @@ Antes del reparto: UD 1. Método científico.
 | Apartado | Saberes | Criterios |
 |---|---|---|
 | **1. Método Científico** | A.1 | 2.1 |
-| **2. Representación Gráfica** | A.5, A.6 | 3.1 |
-| **3. Magnitudes Físicas y sus Unidades** | A.5 | 3.2 |
-| &emsp;3.1. Múltiplos y Submúltiplos | A.5 | 3.2 |
-| &emsp;3.2. Conversión de Unidades Mediante Factores de Conversión | A.5 | 1.2, 3.2 |
-| **4. Notación Científica** | A.5 | 3.2 |
-| **5. Ejercicios complementarios sobre conversión de unidades y notación científica** | A.5 | 3.2 |
-| &emsp;5.1. Notación Científica | A.5 | 3.2 |
-| &emsp;5.2. Unidades Fundamentales | A.5 | 3.2 |
-| &emsp;5.3. Unidades de Superficie | A.5 | 3.2 |
-| &emsp;5.4. Unidades de Volumen | A.5 | 3.2 |
-| &emsp;5.5. Unidades de Tiempo | A.5 | 3.2 |
-| &emsp;5.6. Unidades Derivadas | A.5 | 3.2 |
+| **2. La seguridad en el laboratorio y en la red** | A.3, A.4 | 3.3 |
+| &emsp;2.1. Normas de seguridad en el laboratorio | A.3, A.4 | 3.3 |
+| &emsp;2.2. Pictogramas de peligrosidad y etiquetas | A.4, A.6 | 3.1, 3.3 |
+| &emsp;2.3. Seguridad en la red | A.4 | 4.2 |
+| **3. Representación Gráfica** | A.5, A.6 | 3.1 |
+| **4. Magnitudes Físicas y sus Unidades** | A.5 | 3.2 |
+| &emsp;4.1. Múltiplos y Submúltiplos | A.5 | 3.2 |
+| &emsp;4.2. Conversión de Unidades Mediante Factores de Conversión | A.5 | 1.2, 3.2 |
+| **5. Notación Científica** | A.5 | 3.2 |
+| **6. Despeje de fórmulas** | A.5 | 1.2, 3.2 |
+| **7. Ejercicios complementarios sobre conversión de unidades y notación científica** | A.5 | 3.2 |
+| &emsp;7.1. Notación Científica | A.5 | 3.2 |
+| &emsp;7.2. Unidades Fundamentales | A.5 | 3.2 |
+| &emsp;7.3. Unidades de Superficie | A.5 | 3.2 |
+| &emsp;7.4. Unidades de Volumen | A.5 | 3.2 |
+| &emsp;7.5. Unidades de Tiempo | A.5 | 3.2 |
+| &emsp;7.6. Unidades Derivadas | A.5 | 3.2 |
 
 **Saberes básicos**
 
 - **A.1**: Metodologías de la investigación científica: identificación y formulación de cuestiones, elaboración de hipótesis y comprobación experimental de las mismas.
+- **A.3**: Diversos entornos y recursos de aprendizaje científico como el laboratorio o los entornos virtuales: materiales, sustancias y herramientas tecnológicas.
+- **A.4**: Normas de uso de cada espacio, asegurando y protegiendo así la salud propia y comunitaria, la seguridad en las redes y el respeto hacia el medio ambiente.
 - **A.5**: El lenguaje científico: unidades del Sistema Internacional y sus símbolos. Herramientas matemáticas básicas en diferentes escenarios científicos y de aprendizaje.
 - **A.6**: Estrategias de interpretación y producción de información científica utilizando diferentes formatos y diferentes medios: desarrollo del criterio propio basado en lo que el pensamiento científico aporta a la mejora de la sociedad para hacerla más justa, equitativa e igualitaria.
 
@@ -196,12 +203,14 @@ Antes del reparto: UD 1. Método científico.
 - **2.1** Emplear las metodologías de la ciencia
 - **3.1** Interpretar y comunicar datos en distintos formatos
 - **3.2** Usar unidades, matemáticas y nomenclatura
+- **3.3** Cumplir las normas del laboratorio
+- **4.2** Consultar fuentes fiables y crear contenidos
 
-**Criterios que faltan**: 1.1, 1.3, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2
+**Criterios que faltan**: 1.1, 1.3, 2.2, 2.3, 4.1, 5.1, 5.2, 6.1, 6.2
 
 ### UD 2. Leyes de los gases y disoluciones
 
-Archivos: `Unidad_5_Sistemas_materiales.tex`, `Unit_5_Material_Systems_Libro.tex`. Las leyes de los gases (apartados 1 y 5) proceden de 2.º ESO (`_desde_2ESO/leyes_gases_ES.tex` y `_EN.tex`); figuras en `FigurasSVG/Unit_2_State_of_Matter/`.
+Archivos: `Unidad_5_Sistemas_materiales.tex`, `Unit_5_Material_Systems_Libro.tex`. Las leyes de los gases (apartados 1 y 5) proceden de 2.º ESO (`_desde_2ESO/leyes_gases_ES.tex` y `_EN.tex`); figuras en `FigurasSVG/Unit_2_State_of_Matter/`. El repaso de la teoría cinético-molecular (inicio del apartado 1), el cuadro de técnicas de separación (2.1) y la dilución (3.2) se añadieron en la fase B2.
 
 Antes del reparto: UD 5. Sistemas materiales.
 
@@ -220,8 +229,10 @@ Antes del reparto: UD 5. Sistemas materiales.
 | &emsp;1.6. Ley de Charles (presión constante) | A.5, B.1 | 1.1, 1.2 |
 | &emsp;1.7. Ejercicios de leyes de los gases | A.5, B.1 | 1.2, 3.2 |
 | **2. Sistemas materiales** | B.2 | 1.1 |
+| &emsp;2.1. Repaso: técnicas de separación de mezclas | B.2 | 1.1, 3.1 |
 | **3. Disoluciones** | B.2 | 1.1 |
 | &emsp;3.1. Concentración de una disolución | A.5, B.2 | 1.2, 3.2 |
+| &emsp;3.2. Dilución de una disolución | A.5, B.2 | 1.2, 3.2 |
 | **4. Solubilidad** | B.2 | 1.1 |
 | &emsp;4.1. Curvas de solubilidad | A.6, B.2 | 3.1 |
 | **5. Anexo: cómo despejar las magnitudes en las leyes de los gases** | A.5 | 3.2 |
@@ -610,9 +621,9 @@ Antes del reparto: UD 4. Energía.
 | **2.3** Formular hipótesis con las leyes conocidas |   |   |   |   |   |   |   |   |   |   |
 | **3.1** Interpretar y comunicar datos en distintos formatos | ✓ | ✓ |   |   |   | ✓ | ✓ | ✓ |   | ✓ |
 | **3.2** Usar unidades, matemáticas y nomenclatura | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| **3.3** Cumplir las normas del laboratorio |   |   |   |   |   |   |   |   |   |   |
+| **3.3** Cumplir las normas del laboratorio | ✓ |   |   |   |   |   |   |   |   |   |
 | **4.1** Usar recursos variados e interactuar con respeto |   |   |   |   |   |   |   |   |   |   |
-| **4.2** Consultar fuentes fiables y crear contenidos |   |   |   |   |   |   |   |   |   | ✓ |
+| **4.2** Consultar fuentes fiables y crear contenidos | ✓ |   |   |   |   |   |   |   |   | ✓ |
 | **5.1** Cooperar en equipo |   |   |   |   |   |   |   |   |   |   |
 | **5.2** Emprender proyectos científicos guiados |   |   |   |   |   |   |   |   |   |   |
 | **6.1** Valorar la historia de la ciencia |   |   | ✓ |   |   |   |   |   |   |   |
@@ -624,8 +635,8 @@ Antes del reparto: UD 4. Energía.
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | **A.1** Metodologías de la investigación científica | ✓ |   |   |   |   |   |   |   |   |   |
 | **A.2** Trabajo experimental y proyectos de investigación |   |   |   |   |   |   |   | ✓ |   |   |
-| **A.3** Entornos y recursos: laboratorio y entornos virtuales |   |   |   |   |   |   |   | ✓ |   |   |
-| **A.4** Normas de uso y seguridad |   |   |   |   |   |   |   |   |   |   |
+| **A.3** Entornos y recursos: laboratorio y entornos virtuales | ✓ |   |   |   |   |   |   | ✓ |   |   |
+| **A.4** Normas de uso y seguridad | ✓ |   |   |   |   |   |   |   |   |   |
 | **A.5** Lenguaje científico, SI y herramientas matemáticas | ✓ | ✓ |   |   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | **A.6** Interpretación y producción de información científica | ✓ | ✓ |   |   |   |   | ✓ | ✓ |   | ✓ |
 | **A.7** Cultura científica y papel de científicos y científicas |   |   | ✓ |   |   |   |   |   |   |   |
@@ -650,9 +661,8 @@ Antes del reparto: UD 4. Energía.
 
 ## 8. Saberes que el libro no trabaja o trabaja solo en parte
 
-- **A.4**: No hay normas de laboratorio ni de seguridad en la red.
-- **B.1 (en parte)**: Se trabajan las leyes de los gases (Unidad 2) y los gases ideales (Unidad 5). Falta la teoría cinético-molecular de los estados, los cambios de estado y las disoluciones.
-- **B.2 (en parte)**: Faltan las técnicas de separación de mezclas.
+- **B.1 (en parte)**: Se repasa la teoría cinético-molecular y se estudian las leyes de los gases (Unidad 2) y los gases ideales (Unidad 5). Faltan los cambios de estado y la formación de disoluciones explicados con la teoría cinético-molecular.
+- **B.2 (en parte)**: Las técnicas de separación de mezclas solo se repasan en un cuadro (Unidad 2, apartado 2.1), sin prácticas.
 - **B.3 (en parte)**: Falta el desarrollo histórico de los modelos atómicos (Dalton, Thomson, Rutherford, Bohr).
 - **B.4 (en parte)**: Faltan las aplicaciones de los compuestos.
 - **B.5 (en parte)**: Se nombran y formulan compuestos, y en la Unidad 3 se nombran algunos iones monoatómicos. Faltan las sustancias simples.

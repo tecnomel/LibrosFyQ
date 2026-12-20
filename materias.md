@@ -26,8 +26,8 @@ Seguimiento de `INSTRUCCIONES_CLAUDE_CODE_2ESO_3ESO.md`. Estado: pendiente, en c
 | 2.º ESO | 7. El movimiento | terminada | 2026-12-20 |
 | 2.º ESO | 8. Las fuerzas | terminada | 2026-12-20 |
 | 2.º ESO | 9. La energía | terminada | 2026-12-20 |
-| 3.º ESO | 1. Método científico y medida | pendiente | 2026-12-20 |
-| 3.º ESO | 2. Leyes de los gases y disoluciones | pendiente | 2026-12-20 |
+| 3.º ESO | 1. Método científico y medida | terminada | 2026-12-20 |
+| 3.º ESO | 2. Leyes de los gases y disoluciones | terminada | 2026-12-20 |
 | 3.º ESO | 3. El átomo y el sistema periódico | pendiente | 2026-12-20 |
 | 3.º ESO | 4. Formulación inorgánica | pendiente | 2026-12-20 |
 | 3.º ESO | 5. Compuestos, mol y gases ideales | pendiente | 2026-12-20 |
