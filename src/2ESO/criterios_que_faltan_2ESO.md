@@ -165,6 +165,8 @@ La unidad 0 se imparte dentro de la unidad 1: sus actividades son ahora la 1.1, 
 - **6.1** Valorar la historia de la ciencia
 - **6.2** Detectar necesidades de la sociedad
 
+Ninguna actividad de este tema cubre el 1.2 ni el 3.2 (revisión de la fase A6): los cálculos de las leyes de los gases se han apartado para 3.º ESO.
+
 ### Actividad 2.1. ¿Dónde se evapora antes? (principal)
 
 **Criterios**: 2.1, 2.2, 3.3, 5.1 · Grupos de 3 · 15 min y observación al día siguiente
@@ -280,6 +282,8 @@ La unidad 0 se imparte dentro de la unidad 1: sus actividades son ahora la 1.1, 
 - **5.1** Cooperar en equipo
 - **5.2** Emprender proyectos científicos guiados
 - **6.2** Detectar necesidades de la sociedad
+
+La única actividad de este tema (4.1) cubre el 4.1 y el 4.2. Quedan sin actividad (revisión de la fase A6): 1.3, 2.1, 2.2, 3.3, 5.1, 5.2 y 6.2.
 
 ### Actividad 4.1. Un átomo con mucha historia (principal)
 

@@ -147,12 +147,12 @@ La misma información por competencia específica, con los temas de 2.º ESO en 
 
 | Competencia específica | Descriptores | Criterios y temas del libro |
 |---|---|---|
-| **1.** Explicar fenómenos y resolver problemas | CCL1, STEM1, STEM2, STEM4, CPSAA4 | **1.1**: 1, 2, 3, 5, 6, 7, 8, 9<br>**1.2**: 0, 1, 2, 3, 5, 6, 7, 8, 9<br>**1.3**: 6, 8, 9 |
-| **2.** Preguntar, formular hipótesis y experimentar | CCL1, CCL3, STEM1, STEM2, CD1, CPSAA4, CE1, CCEC3 | **2.1**: ningún tema<br>**2.2**: 8<br>**2.3**: 2, 3, 5, 8 |
-| **3.** Manejar el lenguaje y las normas de la ciencia | STEM4, STEM5, CD3, CPSAA2, CC1, CCEC2, CCEC4 | **3.1**: 0, 1, 2, 3, 7, 8, 9<br>**3.2**: 0, 1, 2, 3, 4, 6, 7, 9<br>**3.3**: 1 |
+| **1.** Explicar fenómenos y resolver problemas | CCL1, STEM1, STEM2, STEM4, CPSAA4 | **1.1**: 1, 2, 3, 4, 6, 7, 8, 9<br>**1.2**: 0, 1, 3, 4, 6, 7, 8, 9<br>**1.3**: 6, 8, 9 |
+| **2.** Preguntar, formular hipótesis y experimentar | CCL1, CCL3, STEM1, STEM2, CD1, CPSAA4, CE1, CCEC3 | **2.1**: 1<br>**2.2**: 1, 8<br>**2.3**: 2, 3, 4, 8 |
+| **3.** Manejar el lenguaje y las normas de la ciencia | STEM4, STEM5, CD3, CPSAA2, CC1, CCEC2, CCEC4 | **3.1**: 0, 1, 2, 4, 7, 8, 9<br>**3.2**: 0, 1, 3, 4, 5, 6, 7, 9<br>**3.3**: 1 |
 | **4.** Usar recursos y plataformas digitales | CCL2, CCL3, STEM4, CD1, CD2, CPSAA3, CE3, CCEC4 | **4.1**: ningún tema<br>**4.2**: ningún tema |
 | **5.** Trabajar en equipo | CCL5, CP3, STEM3, STEM5, CD3, CPSAA3, CC3, CE2 | **5.1**: ningún tema<br>**5.2**: ningún tema |
-| **6.** Valorar la ciencia como construcción colectiva | STEM2, STEM5, CD4, CPSAA1, CPSAA4, CC4, CCEC1 | **6.1**: 3, 6<br>**6.2**: 5, 6, 9 |
+| **6.** Valorar la ciencia como construcción colectiva | STEM2, STEM5, CD4, CPSAA1, CPSAA4, CC4, CCEC1 | **6.1**: 4, 6<br>**6.2**: 3, 6, 9 |
 
 ## 5. Unidades didácticas
 
