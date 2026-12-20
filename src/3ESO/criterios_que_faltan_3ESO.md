@@ -7,12 +7,11 @@ El texto completo de los criterios y lo que se trabaja en cada apartado están e
 ## Criterios que no aparecen en ningún tema
 
 - **2.2** Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada.
-- **2.3** Aplicar las leyes y teorías científicas conocidas al formular cuestiones e hipótesis, siendo coherente con el conocimiento científico existente y diseñando los procedimientos experimentales o deductivos necesarios para resolverlas o comprobarlas.
 - **4.1** Utilizar recursos variados, tradicionales y digitales, mejorando el aprendizaje autónomo y la interacción con otros miembros de la comunidad educativa, con respeto hacia docentes y estudiantes y analizando críticamente las aportaciones de cada participante.
 - **5.1** Establecer interacciones constructivas y coeducativas, emprendiendo actividades de cooperación como forma de construir un medio de trabajo eficiente en la ciencia.
 - **5.2** Emprender, de forma guiada y de acuerdo a la metodología adecuada, proyectos científicos que involucren al alumnado en la mejora de la sociedad y que creen valor para el individuo y para la comunidad.
 
-El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por ellos. El 3.3 (normas del laboratorio) salió de esta lista en la fase B2, al añadir la seguridad en el laboratorio a la UD 1, el 6.2 (necesidades de la sociedad) en la fase B4, con el apartado de química, medio ambiente y sociedad de la UD 6, y el 1.3 (problemas reales e iniciativas) en la fase B5, con el apartado de seguridad vial de la UD 8.
+El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por ellos. El 3.3 (normas del laboratorio) salió de esta lista en la fase B2, al añadir la seguridad en el laboratorio a la UD 1, el 6.2 (necesidades de la sociedad) en la fase B4, con el apartado de química, medio ambiente y sociedad de la UD 6, el 1.3 (problemas reales e iniciativas) en la fase B5, con el apartado de seguridad vial de la UD 8, y el 2.3 (hipótesis con las leyes conocidas) en la fase B7, con la conservación de la energía de la UD 10.
 
 En `Situaciones_Aprendizaje.tex` ya hay una situación de aprendizaje por tema que trabaja parte de estos criterios. En cada tema se indica cuáles cubre.
 
@@ -31,7 +30,7 @@ Orden del reparto de 2.º y 3.º ESO (fase B1, 2026-12-20): la UD 1, la química
 | UD 7. Cinemática | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 2.3, 3.3, 6.1 |
 | UD 8. Fuerzas y leyes de Newton | 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 2.3, 6.1 |
 | UD 9. Electricidad y magnetismo | 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.2 | 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.2 (sin situación de aprendizaje) |
-| UD 10. La energía y su uso | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 5.1, 5.2, 6.1, 6.2 | 2.1, 2.2, 2.3, 3.3, 4.1, 6.1 |
+| UD 10. La energía y su uso | 2.1, 2.2, 3.3, 4.1, 5.1, 5.2, 6.1 | 2.1, 2.2, 3.3, 4.1, 6.1 |
 
 ## UD 1. Método científico y medida
 
@@ -208,6 +207,8 @@ La situación de aprendizaje «Lo que dice la etiqueta» ya trabaja: 1.1, 1.3, 3
 
 ### Actividad 4.2. La cal y el dióxido de carbono (antes F.2)
 
+Se mantiene: los hidróxidos son de tronco común en 3.º (fase B7).
+
 **Criterios**: 1.2, 2.1, 2.2, 2.3, 3.3, 5.1 · Grupos de 3 · 40 min · laboratorio, con el profesor
 
 1. El profesor reparte agua de cal, Ca(OH)₂, ya filtrada. Nombrad Ca(OH)₂ y CO₂.
@@ -256,7 +257,7 @@ La situación de aprendizaje «Lo que dice la etiqueta» ya trabaja: 1.1, 1.3, 3
 
 Desde la fase B3 el libro trabaja también el 3.1 (apartado 7, tabla de propiedades y aplicaciones de compuestos).
 
-La situación de aprendizaje «¿Cuántas moléculas de agua se pierden?» ya trabaja: 3.1, 4.1, 4.2, 5.1, 5.2, 6.2.
+La situación de aprendizaje «¿Cuántas moléculas de agua se pierden?» (opcional en esta unidad desde la fase B7) ya trabaja: 3.1, 4.1, 4.2, 5.1, 5.2, 6.2.
 
 ### Actividad 5.1. ¿Iónico o covalente? (principal) (antes 7.1)
 
@@ -363,9 +364,9 @@ La situación de aprendizaje «Ruta segura al instituto» ya trabaja: 1.3, 2.1, 
 **Criterios**: 2.1, 2.2, 2.3, 3.3, 5.1 · Grupos de 3 · 50 min · aula, patio o laboratorio
 
 1. Dejad rodar una canica por un carril recto poco inclinado, con marcas cada 20 cm.
-2. Hipótesis: ¿será MRU o MRUA? Usad las ecuaciones para decir qué forma tendrá la gráfica.
+2. Hipótesis: ¿será MRU o MRUA? Decid qué forma tendrá la gráfica posición-tiempo en cada caso: una recta si es MRU y una curva si es MRUA.
 3. Elegid cómo medir el tiempo (cronómetro o vídeo a cámara lenta, sin grabar caras).
-4. Tomad los datos, representadlos y decidid si se cumple la hipótesis.
+4. Tomad los datos, representadlos y decidid por la forma de la gráfica si es MRU o MRUA, sin usar las ecuaciones (están en la ampliación).
 5. Recoged las canicas para que nadie resbale.
 
 **Entrega**: Tabla, gráfica posición-tiempo y conclusión.
@@ -476,16 +477,15 @@ Unidad nueva del reparto (fuerza eléctrica de la antigua unidad de dinámica, c
 
 **Criterios que faltan**
 
-- **1.3** Reconocer problemas reales y proponer iniciativas
 - **2.1** Emplear las metodologías de la ciencia
 - **2.2** Elegir cómo comprobar una hipótesis
-- **2.3** Formular hipótesis con las leyes conocidas
 - **3.3** Cumplir las normas del laboratorio
 - **4.1** Usar recursos variados e interactuar con respeto
 - **5.1** Cooperar en equipo
 - **5.2** Emprender proyectos científicos guiados
 - **6.1** Valorar la historia de la ciencia
-- **6.2** Detectar necesidades de la sociedad
+
+Desde la fase B7 el libro trabaja también el 1.3 (apartado 4.3, aislamiento), el 2.3 (apartado 1.1, hipótesis con la conservación de la energía) y el 6.2 (apartado 3.1, impacto ambiental de las fuentes de energía).
 
 La situación de aprendizaje «¿Cuánto cuesta encender el instituto?» ya trabaja: 1.3, 5.1, 5.2, 6.2.
 
@@ -496,17 +496,17 @@ La situación de aprendizaje «¿Cuánto cuesta encender el instituto?» ya trab
 1. Vais a dejar caer una pelota desde 1 m y a medir hasta dónde sube en cada bote.
 2. Antes, usad la conservación de la energía para escribir una hipótesis: ¿volverá a 1 m?
 3. Pensad cómo medir la altura con precisión (vídeo, regla en la pared) y repetid tres veces.
-4. Calculad qué porcentaje de energía potencial se conserva en cada bote.
+4. Comparad la altura de cada bote con la del anterior (¿qué fracción de la altura recupera?), sin calcular la energía potencial.
 5. Haced la prueba en un espacio despejado y recoged el material.
 
-**Entrega**: Tabla, cálculo del porcentaje y explicación de adónde va la energía.
+**Entrega**: Tabla, comparación de las alturas y explicación de adónde va la energía.
 
-### Actividad 10.2. Émilie du Châtelet y la energía (antes 4.2)
+### Actividad 10.2. Émilie du Châtelet y la energía (ampliación) (antes 4.2)
 
 **Criterios**: 4.1, 6.1 · Parejas · 40 min · ordenador
 
 1. Buscad qué aportó Émilie du Châtelet a la idea de energía cinética y qué experimento con bolas y arcilla analizó.
-2. Relacionadlo con la fórmula de la unidad: ¿por qué la velocidad va al cuadrado?
+2. Relacionadlo con la fórmula de la energía cinética de la ampliación de la unidad: ¿por qué la velocidad va al cuadrado?
 3. Explicádselo a otra pareja y apuntad una pregunta suya.
 
 **Entrega**: Ficha con un dibujo del experimento y las fuentes.

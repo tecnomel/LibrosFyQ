@@ -12,8 +12,8 @@ Currículo de Castilla-La Mancha (DOCM n.º 134, 14 de julio de 2022).
 
 | | En el libro | Solo en parte | No aparecen |
 |---|---|---|---|
-| **Criterios** (15) | 10: 1.1, 1.2, 1.3, 2.1, 3.1, 3.2, 3.3, 4.2, 6.1, 6.2 | — | 5: 2.2, 2.3, 4.1, 5.1, 5.2 |
-| **Saberes** (25) | 20: A.1, A.2, A.3, A.4, A.5, A.6, A.7, B.3, B.4, B.5, C.1, C.2, D.1, D.2, D.3, D.4, E.1, E.2, E.3, E.4 | 5: B.1, B.2, C.3, C.4, C.5 | 0: — |
+| **Criterios** (15) | 11: 1.1, 1.2, 1.3, 2.1, 2.3, 3.1, 3.2, 3.3, 4.2, 6.1, 6.2 | — | 4: 2.2, 4.1, 5.1, 5.2 |
+| **Saberes** (25) | 23: A.1, A.2, A.3, A.4, A.5, A.6, A.7, B.3, B.4, B.5, C.1, C.2, C.3, C.4, C.5, D.1, D.2, D.3, D.4, E.1, E.2, E.3, E.4 | 2: B.1, B.2 | 0: — |
 
 ## 2. Saberes básicos de 3.º ESO
 
@@ -43,7 +43,7 @@ Entre paréntesis, los temas del libro en los que aparece cada uno.
 - **C.2** Diseño y comprobación experimental de hipótesis relacionadas con el uso doméstico e industrial de la energía en sus distintas formas y las transformaciones entre ellas. *(temas: 10)*
 - **C.3** Elaboración fundamentada de hipótesis sobre el medio ambiente y la sostenibilidad a partir de las diferencias entre fuentes de energía renovables y no renovables. Valoración de la producción de energía eólica en Castilla-La Mancha. *(temas: 10)*
 - **C.4** Efectos del calor sobre la materia: análisis de los efectos y aplicación en situaciones cotidianas. *(temas: 10)*
-- **C.5** Naturaleza eléctrica de la materia: electrización de los cuerpos, circuitos eléctricos y la obtención de energía eléctrica. Concienciación sobre la necesidad del ahorro energético y la conservación sostenible del medio ambiente. *(temas: 9)*
+- **C.5** Naturaleza eléctrica de la materia: electrización de los cuerpos, circuitos eléctricos y la obtención de energía eléctrica. Concienciación sobre la necesidad del ahorro energético y la conservación sostenible del medio ambiente. *(temas: 9, 10)*
 
 ### D. La interacción
 
@@ -67,7 +67,7 @@ Comprender y relacionar los motivos por los que ocurren los principales fenómen
 
 - **1.1** Identificar, comprender y explicar los fenómenos fisicoquímicos cotidianos más relevantes a partir de los principios, teorías y leyes científicas adecuadas, expresándolos, de manera argumentada, utilizando diversidad de soportes y medios de comunicación. *(temas: 2, 3, 5, 6, 7, 8, 9, 10)*
 - **1.2** Resolver los problemas fisicoquímicos planteados utilizando las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar las soluciones y expresando adecuadamente los resultados. *(temas: 1, 2, 3, 5, 6, 7, 8, 9, 10)*
-- **1.3** Reconocer y describir en el entorno inmediato situaciones problemáticas reales de índole científica y emprender iniciativas en las que la ciencia, y en particular la física y la química, pueden contribuir a su solución, analizando críticamente su impacto en la sociedad. *(temas: 8)*
+- **1.3** Reconocer y describir en el entorno inmediato situaciones problemáticas reales de índole científica y emprender iniciativas en las que la ciencia, y en particular la física y la química, pueden contribuir a su solución, analizando críticamente su impacto en la sociedad. *(temas: 8, 10)*
 
 ### Competencia específica 2. Preguntar, formular hipótesis y experimentar
 
@@ -75,7 +75,7 @@ Expresar las observaciones realizadas por el alumnado en forma de preguntas, for
 
 - **2.1** Emplear las metodologías propias de la ciencia en la identificación y descripción de fenómenos a partir de cuestiones a las que se pueda dar respuesta a través de la indagación, la deducción, el trabajo experimental y el razonamiento lógico-matemático, diferenciándolas de aquellas pseudocientíficas que no admiten comprobación experimental. *(temas: 1)*
 - **2.2** Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada. *(ningún tema)*
-- **2.3** Aplicar las leyes y teorías científicas conocidas al formular cuestiones e hipótesis, siendo coherente con el conocimiento científico existente y diseñando los procedimientos experimentales o deductivos necesarios para resolverlas o comprobarlas. *(ningún tema)*
+- **2.3** Aplicar las leyes y teorías científicas conocidas al formular cuestiones e hipótesis, siendo coherente con el conocimiento científico existente y diseñando los procedimientos experimentales o deductivos necesarios para resolverlas o comprobarlas. *(temas: 10)*
 
 ### Competencia específica 3. Manejar el lenguaje y las normas de la ciencia
 
@@ -104,7 +104,7 @@ Utilizar las estrategias propias del trabajo colaborativo, potenciando el crecim
 Comprender y valorar la ciencia como una construcción colectiva en continuo cambio y evolución, en la que no solo participan las personas dedicadas a ella, sino que también requiere de una interacción con el resto de la sociedad, para obtener resultados que repercutan en el avance tecnológico, económico, ambiental y social.
 
 - **6.1** Reconocer y valorar, a través del análisis histórico de los avances científicos logrados por hombres y mujeres de ciencia, que la ciencia es un proceso en permanente construcción y que existen repercusiones mutuas de la ciencia actual con la tecnología, la sociedad y el medio ambiente. *(temas: 3, 9)*
-- **6.2** Detectar en el entorno las necesidades tecnológicas, ambientales, económicas y sociales más importantes que demanda la sociedad, entendiendo la capacidad de la ciencia para darles solución sostenible a través de la implicación de todos los ciudadanos. *(temas: 6)*
+- **6.2** Detectar en el entorno las necesidades tecnológicas, ambientales, económicas y sociales más importantes que demanda la sociedad, entendiendo la capacidad de la ciencia para darles solución sostenible a través de la implicación de todos los ciudadanos. *(temas: 6, 10)*
 
 ## 4. Descriptores y competencias específicas
 
@@ -147,12 +147,12 @@ La misma información por competencia específica, con los temas de 3.º ESO en 
 
 | Competencia específica | Descriptores | Criterios y temas del libro |
 |---|---|---|
-| **1.** Explicar fenómenos y resolver problemas | CCL1, STEM1, STEM2, STEM4, CPSAA4 | **1.1**: 2, 3, 5, 6, 7, 8, 9, 10<br>**1.2**: 1, 2, 3, 5, 6, 7, 8, 9, 10<br>**1.3**: 8 |
-| **2.** Preguntar, formular hipótesis y experimentar | CCL1, CCL3, STEM1, STEM2, CD1, CPSAA4, CE1, CCEC3 | **2.1**: 1<br>**2.2**: ningún tema<br>**2.3**: ningún tema |
+| **1.** Explicar fenómenos y resolver problemas | CCL1, STEM1, STEM2, STEM4, CPSAA4 | **1.1**: 2, 3, 5, 6, 7, 8, 9, 10<br>**1.2**: 1, 2, 3, 5, 6, 7, 8, 9, 10<br>**1.3**: 8, 10 |
+| **2.** Preguntar, formular hipótesis y experimentar | CCL1, CCL3, STEM1, STEM2, CD1, CPSAA4, CE1, CCEC3 | **2.1**: 1<br>**2.2**: ningún tema<br>**2.3**: 10 |
 | **3.** Manejar el lenguaje y las normas de la ciencia | STEM4, STEM5, CD3, CPSAA2, CC1, CCEC2, CCEC4 | **3.1**: 1, 2, 5, 6, 7, 8, 10<br>**3.2**: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10<br>**3.3**: 1 |
 | **4.** Usar recursos y plataformas digitales | CCL2, CCL3, STEM4, CD1, CD2, CPSAA3, CE3, CCEC4 | **4.1**: ningún tema<br>**4.2**: 1, 10 |
 | **5.** Trabajar en equipo | CCL5, CP3, STEM3, STEM5, CD3, CPSAA3, CC3, CE2 | **5.1**: ningún tema<br>**5.2**: ningún tema |
-| **6.** Valorar la ciencia como construcción colectiva | STEM2, STEM5, CD4, CPSAA1, CPSAA4, CC4, CCEC1 | **6.1**: 3, 9<br>**6.2**: 6 |
+| **6.** Valorar la ciencia como construcción colectiva | STEM2, STEM5, CD4, CPSAA1, CPSAA4, CC4, CCEC1 | **6.1**: 3, 9<br>**6.2**: 6, 10 |
 
 ## 5. Unidades didácticas
 
@@ -575,8 +575,6 @@ Unidad nueva del reparto.
 | &emsp;5.1. El generador | A.7, C.5, D.4 | 1.1, 6.1 |
 | &emsp;5.2. Las centrales eléctricas y el transporte de la energía | C.5 | 1.1 |
 
-*(ampliación)* Al final de la unidad: la ley de Coulomb, con tres ejercicios (A.5, D.4; 1.2, 3.2). No cuenta como trabajado.
-
 **Saberes básicos**
 
 - **A.5**: El lenguaje científico: unidades del Sistema Internacional y sus símbolos. Herramientas matemáticas básicas en diferentes escenarios científicos y de aprendizaje.
@@ -595,7 +593,7 @@ Unidad nueva del reparto.
 
 ### UD 10. La energía y su uso
 
-Archivos: `Unidad_4_Energia.tex`, `Unit_4_Energy_Libro.tex`
+Archivos: `Unidad_4_Energia.tex`, `Unit_4_Energy_Libro.tex`. La conservación de la energía de forma cualitativa (1.1), la potencia eléctrica y la energía en kWh (2), el impacto ambiental y la eólica en Castilla-La Mancha (3.1 y 3.2) y el equilibrio térmico, la dilatación y el aislamiento (4.1 a 4.3) se añadieron en la fase B7, con figuras de 2.º ESO copiadas en `FigurasSVG/Unit_9_Energy/`; los antiguos apartados 2 a 7 pasaron a la ampliación.
 
 Antes del reparto: UD 4. Energía.
 
@@ -606,16 +604,17 @@ Antes del reparto: UD 4. Energía.
 | Apartado | Saberes | Criterios |
 |---|---|---|
 | **1. Energía** | C.1 | 1.1 |
-| **2. Trabajo** | A.5, C.1 | 1.2, 3.2 |
-| **3. Energía cinética** | A.5, C.1 | 1.2, 3.2 |
-| **4. Energía potencial** | C.1 | 1.1 |
-| &emsp;4.1. Energía potencial gravitatoria | A.5, C.1 | 1.2, 3.2 |
-| **5. Energía mecánica** | A.5, C.1 | 1.2, 3.2 |
-| **6. Principio de conservación de la energía mecánica** | C.1 | 1.1, 1.2 |
-| **7. Potencia** | A.5, C.1 | 1.2, 3.2 |
-| **8. Consumo energético doméstico** | A.6, C.2 | 1.2, 3.1 |
-| **9. Fuentes de energía** | C.3 | 1.1 |
-| **10. Calor y temperatura** | A.6, C.4 | 1.1, 3.2, 4.2 |
+| &emsp;1.1. Transformaciones y conservación de la energía | C.1 | 1.1, 2.3 |
+| **2. Consumo energético doméstico** | A.5, A.6, C.2, C.5 | 1.2, 3.1, 3.2 |
+| **3. Fuentes de energía** | C.3 | 1.1 |
+| &emsp;3.1. El impacto ambiental de las fuentes de energía | C.3, C.5 | 1.1, 6.2 |
+| &emsp;3.2. La energía eólica en Castilla-La Mancha | C.3 | 1.1, 1.2 |
+| **4. Calor y temperatura** | A.6, C.4 | 1.1, 3.2, 4.2 |
+| &emsp;4.1. El equilibrio térmico | C.4 | 1.1 |
+| &emsp;4.2. La dilatación | C.4 | 1.1 |
+| &emsp;4.3. Conductores y aislantes térmicos | C.4, C.5 | 1.1, 1.3 |
+
+*(ampliación)* Al final de la unidad: trabajo, energía cinética, energía potencial gravitatoria, energía mecánica, conservación de la energía mecánica y potencia, con sus fórmulas y 31 ejercicios (A.5, C.1; 1.2, 3.2). No cuenta como trabajado.
 
 **Saberes básicos**
 
@@ -625,16 +624,20 @@ Antes del reparto: UD 4. Energía.
 - **C.2**: Diseño y comprobación experimental de hipótesis relacionadas con el uso doméstico e industrial de la energía en sus distintas formas y las transformaciones entre ellas.
 - **C.3**: Elaboración fundamentada de hipótesis sobre el medio ambiente y la sostenibilidad a partir de las diferencias entre fuentes de energía renovables y no renovables. Valoración de la producción de energía eólica en Castilla-La Mancha.
 - **C.4**: Efectos del calor sobre la materia: análisis de los efectos y aplicación en situaciones cotidianas.
+- **C.5**: Naturaleza eléctrica de la materia: electrización de los cuerpos, circuitos eléctricos y la obtención de energía eléctrica. Concienciación sobre la necesidad del ahorro energético y la conservación sostenible del medio ambiente.
 
 **Criterios de evaluación**
 
 - **1.1** Explicar fenómenos cotidianos
 - **1.2** Resolver problemas
+- **1.3** Reconocer problemas reales y proponer iniciativas
+- **2.3** Formular hipótesis con las leyes conocidas
 - **3.1** Interpretar y comunicar datos en distintos formatos
 - **3.2** Usar unidades, matemáticas y nomenclatura
 - **4.2** Consultar fuentes fiables y crear contenidos
+- **6.2** Detectar necesidades de la sociedad
 
-**Criterios que faltan**: 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 5.1, 5.2, 6.1, 6.2
+**Criterios que faltan**: 2.1, 2.2, 3.3, 4.1, 5.1, 5.2, 6.1
 
 ## 6. Resumen: criterios por tema
 
@@ -642,10 +645,10 @@ Antes del reparto: UD 4. Energía.
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | **1.1** Explicar fenómenos cotidianos |   | ✓ | ✓ |   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | **1.2** Resolver problemas | ✓ | ✓ | ✓ |   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| **1.3** Reconocer problemas reales y proponer iniciativas |   |   |   |   |   |   |   | ✓ |   |   |
+| **1.3** Reconocer problemas reales y proponer iniciativas |   |   |   |   |   |   |   | ✓ |   | ✓ |
 | **2.1** Emplear las metodologías de la ciencia | ✓ |   |   |   |   |   |   |   |   |   |
 | **2.2** Elegir cómo comprobar una hipótesis |   |   |   |   |   |   |   |   |   |   |
-| **2.3** Formular hipótesis con las leyes conocidas |   |   |   |   |   |   |   |   |   |   |
+| **2.3** Formular hipótesis con las leyes conocidas |   |   |   |   |   |   |   |   |   | ✓ |
 | **3.1** Interpretar y comunicar datos en distintos formatos | ✓ | ✓ |   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | **3.2** Usar unidades, matemáticas y nomenclatura | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | **3.3** Cumplir las normas del laboratorio | ✓ |   |   |   |   |   |   |   |   |   |
@@ -654,7 +657,7 @@ Antes del reparto: UD 4. Energía.
 | **5.1** Cooperar en equipo |   |   |   |   |   |   |   |   |   |   |
 | **5.2** Emprender proyectos científicos guiados |   |   |   |   |   |   |   |   |   |   |
 | **6.1** Valorar la historia de la ciencia |   |   | ✓ |   |   |   |   |   | ✓ |   |
-| **6.2** Detectar necesidades de la sociedad |   |   |   |   |   | ✓ |   |   |   |   |
+| **6.2** Detectar necesidades de la sociedad |   |   |   |   |   | ✓ |   |   |   | ✓ |
 
 ## 7. Resumen: saberes por tema
 
@@ -676,7 +679,7 @@ Antes del reparto: UD 4. Energía.
 | **C.2** Uso doméstico e industrial de la energía y transformaciones |   |   |   |   |   |   |   |   |   | ✓ |
 | **C.3** Fuentes renovables y no renovables. Eólica en CLM |   |   |   |   |   |   |   |   |   | ✓ |
 | **C.4** Efectos del calor sobre la materia |   |   |   |   |   |   |   |   |   | ✓ |
-| **C.5** Naturaleza eléctrica de la materia y ahorro energético |   |   |   |   |   |   |   |   | ✓ |   |
+| **C.5** Naturaleza eléctrica de la materia y ahorro energético |   |   |   |   |   |   |   |   | ✓ | ✓ |
 | **D.1** Predicción de movimientos sencillos (cinemática) |   |   |   |   |   |   | ✓ |   |   |   |
 | **D.2** Las fuerzas como agentes de cambio |   |   |   |   |   |   |   | ✓ |   |   |
 | **D.3** Aplicación de las leyes de Newton |   |   |   |   |   |   |   | ✓ |   |   |
@@ -690,6 +693,3 @@ Antes del reparto: UD 4. Energía.
 
 - **B.1 (en parte)**: Se repasa la teoría cinético-molecular y se estudian las leyes de los gases (Unidad 2) y los gases ideales (Unidad 5). Faltan los cambios de estado y la formación de disoluciones explicados con la teoría cinético-molecular.
 - **B.2 (en parte)**: Las técnicas de separación de mezclas solo se repasan en un cuadro (Unidad 2, apartado 2.1), sin prácticas.
-- **C.3 (en parte)**: Falta la energía eólica en Castilla-La Mancha y el impacto ambiental.
-- **C.4 (en parte)**: Se distinguen calor y temperatura, pero no se estudian los efectos del calor (dilatación, cambios de estado).
-- **C.5 (en parte)**: Se estudian la electrización, los circuitos y la obtención de la energía eléctrica (Unidad 9). Falta el ahorro energético.
