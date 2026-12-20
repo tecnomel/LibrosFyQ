@@ -28,7 +28,7 @@ Orden del reparto de 2.º y 3.º ESO (fase B1, 2026-12-20): la UD 1, la química
 | UD 2. Leyes de los gases y disoluciones | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.3, 2.1, 2.3, 3.3, 4.1, 5.2, 6.1, 6.2 |
 | UD 3. El átomo y el sistema periódico | 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.2 | 1.3, 2.2, 2.3, 3.3, 4.1, 5.2, 6.2 |
 | UD 4. Formulación inorgánica | 1.1, 1.2, 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.2, 2.1, 2.2, 2.3, 3.1, 6.1, 6.2 |
-| UD 5. Compuestos, mol y gases ideales | 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.3, 2.1, 2.2, 2.3, 3.3, 6.1 |
+| UD 5. Compuestos, mol y gases ideales | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.3, 2.1, 2.2, 2.3, 3.3, 6.1 |
 | UD 6. Las reacciones químicas | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.3, 2.1, 2.2, 2.3, 3.3, 6.1 |
 | UD 7. Cinemática | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 2.3, 3.3, 6.1 |
 | UD 8. Fuerzas y leyes de Newton | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 2.3, 6.1 |
@@ -248,7 +248,6 @@ La situación de aprendizaje «Lo que dice la etiqueta» ya trabaja: 1.1, 1.3, 3
 - **2.1** Emplear las metodologías de la ciencia
 - **2.2** Elegir cómo comprobar una hipótesis
 - **2.3** Formular hipótesis con las leyes conocidas
-- **3.1** Interpretar y comunicar datos en distintos formatos
 - **3.3** Cumplir las normas del laboratorio
 - **4.1** Usar recursos variados e interactuar con respeto
 - **4.2** Consultar fuentes fiables y crear contenidos
@@ -256,6 +255,8 @@ La situación de aprendizaje «Lo que dice la etiqueta» ya trabaja: 1.1, 1.3, 3
 - **5.2** Emprender proyectos científicos guiados
 - **6.1** Valorar la historia de la ciencia
 - **6.2** Detectar necesidades de la sociedad
+
+Desde la fase B3 el libro trabaja también el 3.1 (apartado 7, tabla de propiedades y aplicaciones de compuestos).
 
 La situación de aprendizaje «¿Cuántas moléculas de agua se pierden?» ya trabaja: 3.1, 4.1, 4.2, 5.1, 5.2, 6.2.
 

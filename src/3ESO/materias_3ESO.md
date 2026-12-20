@@ -13,7 +13,7 @@ Currículo de Castilla-La Mancha (DOCM n.º 134, 14 de julio de 2022).
 | | En el libro | Solo en parte | No aparecen |
 |---|---|---|---|
 | **Criterios** (15) | 8: 1.1, 1.2, 2.1, 3.1, 3.2, 3.3, 4.2, 6.1 | — | 7: 1.3, 2.2, 2.3, 4.1, 5.1, 5.2, 6.2 |
-| **Saberes** (25) | 13: A.1, A.2, A.3, A.4, A.5, A.6, A.7, C.1, C.2, D.1, D.2, D.3, E.4 | 11: B.1, B.2, B.3, B.4, B.5, C.3, C.4, C.5, D.4, E.2, E.3 | 1: E.1 |
+| **Saberes** (25) | 16: A.1, A.2, A.3, A.4, A.5, A.6, A.7, B.3, B.4, B.5, C.1, C.2, D.1, D.2, D.3, E.4 | 8: B.1, B.2, C.3, C.4, C.5, D.4, E.2, E.3 | 1: E.1 |
 
 ## 2. Saberes básicos de 3.º ESO
 
@@ -81,7 +81,7 @@ Expresar las observaciones realizadas por el alumnado en forma de preguntas, for
 
 Manejar con soltura las reglas y normas básicas de la física y la química en lo referente al lenguaje de la IUPAC, al lenguaje matemático, al empleo de unidades de medida correctas, al uso seguro del laboratorio y a la interpretación y producción de datos e información en diferentes formatos y fuentes, para reconocer el carácter universal y transversal del lenguaje científico y la necesidad de una comunicación fiable en investigación y ciencia entre diferentes países y culturas.
 
-- **3.1** Emplear datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto, relacionando entre sí lo que cada uno de ellos contiene, y extrayendo en cada caso lo más relevante para la resolución de un problema. *(temas: 1, 2, 6, 7, 8, 10)*
+- **3.1** Emplear datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto, relacionando entre sí lo que cada uno de ellos contiene, y extrayendo en cada caso lo más relevante para la resolución de un problema. *(temas: 1, 2, 5, 6, 7, 8, 10)*
 - **3.2** Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso de unidades de medida, las herramientas matemáticas y las reglas de nomenclatura, consiguiendo una comunicación efectiva con toda la comunidad científica. *(temas: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10)*
 - **3.3** Poner en práctica las normas de uso de los espacios específicos de la ciencia, como el laboratorio de física y química, asegurando la salud propia y colectiva, la conservación sostenible del medio ambiente y el cuidado de las instalaciones. *(temas: 1)*
 
@@ -149,7 +149,7 @@ La misma información por competencia específica, con los temas de 3.º ESO en 
 |---|---|---|
 | **1.** Explicar fenómenos y resolver problemas | CCL1, STEM1, STEM2, STEM4, CPSAA4 | **1.1**: 2, 3, 5, 6, 7, 8, 9, 10<br>**1.2**: 1, 2, 3, 5, 6, 7, 8, 9, 10<br>**1.3**: ningún tema |
 | **2.** Preguntar, formular hipótesis y experimentar | CCL1, CCL3, STEM1, STEM2, CD1, CPSAA4, CE1, CCEC3 | **2.1**: 1<br>**2.2**: ningún tema<br>**2.3**: ningún tema |
-| **3.** Manejar el lenguaje y las normas de la ciencia | STEM4, STEM5, CD3, CPSAA2, CC1, CCEC2, CCEC4 | **3.1**: 1, 2, 6, 7, 8, 10<br>**3.2**: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10<br>**3.3**: 1 |
+| **3.** Manejar el lenguaje y las normas de la ciencia | STEM4, STEM5, CD3, CPSAA2, CC1, CCEC2, CCEC4 | **3.1**: 1, 2, 5, 6, 7, 8, 10<br>**3.2**: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10<br>**3.3**: 1 |
 | **4.** Usar recursos y plataformas digitales | CCL2, CCL3, STEM4, CD1, CD2, CPSAA3, CE3, CCEC4 | **4.1**: ningún tema<br>**4.2**: 1, 10 |
 | **5.** Trabajar en equipo | CCL5, CP3, STEM3, STEM5, CD3, CPSAA3, CC3, CE2 | **5.1**: ningún tema<br>**5.2**: ningún tema |
 | **6.** Valorar la ciencia como construcción colectiva | STEM2, STEM5, CD4, CPSAA1, CPSAA4, CC4, CCEC1 | **6.1**: 3<br>**6.2**: ningún tema |
@@ -258,7 +258,7 @@ Antes del reparto: UD 5. Sistemas materiales.
 
 ### UD 3. El átomo y el sistema periódico
 
-Archivos: `Unidad_6_Tabla_periodica_atomo.tex`, `Unit_6_PT_Atom_Libro.tex`
+Archivos: `Unidad_6_Tabla_periodica_atomo.tex`, `Unit_6_PT_Atom_Libro.tex`. El repaso de los modelos atómicos (2.1, con la figura de 2.º en `FigurasSVG/Unit_3_Diversity_of_Matter/`) y la relación entre grupo, electrones de valencia e iones (7.5) se añadieron en la fase B3.
 
 Antes del reparto: UD 6. El átomo y la tabla periódica.
 
@@ -270,9 +270,10 @@ Antes del reparto: UD 6. El átomo y la tabla periódica.
 |---|---|---|
 | **1. Introducción** | A.7, B.3 | 1.1 |
 | **2. Modelo Atómico** | B.3 | 1.1 |
-| &emsp;2.1. Las Partículas del Átomo | B.3 | 1.1 |
-| &emsp;2.2. Estructura del Átomo | B.3 | 1.1 |
-| &emsp;2.3. Los Átomos Son Neutros | B.3 | 1.1 |
+| &emsp;2.1. La evolución de los modelos atómicos | A.7, B.3 | 1.1, 6.1 |
+| &emsp;2.2. Las Partículas del Átomo | B.3 | 1.1 |
+| &emsp;2.3. Estructura del Átomo | B.3 | 1.1 |
+| &emsp;2.4. Los Átomos Son Neutros | B.3 | 1.1 |
 | **3. Número Atómico y Número Másico** | B.3 | 3.2 |
 | &emsp;3.1. Número Atómico (Z) | B.3 | 3.2 |
 | &emsp;3.2. Número Másico (A) | B.3 | 3.2 |
@@ -294,6 +295,7 @@ Antes del reparto: UD 6. El átomo y la tabla periódica.
 | &emsp;7.2. Periodos | B.3 | 1.1 |
 | &emsp;7.3. Grupos o Familias | B.3 | 1.1 |
 | &emsp;7.4. Metales, No Metales y Metaloides | B.3 | 1.1 |
+| &emsp;7.5. Electrones de valencia, grupo e iones | B.3, B.5 | 1.1, 1.2 |
 
 **Saberes básicos**
 
@@ -379,7 +381,7 @@ Antes del reparto: UD 7. Formulación inorgánica.
 
 ### UD 5. Compuestos, mol y gases ideales
 
-Archivos: `Unidad_8_Elementos_compuestos.tex`, `Unit_8_Elements_Compounds_Libro.tex`
+Archivos: `Unidad_8_Elementos_compuestos.tex`, `Unit_8_Elements_Compounds_Libro.tex`. La referencia a las leyes de los gases de la UD 2 (inicio del apartado 6) y el apartado 7 de propiedades y aplicaciones se añadieron en la fase B3.
 
 Antes del reparto: UD 8. Elementos y compuestos.
 
@@ -398,6 +400,7 @@ Antes del reparto: UD 8. Elementos y compuestos.
 | **5. Masa molar** | A.5, B.4 | 1.2, 3.2 |
 | **6. Ley de los gases ideales** | A.5, B.1 | 1.2, 3.2 |
 | &emsp;6.1. Condiciones normales (CN) | A.5, B.1 | 1.2, 3.2 |
+| **7. Propiedades y aplicaciones de algunos compuestos** | B.4 | 1.1, 1.2, 3.1 |
 
 **Saberes básicos**
 
@@ -409,9 +412,10 @@ Antes del reparto: UD 8. Elementos y compuestos.
 
 - **1.1** Explicar fenómenos cotidianos
 - **1.2** Resolver problemas
+- **3.1** Interpretar y comunicar datos en distintos formatos
 - **3.2** Usar unidades, matemáticas y nomenclatura
 
-**Criterios que faltan**: 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2
+**Criterios que faltan**: 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2
 
 ### UD 6. Las reacciones químicas
 
@@ -619,7 +623,7 @@ Antes del reparto: UD 4. Energía.
 | **2.1** Emplear las metodologías de la ciencia | ✓ |   |   |   |   |   |   |   |   |   |
 | **2.2** Elegir cómo comprobar una hipótesis |   |   |   |   |   |   |   |   |   |   |
 | **2.3** Formular hipótesis con las leyes conocidas |   |   |   |   |   |   |   |   |   |   |
-| **3.1** Interpretar y comunicar datos en distintos formatos | ✓ | ✓ |   |   |   | ✓ | ✓ | ✓ |   | ✓ |
+| **3.1** Interpretar y comunicar datos en distintos formatos | ✓ | ✓ |   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | **3.2** Usar unidades, matemáticas y nomenclatura | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | **3.3** Cumplir las normas del laboratorio | ✓ |   |   |   |   |   |   |   |   |   |
 | **4.1** Usar recursos variados e interactuar con respeto |   |   |   |   |   |   |   |   |   |   |
@@ -663,9 +667,6 @@ Antes del reparto: UD 4. Energía.
 
 - **B.1 (en parte)**: Se repasa la teoría cinético-molecular y se estudian las leyes de los gases (Unidad 2) y los gases ideales (Unidad 5). Faltan los cambios de estado y la formación de disoluciones explicados con la teoría cinético-molecular.
 - **B.2 (en parte)**: Las técnicas de separación de mezclas solo se repasan en un cuadro (Unidad 2, apartado 2.1), sin prácticas.
-- **B.3 (en parte)**: Falta el desarrollo histórico de los modelos atómicos (Dalton, Thomson, Rutherford, Bohr).
-- **B.4 (en parte)**: Faltan las aplicaciones de los compuestos.
-- **B.5 (en parte)**: Se nombran y formulan compuestos, y en la Unidad 3 se nombran algunos iones monoatómicos. Faltan las sustancias simples.
 - **C.3 (en parte)**: Falta la energía eólica en Castilla-La Mancha y el impacto ambiental.
 - **C.4 (en parte)**: Se distinguen calor y temperatura, pero no se estudian los efectos del calor (dilatación, cambios de estado).
 - **C.5 (en parte)**: Se nombra la electrización y se estudian los circuitos (Unidad 9). Faltan la obtención de energía eléctrica y el ahorro energético.
