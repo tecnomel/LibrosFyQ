@@ -156,7 +156,7 @@ La misma información por competencia específica, con los temas de 3.º ESO en 
 
 ## 5. Unidades didácticas
 
-Orden del reparto de 2.º y 3.º ESO (fase B1, 2026-12-20): la UD 1, los temas de química (UD 2-6) y los de física (UD 7-10). Los números de los nombres de archivo no coinciden con los de las unidades.
+Orden del reparto de 2.º y 3.º ESO (fase B1, 2026-12-20): la UD 1, los temas de química (UD 2-6) y los de física (UD 7-10). Desde 2026-12-20 los archivos llevan el número de su unidad (`Unidad_N_*.tex`, `Unit_N_*_Libro.tex`; la formulación, `Unidad_4_Formulacion_ES_EN.tex` y `Unit_4_Nomenclature_EN_ES.tex`).
 
 ### UD 1. Método científico y medida
 
@@ -210,7 +210,7 @@ Antes del reparto: UD 1. Método científico.
 
 ### UD 2. Leyes de los gases y disoluciones
 
-Archivos: `Unidad_5_Sistemas_materiales.tex`, `Unit_5_Material_Systems_Libro.tex`. Las leyes de los gases (apartados 1 y 5) proceden de 2.º ESO (`_desde_2ESO/leyes_gases_ES.tex` y `_EN.tex`); figuras en `FigurasSVG/Unit_2_State_of_Matter/`. El repaso de la teoría cinético-molecular (inicio del apartado 1), el cuadro de técnicas de separación (2.1) y la dilución (3.2) se añadieron en la fase B2.
+Archivos: `Unidad_2_Sistemas_materiales.tex`, `Unit_2_Material_Systems_Libro.tex`. Las leyes de los gases (apartados 1 y 5) proceden de 2.º ESO (`_desde_2ESO/leyes_gases_ES.tex` y `_EN.tex`); figuras en `FigurasSVG/Unit_2_State_of_Matter/`. El repaso de la teoría cinético-molecular (inicio del apartado 1), el cuadro de técnicas de separación (2.1) y la dilución (3.2) se añadieron en la fase B2.
 
 Antes del reparto: UD 5. Sistemas materiales.
 
@@ -258,7 +258,7 @@ Antes del reparto: UD 5. Sistemas materiales.
 
 ### UD 3. El átomo y el sistema periódico
 
-Archivos: `Unidad_6_Tabla_periodica_atomo.tex`, `Unit_6_PT_Atom_Libro.tex`. El repaso de los modelos atómicos (2.1, con la figura de 2.º en `FigurasSVG/Unit_3_Diversity_of_Matter/`) y la relación entre grupo, electrones de valencia e iones (7.5) se añadieron en la fase B3.
+Archivos: `Unidad_3_Tabla_periodica_atomo.tex`, `Unit_3_PT_Atom_Libro.tex`. El repaso de los modelos atómicos (2.1, con la figura de 2.º en `FigurasSVG/Unit_3_Diversity_of_Matter/`) y la relación entre grupo, electrones de valencia e iones (7.5) se añadieron en la fase B3.
 
 Antes del reparto: UD 6. El átomo y la tabla periódica.
 
@@ -314,7 +314,7 @@ Antes del reparto: UD 6. El átomo y la tabla periódica.
 
 ### UD 4. Formulación inorgánica
 
-Archivos: `Unidad_7_Formulacion_ES_EN.tex` (libro en español), `Unit_7_Nomenclature_EN_ES.tex` (libro en inglés); los dos son bilingües y solo cambia la lengua de la explicación. Parten de la unidad de 2.º ESO (`src/2ESO/Unidad_4_nomenclatura_ES_EN.tex`) más lo de 3.º de `inorganica_apuntes_3_ESO_claude_Libro.tex` (que se conserva, sin incluirse en el libro). Figuras en `Figuras_SVG_Formulacion/`.
+Archivos: `Unidad_4_Formulacion_ES_EN.tex` (libro en español), `Unit_4_Nomenclature_EN_ES.tex` (libro en inglés); los dos son bilingües y solo cambia la lengua de la explicación. Parten de la unidad de 2.º ESO (`src/2ESO/Unidad_4_nomenclatura_ES_EN.tex`) más lo de 3.º de `inorganica_apuntes_3_ESO_claude_Libro.tex` (que se conserva, sin incluirse en el libro). Figuras en `Figuras_SVG_Formulacion/`.
 
 Antes del reparto: UD 7. Formulación inorgánica.
 
@@ -381,7 +381,7 @@ Antes del reparto: UD 7. Formulación inorgánica.
 
 ### UD 5. Compuestos, mol y gases ideales
 
-Archivos: `Unidad_8_Elementos_compuestos.tex`, `Unit_8_Elements_Compounds_Libro.tex`. La referencia a las leyes de los gases de la UD 2 (inicio del apartado 6) y el apartado 7 de propiedades y aplicaciones se añadieron en la fase B3.
+Archivos: `Unidad_5_Elementos_compuestos.tex`, `Unit_5_Elements_Compounds_Libro.tex`. La referencia a las leyes de los gases de la UD 2 (inicio del apartado 6) y el apartado 7 de propiedades y aplicaciones se añadieron en la fase B3.
 
 Antes del reparto: UD 8. Elementos y compuestos.
 
@@ -419,7 +419,7 @@ Antes del reparto: UD 8. Elementos y compuestos.
 
 ### UD 6. Las reacciones químicas
 
-Archivos: `Unidad_9_Reacciones_quimicas.tex`, `Unit_9_Chemical_Reactions_Libro.tex`. El repaso de cambios físicos y químicos (1.1), la ley de las proporciones definidas (2.3) y el apartado 5 de química, medio ambiente y sociedad se añadieron en la fase B4, con figuras de 2.º en `FigurasSVG/Unit_5_Change_of_Matter/` y `FigurasSVG/Unit_6_Chemical_Reactions/`.
+Archivos: `Unidad_6_Reacciones_quimicas.tex`, `Unit_6_Chemical_Reactions_Libro.tex`. El repaso de cambios físicos y químicos (1.1), la ley de las proporciones definidas (2.3) y el apartado 5 de química, medio ambiente y sociedad se añadieron en la fase B4, con figuras de 2.º en `FigurasSVG/Unit_5_Change_of_Matter/` y `FigurasSVG/Unit_6_Chemical_Reactions/`.
 
 Antes del reparto: UD 9. Reacciones químicas.
 
@@ -466,7 +466,7 @@ Antes del reparto: UD 9. Reacciones químicas.
 
 ### UD 7. Cinemática
 
-Archivos: `Unidad_2_cinetica.tex`, `Unit_2_Kinematics_Libro.tex`. En la fase B5 la ecuación de la posición del MRUA y sus siete ejercicios pasaron a la ampliación, y se añadieron el signo de la aceleración (apartado 4) y el apartado 7.1, con figuras de 2.º en `FigurasSVG/Unit_7_Motion/`.
+Archivos: `Unidad_7_Cinematica.tex`, `Unit_7_Kinematics_Libro.tex`. En la fase B5 la ecuación de la posición del MRUA y sus siete ejercicios pasaron a la ampliación, y se añadieron el signo de la aceleración (apartado 4) y el apartado 7.1, con figuras de 2.º en `FigurasSVG/Unit_7_Motion/`.
 
 Antes del reparto: UD 2. Cinemática.
 
@@ -504,7 +504,7 @@ Antes del reparto: UD 2. Cinemática.
 
 ### UD 8. Fuerzas y leyes de Newton
 
-Archivos: `Unidad_3_Dinamica_fuerzas.tex`, `Unit_3_Dynamic_Forces_Libro.tex`. En la fase B5 se añadieron las tres formas de la segunda ley (3.2), el rozamiento (3.4) y la seguridad vial (3.5), con la figura de 2.º en `FigurasSVG/Unit_8_Forces/`. No hay fuerzas oblicuas que descomponer (las perpendiculares se suman con Pitágoras y se quedan en el tronco común).
+Archivos: `Unidad_8_Dinamica_fuerzas.tex`, `Unit_8_Dynamic_Forces_Libro.tex`. En la fase B5 se añadieron las tres formas de la segunda ley (3.2), el rozamiento (3.4) y la seguridad vial (3.5), con la figura de 2.º en `FigurasSVG/Unit_8_Forces/`. No hay fuerzas oblicuas que descomponer (las perpendiculares se suman con Pitágoras y se quedan en el tronco común).
 
 Antes del reparto: UD 3. Dinámica.
 
@@ -552,7 +552,7 @@ Antes del reparto: UD 3. Dinámica.
 
 ### UD 9. Electricidad y magnetismo
 
-Archivos: `Unidad_10_Electricidad_Magnetismo.tex`, `Unit_10_Electricity_Magnetism_Libro.tex` (unidad nueva). El apartado 2 procede de la antigua unidad de dinámica (apartado 5) y el 4, de 2.º ESO (`_desde_2ESO/electricidad_ES.tex` y `_EN.tex`), con figuras en `FigurasSVG/Unit_9_Energy/`. La electrización (1), el magnetismo (3) y la obtención de la energía eléctrica (5) se añadieron en la fase B6, con figuras nuevas en `FigurasSVG/Unit_9_Electricity/`; los cálculos con la ley de Coulomb pasaron a la ampliación.
+Archivos: `Unidad_9_Electricidad_Magnetismo.tex`, `Unit_9_Electricity_Magnetism_Libro.tex` (unidad nueva). El apartado 2 procede de la antigua unidad de dinámica (apartado 5) y el 4, de 2.º ESO (`_desde_2ESO/electricidad_ES.tex` y `_EN.tex`), con figuras en `FigurasSVG/Unit_9_Energy/`. La electrización (1), el magnetismo (3) y la obtención de la energía eléctrica (5) se añadieron en la fase B6, con figuras nuevas en `FigurasSVG/Unit_9_Electricity/`; los cálculos con la ley de Coulomb pasaron a la ampliación.
 
 Unidad nueva del reparto.
 
@@ -593,7 +593,7 @@ Unidad nueva del reparto.
 
 ### UD 10. La energía y su uso
 
-Archivos: `Unidad_4_Energia.tex`, `Unit_4_Energy_Libro.tex`. La conservación de la energía de forma cualitativa (1.1), la potencia eléctrica y la energía en kWh (2), el impacto ambiental y la eólica en Castilla-La Mancha (3.1 y 3.2) y el equilibrio térmico, la dilatación y el aislamiento (4.1 a 4.3) se añadieron en la fase B7, con figuras de 2.º ESO copiadas en `FigurasSVG/Unit_9_Energy/`; los antiguos apartados 2 a 7 pasaron a la ampliación.
+Archivos: `Unidad_10_Energia.tex`, `Unit_10_Energy_Libro.tex`. La conservación de la energía de forma cualitativa (1.1), la potencia eléctrica y la energía en kWh (2), el impacto ambiental y la eólica en Castilla-La Mancha (3.1 y 3.2) y el equilibrio térmico, la dilatación y el aislamiento (4.1 a 4.3) se añadieron en la fase B7, con figuras de 2.º ESO copiadas en `FigurasSVG/Unit_9_Energy/`; los antiguos apartados 2 a 7 pasaron a la ampliación.
 
 Antes del reparto: UD 4. Energía.
 

@@ -7,6 +7,6 @@ Copia de `src/2ESO/FigurasSVG/Unit_4_Nomenclature/` (no se enlaza: cada libro ti
   (`esq-oxido-eo`, `esq-peroxido`, `esq-hidruro-eo`, `esq-sal-eo`, `esq-hidroxido-eo`, `esq-cation`, `esq-anion`).
 - Los cationes se nombran con romanos: ion hierro(III).
 
-Las usan `Unidad_7_Formulacion_ES_EN.tex` y `Unit_7_Nomenclature_EN_ES.tex`.
+Las usan `Unidad_4_Formulacion_ES_EN.tex` y `Unit_4_Nomenclature_EN_ES.tex`.
 
 Regenerar (desde `html/`): `python exportar_figuras.py [id ...]` (PDF en `../pdf`, SVG en `../svg`).

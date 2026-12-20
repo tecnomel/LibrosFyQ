@@ -12,14 +12,14 @@ ALTURAS = json.loads((AQUI / "alturas_soluciones.json").read_text(encoding="utf8
 
 CAPITULOS = [  # título, cabecera, fichero, n.º de ejercicios esperado
     ("Scientific Work", "cabecera_U1_metodo_cientifico", "Unit_1_Scientific_Method_Libro", 18),
-    ("Kinematic", "cabecera_U2_cinematica", "Unit_2_Kinematics_Libro", 30),
-    ("Dynamic", "cabecera_U3_dinamica", "Unit_3_Dynamic_Forces_Libro", 30),
-    ("Energy", "cabecera_U4_energia", "Unit_4_Energy_Libro", 33),
-    ("Material Systems", "cabecera_U5_sistemas_materiales", "Unit_5_Material_Systems_Libro", 14),
-    ("Atom and the Periodic Table (PT)", "cabecera_U6_atomo_tp", "Unit_6_PT_Atom_Libro", 27),
-    ("Nomenclature", "cabecera_formulacion", "Unit_7_Nomenclature_EN_ES", 29),
-    ("Elements and Compounds", "cabecera_U7_elementos_compuestos", "Unit_8_Elements_Compounds_Libro", 29),
-    ("Chemical Reactions", "cabecera_U8_reacciones", "Unit_9_Chemical_Reactions_Libro", 26),
+    ("Kinematic", "cabecera_U7_cinematica", "Unit_7_Kinematics_Libro", 30),
+    ("Dynamic", "cabecera_U8_dinamica", "Unit_8_Dynamic_Forces_Libro", 30),
+    ("Energy", "cabecera_U10_energia", "Unit_10_Energy_Libro", 33),
+    ("Material Systems", "cabecera_U2_sistemas_materiales", "Unit_2_Material_Systems_Libro", 14),
+    ("Atom and the Periodic Table (PT)", "cabecera_U3_atomo_tp", "Unit_3_PT_Atom_Libro", 27),
+    ("Nomenclature", "cabecera_U4_formulacion", "Unit_4_Nomenclature_EN_ES", 29),
+    ("Elements and Compounds", "cabecera_U5_elementos_compuestos", "Unit_5_Elements_Compounds_Libro", 29),
+    ("Chemical Reactions", "cabecera_U6_reacciones", "Unit_6_Chemical_Reactions_Libro", 26),
 ]
 
 # Espacios (cm) puestos a mano: ejercicios sin solución en el libro, con

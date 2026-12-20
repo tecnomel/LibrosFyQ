@@ -1,6 +1,6 @@
 // Datos de los mapas conceptuales de 3.º ESO (formato: ver mapa.js).
-// Claves U1…U9 = libro en español (Libro_3_ESO_ES); U1_EN…U9_EN = libro en inglés (Libro_3_ESO_ENG).
-// U7 = formulación inorgánica.
+// Claves UN = unidad N del libro en español (Libro_3_ESO_ES); UN_EN = libro en inglés (Libro_3_ESO_ENG).
+// U4 = formulación inorgánica. La UD 9 (electricidad y magnetismo) todavía no tiene mapa.
 // Fórmulas: variables en <i>, y la fórmula entera en <span class="m"> para que no se parta de línea.
 const COLOR = '#F36619'; // ocre del libro (sin redefinir): \definecolor{ocre}{RGB}{243,102,25}
 const TEMAS = {};
@@ -23,7 +23,7 @@ TEMAS.U1 = {
     ]
 };
 
-TEMAS.U2 = {
+TEMAS.U7 = {
     titulo: 'Cinemática',
     ramas: [
         { enlace: 'describe el movimiento con', t: 'Magnitudes del movimiento', sub: 'son',
@@ -39,7 +39,7 @@ TEMAS.U2 = {
     ]
 };
 
-TEMAS.U3 = {
+TEMAS.U8 = {
     titulo: 'Dinámica',
     ramas: [
         { enlace: 'estudia las', t: 'Fuerzas', sub: 'se estudian',
@@ -55,7 +55,7 @@ TEMAS.U3 = {
     ]
 };
 
-TEMAS.U4 = {
+TEMAS.U10 = {
     titulo: 'La energía',
     ramas: [
         { enlace: 'se transfiere con el', t: 'Trabajo', sub: 'es',
@@ -71,7 +71,7 @@ TEMAS.U4 = {
     ]
 };
 
-TEMAS.U5 = {
+TEMAS.U2 = {
     titulo: 'Sistemas materiales',
     ramas: [
         { enlace: 'se clasifican en', t: 'Sistemas materiales', sub: 'pueden ser',
@@ -83,7 +83,7 @@ TEMAS.U5 = {
     ]
 };
 
-TEMAS.U6 = {
+TEMAS.U3 = {
     titulo: 'El átomo y la tabla periódica',
     ramas: [
         { enlace: 'se describe con un', t: 'Modelo atómico', sub: 'formado por',
@@ -99,7 +99,7 @@ TEMAS.U6 = {
     ]
 };
 
-TEMAS.U7 = {
+TEMAS.U4 = {
     titulo: 'Formulación inorgánica',
     ramas: [
         { enlace: 'sigue las normas de la', t: 'Nomenclatura IUPAC', sub: 'de dos formas',
@@ -115,7 +115,7 @@ TEMAS.U7 = {
     ]
 };
 
-TEMAS.U8 = {
+TEMAS.U5 = {
     titulo: 'Elementos y compuestos',
     ramas: [
         { enlace: 'los elementos forman', t: 'Compuestos químicos', sub: 'por sus',
@@ -131,7 +131,7 @@ TEMAS.U8 = {
     ]
 };
 
-TEMAS.U9 = {
+TEMAS.U6 = {
     titulo: 'Las reacciones químicas',
     ramas: [
         { enlace: 'transforman', t: 'Reactivos en productos', sub: 'se explica con',
@@ -162,7 +162,7 @@ TEMAS.U1_EN = {
     ]
 };
 
-TEMAS.U2_EN = {
+TEMAS.U7_EN = {
     titulo: 'Kinematics',
     ramas: [
         { enlace: 'describes motion with', t: 'Quantities of motion', sub: 'they are',
@@ -178,7 +178,7 @@ TEMAS.U2_EN = {
     ]
 };
 
-TEMAS.U3_EN = {
+TEMAS.U8_EN = {
     titulo: 'Dynamics',
     ramas: [
         { enlace: 'studies', t: 'Forces', sub: 'we learn',
@@ -194,7 +194,7 @@ TEMAS.U3_EN = {
     ]
 };
 
-TEMAS.U4_EN = {
+TEMAS.U10_EN = {
     titulo: 'Energy',
     ramas: [
         { enlace: 'is transferred by', t: 'Work', sub: 'it is',
@@ -210,7 +210,7 @@ TEMAS.U4_EN = {
     ]
 };
 
-TEMAS.U5_EN = {
+TEMAS.U2_EN = {
     titulo: 'Material Systems',
     ramas: [
         { enlace: 'are classified into', t: 'Material systems', sub: 'can be',
@@ -222,7 +222,7 @@ TEMAS.U5_EN = {
     ]
 };
 
-TEMAS.U6_EN = {
+TEMAS.U3_EN = {
     titulo: 'The Atom and the Periodic Table',
     ramas: [
         { enlace: 'is described by an', t: 'Atomic model', sub: 'made of',
@@ -238,7 +238,7 @@ TEMAS.U6_EN = {
     ]
 };
 
-TEMAS.U7_EN = {
+TEMAS.U4_EN = {
     titulo: 'Inorganic nomenclature',
     ramas: [
         { enlace: 'follows the rules of', t: 'IUPAC nomenclature', sub: 'in two ways',
@@ -254,7 +254,7 @@ TEMAS.U7_EN = {
     ]
 };
 
-TEMAS.U8_EN = {
+TEMAS.U5_EN = {
     titulo: 'Elements and Compounds',
     ramas: [
         { enlace: 'elements form', t: 'Chemical compounds', sub: 'because of their',
@@ -270,7 +270,7 @@ TEMAS.U8_EN = {
     ]
 };
 
-TEMAS.U9_EN = {
+TEMAS.U6_EN = {
     titulo: 'Chemical Reactions',
     ramas: [
         { enlace: 'turn', t: 'Reactants into products', sub: 'explained by',

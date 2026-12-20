@@ -1,7 +1,7 @@
 """Exporta las figuras de figuras_inorganica.html a PDF y SVG vectoriales.
 
 Cada <section class="fig" id="..."> del HTML se guarda como:
-    ../pdf/<id>.pdf   -> lo que insertan Unidad_7_Formulacion_ES_EN.tex y Unit_7_Nomenclature_EN_ES.tex
+    ../pdf/<id>.pdf   -> lo que insertan Unidad_4_Formulacion_ES_EN.tex y Unit_4_Nomenclature_EN_ES.tex
     ../svg/<id>.svg   -> versión SVG (web, presentaciones...)
 
 Requisitos (una sola vez):
