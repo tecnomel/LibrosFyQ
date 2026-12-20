@@ -30,7 +30,7 @@ Orden del reparto de 2.º y 3.º ESO (fase B1, 2026-12-20): la UD 1, la química
 | UD 6. Las reacciones químicas | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1 | 1.3, 2.1, 2.2, 2.3, 3.3, 6.1 |
 | UD 7. Cinemática | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 2.3, 3.3, 6.1 |
 | UD 8. Fuerzas y leyes de Newton | 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 2.3, 6.1 |
-| UD 9. Electricidad y magnetismo | 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 (sin situación de aprendizaje) |
+| UD 9. Electricidad y magnetismo | 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.2 | 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.2 (sin situación de aprendizaje) |
 | UD 10. La energía y su uso | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 5.1, 5.2, 6.1, 6.2 | 2.1, 2.2, 2.3, 3.3, 4.1, 6.1 |
 
 ## UD 1. Método científico y medida
@@ -445,10 +445,11 @@ La situación de aprendizaje «Diseñamos una atracción de feria segura» ya tr
 - **4.2** Consultar fuentes fiables y crear contenidos
 - **5.1** Cooperar en equipo
 - **5.2** Emprender proyectos científicos guiados
-- **6.1** Valorar la historia de la ciencia
 - **6.2** Detectar necesidades de la sociedad
 
-Unidad nueva del reparto (fuerza eléctrica de la antigua unidad de dinámica y circuitos de 2.º ESO). Todavía no tiene situación de aprendizaje. Sus actividades venían de las antiguas UD 3 y UD 6.
+Desde la fase B6 el libro trabaja también el 6.1 (Oersted y Faraday, apartados 3.2 y 5.1).
+
+Unidad nueva del reparto (fuerza eléctrica de la antigua unidad de dinámica, circuitos de 2.º ESO, y electrización, magnetismo y obtención de la energía eléctrica, añadidos en la fase B6). Todavía no tiene situación de aprendizaje. Sus actividades venían de las antiguas UD 3 y UD 6.
 
 ### Actividad 9.1. Imanes y electroimanes (principal) (antes 3.2)
 
@@ -458,7 +459,7 @@ Unidad nueva del reparto (fuerza eléctrica de la antigua unidad de dinámica y 
 2. Buscad un aparato actual que funcione gracias a ello.
 3. Anotad dos fuentes fiables y comentad el trabajo de otra pareja.
 
-**Entrega**: Esquema «descubrimiento → aparato». (También trabaja la parte magnética del saber D.4, que no está en el libro.)
+**Entrega**: Esquema «descubrimiento → aparato». (También trabaja la parte magnética del saber D.4, que el libro ve en el apartado 3.)
 
 ### Actividad 9.2. La prueba del globo (principal) (antes 6.1)
 

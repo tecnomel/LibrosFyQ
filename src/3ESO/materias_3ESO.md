@@ -13,7 +13,7 @@ Currículo de Castilla-La Mancha (DOCM n.º 134, 14 de julio de 2022).
 | | En el libro | Solo en parte | No aparecen |
 |---|---|---|---|
 | **Criterios** (15) | 10: 1.1, 1.2, 1.3, 2.1, 3.1, 3.2, 3.3, 4.2, 6.1, 6.2 | — | 5: 2.2, 2.3, 4.1, 5.1, 5.2 |
-| **Saberes** (25) | 19: A.1, A.2, A.3, A.4, A.5, A.6, A.7, B.3, B.4, B.5, C.1, C.2, D.1, D.2, D.3, E.1, E.2, E.3, E.4 | 6: B.1, B.2, C.3, C.4, C.5, D.4 | 0: — |
+| **Saberes** (25) | 20: A.1, A.2, A.3, A.4, A.5, A.6, A.7, B.3, B.4, B.5, C.1, C.2, D.1, D.2, D.3, D.4, E.1, E.2, E.3, E.4 | 5: B.1, B.2, C.3, C.4, C.5 | 0: — |
 
 ## 2. Saberes básicos de 3.º ESO
 
@@ -27,7 +27,7 @@ Entre paréntesis, los temas del libro en los que aparece cada uno.
 - **A.4** Normas de uso de cada espacio, asegurando y protegiendo así la salud propia y comunitaria, la seguridad en las redes y el respeto hacia el medio ambiente. *(temas: 1)*
 - **A.5** El lenguaje científico: unidades del Sistema Internacional y sus símbolos. Herramientas matemáticas básicas en diferentes escenarios científicos y de aprendizaje. *(temas: 1, 2, 5, 6, 7, 8, 9, 10)*
 - **A.6** Estrategias de interpretación y producción de información científica utilizando diferentes formatos y diferentes medios: desarrollo del criterio propio basado en lo que el pensamiento científico aporta a la mejora de la sociedad para hacerla más justa, equitativa e igualitaria. *(temas: 1, 2, 7, 8, 10)*
-- **A.7** Valoración de la cultura científica y del papel de científicos y científicas en los principales hitos históricos y actuales de la física y la química en el avance y la mejora de la sociedad. *(temas: 3)*
+- **A.7** Valoración de la cultura científica y del papel de científicos y científicas en los principales hitos históricos y actuales de la física y la química en el avance y la mejora de la sociedad. *(temas: 3, 9)*
 
 ### B. La materia
 
@@ -103,7 +103,7 @@ Utilizar las estrategias propias del trabajo colaborativo, potenciando el crecim
 
 Comprender y valorar la ciencia como una construcción colectiva en continuo cambio y evolución, en la que no solo participan las personas dedicadas a ella, sino que también requiere de una interacción con el resto de la sociedad, para obtener resultados que repercutan en el avance tecnológico, económico, ambiental y social.
 
-- **6.1** Reconocer y valorar, a través del análisis histórico de los avances científicos logrados por hombres y mujeres de ciencia, que la ciencia es un proceso en permanente construcción y que existen repercusiones mutuas de la ciencia actual con la tecnología, la sociedad y el medio ambiente. *(temas: 3)*
+- **6.1** Reconocer y valorar, a través del análisis histórico de los avances científicos logrados por hombres y mujeres de ciencia, que la ciencia es un proceso en permanente construcción y que existen repercusiones mutuas de la ciencia actual con la tecnología, la sociedad y el medio ambiente. *(temas: 3, 9)*
 - **6.2** Detectar en el entorno las necesidades tecnológicas, ambientales, económicas y sociales más importantes que demanda la sociedad, entendiendo la capacidad de la ciencia para darles solución sostenible a través de la implicación de todos los ciudadanos. *(temas: 6)*
 
 ## 4. Descriptores y competencias específicas
@@ -152,7 +152,7 @@ La misma información por competencia específica, con los temas de 3.º ESO en 
 | **3.** Manejar el lenguaje y las normas de la ciencia | STEM4, STEM5, CD3, CPSAA2, CC1, CCEC2, CCEC4 | **3.1**: 1, 2, 5, 6, 7, 8, 10<br>**3.2**: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10<br>**3.3**: 1 |
 | **4.** Usar recursos y plataformas digitales | CCL2, CCL3, STEM4, CD1, CD2, CPSAA3, CE3, CCEC4 | **4.1**: ningún tema<br>**4.2**: 1, 10 |
 | **5.** Trabajar en equipo | CCL5, CP3, STEM3, STEM5, CD3, CPSAA3, CC3, CE2 | **5.1**: ningún tema<br>**5.2**: ningún tema |
-| **6.** Valorar la ciencia como construcción colectiva | STEM2, STEM5, CD4, CPSAA1, CPSAA4, CC4, CCEC1 | **6.1**: 3<br>**6.2**: 6 |
+| **6.** Valorar la ciencia como construcción colectiva | STEM2, STEM5, CD4, CPSAA1, CPSAA4, CC4, CCEC1 | **6.1**: 3, 9<br>**6.2**: 6 |
 
 ## 5. Unidades didácticas
 
@@ -487,8 +487,6 @@ Antes del reparto: UD 2. Cinemática.
 | **7. Gráficas Velocidad-Tiempo** | A.6, D.1 | 1.2, 3.1 |
 | &emsp;7.1. Distancia recorrida: el área bajo la gráfica velocidad-tiempo | A.5, A.6, D.1 | 1.2, 3.1 |
 
-*(ampliación)* Al final de la unidad: ecuación de la posición del MRUA, con siete ejercicios (A.5, D.1; 1.2). No cuenta como trabajado.
-
 **Saberes básicos**
 
 - **A.5**: El lenguaje científico: unidades del Sistema Internacional y sus símbolos. Herramientas matemáticas básicas en diferentes escenarios científicos y de aprendizaje.
@@ -554,7 +552,7 @@ Antes del reparto: UD 3. Dinámica.
 
 ### UD 9. Electricidad y magnetismo
 
-Archivos: `Unidad_10_Electricidad_Magnetismo.tex`, `Unit_10_Electricity_Magnetism_Libro.tex` (unidad nueva). El apartado 1 procede de la antigua unidad de dinámica (apartado 5); el 2, de 2.º ESO (`_desde_2ESO/electricidad_ES.tex` y `_EN.tex`), con figuras en `FigurasSVG/Unit_9_Energy/`.
+Archivos: `Unidad_10_Electricidad_Magnetismo.tex`, `Unit_10_Electricity_Magnetism_Libro.tex` (unidad nueva). El apartado 2 procede de la antigua unidad de dinámica (apartado 5) y el 4, de 2.º ESO (`_desde_2ESO/electricidad_ES.tex` y `_EN.tex`), con figuras en `FigurasSVG/Unit_9_Energy/`. La electrización (1), el magnetismo (3) y la obtención de la energía eléctrica (5) se añadieron en la fase B6, con figuras nuevas en `FigurasSVG/Unit_9_Electricity/`; los cálculos con la ley de Coulomb pasaron a la ampliación.
 
 Unidad nueva del reparto.
 
@@ -564,15 +562,25 @@ Unidad nueva del reparto.
 
 | Apartado | Saberes | Criterios |
 |---|---|---|
-| **1. Fuerza eléctrica** | A.5, C.5, D.4 | 1.1, 1.2, 3.2 |
-| **2. Circuitos eléctricos** | C.5 | 1.1 |
-| &emsp;2.1. Magnitudes eléctricas | A.5, C.5 | 1.1, 1.2, 3.2 |
-| &emsp;2.2. Ley de Ohm | A.5, C.5 | 1.2, 3.2 |
-| &emsp;2.3. Circuitos en serie y en paralelo | C.5 | 1.1 |
+| **1. La electrización** | C.5, D.4 | 1.1, 1.2 |
+| **2. Fuerza eléctrica** | C.5, D.4 | 1.1 |
+| **3. El magnetismo** | D.4 | 1.1 |
+| &emsp;3.1. Los imanes y la brújula | D.4 | 1.1 |
+| &emsp;3.2. La electricidad produce magnetismo: el experimento de Oersted y el electroimán | A.7, C.5, D.4 | 1.1, 6.1 |
+| **4. Circuitos eléctricos** | C.5 | 1.1 |
+| &emsp;4.1. Magnitudes eléctricas | A.5, C.5 | 1.1, 1.2, 3.2 |
+| &emsp;4.2. Ley de Ohm | A.5, C.5 | 1.2, 3.2 |
+| &emsp;4.3. Circuitos en serie y en paralelo | A.5, C.5 | 1.1, 1.2, 3.2 |
+| **5. Obtención de la energía eléctrica** | C.5 | 1.1 |
+| &emsp;5.1. El generador | A.7, C.5, D.4 | 1.1, 6.1 |
+| &emsp;5.2. Las centrales eléctricas y el transporte de la energía | C.5 | 1.1 |
+
+*(ampliación)* Al final de la unidad: la ley de Coulomb, con tres ejercicios (A.5, D.4; 1.2, 3.2). No cuenta como trabajado.
 
 **Saberes básicos**
 
 - **A.5**: El lenguaje científico: unidades del Sistema Internacional y sus símbolos. Herramientas matemáticas básicas en diferentes escenarios científicos y de aprendizaje.
+- **A.7**: Valoración de la cultura científica y del papel de científicos y científicas en los principales hitos históricos y actuales de la física y la química en el avance y la mejora de la sociedad.
 - **C.5**: Naturaleza eléctrica de la materia: electrización de los cuerpos, circuitos eléctricos y la obtención de energía eléctrica. Concienciación sobre la necesidad del ahorro energético y la conservación sostenible del medio ambiente.
 - **D.4**: Fenómenos gravitatorios, eléctricos y magnéticos: experimentos sencillos que evidencian la relación con las fuerzas de la naturaleza.
 
@@ -581,8 +589,9 @@ Unidad nueva del reparto.
 - **1.1** Explicar fenómenos cotidianos
 - **1.2** Resolver problemas
 - **3.2** Usar unidades, matemáticas y nomenclatura
+- **6.1** Valorar la historia de la ciencia
 
-**Criterios que faltan**: 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2
+**Criterios que faltan**: 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.2
 
 ### UD 10. La energía y su uso
 
@@ -644,7 +653,7 @@ Antes del reparto: UD 4. Energía.
 | **4.2** Consultar fuentes fiables y crear contenidos | ✓ |   |   |   |   |   |   |   |   | ✓ |
 | **5.1** Cooperar en equipo |   |   |   |   |   |   |   |   |   |   |
 | **5.2** Emprender proyectos científicos guiados |   |   |   |   |   |   |   |   |   |   |
-| **6.1** Valorar la historia de la ciencia |   |   | ✓ |   |   |   |   |   |   |   |
+| **6.1** Valorar la historia de la ciencia |   |   | ✓ |   |   |   |   |   | ✓ |   |
 | **6.2** Detectar necesidades de la sociedad |   |   |   |   |   | ✓ |   |   |   |   |
 
 ## 7. Resumen: saberes por tema
@@ -657,7 +666,7 @@ Antes del reparto: UD 4. Energía.
 | **A.4** Normas de uso y seguridad | ✓ |   |   |   |   |   |   |   |   |   |
 | **A.5** Lenguaje científico, SI y herramientas matemáticas | ✓ | ✓ |   |   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | **A.6** Interpretación y producción de información científica | ✓ | ✓ |   |   |   |   | ✓ | ✓ |   | ✓ |
-| **A.7** Cultura científica y papel de científicos y científicas |   |   | ✓ |   |   |   |   |   |   |   |
+| **A.7** Cultura científica y papel de científicos y científicas |   |   | ✓ |   |   |   |   |   | ✓ |   |
 | **B.1** Teoría cinético-molecular |   | ✓ |   |   | ✓ |   |   |   |   |   |
 | **B.2** Sistemas materiales y separación de mezclas |   | ✓ |   |   |   |   |   |   |   |   |
 | **B.3** Estructura atómica y tabla periódica |   |   | ✓ |   |   |   |   |   |   |   |
@@ -683,5 +692,4 @@ Antes del reparto: UD 4. Energía.
 - **B.2 (en parte)**: Las técnicas de separación de mezclas solo se repasan en un cuadro (Unidad 2, apartado 2.1), sin prácticas.
 - **C.3 (en parte)**: Falta la energía eólica en Castilla-La Mancha y el impacto ambiental.
 - **C.4 (en parte)**: Se distinguen calor y temperatura, pero no se estudian los efectos del calor (dilatación, cambios de estado).
-- **C.5 (en parte)**: Se nombra la electrización y se estudian los circuitos (Unidad 9). Faltan la obtención de energía eléctrica y el ahorro energético.
-- **D.4 (en parte)**: Faltan los fenómenos magnéticos.
+- **C.5 (en parte)**: Se estudian la electrización, los circuitos y la obtención de la energía eléctrica (Unidad 9). Falta el ahorro energético.

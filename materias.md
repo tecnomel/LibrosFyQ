@@ -34,5 +34,5 @@ Seguimiento de `INSTRUCCIONES_CLAUDE_CODE_2ESO_3ESO.md`. Estado: pendiente, en c
 | 3.º ESO | 6. Las reacciones químicas | terminada | 2026-12-20 |
 | 3.º ESO | 7. Cinemática | terminada | 2026-12-20 |
 | 3.º ESO | 8. Fuerzas y leyes de Newton | terminada | 2026-12-20 |
-| 3.º ESO | 9. Electricidad y magnetismo | pendiente | 2026-12-20 |
+| 3.º ESO | 9. Electricidad y magnetismo | terminada | 2026-12-20 |
 | 3.º ESO | 10. La energía y su uso | pendiente | 2026-12-20 |
