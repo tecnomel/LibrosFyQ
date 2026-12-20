@@ -31,7 +31,7 @@ Seguimiento de `INSTRUCCIONES_CLAUDE_CODE_2ESO_3ESO.md`. Estado: pendiente, en c
 | 3.º ESO | 3. El átomo y el sistema periódico | terminada | 2026-12-20 |
 | 3.º ESO | 4. Formulación inorgánica | terminada | 2026-12-20 |
 | 3.º ESO | 5. Compuestos, mol y gases ideales | terminada | 2026-12-20 |
-| 3.º ESO | 6. Las reacciones químicas | pendiente | 2026-12-20 |
+| 3.º ESO | 6. Las reacciones químicas | terminada | 2026-12-20 |
 | 3.º ESO | 7. Cinemática | pendiente | 2026-12-20 |
 | 3.º ESO | 8. Fuerzas y leyes de Newton | pendiente | 2026-12-20 |
 | 3.º ESO | 9. Electricidad y magnetismo | pendiente | 2026-12-20 |

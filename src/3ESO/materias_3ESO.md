@@ -12,8 +12,8 @@ Currículo de Castilla-La Mancha (DOCM n.º 134, 14 de julio de 2022).
 
 | | En el libro | Solo en parte | No aparecen |
 |---|---|---|---|
-| **Criterios** (15) | 8: 1.1, 1.2, 2.1, 3.1, 3.2, 3.3, 4.2, 6.1 | — | 7: 1.3, 2.2, 2.3, 4.1, 5.1, 5.2, 6.2 |
-| **Saberes** (25) | 16: A.1, A.2, A.3, A.4, A.5, A.6, A.7, B.3, B.4, B.5, C.1, C.2, D.1, D.2, D.3, E.4 | 8: B.1, B.2, C.3, C.4, C.5, D.4, E.2, E.3 | 1: E.1 |
+| **Criterios** (15) | 9: 1.1, 1.2, 2.1, 3.1, 3.2, 3.3, 4.2, 6.1, 6.2 | — | 6: 1.3, 2.2, 2.3, 4.1, 5.1, 5.2 |
+| **Saberes** (25) | 19: A.1, A.2, A.3, A.4, A.5, A.6, A.7, B.3, B.4, B.5, C.1, C.2, D.1, D.2, D.3, E.1, E.2, E.3, E.4 | 6: B.1, B.2, C.3, C.4, C.5, D.4 | 0: — |
 
 ## 2. Saberes básicos de 3.º ESO
 
@@ -54,7 +54,7 @@ Entre paréntesis, los temas del libro en los que aparece cada uno.
 
 ### E. El cambio
 
-- **E.1** Los sistemas materiales: análisis de los diferentes tipos de cambios que experimentan, relacionando las causas que los producen con las consecuencias que tienen. *(ningún tema)*
+- **E.1** Los sistemas materiales: análisis de los diferentes tipos de cambios que experimentan, relacionando las causas que los producen con las consecuencias que tienen. *(temas: 6)*
 - **E.2** Interpretación macroscópica y microscópica de las reacciones químicas: explicación de las relaciones de la química con el medio ambiente, la tecnología y la sociedad. *(temas: 6)*
 - **E.3** Ley de conservación de la masa y de la ley de las proporciones definidas: aplicación de estas leyes como evidencias experimentales que permiten validar el modelo atómico-molecular de la materia. *(temas: 6)*
 - **E.4** Factores que afectan a las reacciones químicas: predicción cualitativa de la evolución de las reacciones, entendiendo su importancia en la resolución de problemas actuales por parte de la ciencia. *(temas: 6)*
@@ -104,7 +104,7 @@ Utilizar las estrategias propias del trabajo colaborativo, potenciando el crecim
 Comprender y valorar la ciencia como una construcción colectiva en continuo cambio y evolución, en la que no solo participan las personas dedicadas a ella, sino que también requiere de una interacción con el resto de la sociedad, para obtener resultados que repercutan en el avance tecnológico, económico, ambiental y social.
 
 - **6.1** Reconocer y valorar, a través del análisis histórico de los avances científicos logrados por hombres y mujeres de ciencia, que la ciencia es un proceso en permanente construcción y que existen repercusiones mutuas de la ciencia actual con la tecnología, la sociedad y el medio ambiente. *(temas: 3)*
-- **6.2** Detectar en el entorno las necesidades tecnológicas, ambientales, económicas y sociales más importantes que demanda la sociedad, entendiendo la capacidad de la ciencia para darles solución sostenible a través de la implicación de todos los ciudadanos. *(ningún tema)*
+- **6.2** Detectar en el entorno las necesidades tecnológicas, ambientales, económicas y sociales más importantes que demanda la sociedad, entendiendo la capacidad de la ciencia para darles solución sostenible a través de la implicación de todos los ciudadanos. *(temas: 6)*
 
 ## 4. Descriptores y competencias específicas
 
@@ -152,7 +152,7 @@ La misma información por competencia específica, con los temas de 3.º ESO en 
 | **3.** Manejar el lenguaje y las normas de la ciencia | STEM4, STEM5, CD3, CPSAA2, CC1, CCEC2, CCEC4 | **3.1**: 1, 2, 5, 6, 7, 8, 10<br>**3.2**: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10<br>**3.3**: 1 |
 | **4.** Usar recursos y plataformas digitales | CCL2, CCL3, STEM4, CD1, CD2, CPSAA3, CE3, CCEC4 | **4.1**: ningún tema<br>**4.2**: 1, 10 |
 | **5.** Trabajar en equipo | CCL5, CP3, STEM3, STEM5, CD3, CPSAA3, CC3, CE2 | **5.1**: ningún tema<br>**5.2**: ningún tema |
-| **6.** Valorar la ciencia como construcción colectiva | STEM2, STEM5, CD4, CPSAA1, CPSAA4, CC4, CCEC1 | **6.1**: 3<br>**6.2**: ningún tema |
+| **6.** Valorar la ciencia como construcción colectiva | STEM2, STEM5, CD4, CPSAA1, CPSAA4, CC4, CCEC1 | **6.1**: 3<br>**6.2**: 6 |
 
 ## 5. Unidades didácticas
 
@@ -419,7 +419,7 @@ Antes del reparto: UD 8. Elementos y compuestos.
 
 ### UD 6. Las reacciones químicas
 
-Archivos: `Unidad_9_Reacciones_quimicas.tex`, `Unit_9_Chemical_Reactions_Libro.tex`
+Archivos: `Unidad_9_Reacciones_quimicas.tex`, `Unit_9_Chemical_Reactions_Libro.tex`. El repaso de cambios físicos y químicos (1.1), la ley de las proporciones definidas (2.3) y el apartado 5 de química, medio ambiente y sociedad se añadieron en la fase B4, con figuras de 2.º en `FigurasSVG/Unit_5_Change_of_Matter/` y `FigurasSVG/Unit_6_Chemical_Reactions/`.
 
 Antes del reparto: UD 9. Reacciones químicas.
 
@@ -430,19 +430,26 @@ Antes del reparto: UD 9. Reacciones químicas.
 | Apartado | Saberes | Criterios |
 |---|---|---|
 | **1. Reacciones químicas** | E.2 | 1.1 |
-| &emsp;1.1. Partes de una reacción química | B.5, E.2 | 3.2 |
-| &emsp;1.2. Cómo leer una reacción química | E.2 | 3.1, 3.2 |
-| &emsp;1.3. Cómo ocurre una reacción química | E.2 | 1.1 |
+| &emsp;1.1. Repaso: cambios físicos y cambios químicos | E.1 | 1.1 |
+| &emsp;1.2. Partes de una reacción química | B.5, E.2 | 3.2 |
+| &emsp;1.3. Cómo leer una reacción química | E.2 | 3.1, 3.2 |
+| &emsp;1.4. Cómo ocurre una reacción química | E.2 | 1.1 |
 | **2. Principio de Lavoisier. Ley de conservación de la masa** | E.3 | 1.1, 1.2 |
 | &emsp;2.1. Las reacciones químicas y la ley de conservación de la masa | E.3 | 1.1, 3.2 |
 | &emsp;2.2. Pasos para el ajuste (Método de tanteo) | A.5, E.3 | 1.2, 3.2 |
+| &emsp;2.3. Ley de las proporciones definidas | A.5, E.3 | 1.2, 3.1 |
 | **3. Cálculos con reacciones químicas** | A.5, E.3 | 1.2, 3.2 |
 | **4. Velocidad de reacción. Factores que afectan a la velocidad** | E.4 | 1.1 |
+| **5. Química, medio ambiente y sociedad** | E.2 | 1.1, 6.2 |
+| &emsp;5.1. La combustión y el efecto invernadero | E.2 | 1.1, 6.2 |
+| &emsp;5.2. La lluvia ácida | E.2 | 1.1, 6.2 |
+| &emsp;5.3. La capa de ozono | E.2 | 1.1, 6.2 |
 
 **Saberes básicos**
 
 - **A.5**: El lenguaje científico: unidades del Sistema Internacional y sus símbolos. Herramientas matemáticas básicas en diferentes escenarios científicos y de aprendizaje.
 - **B.5**: Nomenclatura: participación de un lenguaje científico común y universal formulando y nombrando sustancias simples, iones monoatómicos y compuestos binarios mediante las reglas de nomenclatura de la IUPAC.
+- **E.1**: Los sistemas materiales: análisis de los diferentes tipos de cambios que experimentan, relacionando las causas que los producen con las consecuencias que tienen.
 - **E.2**: Interpretación macroscópica y microscópica de las reacciones químicas: explicación de las relaciones de la química con el medio ambiente, la tecnología y la sociedad.
 - **E.3**: Ley de conservación de la masa y de la ley de las proporciones definidas: aplicación de estas leyes como evidencias experimentales que permiten validar el modelo atómico-molecular de la materia.
 - **E.4**: Factores que afectan a las reacciones químicas: predicción cualitativa de la evolución de las reacciones, entendiendo su importancia en la resolución de problemas actuales por parte de la ciencia.
@@ -453,8 +460,9 @@ Antes del reparto: UD 9. Reacciones químicas.
 - **1.2** Resolver problemas
 - **3.1** Interpretar y comunicar datos en distintos formatos
 - **3.2** Usar unidades, matemáticas y nomenclatura
+- **6.2** Detectar necesidades de la sociedad
 
-**Criterios que faltan**: 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2
+**Criterios que faltan**: 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1
 
 ### UD 7. Cinemática
 
@@ -631,7 +639,7 @@ Antes del reparto: UD 4. Energía.
 | **5.1** Cooperar en equipo |   |   |   |   |   |   |   |   |   |   |
 | **5.2** Emprender proyectos científicos guiados |   |   |   |   |   |   |   |   |   |   |
 | **6.1** Valorar la historia de la ciencia |   |   | ✓ |   |   |   |   |   |   |   |
-| **6.2** Detectar necesidades de la sociedad |   |   |   |   |   |   |   |   |   |   |
+| **6.2** Detectar necesidades de la sociedad |   |   |   |   |   | ✓ |   |   |   |   |
 
 ## 7. Resumen: saberes por tema
 
@@ -658,7 +666,7 @@ Antes del reparto: UD 4. Energía.
 | **D.2** Las fuerzas como agentes de cambio |   |   |   |   |   |   |   | ✓ |   |   |
 | **D.3** Aplicación de las leyes de Newton |   |   |   |   |   |   |   | ✓ |   |   |
 | **D.4** Fenómenos gravitatorios, eléctricos y magnéticos |   |   |   |   |   |   |   | ✓ | ✓ |   |
-| **E.1** Tipos de cambios en los sistemas materiales |   |   |   |   |   |   |   |   |   |   |
+| **E.1** Tipos de cambios en los sistemas materiales |   |   |   |   |   | ✓ |   |   |   |   |
 | **E.2** Interpretación de las reacciones químicas |   |   |   |   |   | ✓ |   |   |   |   |
 | **E.3** Conservación de la masa y proporciones definidas |   |   |   |   |   | ✓ |   |   |   |   |
 | **E.4** Factores que afectan a las reacciones químicas |   |   |   |   |   | ✓ |   |   |   |   |
@@ -671,6 +679,3 @@ Antes del reparto: UD 4. Energía.
 - **C.4 (en parte)**: Se distinguen calor y temperatura, pero no se estudian los efectos del calor (dilatación, cambios de estado).
 - **C.5 (en parte)**: Se nombra la electrización y se estudian los circuitos (Unidad 9). Faltan la obtención de energía eléctrica y el ahorro energético.
 - **D.4 (en parte)**: Faltan los fenómenos magnéticos.
-- **E.1**: No se trabajan los tipos de cambios (físicos y químicos).
-- **E.2 (en parte)**: Falta la relación de la química con el medio ambiente, la tecnología y la sociedad.
-- **E.3 (en parte)**: La ley de las proporciones definidas no se enuncia.

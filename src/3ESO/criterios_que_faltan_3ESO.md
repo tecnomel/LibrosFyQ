@@ -12,9 +12,8 @@ El texto completo de los criterios y lo que se trabaja en cada apartado están e
 - **4.1** Utilizar recursos variados, tradicionales y digitales, mejorando el aprendizaje autónomo y la interacción con otros miembros de la comunidad educativa, con respeto hacia docentes y estudiantes y analizando críticamente las aportaciones de cada participante.
 - **5.1** Establecer interacciones constructivas y coeducativas, emprendiendo actividades de cooperación como forma de construir un medio de trabajo eficiente en la ciencia.
 - **5.2** Emprender, de forma guiada y de acuerdo a la metodología adecuada, proyectos científicos que involucren al alumnado en la mejora de la sociedad y que creen valor para el individuo y para la comunidad.
-- **6.2** Detectar en el entorno las necesidades tecnológicas, ambientales, económicas y sociales más importantes que demanda la sociedad, entendiendo la capacidad de la ciencia para darles solución sostenible a través de la implicación de todos los ciudadanos.
 
-El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por ellos. El 3.3 (normas del laboratorio) salió de esta lista en la fase B2, al añadir la seguridad en el laboratorio a la UD 1.
+El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por ellos. El 3.3 (normas del laboratorio) salió de esta lista en la fase B2, al añadir la seguridad en el laboratorio a la UD 1, y el 6.2 (necesidades de la sociedad) en la fase B4, con el apartado de química, medio ambiente y sociedad de la UD 6.
 
 En `Situaciones_Aprendizaje.tex` ya hay una situación de aprendizaje por tema que trabaja parte de estos criterios. En cada tema se indica cuáles cubre.
 
@@ -29,7 +28,7 @@ Orden del reparto de 2.º y 3.º ESO (fase B1, 2026-12-20): la UD 1, la química
 | UD 3. El átomo y el sistema periódico | 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.2 | 1.3, 2.2, 2.3, 3.3, 4.1, 5.2, 6.2 |
 | UD 4. Formulación inorgánica | 1.1, 1.2, 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.2, 2.1, 2.2, 2.3, 3.1, 6.1, 6.2 |
 | UD 5. Compuestos, mol y gases ideales | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.3, 2.1, 2.2, 2.3, 3.3, 6.1 |
-| UD 6. Las reacciones químicas | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.3, 2.1, 2.2, 2.3, 3.3, 6.1 |
+| UD 6. Las reacciones químicas | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1 | 1.3, 2.1, 2.2, 2.3, 3.3, 6.1 |
 | UD 7. Cinemática | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 2.3, 3.3, 6.1 |
 | UD 8. Fuerzas y leyes de Newton | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 2.3, 6.1 |
 | UD 9. Electricidad y magnetismo | 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 | 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 (sin situación de aprendizaje) |
@@ -306,7 +305,8 @@ La situación de aprendizaje «¿Cuántas moléculas de agua se pierden?» ya tr
 - **5.1** Cooperar en equipo
 - **5.2** Emprender proyectos científicos guiados
 - **6.1** Valorar la historia de la ciencia
-- **6.2** Detectar necesidades de la sociedad
+
+Desde la fase B4 el libro trabaja también el 6.2 (apartado 5, química, medio ambiente y sociedad).
 
 La situación de aprendizaje «De la cantera a la casa» ya trabaja: 4.1, 4.2, 5.1, 5.2, 6.2.
 
