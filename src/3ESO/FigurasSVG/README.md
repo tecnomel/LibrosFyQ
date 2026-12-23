@@ -6,7 +6,7 @@ Son **copias** de `src/2ESO/FigurasSVG/` con la misma estructura, de modo que la
 
 | Carpeta | Figuras | Las usa |
 |---|---|---|
-| `Unit_0_Math_Tools/` | isolate_shortcut, denominator_up | Despeje de fórmulas, UD 1 (`Unidad_1_Metodo_cientifico.tex`, `Unit_1_Scientific_Method_Libro.tex`), fase B2 |
+| `Unit_0_Math_Tools/` | isolate_shortcut, denominator_up, hidden_numerator, axes_names, slope, power10_rules | Herramientas matemáticas, UD 0 (`Unidad_0_Herramientas_Matematicas.tex`, `Unit_0_Math_Tools_Libro.tex`). `slope` ya no se usa en 2.º y aquí tiene las flechas de los ejes más finas |
 | `Unit_1_Matter_Measurement/` | lab_safety | Seguridad en el laboratorio, UD 1, fase B2 |
 | `Unit_2_State_of_Matter/` | kelvin_scale, states_1_2, gas_laws, boyle_law, gay_lussac_law, charles_law, gas_law_method, `*_isolate`, `*_transpose` | Leyes de los gases (`Unidad_2_Sistemas_materiales.tex`, `Unit_2_Material_Systems_Libro.tex`) |
 | `Unit_3_Diversity_of_Matter/` | atomic_models | Modelos atómicos, UD 3 (`Unidad_3_Tabla_periodica_atomo.tex`, `Unit_3_PT_Atom_Libro.tex`), fase B3 |

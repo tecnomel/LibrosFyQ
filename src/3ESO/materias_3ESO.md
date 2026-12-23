@@ -158,9 +158,32 @@ La misma información por competencia específica, con los temas de 3.º ESO en 
 
 Orden del reparto de 2.º y 3.º ESO (fase B1, 2026-12-20): la UD 1, los temas de química (UD 2-6) y los de física (UD 7-10). Desde 2026-12-20 los archivos llevan el número de su unidad (`Unidad_N_*.tex`, `Unit_N_*_Libro.tex`; la formulación, `Unidad_4_Formulacion_ES_EN.tex` y `Unit_4_Nomenclature_EN_ES.tex`).
 
+### UD 0. Herramientas matemáticas
+
+Archivos: `Unidad_0_Herramientas_Matematicas.tex`, `Unit_0_Math_Tools_Libro.tex`. Unidad nueva (`cambios.md`, 23/12/2026): el despeje era el apartado 6 de la UD 1 y el análisis de rectas viene de la UD 0 de 2.º ESO.
+
+| Apartado | Saberes | Criterios |
+|---|---|---|
+| **1. Operaciones con potencias** | A.5 | 3.2 |
+| &emsp;1.1. Las reglas de las potencias | A.5 | 3.2 |
+| &emsp;1.2. Potencias de 10 | A.5 | 3.2 |
+| **2. Despejar en ecuaciones y fórmulas** | A.5 | 1.2, 3.2 |
+| &emsp;2.1. Cómo se despeja | A.5 | 1.2, 3.2 |
+| &emsp;2.2. Despejar en las fórmulas de física y química | A.5 | 1.2, 3.2 |
+| **3. De la tabla de datos a la gráfica** | A.5, A.6 | 3.1, 3.2 |
+| &emsp;3.1. Representar una tabla de datos | A.5, A.6 | 3.1, 3.2 |
+| &emsp;3.2. Análisis de gráficas de línea recta | A.5, A.6 | 3.1, 3.2 |
+| &emsp;3.3. Ejercicios de gráficas | A.5, A.6 | 3.1, 3.2 |
+| **4. Ecuaciones de segundo grado** | A.5 | 3.2 |
+| &emsp;4.1. Qué es una ecuación de segundo grado | A.5 | 3.2 |
+| &emsp;4.2. Ecuaciones incompletas | A.5 | 3.2 |
+| &emsp;4.3. Ecuaciones completas: la fórmula general | A.5 | 3.2 |
+| &emsp;4.4. Ecuaciones que hay que ordenar antes | A.5 | 3.2 |
+| &emsp;4.5. Ecuaciones de segundo grado en los problemas | A.5 | 1.2, 3.2 |
+
 ### UD 1. Método científico y medida
 
-Archivos: `Unidad_1_Metodo_cientifico.tex`, `Unit_1_Scientific_Method_Libro.tex`. La seguridad (apartado 2) y el despeje (apartado 6) se añadieron en la fase B2 a partir de 2.º ESO (UD 1 y UD 0); figuras en `FigurasSVG/Unit_1_Matter_Measurement/` y `FigurasSVG/Unit_0_Math_Tools/`.
+Archivos: `Unidad_1_Metodo_cientifico.tex`, `Unit_1_Scientific_Method_Libro.tex`. La seguridad (apartado 2) se añadió en la fase B2 a partir de 2.º ESO (UD 1); figuras en `FigurasSVG/Unit_1_Matter_Measurement/`. El despeje pasó a la UD 0 el 23/12/2026.
 
 Antes del reparto: UD 1. Método científico.
 
@@ -180,14 +203,13 @@ Antes del reparto: UD 1. Método científico.
 | &emsp;4.1. Múltiplos y Submúltiplos | A.5 | 3.2 |
 | &emsp;4.2. Conversión de Unidades Mediante Factores de Conversión | A.5 | 1.2, 3.2 |
 | **5. Notación Científica** | A.5 | 3.2 |
-| **6. Despeje de fórmulas** | A.5 | 1.2, 3.2 |
-| **7. Ejercicios complementarios sobre conversión de unidades y notación científica** | A.5 | 3.2 |
-| &emsp;7.1. Notación Científica | A.5 | 3.2 |
-| &emsp;7.2. Unidades Fundamentales | A.5 | 3.2 |
-| &emsp;7.3. Unidades de Superficie | A.5 | 3.2 |
-| &emsp;7.4. Unidades de Volumen | A.5 | 3.2 |
-| &emsp;7.5. Unidades de Tiempo | A.5 | 3.2 |
-| &emsp;7.6. Unidades Derivadas | A.5 | 3.2 |
+| **6. Ejercicios complementarios sobre conversión de unidades y notación científica** | A.5 | 3.2 |
+| &emsp;6.1. Notación Científica | A.5 | 3.2 |
+| &emsp;6.2. Unidades Fundamentales | A.5 | 3.2 |
+| &emsp;6.3. Unidades de Superficie | A.5 | 3.2 |
+| &emsp;6.4. Unidades de Volumen | A.5 | 3.2 |
+| &emsp;6.5. Unidades de Tiempo | A.5 | 3.2 |
+| &emsp;6.6. Unidades Derivadas | A.5 | 3.2 |
 
 **Saberes básicos**
 

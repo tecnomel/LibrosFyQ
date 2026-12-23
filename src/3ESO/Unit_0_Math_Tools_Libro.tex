@@ -1,0 +1,948 @@
+% ========================================================================================
+% CURRÍCULO DE 3.º ESO (LOMLOE, Castilla-La Mancha) · Unidad 0. Herramientas matemáticas
+% Los códigos están definidos en el materias_3ESO.md de esta carpeta. Los \subsubsection comparten los de su apartado.
+%
+% SABERES BÁSICOS QUE SE VEN EN ESTE TEMA
+%   A.5  El lenguaje científico: unidades del Sistema Internacional y sus símbolos. Herramientas matemáticas
+%        básicas en diferentes escenarios científicos y de aprendizaje. [Apartados: 1, 1.1, 1.2, 2, 2.1, 2.2, 3,
+%        3.1, 3.2, 3.3, 4, 4.1, 4.2, 4.3, 4.4, 4.5]
+%   A.6  Estrategias de interpretación y producción de información científica utilizando diferentes formatos y
+%        diferentes medios: desarrollo del criterio propio basado en lo que el pensamiento científico aporta a la
+%        mejora de la sociedad para hacerla más justa, equitativa e igualitaria. [Apartados: 3, 3.1, 3.2, 3.3]
+%
+% CRITERIOS DE EVALUACIÓN QUE SE PUEDEN EVALUAR EN ESTE TEMA
+%   1.2  Resolver los problemas fisicoquímicos planteados utilizando las leyes y teorías científicas adecuadas,
+%        razonando los procedimientos utilizados para encontrar las soluciones y expresando adecuadamente los
+%        resultados. [Apartados: 2, 2.1, 2.2, 4.5]
+%   3.1  Emplear datos en diferentes formatos para interpretar y comunicar información relativa a un proceso
+%        fisicoquímico concreto, relacionando entre sí lo que cada uno de ellos contiene, y extrayendo en cada
+%        caso lo más relevante para la resolución de un problema. [Apartados: 3, 3.1, 3.2, 3.3]
+%   3.2  Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso de unidades de
+%        medida, las herramientas matemáticas y las reglas de nomenclatura, consiguiendo una comunicación
+%        efectiva con toda la comunidad científica. [Todos los apartados]
+% ========================================================================================
+%
+% Unidad nueva (cambios.md, 23/12/2026). El apartado 2 sale del antiguo apartado 6 de la unidad 1; el análisis de gráficas
+% de línea recta (3.2) viene de la unidad 0 de 2.º ESO. Los dos idiomas llevan el mismo contenido:
+% Unidad_0_Herramientas_Matematicas.tex y Unit_0_Math_Tools_Libro.tex.
+%
+\spacing{1.3}
+
+This unit is a \textbf{toolbox}: it brings together the mathematics you will need during the year. Part of it is revision from 2nd ESO (powers, isolating and drawing graphs) and part of it is new (the slope of a straight line and quadratic equations). Come back to it whenever you do not remember how to do something.
+
+% Mapa conceptual del tema (fuente en Images/mapas_conceptuales/html/temas.js)
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{Images/mapas_conceptuales/mapa_U0_EN}
+\end{figure}
+
+%========================================================================================
+% [CURRÍCULO 1] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas
+%              Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\section{Working with powers}\label{sec:u0_potencias}
+%========================================================================================
+
+% [CURRÍCULO 1.1] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{The rules of powers}
+
+\begin{definition}[Power]
+    A short way of writing a product of equal factors: \(a^{n} = \underbrace{a \cdot a \cdots a}_{n}\). The number \(a\) is the \textbf{base} and \(n\) is the \textbf{exponent}. For example, \(2^{4} = 2 \cdot 2 \cdot 2 \cdot 2 = 16\).
+\end{definition}
+
+\begin{table}[H]
+    \centering
+    \caption{Rules for working with powers}
+    \vspace{-5pt}
+    \renewcommand{\arraystretch}{1.6}
+    \begin{tabular}{@{}lll@{}}
+        \toprule
+        \textbf{Operation} & \textbf{Rule} & \textbf{Example} \\
+        \midrule
+        Product with the same base & \(a^{m} \cdot a^{n} = a^{m+n}\) & \(2^{3} \cdot 2^{4} = 2^{7}\) \\[3pt]
+        Quotient with the same base & \(\dfrac{a^{m}}{a^{n}} = a^{m-n}\) & \(\dfrac{5^{6}}{5^{4}} = 5^{2}\) \\[9pt]
+        Power of a power & \(\left(a^{m}\right)^{n} = a^{m \cdot n}\) & \(\left(3^{2}\right)^{4} = 3^{8}\) \\[3pt]
+        Power of a product & \((a \cdot b)^{n} = a^{n} \cdot b^{n}\) & \((2x)^{3} = 8x^{3}\) \\[3pt]
+        Power of a quotient & \(\left(\dfrac{a}{b}\right)^{n} = \dfrac{a^{n}}{b^{n}}\) & \(\left(\dfrac{x}{5}\right)^{2} = \dfrac{x^{2}}{25}\) \\[9pt]
+        Zero exponent & \(a^{0} = 1\) & \(8^{0} = 1\) \\[3pt]
+        Negative exponent & \(a^{-n} = \dfrac{1}{a^{n}}\) & \(4^{-2} = \dfrac{1}{4^{2}} = \dfrac{1}{16}\) \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:u0_reglas_potencias}
+\end{table}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Write as a single power.}
+    \begin{itemize}[itemsep=6pt]
+        \item \(\dfrac{3^{5} \cdot 3^{2}}{3^{4}} = \dfrac{3^{7}}{3^{4}} = \textcolor{red}{3^{3}}\)
+        \item \(\dfrac{\left(x^{3}\right)^{2}}{x^{4}} = \dfrac{x^{6}}{x^{4}} = \textcolor{red}{x^{2}}\)
+        \item \(7^{2} \cdot 7^{-5} = 7^{2 + (-5)} = \textcolor{red}{7^{-3}} = \dfrac{1}{7^{3}}\)
+    \end{itemize}
+\end{example}
+
+\begin{marker}
+    \textbf{Typical mistakes}:
+    \begin{itemize}[itemsep=6pt]
+        \item The rules are for multiplying and dividing, \textbf{not} for adding: \(2^{3} + 2^{2} = 8 + 4 = 12\), which is not \(2^{5} = 32\).
+        \item The brackets matter: \((-2)^{4} = 16\), but \(-2^{4} = -16\).
+        \item A negative exponent does \textbf{not} make the number negative: \(2^{-3} = \dfrac{1}{8}\).
+    \end{itemize}
+\end{marker}
+
+% [CURRÍCULO 1.2] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Powers of 10}
+
+In science the most common base is 10. The rules are the same (figure~\ref{fig:u0_power10_rules}). If there are numbers in front, we \textbf{work with the numbers on one side and with the powers of 10 on the other}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{FigurasSVG/Unit_0_Math_Tools/pdf/power10_rules.pdf}
+    \caption{The rules of powers of 10 (figure from 2nd ESO).}
+    \label{fig:u0_power10_rules}
+\end{figure}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Calculate.}
+    \begin{itemize}[itemsep=6pt]
+        \item \((4 \cdot 10^{6}) \cdot (2 \cdot 10^{-2}) = (4 \cdot 2) \cdot 10^{6 + (-2)} = \textcolor{red}{8 \cdot 10^{4}}\)
+        \item \(\dfrac{9 \cdot 10^{3}}{2 \cdot 10^{-4}} = \dfrac{9}{2} \cdot 10^{3 - (-4)} = \textcolor{red}{\num{4.5} \cdot 10^{7}}\)
+        \item \(\left(3 \cdot 10^{-5}\right)^{2} = 3^{2} \cdot 10^{-5 \cdot 2} = \textcolor{red}{9 \cdot 10^{-10}}\)
+    \end{itemize}
+\end{example}
+
+\begin{exercise}
+    Write as a single power and, if the number is smaller than 100, calculate its value:
+    \begin{enumerate}[label=\letraminuscula, itemsep=6pt]
+        \item \(2^{3} \cdot 2^{4}\)
+        \item \(\dfrac{5^{8}}{5^{6}}\)
+        \item \(\left(3^{2}\right)^{3}\)
+        \item \(7^{0} \cdot 7\)
+        \item \(4^{3} \cdot 4^{-5}\)
+        \item \(\dfrac{6^{5}}{6^{7}}\)
+    \end{enumerate}
+    \begin{solu}
+        a) \(2^{7}\); b) \(5^{2} = 25\); c) \(3^{6}\); d) \(7^{1} = 7\); e) \(4^{-2} = \dfrac{1}{16}\); f) \(6^{-2} = \dfrac{1}{36}\).
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Simplify:
+    \begin{enumerate}[label=\letraminuscula, itemsep=6pt]
+        \item \(x^{3} \cdot x^{5}\)
+        \item \(\dfrac{y^{6}}{y^{2}}\)
+        \item \(\left(a^{2}\right)^{4}\)
+        \item \((3x)^{2}\)
+        \item \(\left(\dfrac{x}{2}\right)^{3}\)
+        \item \(x^{-1} \cdot x^{3}\)
+    \end{enumerate}
+    \begin{solu}
+        a) \(x^{8}\); b) \(y^{4}\); c) \(a^{8}\); d) \(9x^{2}\); e) \(\dfrac{x^{3}}{8}\); f) \(x^{2}\).
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Calculate without a calculator and write the result in scientific notation:
+    \begin{enumerate}[label=\letraminuscula, itemsep=6pt]
+        \item \((4 \cdot 10^{5}) \cdot (2 \cdot 10^{-3})\)
+        \item \(\dfrac{9 \cdot 10^{7}}{3 \cdot 10^{4}}\)
+        \item \(\left(2 \cdot 10^{-4}\right)^{3}\)
+        \item \(\dfrac{5 \cdot 10^{2}}{2 \cdot 10^{-3}}\)
+        \item \((6 \cdot 10^{3}) \cdot (5 \cdot 10^{4})\)
+        \item \(\dfrac{12 \cdot 10^{-6}}{4 \cdot 10^{-9}}\)
+    \end{enumerate}
+    \begin{solu}
+        a) \(8 \cdot 10^{2}\); b) \(3 \cdot 10^{3}\); c) \(8 \cdot 10^{-12}\); d) \(\num{2.5} \cdot 10^{5}\); e) \(30 \cdot 10^{7} = 3 \cdot 10^{8}\); f) \(3 \cdot 10^{3}\).
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Combined operations. Calculate:
+    \begin{enumerate}[label=\letraminuscula, itemsep=6pt]
+        \item \(\dfrac{10^{4} \cdot 10^{-6}}{10^{-3}}\)
+        \item \(\left(2 \cdot 10^{3}\right)^{2} \cdot (5 \cdot 10^{-4})\)
+        \item \(\dfrac{(3 \cdot 10^{5}) \cdot (4 \cdot 10^{-2})}{6 \cdot 10^{-4}}\)
+    \end{enumerate}
+    \begin{solu}
+        a) \(\dfrac{10^{-2}}{10^{-3}} = 10^{1} = 10\); \quad
+        b) \((4 \cdot 10^{6}) \cdot (5 \cdot 10^{-4}) = 20 \cdot 10^{2} = 2 \cdot 10^{3}\); \quad
+        c) \(\dfrac{12 \cdot 10^{3}}{6 \cdot 10^{-4}} = 2 \cdot 10^{7}\).
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Light travels \qty{3e8}{\m} every second and takes about \qty{5e2}{\s} to get from the Sun to the Earth. What is the distance between them?
+    \begin{solu}
+        \(x = v \cdot t = (3 \cdot 10^{8}) \cdot (5 \cdot 10^{2}) = 15 \cdot 10^{10}\,\unit{\m} = \textcolor{red}{\qty{1.5e11}{\m}}\) \(= \qty{1.5e8}{\km}\).
+    \end{solu}
+\end{exercise}
+
+%========================================================================================
+% [CURRÍCULO 2] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas
+%              Criterios: 1.2 Resolver problemas; 3.2 Usar unidades, matemáticas y nomenclatura
+\section{Isolating in equations and formulas}\label{sec:u0_despeje}
+%========================================================================================
+
+% [CURRÍCULO 2.1] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas
+%                Criterios: 1.2 Resolver problemas; 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{How to isolate}
+
+Almost every problem this year is solved with a formula. Very often the quantity we are looking for is not on its own, and before substituting the data we have to \textbf{isolate} it.
+
+\begin{definition}[Isolating a quantity]
+    It means rearranging an equation so that this quantity is on its own on one side of the equals sign, \textbf{in the numerator} (the top part), and everything else is on the other side.
+\end{definition}
+
+Anything with \textbf{no fraction line below it} is in the numerator, as if there were a 1 below it:
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{FigurasSVG/Unit_0_Math_Tools/pdf/hidden_numerator.pdf}
+    \caption{Anything without a fraction line below it is in the numerator (figure from 2nd ESO).}
+    \label{fig:u0_hidden_numerator}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{FigurasSVG/Unit_0_Math_Tools/pdf/isolate_shortcut.pdf}
+    \caption{The two methods to isolate give the same result (figure from 2nd ESO).}
+    \label{fig:u0_isolate_shortcut}
+\end{figure}
+
+A quantity can \textbf{move to the other side} of the equation if it changes its operation to the opposite one: what adds goes across subtracting, what subtracts goes across adding, what multiplies goes across dividing and what divides goes across multiplying. It is a quick way of doing the same operation on both sides.
+
+\begin{impt}
+    Order for isolating:
+    \begin{enumerate}[label=\numberballmDarkTeal]
+        \item If the unknown is \textbf{in the denominator}, bring it up first by multiplying both sides by it (figure~\ref{fig:u0_denominator_up}).
+        \item Remove what is \textbf{adding or subtracting}.
+        \item Remove what is \textbf{multiplying or dividing}.
+        \item \textbf{Check} the result by substituting it into the original formula.
+    \end{enumerate}
+\end{impt}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{FigurasSVG/Unit_0_Math_Tools/pdf/denominator_up.pdf}
+    \caption{If the unknown is in the denominator, we must bring it up first (figure from 2nd ESO).}
+    \label{fig:u0_denominator_up}
+\end{figure}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Solve \(\dfrac{2x + 4}{3} = 6\).}
+    \begin{enumerate}[label=\numberballmDarkTeal, itemsep=6pt]
+        \item The 3 divides the whole numerator: it goes across multiplying: \(2x + 4 = 18\).
+        \item The 4 is adding: it goes across subtracting: \(2x = 14\).
+        \item The 2 is multiplying: it goes across dividing: \(\textcolor{red}{x = 7}\).
+        \item Check: \(\dfrac{2 \cdot 7 + 4}{3} = \dfrac{18}{3} = 6\).
+    \end{enumerate}
+\end{example}
+
+\begin{exercise}
+    Solve these equations and check the result:
+    \begin{enumerate}[label=\letraminuscula, itemsep=6pt]
+        \item \(5x - 7 = 18\)
+        \item \(\dfrac{x}{3} + 4 = 10\)
+        \item \(\dfrac{12}{x} = 3\)
+        \item \(2 \cdot (x - 3) = 10\)
+        \item \(\dfrac{3x + 1}{2} = 8\)
+        \item \(4x + 5 = x + 20\)
+    \end{enumerate}
+    \begin{solu}
+        a) \(5x = 25\), \(x = 5\); b) \(\dfrac{x}{3} = 6\), \(x = 18\); c) \(12 = 3x\), \(x = 4\); d) \(x - 3 = 5\), \(x = 8\); e) \(3x + 1 = 16\), \(3x = 15\), \(x = 5\); f) \(4x - x = 20 - 5\), \(3x = 15\), \(x = 5\).
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO 2.2] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas
+%                Criterios: 1.2 Resolver problemas; 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Isolating in the formulas of physics and chemistry}
+
+With letters we do exactly the same as with numbers.
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Isolate \(V_2\) in Boyle's law, \(p_1 \cdot V_1 = p_2 \cdot V_2\), and calculate its value if \(p_1 = \qty{1}{\atmospher}\), \(V_1 = \qty{6}{\litre}\) and \(p_2 = \qty{3}{\atmospher}\).}
+    \begin{enumerate}[label=\numberballmDarkTeal, itemsep=6pt]
+        \item \(p_2\) is multiplying \(V_2\): it goes across dividing: \(\textcolor{red}{V_2 = \dfrac{p_1 \cdot V_1}{p_2}}\).
+        \item \(V_2 = \dfrac{\qty{1}{\atmospher} \cdot \qty{6}{\litre}}{\qty{3}{\atmospher}} = \textcolor{red}{\qty{2}{\litre}}\).
+    \end{enumerate}
+\end{example}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Isolate \(T_2\) in Charles' law, \(\dfrac{V_1}{T_1} = \dfrac{V_2}{T_2}\).}
+    \begin{enumerate}[label=\numberballmDarkTeal, itemsep=6pt]
+        \item \(T_2\) is in the denominator: bring it up multiplying: \(\dfrac{V_1 \cdot T_2}{T_1} = V_2\).
+        \item \(T_1\) is dividing: it goes across multiplying: \(V_1 \cdot T_2 = V_2 \cdot T_1\).
+        \item \(V_1\) is multiplying \(T_2\): it goes across dividing: \(\textcolor{red}{T_2 = \dfrac{V_2 \cdot T_1}{V_1}}\).
+    \end{enumerate}
+\end{example}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Isolate \(v\) in the average acceleration, \(a = \dfrac{v - v_0}{t}\).}
+    \begin{enumerate}[label=\numberballmDarkTeal]
+        \item \(t\) divides the whole subtraction: it goes across multiplying: \(a \cdot t = v - v_0\).
+        \item \(v_0\) is subtracting: it goes across adding: \(\textcolor{red}{v = v_0 + a \cdot t}\).
+    \end{enumerate}
+\end{example}
+
+\begin{table}[H]
+    \centering
+    \caption{Some formulas of the year, with each quantity isolated}
+    \vspace{-5pt}
+    \renewcommand{\arraystretch}{2.1}
+    \begin{tabular}{@{}lll@{}}
+        \toprule
+        \textbf{Formula} & \multicolumn{2}{l}{\textbf{Isolated quantities}} \\
+        \midrule
+        \(d = \dfrac{m}{V}\) & \(m = d \cdot V\) & \(V = \dfrac{m}{d}\) \\
+        \(C = \dfrac{m_s}{V}\) & \(m_s = C \cdot V\) & \(V = \dfrac{m_s}{C}\) \\
+        \(p_1 \cdot V_1 = p_2 \cdot V_2\) & \(p_2 = \dfrac{p_1 \cdot V_1}{V_2}\) & \(V_2 = \dfrac{p_1 \cdot V_1}{p_2}\) \\
+        \(v = \dfrac{\Delta x}{\Delta t}\) & \(\Delta x = v \cdot \Delta t\) & \(\Delta t = \dfrac{\Delta x}{v}\) \\
+        \(F = m \cdot a\) & \(m = \dfrac{F}{a}\) & \(a = \dfrac{F}{m}\) \\
+        \(I = \dfrac{\Delta V}{R}\) & \(\Delta V = I \cdot R\) & \(R = \dfrac{\Delta V}{I}\) \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:u0_despejes}
+\end{table}
+
+\textbf{If the unknown is squared}, first we leave the square on its own and at the end we take the \textbf{square root}, which is the opposite operation.
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Isolate \(v\) in the kinetic energy, \(E_k = \dfrac{1}{2} \cdot m \cdot v^{2}\).}
+    \begin{enumerate}[label=\numberballmDarkTeal, itemsep=6pt]
+        \item The 2 divides: it goes across multiplying: \(2 \cdot E_k = m \cdot v^{2}\).
+        \item \(m\) multiplies: it goes across dividing: \(\dfrac{2 \cdot E_k}{m} = v^{2}\).
+        \item We take the square root: \(\textcolor{red}{v = \sqrt{\dfrac{2 \cdot E_k}{m}}}\).
+    \end{enumerate}
+\end{example}
+
+\begin{exercise}
+    Isolate the quantity in brackets:
+    \begin{enumerate}[label=\letraminuscula, itemsep=6pt]
+        \item \(P = m \cdot g\) \quad (\(m\))
+        \item \(I = \dfrac{\Delta V}{R}\) \quad (\(R\))
+        \item \(\dfrac{p_1}{T_1} = \dfrac{p_2}{T_2}\) \quad (\(p_2\)) and (\(T_2\))
+        \item \(a = \dfrac{v - v_0}{t}\) \quad (\(t\))
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*), itemsep=6pt]
+            \item \textcolor{blue}{\(g\) multiplies: it goes across dividing}: \(\textcolor{red}{m = \dfrac{P}{g}}\).
+            \item \textcolor{blue}{\(R\) is in the denominator: bring it up multiplying}, \(I \cdot R = \Delta V\); \(\textcolor{red}{R = \dfrac{\Delta V}{I}}\).
+            \item \textcolor{blue}{\(T_2\) divides: it goes across multiplying}: \(\textcolor{red}{p_2 = \dfrac{p_1 \cdot T_2}{T_1}}\). \textcolor{blue}{For \(T_2\), bring it up first}: \(p_1 \cdot T_2 = p_2 \cdot T_1\), so \(\textcolor{red}{T_2 = \dfrac{p_2 \cdot T_1}{p_1}}\).
+            \item \textcolor{blue}{\(t\) is in the denominator: bring it up multiplying}, \(a \cdot t = v - v_0\); \(\textcolor{red}{t = \dfrac{v - v_0}{a}}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Isolate the unknown and calculate:
+    \begin{enumerate}[label=\letraminuscula, itemsep=6pt]
+        \item The mass of a body that weighs \qty{490}{\newton} on Earth (\(g = \qty{9.8}{\m\per\square\s}\)).
+        \item The final pressure of a gas that occupies \qty{4}{\litre} at \qty{2}{\atmospher} if it expands to \qty{10}{\litre} at constant temperature (\(p_1 \cdot V_1 = p_2 \cdot V_2\)).
+        \item The resistance of a bulb through which \qty{0.5}{\ampere} flows when it is connected to \qty{12}{\volt}.
+        \item The final volume of a gas that occupies \qty{3}{\litre} at \qty{300}{\kelvin} if it is heated to \qty{400}{\kelvin} at constant pressure (\(\dfrac{V_1}{T_1} = \dfrac{V_2}{T_2}\)).
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*), itemsep=6pt]
+            \item \(m = \dfrac{P}{g} = \dfrac{\qty{490}{\newton}}{\qty{9.8}{\m\per\square\s}} = \textcolor{red}{\qty{50}{\kg}}\).
+            \item \(p_2 = \dfrac{p_1 \cdot V_1}{V_2} = \dfrac{\qty{2}{\atmospher} \cdot \qty{4}{\litre}}{\qty{10}{\litre}} = \textcolor{red}{\qty{0.8}{\atmospher}}\).
+            \item \(R = \dfrac{\Delta V}{I} = \dfrac{\qty{12}{\volt}}{\qty{0.5}{\ampere}} = \textcolor{red}{\qty{24}{\ohm}}\).
+            \item \(V_2 = \dfrac{V_1 \cdot T_2}{T_1} = \dfrac{\qty{3}{\litre} \cdot \qty{400}{\kelvin}}{\qty{300}{\kelvin}} = \textcolor{red}{\qty{4}{\litre}}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    In these formulas the unknown is squared. Isolate it and calculate:
+    \begin{enumerate}[label=\letraminuscula, itemsep=6pt]
+        \item The side \(l\) of a square with an area of \qty{81}{\square\cm} (\(A = l^{2}\)).
+        \item The speed of a \qty{2}{\kg} ball with a kinetic energy of \qty{100}{\joule}.
+        \item The time a stone takes to fall from \qty{45}{\m} (\(h = \dfrac{1}{2} \cdot g \cdot t^{2}\), with \(g = \qty{10}{\m\per\square\s}\)).
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*), itemsep=6pt]
+            \item \(l = \sqrt{A} = \sqrt{\qty{81}{\square\cm}} = \textcolor{red}{\qty{9}{\cm}}\).
+            \item \(v = \sqrt{\dfrac{2 \cdot E_k}{m}} = \sqrt{\dfrac{2 \cdot 100}{2}} = \sqrt{100} = \textcolor{red}{\qty{10}{\mps}}\).
+            \item \(t = \sqrt{\dfrac{2 \cdot h}{g}} = \sqrt{\dfrac{2 \cdot 45}{10}} = \sqrt{9} = \textcolor{red}{\qty{3}{\s}}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+%========================================================================================
+% [CURRÍCULO 3] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas; A.6 Interpretación y producción de información científica
+%              Criterios: 3.1 Interpretar y comunicar datos en distintos formatos; 3.2 Usar unidades, matemáticas y nomenclatura
+\section{From a data table to a graph}\label{sec:u0_graficas}
+%========================================================================================
+
+% [CURRÍCULO 3.1] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas; A.6 Interpretación y producción de información científica
+%                Criterios: 3.1 Interpretar y comunicar datos en distintos formatos; 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Plotting a data table}
+
+In science each axis carries the name of a quantity and its unit. ``\textbf{A vs B}'' means that \textbf{A goes on the vertical axis} and \textbf{B on the horizontal axis}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{FigurasSVG/Unit_0_Math_Tools/pdf/axes_names.pdf}
+    \caption{The same kind of graph with the axes named after different quantities (figure from 2nd ESO).}
+    \label{fig:u0_axes_names}
+\end{figure}
+
+\negsubro{Steps to draw the graph}:
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item Decide which quantity goes on each axis and \textbf{label} the axes with the quantity and its unit.
+    \item Choose a \textbf{scale} with equal steps in which all the data fit. The two scales can be different.
+    \item Mark a \textbf{point} for each pair of values in the table.
+    \item If the points are in line, draw the line with a \textbf{ruler}. If they are measurements from an experiment, they almost never lie exactly on the line: draw the one that passes \textbf{as close as possible to all of them}, without joining them in a zigzag.
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Draw the graph \(m\) vs \(V\) for several pieces of iron.}
+    \begin{center}
+        \begin{tabular}{@{}lccccc@{}}
+            \toprule
+            \(V\) (\unit{\cubic\cm}) & 0 & 10 & 20 & 30 & 40 \\
+            \midrule
+            \(m\) (\unit{\g}) & 0 & 79 & 158 & 237 & 316 \\
+            \bottomrule
+        \end{tabular}
+    \end{center}
+    \begin{center}
+        \begin{tikzpicture}
+            \begin{axis}[width=8cm, height=5.8cm, grid=both, grid style={line width=.1pt, draw=gray!30},
+                axis lines=left, xlabel={\(V\) (\unit{\cubic\cm})}, ylabel={\(m\) (\unit{\g})}, xmin=0, xmax=45, ymin=0, ymax=350, xtick={0,10,...,40}, ytick={0,50,...,350}]
+                \addplot[very thick, red, mark=*] coordinates {(0,0) (10,79) (20,158) (30,237) (40,316)};
+            \end{axis}
+        \end{tikzpicture}
+    \end{center}
+    It is a straight line through the origin: the mass and the volume are \textbf{directly proportional}.
+\end{example}
+
+% [CURRÍCULO 3.2] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas; A.6 Interpretación y producción de información científica
+%                Criterios: 3.1 Interpretar y comunicar datos en distintos formatos; 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Analysing straight-line graphs}\label{sec:u0_recta}
+
+To read a straight-line graph we ask three questions:
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{FigurasSVG/Unit_0_Math_Tools/pdf/slope.pdf}
+    \caption{Where it starts, whether it goes up or down, and its slope.}
+    \label{fig:u0_slope}
+\end{figure}
+
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item \textbf{Where does it start?} It is the value on the vertical axis when the horizontal one is 0. It is called the \textbf{y-intercept}.
+    \item \textbf{Does it go up, go down or stay horizontal?} If it goes up, the quantity on the vertical axis \textbf{increases}; if it goes down, it \textbf{decreases}; if it is horizontal, it \textbf{does not change}.
+    \item \textbf{How steep is it?} The \negsubro{slope} tells us. We take two points on the line, \(A = (x_A, y_A)\) and \(B = (x_B, y_B)\), and calculate:
+\end{enumerate}
+
+\begin{definition}[Slope]
+    It is how much the quantity on the vertical axis changes for each unit that the one on the horizontal axis increases:
+    \begin{equation*}
+        \text{slope} = \dfrac{\Delta(\text{vertical})}{\Delta(\text{horizontal})} = \dfrac{y_B - y_A}{x_B - x_A}
+    \end{equation*}
+    It is \textbf{positive} if the line goes up, \textbf{negative} if it goes down and \textbf{zero} if it is horizontal.
+\end{definition}
+
+With the slope \(m\) and the y-intercept \(n\) we can write the \textbf{equation of the line}, which lets us calculate values that are not in the table:
+\begin{equation*}
+    y = m \cdot x + n
+\end{equation*}
+
+\begin{impt}
+    \negsubro{In science the slope has a meaning}, and a unit:
+    \begin{itemize}[itemsep=6pt]
+        \item \(x\) vs \(t\): slope \(= \dfrac{\Delta x}{\Delta t}\) = \textbf{velocity} (\unit{\mps}).
+        \item \(v\) vs \(t\): slope \(= \dfrac{\Delta v}{\Delta t}\) = \textbf{acceleration} (\unit{\m\per\square\s}).
+        \item \(m\) vs \(V\): slope \(= \dfrac{\Delta m}{\Delta V}\) = \textbf{density} (\unit{\g\per\cubic\cm}).
+    \end{itemize}
+\end{impt}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Calculate the slope of the iron graph and explain what it means.} We take \(A = (10, 79)\) and \(B = (30, 237)\):
+    \begin{equation*}
+        \text{slope} = \dfrac{\qty{237}{\g} - \qty{79}{\g}}{\qty{30}{\cubic\cm} - \qty{10}{\cubic\cm}} = \dfrac{\qty{158}{\g}}{\qty{20}{\cubic\cm}} = \textcolor{red}{\qty{7.9}{\g\per\cubic\cm}}
+    \end{equation*}
+    It is the \textbf{density} of iron. As the line starts at the origin (\(n = 0\)), its equation is \(m = \num{7.9} \cdot V\).
+\end{example}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{A spring gets longer when we hang more mass from it. Find the equation of the line.}
+    \begin{center}
+        \begin{tabular}{@{}lccccc@{}}
+            \toprule
+            Mass \(m\) (\unit{\g}) & 0 & 50 & 100 & 150 & 200 \\
+            \midrule
+            Length \(L\) (\unit{\cm}) & 12 & 14 & 16 & 18 & 20 \\
+            \bottomrule
+        \end{tabular}
+    \end{center}
+    \begin{center}
+        \begin{tikzpicture}
+            \begin{axis}[width=8cm, height=5.8cm, grid=both, grid style={line width=.1pt, draw=gray!30},
+                axis lines=left, xlabel={\(m\) (\unit{\g})}, ylabel={\(L\) (\unit{\cm})}, xmin=0, xmax=225, ymin=0, ymax=24, xtick={0,50,...,200}, ytick={0,4,...,24}]
+                \addplot[very thick, blue, mark=*] coordinates {(0,12) (50,14) (100,16) (150,18) (200,20)};
+            \end{axis}
+        \end{tikzpicture}
+    \end{center}
+    \begin{enumerate}[label=\numberballmDarkTeal, itemsep=6pt]
+        \item It starts at \qty{12}{\cm}: it is the length of the spring with nothing hanging.
+        \item Slope \(= \dfrac{\qty{20}{\cm} - \qty{12}{\cm}}{\qty{200}{\g} - \qty{0}{\g}} = \qty{0.04}{\cm\per\g}\): it stretches \qty{0.04}{\cm} for each gram.
+        \item Equation: \(\textcolor{red}{L = \num{0.04} \cdot m + 12}\). With \qty{125}{\g} it will measure \(L = \num{0.04} \cdot 125 + 12 = \qty{17}{\cm}\).
+    \end{enumerate}
+    The line does \textbf{not} pass through the origin, so \(L\) and \(m\) are \textbf{not} directly proportional, even though the graph is a straight line.
+\end{example}
+
+% [CURRÍCULO 3.3] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas; A.6 Interpretación y producción de información científica
+%                Criterios: 3.1 Interpretar y comunicar datos en distintos formatos; 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Graph exercises}
+
+\begin{exercise}
+    Make a table with \(x = 0, 1, 2, 3, 4\) and draw the graph of each line. Then say where it starts, whether it goes up or down, and calculate its slope using two points:
+    \begin{enumerate}[label=\letraminuscula]
+        \item \(y = 4x\)
+        \item \(y = 2x + 3\)
+        \item \(y = 12 - 3x\)
+        \item \(y = 5\)
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*), itemsep=6pt]
+            \item \(y = 0, 4, 8, 12, 16\). It starts at the origin and goes up; slope \(= \dfrac{16 - 0}{4 - 0} = \textcolor{red}{4}\).
+            \item \(y = 3, 5, 7, 9, 11\). It starts at \(y = 3\) and goes up; slope \(= \dfrac{11 - 3}{4 - 0} = \textcolor{red}{2}\).
+            \item \(y = 12, 9, 6, 3, 0\). It starts at \(y = 12\) and goes down; slope \(= \dfrac{0 - 12}{4 - 0} = \textcolor{red}{-3}\).
+            \item \(y = 5, 5, 5, 5, 5\). It is horizontal; slope \(= \dfrac{5 - 5}{4 - 0} = \textcolor{red}{0}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    We heat a glass of water and measure its temperature:
+    \begin{center}
+        \begin{tabular}{@{}lccccc@{}}
+            \toprule
+            \(t\) (\unit{\minute}) & 0 & 2 & 4 & 6 & 8 \\
+            \midrule
+            \(T\) (\unit{\celsius}) & 18 & 30 & 42 & 54 & 66 \\
+            \bottomrule
+        \end{tabular}
+    \end{center}
+    \begin{enumerate}[label=\letraminuscula]
+        \item Draw the graph ``\(T\) vs \(t\)''.
+        \item What is the initial temperature?
+        \item Calculate the slope. What does it mean?
+        \item Write the equation of the line and calculate the temperature at \qty{10}{\minute}.
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*), itemsep=6pt]
+            \item \(T\) goes on the vertical axis and \(t\) on the horizontal one. The points form a straight line going up.
+            \item \textcolor{red}{\qty{18}{\celsius}} (the value at \(t = 0\)).
+            \item \(\dfrac{66 - 18}{8 - 0} = \textcolor{red}{\qty{6}{\celsius\per\minute}}\): the temperature rises \qty{6}{\celsius} every minute.
+            \item \(T = 6 \cdot t + 18\); \(T = 6 \cdot 10 + 18 = \textcolor{red}{\qty{78}{\celsius}}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Look at the graph ``\(x\) vs \(t\)'' of a car and answer:
+    \begin{center}
+        \begin{tikzpicture}
+            \begin{axis}[width=8cm, height=5.8cm, grid=both, grid style={line width=.1pt, draw=gray!30},
+                axis lines=left, xlabel={\(t\) (s)}, ylabel={\(x\) (m)}, xmin=0, xmax=9, ymin=0, ymax=45, xtick={0,1,...,9}, ytick={0,10,...,40}]
+                \addplot[very thick, blue, mark=*] coordinates {(0,40) (8,0)};
+            \end{axis}
+        \end{tikzpicture}
+    \end{center}
+    \begin{enumerate}[label=\letraminuscula]
+        \item Where is the car at \(t = 0\)? And at \(t = \qty{4}{\s}\)?
+        \item Is it moving away from the origin or towards it?
+        \item Calculate the slope. Which quantity is it? What does its sign tell us?
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*), itemsep=6pt]
+            \item At \(x = \qty{40}{\m}\); at \(x = \qty{20}{\m}\).
+            \item Towards it: the line goes down and at \qty{8}{\s} it reaches \(x = 0\).
+            \item \(\dfrac{\qty{0}{\m} - \qty{40}{\m}}{\qty{8}{\s} - \qty{0}{\s}} = \textcolor{red}{\qty{-5}{\mps}}\). It is the \textbf{velocity}; the negative sign shows that it is moving towards the origin.
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Draw, on the same axes, the graphs ``\(x\) vs \(t\)'' of two cyclists. Who is faster? How do you see it on the graph?
+    \begin{center}
+        \begin{tabular}{@{}lccccc@{}}
+            \toprule
+            \(t\) (s) & 0 & 2 & 4 & 6 & 8 \\
+            \midrule
+            \(x_A\) (m) & 0 & 10 & 20 & 30 & 40 \\[3pt]
+            \(x_B\) (m) & 0 & 14 & 28 & 42 & 56 \\
+            \bottomrule
+        \end{tabular}
+    \end{center}
+    \begin{solu}
+        Slope of \(A\): \(\dfrac{40}{8} = \qty{5}{\mps}\); slope of \(B\): \(\dfrac{56}{8} = \qty{7}{\mps}\). \textcolor{red}{\(B\) is faster}: its line is \textbf{steeper}.
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    In the laboratory we measure the voltage and the current in a resistor:
+    \begin{center}
+        \begin{tabular}{@{}lccccc@{}}
+            \toprule
+            \(I\) (\unit{\ampere}) & 0 & \num{0.1} & \num{0.2} & \num{0.3} & \num{0.4} \\
+            \midrule
+            \(\Delta V\) (\unit{\volt}) & 0 & \num{1.9} & \num{4.1} & \num{6.0} & \num{8.0} \\
+            \bottomrule
+        \end{tabular}
+    \end{center}
+    Draw the graph ``\(\Delta V\) vs \(I\)'', draw the line that best fits the points and calculate its slope. Use Ohm's law, \(\Delta V = R \cdot I\), to explain what it means.
+    \begin{solu}
+        The points are not exactly in line because they are measurements. The best line passes through the origin and through \((\num{0.4}, \num{8.0})\): slope \(= \dfrac{\qty{8.0}{\volt}}{\qty{0.4}{\ampere}} = \textcolor{red}{\qty{20}{\ohm}}\). It is the \textbf{resistance} \(R\).
+    \end{solu}
+\end{exercise}
+
+%========================================================================================
+% [CURRÍCULO 4] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas
+%              Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\section{Quadratic equations}\label{sec:u0_segundo_grado}
+%========================================================================================
+
+% [CURRÍCULO 4.1] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{What is a quadratic equation?}
+
+\begin{definition}[Quadratic equation]
+    An equation in which the unknown appears squared. In order, it has the form
+    \begin{equation*}
+        a x^{2} + b x + c = 0 \qquad (a \neq 0)
+    \end{equation*}
+    where \(a\), \(b\) and \(c\) are numbers. It is \textbf{complete} if none of them is zero, and \textbf{incomplete} if \(b = 0\), \(c = 0\) or both.
+\end{definition}
+
+It can have \textbf{two} solutions, \textbf{one} (double) or \textbf{none}. Before solving it we must see which type it is:
+
+\begin{table}[H]
+    \centering
+    \caption{Types of quadratic equations and how to solve them}
+    \vspace{-5pt}
+    \begin{tabular}{@{}lll@{}}
+        \toprule
+        \textbf{Type} & \textbf{Example} & \textbf{How to solve it} \\
+        \midrule
+        \(a x^{2} = 0\) & \(5x^{2} = 0\) & The only solution is \(x = 0\) \\[3pt]
+        \(a x^{2} + c = 0\) & \(x^{2} - 25 = 0\) & Isolate \(x^{2}\) and take the root (\(\pm\)) \\[3pt]
+        \(a x^{2} + b x = 0\) & \(x^{2} - 4x = 0\) & Take out the common factor \(x\) \\[3pt]
+        \(a x^{2} + b x + c = 0\) & \(x^{2} - 5x + 6 = 0\) & Quadratic formula \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:u0_tipos_segundo_grado}
+\end{table}
+
+% [CURRÍCULO 4.2] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Incomplete equations}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{With no \(x\) term: \(2x^{2} - 18 = 0\).} We isolate \(x^{2}\) and take the square root:
+    \begin{equation*}
+        2x^{2} = 18 \;\Rightarrow\; x^{2} = \dfrac{18}{2} = 9 \;\Rightarrow\; x = \pm\sqrt{9} \;\Rightarrow\; \textcolor{red}{x_1 = 3, \quad x_2 = -3}
+    \end{equation*}
+    There are \textbf{two} solutions because \(3^{2} = 9\) and also \((-3)^{2} = 9\). Do not forget the negative one!
+\end{example}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{With no solution: \(x^{2} + 4 = 0\).} We get \(x^{2} = -4\). No real number squared gives a negative number, so the equation \textcolor{red}{has no solution}.
+\end{example}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{With no constant term: \(3x^{2} - 12x = 0\).} We take out the common factor \(x\):
+    \begin{equation*}
+        x \cdot (3x - 12) = 0
+    \end{equation*}
+    If a product is 0, one of its factors is 0:
+    \begin{itemize}
+        \item \(\textcolor{red}{x_1 = 0}\)
+        \item \(3x - 12 = 0 \;\Rightarrow\; 3x = 12 \;\Rightarrow\; \textcolor{red}{x_2 = 4}\)
+    \end{itemize}
+\end{example}
+
+\begin{marker}
+    In \(3x^{2} = 12x\) do \textbf{not} divide both sides by \(x\): you would lose the solution \(x = 0\). Move everything to one side and take out the common factor.
+\end{marker}
+
+% [CURRÍCULO 4.3] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Complete equations: the quadratic formula}
+
+\begin{definition}[Quadratic formula]
+    The solutions of \(a x^{2} + b x + c = 0\) are
+    \begin{equation*}
+        x = \dfrac{-b \pm \sqrt{b^{2} - 4 a c}}{2a}
+    \end{equation*}
+\end{definition}
+
+What is inside the root, \(\Delta = b^{2} - 4ac\), is called the \textbf{discriminant} and tells us how many solutions there are before we finish:
+\begin{itemize}
+    \item \(\Delta > 0\): \textbf{two} different solutions.
+    \item \(\Delta = 0\): \textbf{one} solution (double).
+    \item \(\Delta < 0\): \textbf{no} solution, because negative numbers have no square root among the real numbers.
+\end{itemize}
+
+If we draw \(y = a x^{2} + b x + c\) we get a curve called a \textbf{parabola}. The solutions of the equation are the points where the parabola crosses the horizontal axis (\(y = 0\)):
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}
+        \begin{axis}[width=12cm, height=7cm, axis lines=middle, xlabel={\(x\)}, ylabel={\(y\)}, xmin=-1, xmax=7, ymin=-2, ymax=7,
+            xtick={1,2,...,6}, ytick={2,4,6}, samples=80, legend cell align=left, legend style={at={(1.02,1)}, anchor=north west, font=\small}]
+            \addplot[very thick, blue, domain=-0.5:5.5] {x^2 - 5*x + 6};
+            \addlegendentry{\(x^{2} - 5x + 6\): two}
+            \addplot[very thick, green!55!black, domain=0.4:5.6] {x^2 - 6*x + 9};
+            \addlegendentry{\(x^{2} - 6x + 9\): one}
+            \addplot[very thick, red, domain=0:6] {x^2 - 6*x + 11};
+            \addlegendentry{\(x^{2} - 6x + 11\): none}
+            \addplot[only marks, mark=*, blue] coordinates {(2,0)};
+            \addplot[only marks, mark=*, blue] coordinates {(3,0)};
+        \end{axis}
+    \end{tikzpicture}
+    \caption{Number of solutions: how many times the parabola touches the horizontal axis.}
+    \label{fig:u0_parabolas}
+\end{figure}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Two solutions: \(x^{2} - 5x + 6 = 0\).} Here \(a = 1\), \(b = -5\), \(c = 6\):
+    \begin{equation*}
+        x = \dfrac{-(-5) \pm \sqrt{(-5)^{2} - 4 \cdot 1 \cdot 6}}{2 \cdot 1} = \dfrac{5 \pm \sqrt{1}}{2} \;\Rightarrow\;
+        \textcolor{red}{x_1 = \dfrac{5 + 1}{2} = 3, \quad x_2 = \dfrac{5 - 1}{2} = 2}
+    \end{equation*}
+    Check: \(3^{2} - 5 \cdot 3 + 6 = 0\) and \(2^{2} - 5 \cdot 2 + 6 = 0\).
+\end{example}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{With \(a\) different from 1: \(2x^{2} + 3x - 5 = 0\).} Here \(a = 2\), \(b = 3\), \(c = -5\):
+    \begin{equation*}
+        x = \dfrac{-3 \pm \sqrt{3^{2} - 4 \cdot 2 \cdot (-5)}}{2 \cdot 2} = \dfrac{-3 \pm \sqrt{49}}{4} \;\Rightarrow\;
+        \textcolor{red}{x_1 = \dfrac{-3 + 7}{4} = 1, \quad x_2 = \dfrac{-3 - 7}{4} = -\dfrac{5}{2}}
+    \end{equation*}
+\end{example}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{One double solution: \(x^{2} - 6x + 9 = 0\).}
+    \begin{equation*}
+        x = \dfrac{6 \pm \sqrt{(-6)^{2} - 4 \cdot 1 \cdot 9}}{2} = \dfrac{6 \pm \sqrt{0}}{2} \;\Rightarrow\; \textcolor{red}{x = 3}
+    \end{equation*}
+\end{example}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{No solution: \(x^{2} + 2x + 3 = 0\).} \(\Delta = 2^{2} - 4 \cdot 1 \cdot 3 = 4 - 12 = -8 < 0\): \textcolor{red}{it has no solution}.
+\end{example}
+
+\begin{marker}
+    \textbf{Be careful with the signs}: \(-b\) is the opposite of \(b\) (if \(b = -5\), \(-b = 5\)) and \(b^{2}\) is always positive. If \(c\) is negative, \(-4ac\) ends up adding (when \(a\) is positive).
+\end{marker}
+
+% [CURRÍCULO 4.4] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Equations that must be put in order first}
+
+Very often the equation is not in order. Then we remove the brackets and the denominators, move everything to one side until we have \(= 0\), and see which type it is.
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{With brackets: \(x \cdot (x + 2) = 15\).}
+    \begin{enumerate}[label=\numberballmDarkTeal, itemsep=6pt]
+        \item We remove the brackets: \(x^{2} + 2x = 15\).
+        \item We move everything to one side: \(x^{2} + 2x - 15 = 0\).
+        \item Quadratic formula: \(x = \dfrac{-2 \pm \sqrt{4 + 60}}{2} = \dfrac{-2 \pm 8}{2}\) \(\Rightarrow\) \(\textcolor{red}{x_1 = 3, \quad x_2 = -5}\).
+    \end{enumerate}
+\end{example}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{With denominators: \(\dfrac{x^{2}}{4} + \dfrac{x}{2} = 6\).}
+    \begin{enumerate}[label=\numberballmDarkTeal, itemsep=6pt]
+        \item We multiply every term by the least common multiple, 4: \(x^{2} + 2x = 24\).
+        \item We put it in order: \(x^{2} + 2x - 24 = 0\).
+        \item Quadratic formula: \(x = \dfrac{-2 \pm \sqrt{4 + 96}}{2} = \dfrac{-2 \pm 10}{2}\) \(\Rightarrow\) \(\textcolor{red}{x_1 = 4, \quad x_2 = -6}\).
+    \end{enumerate}
+\end{example}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Already factorised: \((x - 4) \cdot (x + 7) = 0\).} There is no need to expand. The product is 0 if one of the factors is 0: \(x - 4 = 0\) or \(x + 7 = 0\) \(\Rightarrow\) \(\textcolor{red}{x_1 = 4, \quad x_2 = -7}\).
+\end{example}
+
+% [CURRÍCULO 4.5] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas
+%                Criterios: 1.2 Resolver problemas; 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Quadratic equations in problems}
+
+In problems we must think whether both solutions make sense: a time, a length or a mass \textbf{cannot be negative}.
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{A motorbike moving at \qty{3}{\mps} accelerates at \qty{4}{\m\per\square\s}. How long does it take to travel \qty{20}{\m}? Use \(x = v_0 \cdot t + \dfrac{1}{2} \cdot a \cdot t^{2}\).}
+    \begin{enumerate}[label=\numberballmDarkTeal, itemsep=6pt]
+        \item We substitute: \(20 = 3t + 2t^{2}\).
+        \item We put it in order: \(2t^{2} + 3t - 20 = 0\).
+        \item \(t = \dfrac{-3 \pm \sqrt{9 + 160}}{4} = \dfrac{-3 \pm 13}{4}\) \(\Rightarrow\) \(t_1 = \num{2.5}\), \(t_2 = -4\).
+        \item Time cannot be negative, so the answer is \(\textcolor{red}{t = \qty{2.5}{\s}}\).
+    \end{enumerate}
+\end{example}
+
+\begin{exercise}
+    Write the values of \(a\), \(b\) and \(c\) and say whether the equation is complete or incomplete:
+    \begin{enumerate}[label=\letraminuscula]
+        \item \(3x^{2} - 5x + 2 = 0\)
+        \item \(x^{2} - 16 = 0\)
+        \item \(-2x^{2} + 7x = 0\)
+        \item \(5 - x^{2} + 3x = 0\)
+    \end{enumerate}
+    \begin{solu}
+        a) \(a = 3\), \(b = -5\), \(c = 2\), complete; b) \(a = 1\), \(b = 0\), \(c = -16\), incomplete; c) \(a = -2\), \(b = 7\), \(c = 0\), incomplete; d) \(a = -1\), \(b = 3\), \(c = 5\), complete.
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Solve these incomplete equations (without the quadratic formula):
+    \begin{enumerate}[label=\letraminuscula]
+        \item \(x^{2} - 49 = 0\)
+        \item \(2x^{2} - 50 = 0\)
+        \item \(x^{2} - 6x = 0\)
+        \item \(3x^{2} + 12x = 0\)
+        \item \(7x^{2} = 0\)
+        \item \(x^{2} + 9 = 0\)
+        \item \(4x^{2} - 9 = 0\)
+        \item \(5x^{2} = 2x\)
+    \end{enumerate}
+    \begin{solu}
+        a) \(x = \pm 7\); b) \(x^{2} = 25\), \(x = \pm 5\); c) \(x(x - 6) = 0\), \(x_1 = 0\), \(x_2 = 6\); d) \(x(3x + 12) = 0\), \(x_1 = 0\), \(x_2 = -4\); e) \(x = 0\); f) \(x^{2} = -9\), no solution; g) \(x^{2} = \dfrac{9}{4}\), \(x = \pm\dfrac{3}{2}\); h) \(x(5x - 2) = 0\), \(x_1 = 0\), \(x_2 = \dfrac{2}{5}\).
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Solve with the quadratic formula:
+    \begin{enumerate}[label=\letraminuscula]
+        \item \(x^{2} - 7x + 10 = 0\)
+        \item \(x^{2} + 2x - 8 = 0\)
+        \item \(2x^{2} - 3x - 2 = 0\)
+        \item \(x^{2} - 10x + 25 = 0\)
+        \item \(x^{2} + 2x + 5 = 0\)
+        \item \(3x^{2} + 5x - 2 = 0\)
+        \item \(-x^{2} + 4x - 3 = 0\)
+        \item \(4x^{2} + 4x + 1 = 0\)
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*), itemsep=6pt]
+            \item \(x = \dfrac{7 \pm \sqrt{9}}{2}\): \(\textcolor{red}{x_1 = 5, \; x_2 = 2}\).
+            \item \(x = \dfrac{-2 \pm \sqrt{36}}{2}\): \(\textcolor{red}{x_1 = 2, \; x_2 = -4}\).
+            \item \(x = \dfrac{3 \pm \sqrt{25}}{4}\): \(\textcolor{red}{x_1 = 2, \; x_2 = -\dfrac{1}{2}}\).
+            \item \(x = \dfrac{10 \pm \sqrt{0}}{2}\): \(\textcolor{red}{x = 5}\) (double).
+            \item \(\Delta = 4 - 20 = -16 < 0\): \textcolor{red}{no solution}.
+            \item \(x = \dfrac{-5 \pm \sqrt{49}}{6}\): \(\textcolor{red}{x_1 = \dfrac{1}{3}, \; x_2 = -2}\).
+            \item \(x = \dfrac{-4 \pm \sqrt{4}}{-2}\): \(\textcolor{red}{x_1 = 1, \; x_2 = 3}\).
+            \item \(x = \dfrac{-4 \pm \sqrt{0}}{8}\): \(\textcolor{red}{x = -\dfrac{1}{2}}\) (double).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Calculate only the discriminant and say how many solutions each equation has:
+    \begin{enumerate}[label=\letraminuscula]
+        \item \(x^{2} - 3x + 4 = 0\)
+        \item \(x^{2} - 8x + 16 = 0\)
+        \item \(2x^{2} + x - 6 = 0\)
+    \end{enumerate}
+    \begin{solu}
+        a) \(\Delta = 9 - 16 = -7\), none; b) \(\Delta = 64 - 64 = 0\), one (double); c) \(\Delta = 1 + 48 = 49\), two.
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    First put the equation in order and then solve it:
+    \begin{enumerate}[label=\letraminuscula]
+        \item \(x^{2} + 3x = 10\)
+        \item \(x \cdot (x - 3) = 4\)
+        \item \((x + 1)^{2} = 9\)
+        \item \((x - 2) \cdot (x + 2) = 5\)
+        \item \(2x^{2} - 5 = x^{2} + 4x\)
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \(x^{2} + 3x - 10 = 0\): \(\textcolor{red}{x_1 = 2, \; x_2 = -5}\).
+            \item \(x^{2} - 3x - 4 = 0\): \(\textcolor{red}{x_1 = 4, \; x_2 = -1}\).
+            \item \(x^{2} + 2x + 1 = 9\), \(x^{2} + 2x - 8 = 0\): \(\textcolor{red}{x_1 = 2, \; x_2 = -4}\).
+            \item \(x^{2} - 4 = 5\), \(x^{2} = 9\): \(\textcolor{red}{x = \pm 3}\).
+            \item \(x^{2} - 4x - 5 = 0\): \(\textcolor{red}{x_1 = 5, \; x_2 = -1}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Solve these equations with denominators:
+    \begin{enumerate}[label=\letraminuscula, itemsep=6pt]
+        \item \(\dfrac{x^{2}}{2} - x = 4\)
+        \item \(\dfrac{x^{2}}{3} - \dfrac{x}{6} = \dfrac{1}{2}\)
+        \item \(x + \dfrac{6}{x} = 5\)
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*), itemsep=6pt]
+            \item Times 2: \(x^{2} - 2x - 8 = 0\): \(\textcolor{red}{x_1 = 4, \; x_2 = -2}\).
+            \item Times 6: \(2x^{2} - x - 3 = 0\): \(\textcolor{red}{x_1 = \dfrac{3}{2}, \; x_2 = -1}\).
+            \item Times \(x\): \(x^{2} + 6 = 5x\), \(x^{2} - 5x + 6 = 0\): \(\textcolor{red}{x_1 = 3, \; x_2 = 2}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Solve without removing the brackets:
+    \begin{enumerate}[label=\letraminuscula]
+        \item \((x - 3) \cdot (x + 8) = 0\)
+        \item \(x \cdot (2x - 5) = 0\)
+        \item \((3x + 6) \cdot (x - 1) = 0\)
+    \end{enumerate}
+    \begin{solu}
+        a) \(x_1 = 3\), \(x_2 = -8\); b) \(x_1 = 0\), \(x_2 = \dfrac{5}{2}\); c) \(x_1 = -2\), \(x_2 = 1\).
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Write the equation and solve:
+    \begin{enumerate}[label=\letraminuscula, itemsep=6pt]
+        \item A car moving at \qty{4}{\mps} accelerates at \qty{2}{\m\per\square\s}. How long does it take to travel \qty{45}{\m}? (\(x = v_0 \cdot t + \dfrac{1}{2} \cdot a \cdot t^{2}\))
+        \item A rectangular classroom is \qty{3}{\m} longer than it is wide and its area is \qty{40}{\square\m}. How long are its sides?
+        \item The product of two consecutive natural numbers is 156. Which numbers are they?
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \(45 = 4t + t^{2}\), \(t^{2} + 4t - 45 = 0\): \(t_1 = 5\), \(t_2 = -9\) (not valid). \(\textcolor{red}{t = \qty{5}{\s}}\).
+            \item \(x \cdot (x + 3) = 40\), \(x^{2} + 3x - 40 = 0\): \(x_1 = 5\), \(x_2 = -8\) (not valid). It measures \textcolor{red}{\qty{5}{\m} \(\times\) \qty{8}{\m}}.
+            \item \(n \cdot (n + 1) = 156\), \(n^{2} + n - 156 = 0\): \(n_1 = 12\), \(n_2 = -13\) (not a natural number). \textcolor{red}{12 and 13}.
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+%----------------------------------------------------------------------------------------
+
+\section*{Summary}
+
+\begin{itemize}[itemsep=6pt]
+    \item \textbf{Powers}: \(a^{m} \cdot a^{n} = a^{m+n}\); \(\dfrac{a^{m}}{a^{n}} = a^{m-n}\); \(\left(a^{m}\right)^{n} = a^{m \cdot n}\); \(a^{0} = 1\); \(a^{-n} = \dfrac{1}{a^{n}}\).
+    \item \textbf{Isolating}: if the unknown is in the denominator, bring it up first; then remove what is adding or subtracting and, finally, what is multiplying or dividing. If it is squared, finish with the square root.
+    \item \textbf{Graphs}: ``A vs B'' is A on the vertical axis and B on the horizontal one. A straight line has the equation \(y = m \cdot x + n\), with slope \(m = \dfrac{y_B - y_A}{x_B - x_A}\) and y-intercept \(n\).
+    \item \textbf{Quadratic equations}: if there are terms missing, isolate \(x^{2}\) or take out the common factor; if it is complete, \(x = \dfrac{-b \pm \sqrt{b^{2} - 4ac}}{2a}\). In problems, reject the solutions that make no sense.
+\end{itemize}

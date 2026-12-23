@@ -7,6 +7,20 @@ const TEMAS = {};
 const F = s => `<span class="m">${s}</span>`;
 
 // ===================================================================== ESPAÑOL
+TEMAS.U0 = {
+    titulo: 'Herramientas matemáticas',
+    ramas: [
+        { enlace: 'escribimos números con', t: 'Potencias', sub: 'se trabaja',
+          hijos: ['Producto y cociente', 'Potencia de una potencia', 'Exponente cero y negativo', 'Potencias de 10'] },
+        { enlace: 'usamos fórmulas y', t: 'Despejamos', sub: 'si la incógnita está',
+          hijos: ['En el numerador', 'En el denominador', 'Al cuadrado (raíz)'] },
+        { enlace: 'representamos datos en', t: 'Gráficas', sub: 'de línea recta',
+          hijos: ['De la tabla a la gráfica', 'Pendiente y su significado', 'Ordenada en el origen', F('<i>y</i> = <i>m</i>·<i>x</i> + <i>n</i>')] },
+        { enlace: 'resolvemos', t: 'Ecuaciones de 2.º grado', sub: 'pueden ser',
+          hijos: ['Incompletas', 'Completas (fórmula general)', 'Con paréntesis o denominadores', 'Discriminante: 2, 1 o 0 soluciones'] },
+    ]
+};
+
 TEMAS.U1 = {
     titulo: 'El método científico',
     ramas: [
@@ -146,6 +160,20 @@ TEMAS.U6 = {
 };
 
 // ===================================================================== ENGLISH
+TEMAS.U0_EN = {
+    titulo: 'Mathematical Tools',
+    ramas: [
+        { enlace: 'we write numbers with', t: 'Powers', sub: 'we learn',
+          hijos: ['Product and quotient', 'Power of a power', 'Zero and negative exponents', 'Powers of 10'] },
+        { enlace: 'we use formulas and', t: 'Isolate', sub: 'if the unknown is',
+          hijos: ['In the numerator', 'In the denominator', 'Squared (square root)'] },
+        { enlace: 'we show data in', t: 'Graphs', sub: 'straight lines',
+          hijos: ['From the table to the graph', 'Slope and its meaning', 'Y-intercept', F('<i>y</i> = <i>m</i>·<i>x</i> + <i>n</i>')] },
+        { enlace: 'we solve', t: 'Quadratic equations', sub: 'they can be',
+          hijos: ['Incomplete', 'Complete (quadratic formula)', 'With brackets or denominators', 'Discriminant: 2, 1 or 0 solutions'] },
+    ]
+};
+
 TEMAS.U1_EN = {
     titulo: 'Scientific Work',
     ramas: [

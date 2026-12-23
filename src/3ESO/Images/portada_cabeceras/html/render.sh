@@ -16,6 +16,7 @@ LISTA="
 portada_3ESO_ES:portada.html
 portada_3ESO_ENG:portada.html?lang=en
 cabecera_general:cabecera.html?escena=general
+cabecera_U0_matematicas:cabecera.html?escena=matematicas
 cabecera_U1_metodo_cientifico:cabecera.html?escena=cientifico
 cabecera_U2_sistemas_materiales:cabecera.html?escena=materia
 cabecera_U3_atomo_tp:cabecera.html?escena=atomo

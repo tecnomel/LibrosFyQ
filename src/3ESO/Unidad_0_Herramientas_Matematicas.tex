@@ -1,0 +1,948 @@
+% ========================================================================================
+% CURRÍCULO DE 3.º ESO (LOMLOE, Castilla-La Mancha) · Unidad 0. Herramientas matemáticas
+% Los códigos están definidos en el materias_3ESO.md de esta carpeta. Los \subsubsection comparten los de su apartado.
+%
+% SABERES BÁSICOS QUE SE VEN EN ESTE TEMA
+%   A.5  El lenguaje científico: unidades del Sistema Internacional y sus símbolos. Herramientas matemáticas
+%        básicas en diferentes escenarios científicos y de aprendizaje. [Apartados: 1, 1.1, 1.2, 2, 2.1, 2.2, 3,
+%        3.1, 3.2, 3.3, 4, 4.1, 4.2, 4.3, 4.4, 4.5]
+%   A.6  Estrategias de interpretación y producción de información científica utilizando diferentes formatos y
+%        diferentes medios: desarrollo del criterio propio basado en lo que el pensamiento científico aporta a la
+%        mejora de la sociedad para hacerla más justa, equitativa e igualitaria. [Apartados: 3, 3.1, 3.2, 3.3]
+%
+% CRITERIOS DE EVALUACIÓN QUE SE PUEDEN EVALUAR EN ESTE TEMA
+%   1.2  Resolver los problemas fisicoquímicos planteados utilizando las leyes y teorías científicas adecuadas,
+%        razonando los procedimientos utilizados para encontrar las soluciones y expresando adecuadamente los
+%        resultados. [Apartados: 2, 2.1, 2.2, 4.5]
+%   3.1  Emplear datos en diferentes formatos para interpretar y comunicar información relativa a un proceso
+%        fisicoquímico concreto, relacionando entre sí lo que cada uno de ellos contiene, y extrayendo en cada
+%        caso lo más relevante para la resolución de un problema. [Apartados: 3, 3.1, 3.2, 3.3]
+%   3.2  Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso de unidades de
+%        medida, las herramientas matemáticas y las reglas de nomenclatura, consiguiendo una comunicación
+%        efectiva con toda la comunidad científica. [Todos los apartados]
+% ========================================================================================
+%
+% Unidad nueva (cambios.md, 23/12/2026). El apartado 2 sale del antiguo apartado 6 de la unidad 1; el análisis de gráficas
+% de línea recta (3.2) viene de la unidad 0 de 2.º ESO. Los dos idiomas llevan el mismo contenido:
+% Unidad_0_Herramientas_Matematicas.tex y Unit_0_Math_Tools_Libro.tex.
+%
+\spacing{1.3}
+
+Esta unidad es una \textbf{caja de herramientas}: reúne las matemáticas que vas a necesitar durante el curso. Una parte es repaso de 2.º ESO (potencias, despejar y dibujar gráficas) y otra es nueva (la pendiente de una recta y las ecuaciones de segundo grado). Vuelve a ella siempre que no recuerdes cómo se hace algo.
+
+% Mapa conceptual del tema (fuente en Images/mapas_conceptuales/html/temas.js)
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{Images/mapas_conceptuales/mapa_U0}
+\end{figure}
+
+%========================================================================================
+% [CURRÍCULO 1] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas
+%              Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\section{Operaciones con potencias}\label{sec:u0_potencias}
+%========================================================================================
+
+% [CURRÍCULO 1.1] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Las reglas de las potencias}
+
+\begin{definition}[Potencia]
+    Forma corta de escribir un producto de factores iguales: \(a^{n} = \underbrace{a \cdot a \cdots a}_{n}\). El número \(a\) es la \textbf{base} y \(n\) es el \textbf{exponente}. Por ejemplo, \(2^{4} = 2 \cdot 2 \cdot 2 \cdot 2 = 16\).
+\end{definition}
+
+\begin{table}[H]
+    \centering
+    \caption{Reglas para operar con potencias}
+    \vspace{-5pt}
+    \renewcommand{\arraystretch}{1.6}
+    \begin{tabular}{@{}lll@{}}
+        \toprule
+        \textbf{Operación} & \textbf{Regla} & \textbf{Ejemplo} \\
+        \midrule
+        Producto con la misma base & \(a^{m} \cdot a^{n} = a^{m+n}\) & \(2^{3} \cdot 2^{4} = 2^{7}\) \\[3pt]
+        Cociente con la misma base & \(\dfrac{a^{m}}{a^{n}} = a^{m-n}\) & \(\dfrac{5^{6}}{5^{4}} = 5^{2}\) \\[9pt]
+        Potencia de una potencia & \(\left(a^{m}\right)^{n} = a^{m \cdot n}\) & \(\left(3^{2}\right)^{4} = 3^{8}\) \\[3pt]
+        Potencia de un producto & \((a \cdot b)^{n} = a^{n} \cdot b^{n}\) & \((2x)^{3} = 8x^{3}\) \\[3pt]
+        Potencia de un cociente & \(\left(\dfrac{a}{b}\right)^{n} = \dfrac{a^{n}}{b^{n}}\) & \(\left(\dfrac{x}{5}\right)^{2} = \dfrac{x^{2}}{25}\) \\[9pt]
+        Exponente cero & \(a^{0} = 1\) & \(8^{0} = 1\) \\[3pt]
+        Exponente negativo & \(a^{-n} = \dfrac{1}{a^{n}}\) & \(4^{-2} = \dfrac{1}{4^{2}} = \dfrac{1}{16}\) \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:u0_reglas_potencias}
+\end{table}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Escribe como una sola potencia.}
+    \begin{itemize}[itemsep=6pt]
+        \item \(\dfrac{3^{5} \cdot 3^{2}}{3^{4}} = \dfrac{3^{7}}{3^{4}} = \textcolor{red}{3^{3}}\)
+        \item \(\dfrac{\left(x^{3}\right)^{2}}{x^{4}} = \dfrac{x^{6}}{x^{4}} = \textcolor{red}{x^{2}}\)
+        \item \(7^{2} \cdot 7^{-5} = 7^{2 + (-5)} = \textcolor{red}{7^{-3}} = \dfrac{1}{7^{3}}\)
+    \end{itemize}
+\end{example}
+
+\begin{marker}
+    \textbf{Errores típicos}:
+    \begin{itemize}[itemsep=6pt]
+        \item Las reglas son para multiplicar y dividir, \textbf{no} para sumar: \(2^{3} + 2^{2} = 8 + 4 = 12\), que no es \(2^{5} = 32\).
+        \item El paréntesis importa: \((-2)^{4} = 16\), pero \(-2^{4} = -16\).
+        \item Un exponente negativo \textbf{no} hace negativo el número: \(2^{-3} = \dfrac{1}{8}\).
+    \end{itemize}
+\end{marker}
+
+% [CURRÍCULO 1.2] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Potencias de 10}
+
+En ciencias la base más usada es 10. Las reglas son las mismas (figura~\ref{fig:u0_power10_rules}). Si hay números delante, \textbf{operamos los números por un lado y las potencias de 10 por otro}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{FigurasSVG/Unit_0_Math_Tools/pdf/power10_rules_es.pdf}
+    \caption{Las reglas de las potencias de 10 (figura de 2.º ESO).}
+    \label{fig:u0_power10_rules}
+\end{figure}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Calcula.}
+    \begin{itemize}[itemsep=6pt]
+        \item \((4 \cdot 10^{6}) \cdot (2 \cdot 10^{-2}) = (4 \cdot 2) \cdot 10^{6 + (-2)} = \textcolor{red}{8 \cdot 10^{4}}\)
+        \item \(\dfrac{9 \cdot 10^{3}}{2 \cdot 10^{-4}} = \dfrac{9}{2} \cdot 10^{3 - (-4)} = \textcolor{red}{\num{4.5} \cdot 10^{7}}\)
+        \item \(\left(3 \cdot 10^{-5}\right)^{2} = 3^{2} \cdot 10^{-5 \cdot 2} = \textcolor{red}{9 \cdot 10^{-10}}\)
+    \end{itemize}
+\end{example}
+
+\begin{exercise}
+    Escribe como una sola potencia y, si es un número menor que 100, calcula su valor:
+    \begin{enumerate}[label=\letraminuscula, itemsep=6pt]
+        \item \(2^{3} \cdot 2^{4}\)
+        \item \(\dfrac{5^{8}}{5^{6}}\)
+        \item \(\left(3^{2}\right)^{3}\)
+        \item \(7^{0} \cdot 7\)
+        \item \(4^{3} \cdot 4^{-5}\)
+        \item \(\dfrac{6^{5}}{6^{7}}\)
+    \end{enumerate}
+    \begin{solu}
+        a) \(2^{7}\); b) \(5^{2} = 25\); c) \(3^{6}\); d) \(7^{1} = 7\); e) \(4^{-2} = \dfrac{1}{16}\); f) \(6^{-2} = \dfrac{1}{36}\).
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Simplifica:
+    \begin{enumerate}[label=\letraminuscula, itemsep=6pt]
+        \item \(x^{3} \cdot x^{5}\)
+        \item \(\dfrac{y^{6}}{y^{2}}\)
+        \item \(\left(a^{2}\right)^{4}\)
+        \item \((3x)^{2}\)
+        \item \(\left(\dfrac{x}{2}\right)^{3}\)
+        \item \(x^{-1} \cdot x^{3}\)
+    \end{enumerate}
+    \begin{solu}
+        a) \(x^{8}\); b) \(y^{4}\); c) \(a^{8}\); d) \(9x^{2}\); e) \(\dfrac{x^{3}}{8}\); f) \(x^{2}\).
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Calcula sin calculadora y escribe el resultado en notación científica:
+    \begin{enumerate}[label=\letraminuscula, itemsep=6pt]
+        \item \((4 \cdot 10^{5}) \cdot (2 \cdot 10^{-3})\)
+        \item \(\dfrac{9 \cdot 10^{7}}{3 \cdot 10^{4}}\)
+        \item \(\left(2 \cdot 10^{-4}\right)^{3}\)
+        \item \(\dfrac{5 \cdot 10^{2}}{2 \cdot 10^{-3}}\)
+        \item \((6 \cdot 10^{3}) \cdot (5 \cdot 10^{4})\)
+        \item \(\dfrac{12 \cdot 10^{-6}}{4 \cdot 10^{-9}}\)
+    \end{enumerate}
+    \begin{solu}
+        a) \(8 \cdot 10^{2}\); b) \(3 \cdot 10^{3}\); c) \(8 \cdot 10^{-12}\); d) \(\num{2.5} \cdot 10^{5}\); e) \(30 \cdot 10^{7} = 3 \cdot 10^{8}\); f) \(3 \cdot 10^{3}\).
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Operaciones combinadas. Calcula:
+    \begin{enumerate}[label=\letraminuscula, itemsep=6pt]
+        \item \(\dfrac{10^{4} \cdot 10^{-6}}{10^{-3}}\)
+        \item \(\left(2 \cdot 10^{3}\right)^{2} \cdot (5 \cdot 10^{-4})\)
+        \item \(\dfrac{(3 \cdot 10^{5}) \cdot (4 \cdot 10^{-2})}{6 \cdot 10^{-4}}\)
+    \end{enumerate}
+    \begin{solu}
+        a) \(\dfrac{10^{-2}}{10^{-3}} = 10^{1} = 10\); \quad
+        b) \((4 \cdot 10^{6}) \cdot (5 \cdot 10^{-4}) = 20 \cdot 10^{2} = 2 \cdot 10^{3}\); \quad
+        c) \(\dfrac{12 \cdot 10^{3}}{6 \cdot 10^{-4}} = 2 \cdot 10^{7}\).
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    La luz recorre \qty{3e8}{\m} cada segundo y tarda unos \qty{5e2}{\s} en llegar del Sol a la Tierra. ¿Qué distancia hay entre los dos?
+    \begin{solu}
+        \(x = v \cdot t = (3 \cdot 10^{8}) \cdot (5 \cdot 10^{2}) = 15 \cdot 10^{10}\,\unit{\m} = \textcolor{red}{\qty{1.5e11}{\m}}\) \(= \qty{1.5e8}{\km}\).
+    \end{solu}
+\end{exercise}
+
+%========================================================================================
+% [CURRÍCULO 2] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas
+%              Criterios: 1.2 Resolver problemas; 3.2 Usar unidades, matemáticas y nomenclatura
+\section{Despejar en ecuaciones y fórmulas}\label{sec:u0_despeje}
+%========================================================================================
+
+% [CURRÍCULO 2.1] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas
+%                Criterios: 1.2 Resolver problemas; 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Cómo se despeja}
+
+Casi todos los problemas de este curso se resuelven con una fórmula. Muchas veces la magnitud que buscamos no está sola, y antes de sustituir los datos hay que \textbf{despejarla}.
+
+\begin{definition}[Despejar una magnitud]
+    Es reorganizar una ecuación para que esa magnitud quede sola en un lado del signo igual, \textbf{en el numerador} (parte de arriba), y todo lo demás en el otro lado.
+\end{definition}
+
+Lo que \textbf{no tiene raya de fracción debajo} está en el numerador, como si debajo tuviera un 1:
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{FigurasSVG/Unit_0_Math_Tools/pdf/hidden_numerator_es.pdf}
+    \caption{Lo que no tiene raya de fracción debajo está en el numerador (figura de 2.º ESO).}
+    \label{fig:u0_hidden_numerator}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{FigurasSVG/Unit_0_Math_Tools/pdf/isolate_shortcut_es.pdf}
+    \caption{Los dos métodos para despejar dan el mismo resultado (figura de 2.º ESO).}
+    \label{fig:u0_isolate_shortcut}
+\end{figure}
+
+Una cantidad puede \textbf{pasar al otro lado} de la ecuación si cambia su operación por la contraria: lo que suma pasa restando, lo que resta pasa sumando, lo que multiplica pasa dividiendo y lo que divide pasa multiplicando. Es una forma rápida de hacer la misma operación en los dos miembros.
+
+\begin{impt}
+    Orden para despejar:
+    \begin{enumerate}[label=\numberballmDarkTeal]
+        \item Si la incógnita está \textbf{en el denominador}, súbela primero multiplicando los dos miembros por ella (figura~\ref{fig:u0_denominator_up}).
+        \item Quita lo que está \textbf{sumando o restando}.
+        \item Quita lo que está \textbf{multiplicando o dividiendo}.
+        \item \textbf{Comprueba} el resultado sustituyéndolo en la fórmula de partida.
+    \end{enumerate}
+\end{impt}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{FigurasSVG/Unit_0_Math_Tools/pdf/denominator_up_es.pdf}
+    \caption{Si la incógnita está en el denominador, primero hay que subirla (figura de 2.º ESO).}
+    \label{fig:u0_denominator_up}
+\end{figure}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Resuelve \(\dfrac{2x + 4}{3} = 6\).}
+    \begin{enumerate}[label=\numberballmDarkTeal, itemsep=6pt]
+        \item El 3 divide a todo el numerador: pasa multiplicando: \(2x + 4 = 18\).
+        \item El 4 está sumando: pasa restando: \(2x = 14\).
+        \item El 2 está multiplicando: pasa dividiendo: \(\textcolor{red}{x = 7}\).
+        \item Comprobación: \(\dfrac{2 \cdot 7 + 4}{3} = \dfrac{18}{3} = 6\).
+    \end{enumerate}
+\end{example}
+
+\begin{exercise}
+    Resuelve estas ecuaciones y comprueba el resultado:
+    \begin{enumerate}[label=\letraminuscula, itemsep=6pt]
+        \item \(5x - 7 = 18\)
+        \item \(\dfrac{x}{3} + 4 = 10\)
+        \item \(\dfrac{12}{x} = 3\)
+        \item \(2 \cdot (x - 3) = 10\)
+        \item \(\dfrac{3x + 1}{2} = 8\)
+        \item \(4x + 5 = x + 20\)
+    \end{enumerate}
+    \begin{solu}
+        a) \(5x = 25\), \(x = 5\); b) \(\dfrac{x}{3} = 6\), \(x = 18\); c) \(12 = 3x\), \(x = 4\); d) \(x - 3 = 5\), \(x = 8\); e) \(3x + 1 = 16\), \(3x = 15\), \(x = 5\); f) \(4x - x = 20 - 5\), \(3x = 15\), \(x = 5\).
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO 2.2] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas
+%                Criterios: 1.2 Resolver problemas; 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Despejar en las fórmulas de física y química}
+
+Con letras se hace exactamente igual que con números.
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Despeja \(V_2\) en la ley de Boyle, \(p_1 \cdot V_1 = p_2 \cdot V_2\), y calcula su valor si \(p_1 = \qty{1}{\atmospher}\), \(V_1 = \qty{6}{\litre}\) y \(p_2 = \qty{3}{\atmospher}\).}
+    \begin{enumerate}[label=\numberballmDarkTeal, itemsep=6pt]
+        \item \(p_2\) está multiplicando a \(V_2\): pasa al otro lado dividiendo: \(\textcolor{red}{V_2 = \dfrac{p_1 \cdot V_1}{p_2}}\).
+        \item \(V_2 = \dfrac{\qty{1}{\atmospher} \cdot \qty{6}{\litre}}{\qty{3}{\atmospher}} = \textcolor{red}{\qty{2}{\litre}}\).
+    \end{enumerate}
+\end{example}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Despeja \(T_2\) en la ley de Charles, \(\dfrac{V_1}{T_1} = \dfrac{V_2}{T_2}\).}
+    \begin{enumerate}[label=\numberballmDarkTeal, itemsep=6pt]
+        \item \(T_2\) está en el denominador: sube multiplicando: \(\dfrac{V_1 \cdot T_2}{T_1} = V_2\).
+        \item \(T_1\) está dividiendo: pasa al otro lado multiplicando: \(V_1 \cdot T_2 = V_2 \cdot T_1\).
+        \item \(V_1\) está multiplicando a \(T_2\): pasa al otro lado dividiendo: \(\textcolor{red}{T_2 = \dfrac{V_2 \cdot T_1}{V_1}}\).
+    \end{enumerate}
+\end{example}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Despeja \(v\) en la aceleración media, \(a = \dfrac{v - v_0}{t}\).}
+    \begin{enumerate}[label=\numberballmDarkTeal]
+        \item \(t\) divide a toda la resta: pasa al otro lado multiplicando: \(a \cdot t = v - v_0\).
+        \item \(v_0\) está restando: pasa al otro lado sumando: \(\textcolor{red}{v = v_0 + a \cdot t}\).
+    \end{enumerate}
+\end{example}
+
+\begin{table}[H]
+    \centering
+    \caption{Algunas fórmulas del curso, con cada magnitud despejada}
+    \vspace{-5pt}
+    \renewcommand{\arraystretch}{2.1}
+    \begin{tabular}{@{}lll@{}}
+        \toprule
+        \textbf{Fórmula} & \multicolumn{2}{l}{\textbf{Magnitudes despejadas}} \\
+        \midrule
+        \(d = \dfrac{m}{V}\) & \(m = d \cdot V\) & \(V = \dfrac{m}{d}\) \\
+        \(C = \dfrac{m_s}{V}\) & \(m_s = C \cdot V\) & \(V = \dfrac{m_s}{C}\) \\
+        \(p_1 \cdot V_1 = p_2 \cdot V_2\) & \(p_2 = \dfrac{p_1 \cdot V_1}{V_2}\) & \(V_2 = \dfrac{p_1 \cdot V_1}{p_2}\) \\
+        \(v = \dfrac{\Delta x}{\Delta t}\) & \(\Delta x = v \cdot \Delta t\) & \(\Delta t = \dfrac{\Delta x}{v}\) \\
+        \(F = m \cdot a\) & \(m = \dfrac{F}{a}\) & \(a = \dfrac{F}{m}\) \\
+        \(I = \dfrac{\Delta V}{R}\) & \(\Delta V = I \cdot R\) & \(R = \dfrac{\Delta V}{I}\) \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:u0_despejes}
+\end{table}
+
+\textbf{Si la incógnita está al cuadrado}, primero la dejamos sola con su cuadrado y al final hacemos la \textbf{raíz cuadrada}, que es la operación contraria.
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Despeja \(v\) en la energía cinética, \(E_c = \dfrac{1}{2} \cdot m \cdot v^{2}\).}
+    \begin{enumerate}[label=\numberballmDarkTeal, itemsep=6pt]
+        \item El 2 divide: pasa multiplicando: \(2 \cdot E_c = m \cdot v^{2}\).
+        \item \(m\) multiplica: pasa dividiendo: \(\dfrac{2 \cdot E_c}{m} = v^{2}\).
+        \item Hacemos la raíz cuadrada: \(\textcolor{red}{v = \sqrt{\dfrac{2 \cdot E_c}{m}}}\).
+    \end{enumerate}
+\end{example}
+
+\begin{exercise}
+    Despeja la magnitud que aparece entre paréntesis:
+    \begin{enumerate}[label=\letraminuscula, itemsep=6pt]
+        \item \(P = m \cdot g\) \quad (\(m\))
+        \item \(I = \dfrac{\Delta V}{R}\) \quad (\(R\))
+        \item \(\dfrac{p_1}{T_1} = \dfrac{p_2}{T_2}\) \quad (\(p_2\)) y (\(T_2\))
+        \item \(a = \dfrac{v - v_0}{t}\) \quad (\(t\))
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*), itemsep=6pt]
+            \item \textcolor{blue}{\(g\) multiplica: pasa dividiendo}: \(\textcolor{red}{m = \dfrac{P}{g}}\).
+            \item \textcolor{blue}{\(R\) está en el denominador: sube multiplicando}, \(I \cdot R = \Delta V\); \(\textcolor{red}{R = \dfrac{\Delta V}{I}}\).
+            \item \textcolor{blue}{\(T_2\) divide: pasa multiplicando}: \(\textcolor{red}{p_2 = \dfrac{p_1 \cdot T_2}{T_1}}\). \textcolor{blue}{Para \(T_2\), primero se sube}: \(p_1 \cdot T_2 = p_2 \cdot T_1\), así que \(\textcolor{red}{T_2 = \dfrac{p_2 \cdot T_1}{p_1}}\).
+            \item \textcolor{blue}{\(t\) está en el denominador: sube multiplicando}, \(a \cdot t = v - v_0\); \(\textcolor{red}{t = \dfrac{v - v_0}{a}}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Despeja la incógnita y calcula:
+    \begin{enumerate}[label=\letraminuscula, itemsep=6pt]
+        \item La masa de un cuerpo que pesa \qty{490}{\newton} en la Tierra (\(g = \qty{9.8}{\m\per\square\s}\)).
+        \item La presión final de un gas que ocupa \qty{4}{\litre} a \qty{2}{\atmospher} si se expande hasta \qty{10}{\litre} a temperatura constante (\(p_1 \cdot V_1 = p_2 \cdot V_2\)).
+        \item La resistencia de una bombilla por la que pasan \qty{0.5}{\ampere} cuando se conecta a \qty{12}{\volt}.
+        \item El volumen final de un gas que ocupa \qty{3}{\litre} a \qty{300}{\kelvin} si se calienta hasta \qty{400}{\kelvin} a presión constante (\(\dfrac{V_1}{T_1} = \dfrac{V_2}{T_2}\)).
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*), itemsep=6pt]
+            \item \(m = \dfrac{P}{g} = \dfrac{\qty{490}{\newton}}{\qty{9.8}{\m\per\square\s}} = \textcolor{red}{\qty{50}{\kg}}\).
+            \item \(p_2 = \dfrac{p_1 \cdot V_1}{V_2} = \dfrac{\qty{2}{\atmospher} \cdot \qty{4}{\litre}}{\qty{10}{\litre}} = \textcolor{red}{\qty{0.8}{\atmospher}}\).
+            \item \(R = \dfrac{\Delta V}{I} = \dfrac{\qty{12}{\volt}}{\qty{0.5}{\ampere}} = \textcolor{red}{\qty{24}{\ohm}}\).
+            \item \(V_2 = \dfrac{V_1 \cdot T_2}{T_1} = \dfrac{\qty{3}{\litre} \cdot \qty{400}{\kelvin}}{\qty{300}{\kelvin}} = \textcolor{red}{\qty{4}{\litre}}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    En estas fórmulas la incógnita está al cuadrado. Despéjala y calcula:
+    \begin{enumerate}[label=\letraminuscula, itemsep=6pt]
+        \item El lado \(l\) de un cuadrado de \qty{81}{\square\cm} de área (\(A = l^{2}\)).
+        \item La velocidad de una pelota de \qty{2}{\kg} con una energía cinética de \qty{100}{\joule}.
+        \item El tiempo que tarda en caer una piedra desde \qty{45}{\m} (\(h = \dfrac{1}{2} \cdot g \cdot t^{2}\), con \(g = \qty{10}{\m\per\square\s}\)).
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*), itemsep=6pt]
+            \item \(l = \sqrt{A} = \sqrt{\qty{81}{\square\cm}} = \textcolor{red}{\qty{9}{\cm}}\).
+            \item \(v = \sqrt{\dfrac{2 \cdot E_c}{m}} = \sqrt{\dfrac{2 \cdot 100}{2}} = \sqrt{100} = \textcolor{red}{\qty{10}{\mps}}\).
+            \item \(t = \sqrt{\dfrac{2 \cdot h}{g}} = \sqrt{\dfrac{2 \cdot 45}{10}} = \sqrt{9} = \textcolor{red}{\qty{3}{\s}}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+%========================================================================================
+% [CURRÍCULO 3] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas; A.6 Interpretación y producción de información científica
+%              Criterios: 3.1 Interpretar y comunicar datos en distintos formatos; 3.2 Usar unidades, matemáticas y nomenclatura
+\section{De la tabla de datos a la gráfica}\label{sec:u0_graficas}
+%========================================================================================
+
+% [CURRÍCULO 3.1] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas; A.6 Interpretación y producción de información científica
+%                Criterios: 3.1 Interpretar y comunicar datos en distintos formatos; 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Representar una tabla de datos}
+
+En ciencias cada eje lleva el nombre de una magnitud y su unidad. «\textbf{A frente a B}» significa que \textbf{A va en el eje vertical} y \textbf{B en el horizontal}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{FigurasSVG/Unit_0_Math_Tools/pdf/axes_names_es.pdf}
+    \caption{El mismo tipo de gráfica con los ejes nombrados según distintas magnitudes (figura de 2.º ESO).}
+    \label{fig:u0_axes_names}
+\end{figure}
+
+\negsubro{Pasos para dibujar la gráfica}:
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item Decide qué magnitud va en cada eje y \textbf{rotula} los ejes con la magnitud y su unidad.
+    \item Elige una \textbf{escala} con divisiones iguales en la que quepan todos los datos. Las dos escalas pueden ser distintas.
+    \item Marca un \textbf{punto} por cada pareja de valores de la tabla.
+    \item Si los puntos están alineados, traza la recta con una \textbf{regla}. Si son medidas de un experimento, casi nunca caen exactamente en la recta: dibuja la que pase \textbf{lo más cerca posible de todos}, sin unirlos en zigzag.
+\end{enumerate}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Dibuja la gráfica \(m\) frente a \(V\) de varias piezas de hierro.}
+    \begin{center}
+        \begin{tabular}{@{}lccccc@{}}
+            \toprule
+            \(V\) (\unit{\cubic\cm}) & 0 & 10 & 20 & 30 & 40 \\
+            \midrule
+            \(m\) (\unit{\g}) & 0 & 79 & 158 & 237 & 316 \\
+            \bottomrule
+        \end{tabular}
+    \end{center}
+    \begin{center}
+        \begin{tikzpicture}
+            \begin{axis}[width=8cm, height=5.8cm, grid=both, grid style={line width=.1pt, draw=gray!30},
+                axis lines=left, xlabel={\(V\) (\unit{\cubic\cm})}, ylabel={\(m\) (\unit{\g})}, xmin=0, xmax=45, ymin=0, ymax=350, xtick={0,10,...,40}, ytick={0,50,...,350}]
+                \addplot[very thick, red, mark=*] coordinates {(0,0) (10,79) (20,158) (30,237) (40,316)};
+            \end{axis}
+        \end{tikzpicture}
+    \end{center}
+    Es una recta que pasa por el origen: la masa y el volumen son \textbf{directamente proporcionales}.
+\end{example}
+
+% [CURRÍCULO 3.2] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas; A.6 Interpretación y producción de información científica
+%                Criterios: 3.1 Interpretar y comunicar datos en distintos formatos; 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Análisis de gráficas de línea recta}\label{sec:u0_recta}
+
+Para interpretar una gráfica de línea recta nos hacemos tres preguntas:
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{FigurasSVG/Unit_0_Math_Tools/pdf/slope_es.pdf}
+    \caption{Dónde empieza, si sube o baja, y su pendiente.}
+    \label{fig:u0_slope}
+\end{figure}
+
+\begin{enumerate}[label=\numberballmDarkTeal]
+    \item \textbf{¿Dónde empieza?} Es el valor del eje vertical cuando el horizontal vale 0. Se llama \textbf{ordenada en el origen}.
+    \item \textbf{¿Sube, baja o es horizontal?} Si sube, la magnitud del eje vertical \textbf{aumenta}; si baja, \textbf{disminuye}; si es horizontal, \textbf{no cambia}.
+    \item \textbf{¿Cuánto se inclina?} Lo dice la \negsubro{pendiente}. Tomamos dos puntos de la recta, \(A = (x_A, y_A)\) y \(B = (x_B, y_B)\), y calculamos:
+\end{enumerate}
+
+\begin{definition}[Pendiente]
+    Es lo que cambia la magnitud del eje vertical por cada unidad que aumenta la del eje horizontal:
+    \begin{equation*}
+        \text{pendiente} = \dfrac{\Delta(\text{vertical})}{\Delta(\text{horizontal})} = \dfrac{y_B - y_A}{x_B - x_A}
+    \end{equation*}
+    Es \textbf{positiva} si la recta sube, \textbf{negativa} si baja y \textbf{cero} si es horizontal.
+\end{definition}
+
+Con la pendiente \(m\) y la ordenada en el origen \(n\) podemos escribir la \textbf{ecuación de la recta}, que permite calcular valores que no están en la tabla:
+\begin{equation*}
+    y = m \cdot x + n
+\end{equation*}
+
+\begin{impt}
+    \negsubro{En ciencias la pendiente tiene un significado}, y una unidad:
+    \begin{itemize}[itemsep=6pt]
+        \item \(x\) frente a \(t\): pendiente \(= \dfrac{\Delta x}{\Delta t}\) = \textbf{velocidad} (\unit{\mps}).
+        \item \(v\) frente a \(t\): pendiente \(= \dfrac{\Delta v}{\Delta t}\) = \textbf{aceleración} (\unit{\m\per\square\s}).
+        \item \(m\) frente a \(V\): pendiente \(= \dfrac{\Delta m}{\Delta V}\) = \textbf{densidad} (\unit{\g\per\cubic\cm}).
+    \end{itemize}
+\end{impt}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Calcula la pendiente de la gráfica del hierro y explica qué significa.} Tomamos \(A = (10, 79)\) y \(B = (30, 237)\):
+    \begin{equation*}
+        \text{pendiente} = \dfrac{\qty{237}{\g} - \qty{79}{\g}}{\qty{30}{\cubic\cm} - \qty{10}{\cubic\cm}} = \dfrac{\qty{158}{\g}}{\qty{20}{\cubic\cm}} = \textcolor{red}{\qty{7.9}{\g\per\cubic\cm}}
+    \end{equation*}
+    Es la \textbf{densidad} del hierro. Como la recta empieza en el origen (\(n = 0\)), su ecuación es \(m = \num{7.9} \cdot V\).
+\end{example}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Un muelle mide más cuanto más peso colgamos. Encuentra la ecuación de la recta.}
+    \begin{center}
+        \begin{tabular}{@{}lccccc@{}}
+            \toprule
+            Masa \(m\) (\unit{\g}) & 0 & 50 & 100 & 150 & 200 \\
+            \midrule
+            Longitud \(L\) (\unit{\cm}) & 12 & 14 & 16 & 18 & 20 \\
+            \bottomrule
+        \end{tabular}
+    \end{center}
+    \begin{center}
+        \begin{tikzpicture}
+            \begin{axis}[width=8cm, height=5.8cm, grid=both, grid style={line width=.1pt, draw=gray!30},
+                axis lines=left, xlabel={\(m\) (\unit{\g})}, ylabel={\(L\) (\unit{\cm})}, xmin=0, xmax=225, ymin=0, ymax=24, xtick={0,50,...,200}, ytick={0,4,...,24}]
+                \addplot[very thick, blue, mark=*] coordinates {(0,12) (50,14) (100,16) (150,18) (200,20)};
+            \end{axis}
+        \end{tikzpicture}
+    \end{center}
+    \begin{enumerate}[label=\numberballmDarkTeal, itemsep=6pt]
+        \item Empieza en \qty{12}{\cm}: es la longitud del muelle sin nada colgado.
+        \item Pendiente \(= \dfrac{\qty{20}{\cm} - \qty{12}{\cm}}{\qty{200}{\g} - \qty{0}{\g}} = \qty{0.04}{\cm\per\g}\): se alarga \qty{0.04}{\cm} por cada gramo.
+        \item Ecuación: \(\textcolor{red}{L = \num{0.04} \cdot m + 12}\). Con \qty{125}{\g} medirá \(L = \num{0.04} \cdot 125 + 12 = \qty{17}{\cm}\).
+    \end{enumerate}
+    La recta \textbf{no} pasa por el origen, así que \(L\) y \(m\) \textbf{no} son directamente proporcionales, aunque la gráfica sea una recta.
+\end{example}
+
+% [CURRÍCULO 3.3] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas; A.6 Interpretación y producción de información científica
+%                Criterios: 3.1 Interpretar y comunicar datos en distintos formatos; 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Ejercicios de gráficas}
+
+\begin{exercise}
+    Haz una tabla con \(x = 0, 1, 2, 3, 4\) y dibuja la gráfica de cada recta. Después di dónde empieza, si sube o baja, y calcula su pendiente con dos puntos:
+    \begin{enumerate}[label=\letraminuscula]
+        \item \(y = 4x\)
+        \item \(y = 2x + 3\)
+        \item \(y = 12 - 3x\)
+        \item \(y = 5\)
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*), itemsep=6pt]
+            \item \(y = 0, 4, 8, 12, 16\). Empieza en el origen y sube; pendiente \(= \dfrac{16 - 0}{4 - 0} = \textcolor{red}{4}\).
+            \item \(y = 3, 5, 7, 9, 11\). Empieza en \(y = 3\) y sube; pendiente \(= \dfrac{11 - 3}{4 - 0} = \textcolor{red}{2}\).
+            \item \(y = 12, 9, 6, 3, 0\). Empieza en \(y = 12\) y baja; pendiente \(= \dfrac{0 - 12}{4 - 0} = \textcolor{red}{-3}\).
+            \item \(y = 5, 5, 5, 5, 5\). Es horizontal; pendiente \(= \dfrac{5 - 5}{4 - 0} = \textcolor{red}{0}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Calentamos un vaso con agua y medimos su temperatura:
+    \begin{center}
+        \begin{tabular}{@{}lccccc@{}}
+            \toprule
+            \(t\) (\unit{\minute}) & 0 & 2 & 4 & 6 & 8 \\
+            \midrule
+            \(T\) (\unit{\celsius}) & 18 & 30 & 42 & 54 & 66 \\
+            \bottomrule
+        \end{tabular}
+    \end{center}
+    \begin{enumerate}[label=\letraminuscula]
+        \item Dibuja la gráfica «\(T\) frente a \(t\)».
+        \item ¿Cuál es la temperatura inicial?
+        \item Calcula la pendiente. ¿Qué significa?
+        \item Escribe la ecuación de la recta y calcula la temperatura a los \qty{10}{\minute}.
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*), itemsep=6pt]
+            \item \(T\) va en el eje vertical y \(t\) en el horizontal. Los puntos forman una recta que sube.
+            \item \textcolor{red}{\qty{18}{\celsius}} (el valor para \(t = 0\)).
+            \item \(\dfrac{66 - 18}{8 - 0} = \textcolor{red}{\qty{6}{\celsius\per\minute}}\): la temperatura sube \qty{6}{\celsius} cada minuto.
+            \item \(T = 6 \cdot t + 18\); \(T = 6 \cdot 10 + 18 = \textcolor{red}{\qty{78}{\celsius}}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Observa la gráfica «\(x\) frente a \(t\)» de un coche y responde:
+    \begin{center}
+        \begin{tikzpicture}
+            \begin{axis}[width=8cm, height=5.8cm, grid=both, grid style={line width=.1pt, draw=gray!30},
+                axis lines=left, xlabel={\(t\) (s)}, ylabel={\(x\) (m)}, xmin=0, xmax=9, ymin=0, ymax=45, xtick={0,1,...,9}, ytick={0,10,...,40}]
+                \addplot[very thick, blue, mark=*] coordinates {(0,40) (8,0)};
+            \end{axis}
+        \end{tikzpicture}
+    \end{center}
+    \begin{enumerate}[label=\letraminuscula]
+        \item ¿Dónde está el coche en \(t = 0\)? ¿Y en \(t = \qty{4}{\s}\)?
+        \item ¿Se aleja o se acerca al origen?
+        \item Calcula la pendiente. ¿Qué magnitud es? ¿Qué indica su signo?
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*), itemsep=6pt]
+            \item En \(x = \qty{40}{\m}\); en \(x = \qty{20}{\m}\).
+            \item Se acerca: la recta baja y a los \qty{8}{\s} llega a \(x = 0\).
+            \item \(\dfrac{\qty{0}{\m} - \qty{40}{\m}}{\qty{8}{\s} - \qty{0}{\s}} = \textcolor{red}{\qty{-5}{\mps}}\). Es la \textbf{velocidad}; el signo negativo indica que se mueve hacia el origen.
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Dibuja en los mismos ejes las gráficas «\(x\) frente a \(t\)» de dos ciclistas. ¿Quién va más rápido? ¿Cómo se ve en la gráfica?
+    \begin{center}
+        \begin{tabular}{@{}lccccc@{}}
+            \toprule
+            \(t\) (s) & 0 & 2 & 4 & 6 & 8 \\
+            \midrule
+            \(x_A\) (m) & 0 & 10 & 20 & 30 & 40 \\[3pt]
+            \(x_B\) (m) & 0 & 14 & 28 & 42 & 56 \\
+            \bottomrule
+        \end{tabular}
+    \end{center}
+    \begin{solu}
+        Pendiente de \(A\): \(\dfrac{40}{8} = \qty{5}{\mps}\); pendiente de \(B\): \(\dfrac{56}{8} = \qty{7}{\mps}\). \textcolor{red}{\(B\) va más rápido}: su recta está \textbf{más inclinada}.
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    En el laboratorio medimos la tensión y la intensidad en una resistencia:
+    \begin{center}
+        \begin{tabular}{@{}lccccc@{}}
+            \toprule
+            \(I\) (\unit{\ampere}) & 0 & \num{0.1} & \num{0.2} & \num{0.3} & \num{0.4} \\
+            \midrule
+            \(\Delta V\) (\unit{\volt}) & 0 & \num{1.9} & \num{4.1} & \num{6.0} & \num{8.0} \\
+            \bottomrule
+        \end{tabular}
+    \end{center}
+    Dibuja la gráfica «\(\Delta V\) frente a \(I\)», traza la recta que mejor se ajusta a los puntos y calcula su pendiente. Usa la ley de Ohm, \(\Delta V = R \cdot I\), para explicar qué significa.
+    \begin{solu}
+        Los puntos no están exactamente alineados porque son medidas. La recta que mejor se ajusta pasa por el origen y por \((\num{0.4}, \num{8.0})\): pendiente \(= \dfrac{\qty{8.0}{\volt}}{\qty{0.4}{\ampere}} = \textcolor{red}{\qty{20}{\ohm}}\). Es la \textbf{resistencia} \(R\).
+    \end{solu}
+\end{exercise}
+
+%========================================================================================
+% [CURRÍCULO 4] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas
+%              Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\section{Ecuaciones de segundo grado}\label{sec:u0_segundo_grado}
+%========================================================================================
+
+% [CURRÍCULO 4.1] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Qué es una ecuación de segundo grado}
+
+\begin{definition}[Ecuación de segundo grado]
+    Ecuación en la que la incógnita aparece elevada al cuadrado. Ordenada, tiene la forma
+    \begin{equation*}
+        a x^{2} + b x + c = 0 \qquad (a \neq 0)
+    \end{equation*}
+    donde \(a\), \(b\) y \(c\) son números. Es \textbf{completa} si ninguno es cero, e \textbf{incompleta} si \(b = 0\), \(c = 0\) o los dos.
+\end{definition}
+
+Puede tener \textbf{dos} soluciones, \textbf{una} (doble) o \textbf{ninguna}. Antes de resolverla hay que mirar de qué tipo es:
+
+\begin{table}[H]
+    \centering
+    \caption{Tipos de ecuaciones de segundo grado y cómo se resuelven}
+    \vspace{-5pt}
+    \begin{tabular}{@{}lll@{}}
+        \toprule
+        \textbf{Tipo} & \textbf{Ejemplo} & \textbf{Cómo se resuelve} \\
+        \midrule
+        \(a x^{2} = 0\) & \(5x^{2} = 0\) & La única solución es \(x = 0\) \\[3pt]
+        \(a x^{2} + c = 0\) & \(x^{2} - 25 = 0\) & Despejar \(x^{2}\) y hacer la raíz (\(\pm\)) \\[3pt]
+        \(a x^{2} + b x = 0\) & \(x^{2} - 4x = 0\) & Sacar factor común \(x\) \\[3pt]
+        \(a x^{2} + b x + c = 0\) & \(x^{2} - 5x + 6 = 0\) & Fórmula general \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:u0_tipos_segundo_grado}
+\end{table}
+
+% [CURRÍCULO 4.2] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Ecuaciones incompletas}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Sin término en \(x\): \(2x^{2} - 18 = 0\).} Despejamos \(x^{2}\) y hacemos la raíz cuadrada:
+    \begin{equation*}
+        2x^{2} = 18 \;\Rightarrow\; x^{2} = \dfrac{18}{2} = 9 \;\Rightarrow\; x = \pm\sqrt{9} \;\Rightarrow\; \textcolor{red}{x_1 = 3, \quad x_2 = -3}
+    \end{equation*}
+    Hay \textbf{dos} soluciones porque \(3^{2} = 9\) y también \((-3)^{2} = 9\). ¡No olvides la negativa!
+\end{example}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Sin solución: \(x^{2} + 4 = 0\).} Queda \(x^{2} = -4\). Ningún número real elevado al cuadrado da un número negativo, así que la ecuación \textcolor{red}{no tiene solución}.
+\end{example}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Sin término independiente: \(3x^{2} - 12x = 0\).} Sacamos factor común \(x\):
+    \begin{equation*}
+        x \cdot (3x - 12) = 0
+    \end{equation*}
+    Si un producto vale 0, alguno de sus factores vale 0:
+    \begin{itemize}
+        \item \(\textcolor{red}{x_1 = 0}\)
+        \item \(3x - 12 = 0 \;\Rightarrow\; 3x = 12 \;\Rightarrow\; \textcolor{red}{x_2 = 4}\)
+    \end{itemize}
+\end{example}
+
+\begin{marker}
+    En \(3x^{2} = 12x\) \textbf{no} dividas los dos miembros entre \(x\): perderías la solución \(x = 0\). Pasa todo a un lado y saca factor común.
+\end{marker}
+
+% [CURRÍCULO 4.3] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Ecuaciones completas: la fórmula general}
+
+\begin{definition}[Fórmula general]
+    Las soluciones de \(a x^{2} + b x + c = 0\) son
+    \begin{equation*}
+        x = \dfrac{-b \pm \sqrt{b^{2} - 4 a c}}{2a}
+    \end{equation*}
+\end{definition}
+
+Lo que hay dentro de la raíz, \(\Delta = b^{2} - 4ac\), se llama \textbf{discriminante} y dice cuántas soluciones hay antes de terminar las cuentas:
+\begin{itemize}
+    \item \(\Delta > 0\): \textbf{dos} soluciones distintas.
+    \item \(\Delta = 0\): \textbf{una} solución (doble).
+    \item \(\Delta < 0\): \textbf{ninguna} solución, porque no existe la raíz cuadrada de un número negativo entre los números reales.
+\end{itemize}
+
+Si dibujamos \(y = a x^{2} + b x + c\) sale una curva llamada \textbf{parábola}. Las soluciones de la ecuación son los puntos donde la parábola corta al eje horizontal (\(y = 0\)):
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}
+        \begin{axis}[width=12cm, height=7cm, axis lines=middle, xlabel={\(x\)}, ylabel={\(y\)}, xmin=-1, xmax=7, ymin=-2, ymax=7,
+            xtick={1,2,...,6}, ytick={2,4,6}, samples=80, legend cell align=left, legend style={at={(1.02,1)}, anchor=north west, font=\small}]
+            \addplot[very thick, blue, domain=-0.5:5.5] {x^2 - 5*x + 6};
+            \addlegendentry{\(x^{2} - 5x + 6\): dos}
+            \addplot[very thick, green!55!black, domain=0.4:5.6] {x^2 - 6*x + 9};
+            \addlegendentry{\(x^{2} - 6x + 9\): una}
+            \addplot[very thick, red, domain=0:6] {x^2 - 6*x + 11};
+            \addlegendentry{\(x^{2} - 6x + 11\): ninguna}
+            \addplot[only marks, mark=*, blue] coordinates {(2,0)};
+            \addplot[only marks, mark=*, blue] coordinates {(3,0)};
+        \end{axis}
+    \end{tikzpicture}
+    \caption{Número de soluciones: cuántas veces toca la parábola el eje horizontal.}
+    \label{fig:u0_parabolas}
+\end{figure}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Dos soluciones: \(x^{2} - 5x + 6 = 0\).} Aquí \(a = 1\), \(b = -5\), \(c = 6\):
+    \begin{equation*}
+        x = \dfrac{-(-5) \pm \sqrt{(-5)^{2} - 4 \cdot 1 \cdot 6}}{2 \cdot 1} = \dfrac{5 \pm \sqrt{1}}{2} \;\Rightarrow\;
+        \textcolor{red}{x_1 = \dfrac{5 + 1}{2} = 3, \quad x_2 = \dfrac{5 - 1}{2} = 2}
+    \end{equation*}
+    Comprobación: \(3^{2} - 5 \cdot 3 + 6 = 0\) y \(2^{2} - 5 \cdot 2 + 6 = 0\).
+\end{example}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Con \(a\) distinto de 1: \(2x^{2} + 3x - 5 = 0\).} Aquí \(a = 2\), \(b = 3\), \(c = -5\):
+    \begin{equation*}
+        x = \dfrac{-3 \pm \sqrt{3^{2} - 4 \cdot 2 \cdot (-5)}}{2 \cdot 2} = \dfrac{-3 \pm \sqrt{49}}{4} \;\Rightarrow\;
+        \textcolor{red}{x_1 = \dfrac{-3 + 7}{4} = 1, \quad x_2 = \dfrac{-3 - 7}{4} = -\dfrac{5}{2}}
+    \end{equation*}
+\end{example}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Una solución doble: \(x^{2} - 6x + 9 = 0\).}
+    \begin{equation*}
+        x = \dfrac{6 \pm \sqrt{(-6)^{2} - 4 \cdot 1 \cdot 9}}{2} = \dfrac{6 \pm \sqrt{0}}{2} \;\Rightarrow\; \textcolor{red}{x = 3}
+    \end{equation*}
+\end{example}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Ninguna solución: \(x^{2} + 2x + 3 = 0\).} \(\Delta = 2^{2} - 4 \cdot 1 \cdot 3 = 4 - 12 = -8 < 0\): \textcolor{red}{no tiene solución}.
+\end{example}
+
+\begin{marker}
+    \textbf{Cuidado con los signos}: \(-b\) es el opuesto de \(b\) (si \(b = -5\), \(-b = 5\)) y \(b^{2}\) es siempre positivo. Si \(c\) es negativo, \(-4ac\) acaba sumando (cuando \(a\) es positivo).
+\end{marker}
+
+% [CURRÍCULO 4.4] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas
+%                Criterios: 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Ecuaciones que hay que ordenar antes}
+
+Muchas veces la ecuación no está ordenada. Entonces quitamos los paréntesis y los denominadores, pasamos todo a un lado hasta que quede \(= 0\) y miramos de qué tipo es.
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Con paréntesis: \(x \cdot (x + 2) = 15\).}
+    \begin{enumerate}[label=\numberballmDarkTeal, itemsep=6pt]
+        \item Quitamos el paréntesis: \(x^{2} + 2x = 15\).
+        \item Pasamos todo a un lado: \(x^{2} + 2x - 15 = 0\).
+        \item Fórmula general: \(x = \dfrac{-2 \pm \sqrt{4 + 60}}{2} = \dfrac{-2 \pm 8}{2}\) \(\Rightarrow\) \(\textcolor{red}{x_1 = 3, \quad x_2 = -5}\).
+    \end{enumerate}
+\end{example}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Con denominadores: \(\dfrac{x^{2}}{4} + \dfrac{x}{2} = 6\).}
+    \begin{enumerate}[label=\numberballmDarkTeal, itemsep=6pt]
+        \item Multiplicamos todos los términos por el mínimo común múltiplo, 4: \(x^{2} + 2x = 24\).
+        \item Ordenamos: \(x^{2} + 2x - 24 = 0\).
+        \item Fórmula general: \(x = \dfrac{-2 \pm \sqrt{4 + 96}}{2} = \dfrac{-2 \pm 10}{2}\) \(\Rightarrow\) \(\textcolor{red}{x_1 = 4, \quad x_2 = -6}\).
+    \end{enumerate}
+\end{example}
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Ya factorizada: \((x - 4) \cdot (x + 7) = 0\).} No hace falta operar. El producto vale 0 si alguno de los factores vale 0: \(x - 4 = 0\) o \(x + 7 = 0\) \(\Rightarrow\) \(\textcolor{red}{x_1 = 4, \quad x_2 = -7}\).
+\end{example}
+
+% [CURRÍCULO 4.5] Saberes: A.5 Lenguaje científico, SI y herramientas matemáticas
+%                Criterios: 1.2 Resolver problemas; 3.2 Usar unidades, matemáticas y nomenclatura
+\subsection{Ecuaciones de segundo grado en los problemas}
+
+En los problemas hay que pensar si las dos soluciones tienen sentido: un tiempo, una longitud o una masa \textbf{no pueden ser negativos}.
+
+\Needspace{6\baselineskip}
+\begin{example}
+    \textbf{Una moto que va a \qty{3}{\mps} acelera a \qty{4}{\m\per\square\s}. ¿Cuánto tarda en recorrer \qty{20}{\m}? Usa \(x = v_0 \cdot t + \dfrac{1}{2} \cdot a \cdot t^{2}\).}
+    \begin{enumerate}[label=\numberballmDarkTeal, itemsep=6pt]
+        \item Sustituimos: \(20 = 3t + 2t^{2}\).
+        \item Ordenamos: \(2t^{2} + 3t - 20 = 0\).
+        \item \(t = \dfrac{-3 \pm \sqrt{9 + 160}}{4} = \dfrac{-3 \pm 13}{4}\) \(\Rightarrow\) \(t_1 = \num{2.5}\), \(t_2 = -4\).
+        \item El tiempo no puede ser negativo, así que la respuesta es \(\textcolor{red}{t = \qty{2.5}{\s}}\).
+    \end{enumerate}
+\end{example}
+
+\begin{exercise}
+    Escribe cuánto valen \(a\), \(b\) y \(c\) y di si la ecuación es completa o incompleta:
+    \begin{enumerate}[label=\letraminuscula]
+        \item \(3x^{2} - 5x + 2 = 0\)
+        \item \(x^{2} - 16 = 0\)
+        \item \(-2x^{2} + 7x = 0\)
+        \item \(5 - x^{2} + 3x = 0\)
+    \end{enumerate}
+    \begin{solu}
+        a) \(a = 3\), \(b = -5\), \(c = 2\), completa; b) \(a = 1\), \(b = 0\), \(c = -16\), incompleta; c) \(a = -2\), \(b = 7\), \(c = 0\), incompleta; d) \(a = -1\), \(b = 3\), \(c = 5\), completa.
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Resuelve estas ecuaciones incompletas (sin usar la fórmula general):
+    \begin{enumerate}[label=\letraminuscula]
+        \item \(x^{2} - 49 = 0\)
+        \item \(2x^{2} - 50 = 0\)
+        \item \(x^{2} - 6x = 0\)
+        \item \(3x^{2} + 12x = 0\)
+        \item \(7x^{2} = 0\)
+        \item \(x^{2} + 9 = 0\)
+        \item \(4x^{2} - 9 = 0\)
+        \item \(5x^{2} = 2x\)
+    \end{enumerate}
+    \begin{solu}
+        a) \(x = \pm 7\); b) \(x^{2} = 25\), \(x = \pm 5\); c) \(x(x - 6) = 0\), \(x_1 = 0\), \(x_2 = 6\); d) \(x(3x + 12) = 0\), \(x_1 = 0\), \(x_2 = -4\); e) \(x = 0\); f) \(x^{2} = -9\), sin solución; g) \(x^{2} = \dfrac{9}{4}\), \(x = \pm\dfrac{3}{2}\); h) \(x(5x - 2) = 0\), \(x_1 = 0\), \(x_2 = \dfrac{2}{5}\).
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Resuelve con la fórmula general:
+    \begin{enumerate}[label=\letraminuscula]
+        \item \(x^{2} - 7x + 10 = 0\)
+        \item \(x^{2} + 2x - 8 = 0\)
+        \item \(2x^{2} - 3x - 2 = 0\)
+        \item \(x^{2} - 10x + 25 = 0\)
+        \item \(x^{2} + 2x + 5 = 0\)
+        \item \(3x^{2} + 5x - 2 = 0\)
+        \item \(-x^{2} + 4x - 3 = 0\)
+        \item \(4x^{2} + 4x + 1 = 0\)
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*), itemsep=6pt]
+            \item \(x = \dfrac{7 \pm \sqrt{9}}{2}\): \(\textcolor{red}{x_1 = 5, \; x_2 = 2}\).
+            \item \(x = \dfrac{-2 \pm \sqrt{36}}{2}\): \(\textcolor{red}{x_1 = 2, \; x_2 = -4}\).
+            \item \(x = \dfrac{3 \pm \sqrt{25}}{4}\): \(\textcolor{red}{x_1 = 2, \; x_2 = -\dfrac{1}{2}}\).
+            \item \(x = \dfrac{10 \pm \sqrt{0}}{2}\): \(\textcolor{red}{x = 5}\) (doble).
+            \item \(\Delta = 4 - 20 = -16 < 0\): \textcolor{red}{sin solución}.
+            \item \(x = \dfrac{-5 \pm \sqrt{49}}{6}\): \(\textcolor{red}{x_1 = \dfrac{1}{3}, \; x_2 = -2}\).
+            \item \(x = \dfrac{-4 \pm \sqrt{4}}{-2}\): \(\textcolor{red}{x_1 = 1, \; x_2 = 3}\).
+            \item \(x = \dfrac{-4 \pm \sqrt{0}}{8}\): \(\textcolor{red}{x = -\dfrac{1}{2}}\) (doble).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Calcula solo el discriminante y di cuántas soluciones tiene cada ecuación:
+    \begin{enumerate}[label=\letraminuscula]
+        \item \(x^{2} - 3x + 4 = 0\)
+        \item \(x^{2} - 8x + 16 = 0\)
+        \item \(2x^{2} + x - 6 = 0\)
+    \end{enumerate}
+    \begin{solu}
+        a) \(\Delta = 9 - 16 = -7\), ninguna; b) \(\Delta = 64 - 64 = 0\), una (doble); c) \(\Delta = 1 + 48 = 49\), dos.
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Ordena primero la ecuación y después resuélvela:
+    \begin{enumerate}[label=\letraminuscula]
+        \item \(x^{2} + 3x = 10\)
+        \item \(x \cdot (x - 3) = 4\)
+        \item \((x + 1)^{2} = 9\)
+        \item \((x - 2) \cdot (x + 2) = 5\)
+        \item \(2x^{2} - 5 = x^{2} + 4x\)
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \(x^{2} + 3x - 10 = 0\): \(\textcolor{red}{x_1 = 2, \; x_2 = -5}\).
+            \item \(x^{2} - 3x - 4 = 0\): \(\textcolor{red}{x_1 = 4, \; x_2 = -1}\).
+            \item \(x^{2} + 2x + 1 = 9\), \(x^{2} + 2x - 8 = 0\): \(\textcolor{red}{x_1 = 2, \; x_2 = -4}\).
+            \item \(x^{2} - 4 = 5\), \(x^{2} = 9\): \(\textcolor{red}{x = \pm 3}\).
+            \item \(x^{2} - 4x - 5 = 0\): \(\textcolor{red}{x_1 = 5, \; x_2 = -1}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Resuelve estas ecuaciones con denominadores:
+    \begin{enumerate}[label=\letraminuscula, itemsep=6pt]
+        \item \(\dfrac{x^{2}}{2} - x = 4\)
+        \item \(\dfrac{x^{2}}{3} - \dfrac{x}{6} = \dfrac{1}{2}\)
+        \item \(x + \dfrac{6}{x} = 5\)
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*), itemsep=6pt]
+            \item Por 2: \(x^{2} - 2x - 8 = 0\): \(\textcolor{red}{x_1 = 4, \; x_2 = -2}\).
+            \item Por 6: \(2x^{2} - x - 3 = 0\): \(\textcolor{red}{x_1 = \dfrac{3}{2}, \; x_2 = -1}\).
+            \item Por \(x\): \(x^{2} + 6 = 5x\), \(x^{2} - 5x + 6 = 0\): \(\textcolor{red}{x_1 = 3, \; x_2 = 2}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Resuelve sin quitar los paréntesis:
+    \begin{enumerate}[label=\letraminuscula]
+        \item \((x - 3) \cdot (x + 8) = 0\)
+        \item \(x \cdot (2x - 5) = 0\)
+        \item \((3x + 6) \cdot (x - 1) = 0\)
+    \end{enumerate}
+    \begin{solu}
+        a) \(x_1 = 3\), \(x_2 = -8\); b) \(x_1 = 0\), \(x_2 = \dfrac{5}{2}\); c) \(x_1 = -2\), \(x_2 = 1\).
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Plantea la ecuación y resuelve:
+    \begin{enumerate}[label=\letraminuscula, itemsep=6pt]
+        \item Un coche que va a \qty{4}{\mps} acelera a \qty{2}{\m\per\square\s}. ¿Cuánto tarda en recorrer \qty{45}{\m}? (\(x = v_0 \cdot t + \dfrac{1}{2} \cdot a \cdot t^{2}\))
+        \item Un aula rectangular mide \qty{3}{\m} más de largo que de ancho y su superficie es de \qty{40}{\square\m}. ¿Cuánto miden sus lados?
+        \item El producto de dos números naturales consecutivos es 156. ¿Qué números son?
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\alph*)]
+            \item \(45 = 4t + t^{2}\), \(t^{2} + 4t - 45 = 0\): \(t_1 = 5\), \(t_2 = -9\) (no vale). \(\textcolor{red}{t = \qty{5}{\s}}\).
+            \item \(x \cdot (x + 3) = 40\), \(x^{2} + 3x - 40 = 0\): \(x_1 = 5\), \(x_2 = -8\) (no vale). Mide \textcolor{red}{\qty{5}{\m} \(\times\) \qty{8}{\m}}.
+            \item \(n \cdot (n + 1) = 156\), \(n^{2} + n - 156 = 0\): \(n_1 = 12\), \(n_2 = -13\) (no es natural). \textcolor{red}{12 y 13}.
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+%----------------------------------------------------------------------------------------
+
+\section*{Resumen}
+
+\begin{itemize}[itemsep=6pt]
+    \item \textbf{Potencias}: \(a^{m} \cdot a^{n} = a^{m+n}\); \(\dfrac{a^{m}}{a^{n}} = a^{m-n}\); \(\left(a^{m}\right)^{n} = a^{m \cdot n}\); \(a^{0} = 1\); \(a^{-n} = \dfrac{1}{a^{n}}\).
+    \item \textbf{Despejar}: si la incógnita está en el denominador, súbela primero; después quita lo que suma o resta y, al final, lo que multiplica o divide. Si está al cuadrado, termina con la raíz cuadrada.
+    \item \textbf{Gráficas}: «A frente a B» es A en el eje vertical y B en el horizontal. Una recta tiene ecuación \(y = m \cdot x + n\), con pendiente \(m = \dfrac{y_B - y_A}{x_B - x_A}\) y ordenada en el origen \(n\).
+    \item \textbf{Ecuaciones de segundo grado}: si faltan términos, despeja \(x^{2}\) o saca factor común; si es completa, \(x = \dfrac{-b \pm \sqrt{b^{2} - 4ac}}{2a}\). En los problemas, descarta las soluciones sin sentido.
+\end{itemize}
