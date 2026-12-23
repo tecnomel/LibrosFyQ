@@ -1,9 +1,51 @@
-/* Shared layout of the step-by-step separation figures */
+/* Disposición común de las figuras «paso a paso» */
 body { width: 1240px; }
 svg text { font-family: "Segoe UI", Arial, sans-serif; }
-.prop { font-size: 18px; margin: -6px 0 14px; color: var(--teal); }
-.row { display: flex; align-items: center; justify-content: center; gap: 6px; }
-.panel { position: relative; width: 262px; border: 2px solid #C9CCD6; border-radius: 14px; padding: 8px 0 10px; background: #FBFCFD; text-align: center; }
-.panel .n { position: absolute; left: 8px; top: 8px; width: 30px; height: 30px; border-radius: 50%; background: #23373B; color: #fff; font-weight: 800; font-size: 17px; display: flex; align-items: center; justify-content: center; }
-.cap { font-size: 16px; padding: 2px 10px 0; line-height: 1.3; min-height: 58px; }
-.arrow { font-size: 26px; color: #525252; }
+.prop { display: flex; flex-wrap: wrap; gap: 10px; margin: -4px 0 16px; font-size: 19px; }
+.prop > span { background: #EAF5EF; border-radius: 20px; padding: 5px 16px; }
+.prop > span > b:first-child { color: var(--libro); margin-right: 5px; }
+.row { display: flex; align-items: stretch; justify-content: space-between; }
+.panel { position: relative; flex: 1 1 0; border: 2px solid #C9D6DC; border-radius: 16px; overflow: hidden; background: #fff; text-align: center; }
+.panel > svg { display: block; width: 100%; border-bottom: 2px solid #E1E8EC; }
+.panel .n { position: absolute; left: 10px; top: 10px; width: 36px; height: 36px; border-radius: 50%; background: var(--libro); color: #fff; font-weight: 800; font-size: 20px; display: flex; align-items: center; justify-content: center; }
+.cap { font-size: 19px; padding: 10px 12px 13px; line-height: 1.3; }
+.arrow { flex: 0 0 34px; display: flex; align-items: center; justify-content: center; }
+.arrow svg { width: 20px; }
+.legend { margin-top: 16px; display: flex; justify-content: center; gap: 26px; font-size: 18px; }
+.legend span { display: inline-block; color: #fff; font-weight: 800; border-radius: 14px; padding: 2px 13px; margin-right: 8px; }
+/* Figuras grandes y cuadros resumen (dibujo + foto) */
+.big { display: block; width: 1176px; }
+.cards { display: grid; gap: 18px; }
+.card { border: 2px solid #C9D6DC; border-radius: 16px; overflow: hidden; background: #fff; text-align: center; }
+.card h2 { background: var(--libro); color: #fff; font-size: 22px; padding: 6px 10px 8px; }
+.im { display: flex; }
+.im > * { flex: 1 1 0; min-width: 0; }
+.im > svg { display: block; }
+.im figure { position: relative; overflow: hidden; }
+.im img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; }
+.im figcaption { position: absolute; left: 0; bottom: 0; background: #23373B; color: #fff; font-size: 16px; padding: 3px 11px 4px; border-top-right-radius: 10px; }
+.cards[style*="(3"] .im { flex-direction: column; }
+.cards[style*="(3"] .im > * { flex: none; }
+.cards[style*="(3"] .im figure { height: 215px; }
+.tx { padding: 9px 12px 12px; }
+.u { font-size: 18.5px; color: #3D4C55; line-height: 1.3; }
+.ex { font-size: 18.5px; font-weight: 700; color: #B8480C; margin-top: 3px; }
+.start { border-color: var(--ocre); }
+.start .cap { background: #FEF1E8; height: 100%; }
+.cap .tt { display: block; font-size: 21px; color: var(--blue); }
+.cap .out { font-weight: 800; color: var(--green); margin-top: 3px; }
+/* Cambios físicos y químicos */
+.halves { display: flex; gap: 20px; }
+.half { flex: 1; border-radius: 18px; padding: 12px 16px 16px; border: 3px solid; }
+.half h2 { font-size: 27px; text-align: center; }
+.half .k { text-align: center; font-size: 19px; color: #4A565F; margin-bottom: 12px; }
+.fis { border-color: #1F6FA8; background: #EAF3FA; } .fis h2 { color: #1F6FA8; }
+.qui { border-color: var(--red); background: #FCECEA; } .qui h2 { color: var(--red); }
+.tiles { display: grid; gap: 14px; }
+.tile { background: #fff; border-radius: 14px; overflow: hidden; text-align: center; font-size: 19px; line-height: 1.25; border: 1.5px solid #D3DCE1; }
+.tile > div:last-child { padding: 7px 8px 10px; }
+.tile b { display: block; color: #8A5A00; }
+.ph { aspect-ratio: 4 / 3; overflow: hidden; }
+.ph > * { display: block; width: 100%; height: 100%; object-fit: cover; }
+.clues .tile { border-color: #E0B94A; }
+h3 { font-size: 24px; color: var(--teal); margin: 20px 0 12px; text-align: center; }
