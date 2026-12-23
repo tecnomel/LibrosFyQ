@@ -15,7 +15,9 @@ TEMAS.U0 = {
         { enlace: 'resolvemos', t: 'Ecuaciones', sub: 'para',
           hijos: ['Despejar una magnitud', 'Dos métodos para despejar', 'Incógnita debajo de la raya de fracción', 'Fórmulas de física y química'] },
         { enlace: 'representamos los datos en', t: 'Gráficas', sub: 'se estudian',
-          hijos: ['Los ejes y sus unidades', 'Dibujar una gráfica a partir de una tabla', 'Análisis de gráficas de línea recta'] },
+          hijos: ['Los ejes y sus unidades', 'Dibujar una gráfica a partir de una tabla'] },
+        { enlace: 'hacemos cuentas con la', t: 'Calculadora científica', sub: 'aprendemos',
+          hijos: ['Las teclas más importantes', 'Fracciones, paréntesis y potencias', 'Potencias de 10: EXP o ×10ˣ'] },
     ]
 };
 
@@ -88,7 +90,7 @@ TEMAS.U5 = {
 };
 
 TEMAS.U6 = {
-    titulo: 'Cambios y reacciones químicas',
+    titulo: 'Los cambios de la materia: las reacciones químicas',
     ramas: [
         { enlace: 'la materia sufre', t: 'Cambios físicos y químicos', sub: 'se distinguen',
           hijos: ['Físicos: no aparecen sustancias nuevas', 'Químicos: aparecen sustancias nuevas', 'Pistas: gas, color, precipitado…'] },
@@ -143,7 +145,7 @@ TEMAS.U9 = {
         { enlace: 'se presenta en', t: 'Formas de energía', sub: 'como',
           hijos: ['Cinética y potencial', 'Térmica y química', 'Eléctrica y radiante', 'Sonora y nuclear'] },
         { enlace: 'tiene', t: 'Propiedades', sub: 'se',
-          hijos: ['Transforma y transfiere', 'Conserva', 'Degrada', 'Calor: dilatación y cambios de estado'] },
+          hijos: ['Transforma y transfiere', 'Conserva', 'Degrada'] },
         { enlace: 'se obtiene de', t: 'Fuentes de energía', sub: 'pueden ser',
           hijos: ['Renovables', 'No renovables', 'Energía primaria y final'] },
         { enlace: 'su uso tiene', t: 'Impacto ambiental', sub: 'se reduce con',
@@ -160,7 +162,9 @@ TEMAS.U0_EN = {
         { enlace: 'we solve', t: 'Equations', sub: 'to',
           hijos: ['Isolate a quantity', 'Two methods to isolate', 'Unknown below the fraction bar', 'Physics and chemistry formulas'] },
         { enlace: 'we show data in', t: 'Graphs', sub: 'we learn',
-          hijos: ['The axes and their units', 'Drawing a graph from a table', 'Analysing straight-line graphs'] },
+          hijos: ['The axes and their units', 'Drawing a graph from a table'] },
+        { enlace: 'we calculate with a', t: 'Scientific calculator', sub: 'we learn',
+          hijos: ['The most important keys', 'Fractions, brackets and powers', 'Powers of 10: EXP or ×10ˣ'] },
     ]
 };
 
@@ -233,7 +237,7 @@ TEMAS.U5_EN = {
 };
 
 TEMAS.U6_EN = {
-    titulo: 'Physical Changes and Chemical Reactions',
+    titulo: 'Change of Matter: Chemical Reactions',
     ramas: [
         { enlace: 'matter undergoes', t: 'Physical and chemical changes', sub: 'how to tell them apart',
           hijos: ['Physical: no new substances appear', 'Chemical: new substances appear', 'Clues: gas, colour, precipitate…'] },
@@ -288,7 +292,7 @@ TEMAS.U9_EN = {
         { enlace: 'appears in', t: 'Forms of energy', sub: 'such as',
           hijos: ['Kinetic and potential', 'Thermal and chemical', 'Electrical and radiant', 'Sound and nuclear'] },
         { enlace: 'has', t: 'Properties', sub: 'it is',
-          hijos: ['Transformed and transferred', 'Conserved', 'Degraded', 'Heat: expansion and changes of state'] },
+          hijos: ['Transformed and transferred', 'Conserved', 'Degraded'] },
         { enlace: 'comes from', t: 'Energy sources', sub: 'can be',
           hijos: ['Renewable', 'Non-renewable', 'Primary and final energy'] },
         { enlace: 'its use has an', t: 'Environmental impact', sub: 'reduced by',
@@ -300,7 +304,7 @@ TEMAS.U9_EN = {
 // Unidad 3 nueva (antigua UD 3 §1-2 + antigua UD 5 §2) y Unidad 4 (antigua UD 3 §3-4).
 // Las claves U3 y U5 (antiguas) se conservan, pero el libro ya no las usa.
 TEMAS.Mezclas = {
-    titulo: 'Mezclas y técnicas de separación',
+    titulo: 'La diversidad de la materia',
     ramas: [
         { enlace: 'puede ser una', t: 'Sustancia pura', sub: 'tipos',
           hijos: ['Elementos', 'Compuestos'] },
@@ -332,7 +336,7 @@ TEMAS.Atomo = {
 };
 
 TEMAS.Mezclas_EN = {
-    titulo: 'Mixtures and Separation Techniques',
+    titulo: 'Diversity of Matter',
     ramas: [
         { enlace: 'can be a', t: 'Pure substance', sub: 'types',
           hijos: ['Elements', 'Compounds'] },

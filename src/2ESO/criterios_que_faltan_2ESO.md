@@ -20,10 +20,10 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 | UD 0. Herramientas matemáticas | 1.1, 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 |
 | UD 1. La materia y su medida | 1.3, 2.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 |
 | UD 2. Los estados de la materia | 1.2, 1.3, 2.1, 2.2, 3.2, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 |
-| UD 3. Mezclas y técnicas de separación | 1.3, 2.1, 2.2, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1 |
+| UD 3. La diversidad de la materia | 1.3, 2.1, 2.2, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1 |
 | UD 4. El átomo y la tabla periódica | 1.3, 2.1, 2.2, 3.3, 4.1, 4.2, 5.1, 5.2, 6.2 |
 | UD 5. Formulación con prefijos | 1.1, 1.2, 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 |
-| UD 6. Cambios y reacciones químicas | 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2 |
+| UD 6. Los cambios de la materia: las reacciones químicas | 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2 |
 | UD 7. El movimiento | 1.3, 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 |
 | UD 8. Las fuerzas | 2.1, 3.2, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2 |
 | UD 9. La energía | 2.1, 2.2, 2.3, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1 |
@@ -200,7 +200,7 @@ Ninguna actividad de este tema cubre el 1.2 ni el 3.2 (revisión de la fase A6):
 
 **Entrega**: Foto o dibujo de las dos macetas y una recomendación para los vecinos.
 
-## UD 3. Mezclas y técnicas de separación
+## UD 3. La diversidad de la materia
 
 **Criterios que faltan**
 
@@ -356,7 +356,7 @@ La única actividad de este tema (4.1) cubre el 4.1 y el 4.2. Quedan sin activid
 
 **Entrega**: El dominó y una hoja con las soluciones.
 
-## UD 6. Cambios y reacciones químicas
+## UD 6. Los cambios de la materia: las reacciones químicas
 
 **Criterios que faltan**
 

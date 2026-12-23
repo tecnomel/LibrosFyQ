@@ -24,9 +24,9 @@ Los nombres de las figuras son los mismos que tenían los PNG (`images/Unit_x/no
 
 | Unidad | Figuras |
 |---|---|
-| Unit 0 Math Tools (`Unit_0_Math_Tools.tex`) | 8 |
+| Unit 0 Math Tools (`Unit_0_Math_Tools.tex`) | 11 (las de calculadoras llevan fotos de `fuentes/fotos/`; autoría y licencias en su `CREDITOS.md`) |
 | Unit 1 Matter and measurement | 32 |
-| Unit 2 States of matter | 26 |
+| Unit 2 States of matter | 29 (`cualitativa_*`: leyes de los gases sin fórmulas; las tres salen de `leyes_cualitativas.js`) |
 | Unit 3 Diversity of matter | 16 |
 | Unit 4 Nomenclature (`Unidad_4_nomenclatura_ES_EN.tex` en ES, `Unit_4_nomenclature_EN_ES.tex` en ENG) | 30 (ver nota) |
 | Unit 5 Change of matter | 17 |

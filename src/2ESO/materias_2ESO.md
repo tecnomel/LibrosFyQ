@@ -177,7 +177,10 @@ Archivos: `Unidad_0_Herramientas_Matematicas.tex`, `Unit_0_Math_Tools.tex`
 | **3. Gráficas** | A.5, A.6 | 3.1, 3.2 |
 | &emsp;3.1. Los ejes de una gráfica | A.5, A.6 | 3.1 |
 | &emsp;3.2. Cómo dibujar una gráfica a partir de una tabla | A.5, A.6 | 3.1, 3.2 |
-| &emsp;3.3. Análisis de gráficas de línea recta | A.5, A.6 | 3.1, 3.2 |
+| **4. Uso de la calculadora científica** | A.5 | 3.2 |
+| &emsp;4.1. Las teclas más importantes | A.5 | 3.2 |
+| &emsp;4.2. Fracciones, paréntesis y potencias | A.5 | 3.2 |
+| &emsp;4.3. Potencias de 10 en la calculadora | A.5 | 3.2 |
 
 **Saberes básicos**
 
@@ -289,7 +292,7 @@ Archivos: `Unidad_2_Estados_Materia.tex`, `Unit_2_State_of_Matter.tex`
 
 **Criterios que faltan**: 1.2, 1.3, 2.1, 2.2, 3.2, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2
 
-### UD 3. Mezclas y técnicas de separación
+### UD 3. La diversidad de la materia
 
 Archivos: `Unidad_3_Mezclas_Separacion.tex`, `Unit_3_Mixtures_Separation.tex`
 
@@ -415,7 +418,7 @@ Archivos: `Unidad_4_nomenclatura_ES_EN.tex` (libro en español), `Unit_4_nomencl
 
 **Criterios que faltan**: 1.1, 1.2, 1.3, 2.1, 2.2, 2.3, 3.1, 3.3, 4.1, 4.2, 5.1, 5.2, 6.1, 6.2
 
-### UD 6. Cambios y reacciones químicas
+### UD 6. Los cambios de la materia: las reacciones químicas
 
 Archivos: `Unidad_6_Reacciones_Quimicas.tex`, `Unit_6_Chemical_Reactions.tex`
 
@@ -551,12 +554,13 @@ Archivos: `Unidad_9_Energia.tex`, `Unit_9_Energy.tex`
 | **2. Formas de energía** | C.1, C.2 | 1.1 |
 | **3. Propiedades de la energía** | C.1, C.2 | 1.1 |
 | &emsp;3.1. Cómo intercambian energía los cuerpos | C.1, C.4 | 1.1 |
-| &emsp;3.2. Efectos del calor sobre la materia | A.5, C.4 | 1.1, 1.2 |
 | **4. Fuentes de energía** | C.3 | 1.1 |
 | &emsp;4.1. La energía eólica en Castilla-La Mancha | C.3 | 1.1, 1.2, 6.2 |
 | **5. El impacto ambiental de la energía** | C.3 | 1.1, 1.3, 6.2 |
 | **6. La energía que usamos** | A.6, C.3 | 1.2, 3.1 |
 | **7. Ahorro energético y desarrollo sostenible** | C.2, C.5 | 1.1, 1.2, 1.3, 6.2 |
+
+El apartado «Efectos del calor sobre la materia» (antiguo 3.2) está comentado en los `.tex` desde el 2026-12-23.
 
 Los apartados 4.2 a 4.4 (magnitudes eléctricas, ley de Ohm y circuitos en serie y en paralelo) se han apartado para 3.º ESO (`src/3ESO/_desde_2ESO/electricidad_*.tex`).
 
