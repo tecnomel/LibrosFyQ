@@ -53,7 +53,7 @@
     <div class="grid" id="grid"></div>
     <div class="legend">
         <div class="lg1"><b>EXP</b> and <b>×10<sup>x</sup></b> are the same key: it means <b>“× 10 to the power of”</b>. Never type “× 1 0” before it!</div>
-        <div class="lg2">The minus sign of the exponent: <b>+/−</b> goes <b>after</b> the number (old models); <b>(−)</b> goes <b>before</b> it (from 1997).</div>
+        <div class="lg2">The minus sign of the exponent: <b>+/−</b> goes <b>after</b> the number (old models); <b>(−)</b> or <b>−</b> goes <b>before</b> it (from 1997).</div>
     </div>
     <div class="note" style="margin-top:8px; text-align:center">Simplified drawings: the position of the keys can change from one model to another.</div>
 </div>
@@ -69,7 +69,7 @@
           scr: '<div class="l1">3.2×10<sup>-3</sup></div><div class="l2">&nbsp;</div>', f: 'Natural Display: it is written as in your book.' },
         { c: 'c5', t: '2015 – 2022', m: 'fx-82EX, fx-85EX, fx-350EX, fx-570EX, fx-991EX', key: '×10ˣ', sign: '(−)', post: false,
           scr: '<div class="l1">3.2×10<sup>-3</sup></div><div class="l2">&nbsp;</div>', f: 'ClassWiz: high-resolution screen, same keys.' },
-        { c: 'c6', t: '2023 – today', m: 'fx-82CW, fx-85CW, fx-350CW, fx-570CW, fx-991CW', key: '×10ˣ', sign: '(−)', post: false,
+        { c: 'c6', t: '2023 – today', m: 'fx-82CW, fx-85CW, fx-350CW, fx-570CW, fx-991CW', key: '×10ˣ', sign: '−', post: false,
           scr: '<div class="l1">3.2×10<sup>-3</sup></div><div class="l2">&nbsp;</div>', f: 'ClassWiz CW: clearer menus, same idea.' },
     ];
     const g = document.getElementById('grid');
@@ -79,7 +79,7 @@
             ['7', '8', '9', 'DEL', 'AC'],
             ['4', '5', '6', '×', '÷'],
             ['1', '2', '3', '+', '−'],
-            ['0', '.', keyLabel, e.sign, '='],
+            e.c === 'c6' ? ['0', '.', keyLabel, 'FMT', 'EXE'] : ['0', '.', keyLabel, e.sign, '='],
         ];
         const keys = rows.flat().map(k => {
             const hl = (k === keyLabel || k === e.sign) ? ' hl' : '';
@@ -87,7 +87,7 @@
             return `<div class="k${hl}${f}">${k}</div>`;
         }).join('');
         const caps = ['3', '.', '2', `<b class="o">${keyLabel}</b>`]
-            .concat(e.post ? ['3', '<b class="b">+/−</b>'] : ['<b class="b">(−)</b>', '3'])
+            .concat(e.post ? ['3', '<b class="b">+/−</b>'] : [`<b class="b">${e.sign}</b>`, '3'])
             .map(c => c.startsWith('<b') ? c.replace('<b class="', '<div class="cap ').replace('</b>', '</div>') : `<div class="cap">${c}</div>`).join('');
         g.insertAdjacentHTML('beforeend', `
             <div class="era">

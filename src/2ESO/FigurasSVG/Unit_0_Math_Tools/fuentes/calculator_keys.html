@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The most useful keys</title>
+<link rel="stylesheet" href="style.css">
+<style>
+    body { width: 1150px; }
+    svg text { font-family: "Segoe UI", Arial, sans-serif; }
+</style>
+<script src="../../comun/pagina.js"></script>
+</head>
+<body>
+<div class="canvas">
+    <h1>The keys you will use most (Casio fx-82ES PLUS)</h1>
+    <svg id="s" width="1086" height="860" viewBox="0 0 1086 860"></svg>
+</div>
+<script>
+    // foto escalada: 960 px -> 432 px, desplazada a x = 327
+    const E = 0.45, X = 327, Y = -4;
+    // lado, y de la etiqueta, tecla [cx, cy, w, h] en px de la foto, altura del hueco entre filas por el que sale la línea (0 = recta), título, explicación
+    const T = [
+        ['L', 320, [153, 750, 116, 96], 0, 'SHIFT', 'uses what is written above a key'],
+        ['L', 440, [165, 1018, 114, 74], 0, 'Fraction', 'type the top, ▼, type the bottom'],
+        ['L', 520, [165, 1130, 114, 74], 0, '(−)', 'sign of a negative number'],
+        ['L', 605, [418, 1240, 114, 74], 1186, '( )', 'brackets'],
+        ['L', 800, [492, 1766, 138, 104], 1836, '×10ˣ', '“times 10 to the power of”'],
+        ['R', 320, [816, 752, 116, 96], 0, 'ON', 'switches the calculator on'],
+        ['R', 400, [554, 1018, 114, 74], 966, 'x■', 'power with any exponent'],
+        ['R', 470, [422, 1018, 114, 74], 1074, 'x²', 'squares a number'],
+        ['R', 540, [678, 1240, 114, 74], 1186, 'S⇔D', 'swaps fraction and decimal'],
+        ['R', 695, [643, 1364, 140, 96], 1433, 'DEL', 'deletes the last thing you typed'],
+        ['R', 620, [797, 1364, 140, 96], 0, 'AC', 'clears everything'],
+        ['R', 800, [642, 1766, 138, 104], 1836, 'Ans', 'the last result'],
+    ];
+    const col = ['#F36619', '#2E86DE', '#27AE60', '#C0392B', '#8E44AD'];
+    let o = `<image href="fotos/casio_fx82es_plus.jpg" x="${X}" y="${Y}" width="432" height="${1919 * E}"/>`;
+    T.forEach(([l, y, [cx, cy, w, h], g, t, d], i) => {
+        const c = col[i % 5], kx = X + cx * E, ky = Y + cy * E, L = l === 'L', x0 = L ? 306 : 780;
+        const borde = L ? X + 8 : X + 424, gy = Y + g * E;
+        const p = `${x0},${y} ${borde},${y} ` + (g ? `${borde + (L ? 14 : -14)},${gy} ${kx},${gy} ${kx},${ky + (g > cy ? 1 : -1) * h * E / 2}` : `${kx + (L ? -1 : 1) * w * E / 2},${ky}`);
+        o += `<polyline points="${p}" fill="none" stroke="#fff" stroke-width="5"/>
+              <polyline points="${p}" fill="none" stroke="${c}" stroke-width="2.5"/>
+              <rect x="${kx - w * E / 2}" y="${ky - h * E / 2}" width="${w * E}" height="${h * E}" rx="8" fill="none" stroke="#fff" stroke-width="5"/>
+              <rect x="${kx - w * E / 2}" y="${ky - h * E / 2}" width="${w * E}" height="${h * E}" rx="8" fill="none" stroke="${c}" stroke-width="3"/>
+              <text x="${L ? 298 : 788}" y="${y}" text-anchor="${L ? 'end' : 'start'}" font-size="22" font-weight="800" fill="${c}">${t}</text>
+              <text x="${L ? 298 : 788}" y="${y + 23}" text-anchor="${L ? 'end' : 'start'}" font-size="17" fill="#23373B">${d}</text>`;
+    });
+    document.getElementById('s').innerHTML = o;
+</script>
+</body>
+</html>

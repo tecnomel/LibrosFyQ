@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>La misma tecla en distintas calculadoras</title>
+<link rel="stylesheet" href="style.css">
+<style>
+    body { width: 1500px; }
+    .row { display: flex; gap: 16px; align-items: flex-end; }
+    .col { flex: 1; text-align: center; }
+    .col svg { display: block; margin: 0 auto 8px; }
+    .name { font-size: 22px; font-weight: 800; color: var(--blue); }
+    .yr { font-size: 18px; color: var(--grey); }
+    .legend { margin-top: 16px; display: flex; gap: 16px; }
+    .legend > div { flex: 1; border-radius: 12px; padding: 8px 12px; font-size: 20px; text-align: center; background: #fff; border: 4px solid; }
+</style>
+<script src="../../comun/pagina.js"></script>
+</head>
+<body>
+<div class="canvas">
+    <h1>Busca tu calculadora: las mismas teclas en modelos distintos</h1>
+    <div class="row" id="row"></div>
+    <div class="legend">
+        <div style="border-color:#F36619"><b>EXP</b> o <b>×10<sup>x</sup></b>: «por 10 elevado a»</div>
+        <div style="border-color:#2E86DE">Signo menos: <b>+/−</b>, <b>(−)</b> o <b>−</b></div>
+        <div style="border-color:#27AE60">Potencia: <b>x<sup>y</sup></b>, <b>^</b> o <b>x<sup>■</sup></b></div>
+    </div>
+</div>
+<script>
+    // foto, ancho y alto de la foto, recorte [x, y, w, h] y teclas [cx, cy, w, h] en píxeles de la foto: exponente, signo, potencia
+    const C = [
+        ['casio_fx82', 960, 1586, [70, 28, 805, 1545], 'fx-82', '1982 – 1996', [463, 1427, 112, 96], [186, 838, 104, 108], [746, 722, 112, 98]],
+        ['casio_fx82ms', 960, 1280, [122, 8, 685, 1245], 'fx-82MS', '1997 – 2003', [466, 1152, 96, 74], [245, 711, 80, 54], [507, 636, 80, 54]],
+        ['casio_fx82es_plus', 960, 1919, [18, 10, 930, 1902], 'fx-82ES PLUS', '2004 – 2014', [492, 1766, 142, 108], [165, 1130, 122, 78], [554, 1018, 122, 78]],
+        ['casio_fx991ex', 960, 1598, [108, 40, 732, 1512], 'fx-991EX', '2015 – 2022', [477, 1412, 120, 94], [220, 899, 104, 72], [529, 813, 104, 72]],
+        ['casio_fx991cw', 960, 1972, [72, 55, 828, 1868], 'fx-991CW', '2023 – hoy', [480, 1788, 124, 124], [783, 1658, 124, 124], [543, 1168, 100, 100]],
+    ];
+    const H = 520, col = ['#F36619', '#2E86DE', '#27AE60'];
+    document.getElementById('row').innerHTML = C.map(([f, W, A, [x, y, w, h], n, a, ...k]) => {
+        const e = h / H;
+        return `<div class="col"><svg width="${w / e}" height="${H}" viewBox="${x} ${y} ${w} ${h}">
+            <image href="fotos/${f}.jpg" width="${W}" height="${A}"/>
+            ${k.map(([cx, cy, kw, kh], i) => `<rect x="${cx - kw / 2}" y="${cy - kh / 2}" width="${kw}" height="${kh}" rx="${14 * e / 3}" fill="none" stroke="#fff" stroke-width="${7 * e}"/>
+            <rect x="${cx - kw / 2}" y="${cy - kh / 2}" width="${kw}" height="${kh}" rx="${14 * e / 3}" fill="none" stroke="${col[i]}" stroke-width="${4.5 * e}"/>`).join('')}
+        </svg><div class="name">${n}</div><div class="yr">${a}</div></div>`;
+    }).join('');
+</script>
+</body>
+</html>
