@@ -1,0 +1,250 @@
+# Sincronización LibrosFyQ → WebFyQ
+
+Todos los cambios de los libros, por curso y unidad, para que el proyecto **WebFyQ** los pase a la web.
+
+- Este proyecto: `…/PyCharm/Latex/LibrosFyQ`. La web: `…/WebStorm/WebFyQ`.
+- Documento gemelo (cambios de la web que hay que pasar a los libros): `WebFyQ/sincronizacion_librosfyq.md`.
+- Último commit de LibrosFyQ recogido aquí: **`5557dcc` (25/12/2026)**.
+
+## Reglas (valen para los dos proyectos)
+
+1. **Preguntar siempre a Cristóbal si se continúa antes de empezar cada curso (tema) y antes de empezar cada unidad.** Decir qué se va a cambiar y esperar la respuesta. No encadenar unidades.
+2. Al empezar una sesión, leer los dos documentos y buscar cambios sin anotar: `git log --oneline 5557dcc..HEAD -- src` (con el último commit recogido) y `git status`.
+3. **Cada cambio de contenido en un libro se anota aquí** en la misma sesión, con código nuevo y estado `pendiente`. Los cambios de la web se anotan en el documento gemelo.
+4. Quien aplica un cambio lo marca en la tabla donde está anotado (`hecho`, fecha y commit) y añade una línea al registro de los dos documentos.
+5. Un cambio que viene del otro proyecto **no se vuelve a anotar** como nuevo: así no da vueltas entre los dos.
+6. Si el libro y la web dicen cosas distintas y no está claro cuál vale, preguntar.
+7. En 2.º y 3.º ESO, cada cambio va en los dos idiomas (español e inglés).
+8. Solo se anota contenido (teoría, ejercicios, soluciones, figuras, orden). Lo que es solo de LaTeX o solo de la interfaz de la web no se pasa.
+9. **Al terminar cada tema (unidad) se hace siempre commit y push**, con las comprobaciones del proyecto pasadas y los dos documentos al día. Un commit por tema.
+
+Estados: `pendiente` · `en curso` · `hecho` · `no procede` (con el motivo).
+
+## Resumen
+
+| Curso | Libro | Web | Qué falta en la web |
+|---|---|---|---|
+| 2.º ESO | UD 0-9, reordenado el 19-20/12/2026 | UD 0-9 como el libro (25/12/2026) | Nada |
+| 3.º ESO | UD 0-10, reordenado el 20/12/2026 | ud1-ud8 y formulación, con el orden **anterior** | Reordenar, crear la UD 0 y la UD 9 y actualizar el resto |
+| 4.º ESO | UD 1-13 | UD 1 y Anexos I y III (25/12/2026) | Crear las UD 2-13 |
+| 1.º Bach FyQ | UD 1-13 | Solo el Anexo III | Crear las 13 unidades |
+| 2.º Bach Química | UD 0-10 | ud0-ud10 | «Recuerda de 1.º Bachillerato» y repasar mapas |
+| 2.º Bach Física | UD 1-8 | ud1-ud8 | Repasar mapas |
+| Formulación | Apuntes | Inorgánica y orgánica | Nada de contenido nuevo |
+
+La comparación se ha hecho por apartados e historial de los dos proyectos, no ejercicio a ejercicio. Antes de cambiar una unidad hay que comparar su `.tex` con la carpeta de la web.
+
+---
+
+## 2.º ESO (`src/2ESO/`)
+
+Principales: `Libro_2_ESO_ESP.tex` y `Libro_2_ESO_ENG.tex`.
+
+### Equivalencia de unidades
+
+| UD del libro | Archivos (ES / EN) | De dónde sale en la web |
+|---|---|---|
+| 0 Herramientas matemáticas | `Unidad_0_Herramientas_Matematicas` / `Unit_0_Math_Tools` | `ud0` |
+| 1 La materia y su medida | `Unidad_1_Materia_Medida` / `Unit_1_Matter_Measurement` | `ud1` |
+| 2 Los estados de la materia | `Unidad_2_Estados_Materia` / `Unit_2_State_of_Matter` | `ud2` |
+| 3 La diversidad de la materia | `Unidad_3_Mezclas_Separacion` / `Unit_3_Mixtures_Separation` | `ud3` (incluye la separación, antes en `ud5`) |
+| 4 El átomo y la tabla periódica | `Unidad_3_Diversidad_Materia` / `Unit_3_Diversity_of_Matter` | `atomo` (antes en `ud3`) |
+| 5 Formulación con prefijos | `Unidad_4_nomenclatura_ES_EN` / `Unit_4_nomenclature_EN_ES` | `ud4` |
+| 6 Los cambios de la materia: las reacciones químicas | `Unidad_6_Reacciones_Quimicas` / `Unit_6_Chemical_Reactions` | `ud6` (incluye los cambios físicos y químicos, antes en `ud5`) |
+| 7 El movimiento | `Unidad_7_Movimiento` / `Unit_7_Motion` | `ud7` |
+| 8 Las fuerzas | `Unidad_8_Fuerzas` / `Unit_8_Forces` | `ud8` |
+| 9 La energía | `Unidad_9_Energia` / `Unit_9_Energy` | `ud9` |
+
+**Ojo:** los archivos de las UD 3, 4 y 5 no llevan el número de su unidad. `Unidad_5_Cambios_Materia` y `Unit_5_Change_of_Matter` ya no se incluyen en el libro.
+
+### Cambios
+
+| Código | Unidad | Cambio | Estado en la web |
+|---|---|---|---|
+| 2E-00 | Curso | Nuevo reparto de las unidades 3-6 (tabla anterior). Preguntar antes cómo hacerlo sin perder el progreso de los alumnos: los ids de las unidades y de los ejercicios se usan en progreso, tareas y corrección | hecho (24/12/2026, `0a740d1`) |
+| 2E-01 | UD 0 | Fuera «Análisis de gráficas de línea recta» (pendiente): pasa a la UD 0 de 3.º. Sus ejercicios de gráficas ya no piden la pendiente | hecho (24/12/2026, `15907d3`) |
+| 2E-02 | UD 0 | Apartado nuevo 4 «Uso de la calculadora científica»: teclas, fracciones y paréntesis, potencias de 10, fotos de calculadoras y 3 ejercicios | hecho (24/12/2026, `15907d3`) |
+| 2E-03 | UD 0 | Despejar: explicación y figura nueva `hidden_numerator` (lo que no tiene raya de fracción está en el numerador) | hecho (24/12/2026, `15907d3`) |
+| 2E-04 | UD 0 | Fórmulas y ejercicios sin F = m·a, escala Kelvin, leyes de los gases ni aceleración; en su lugar, concentración, porcentaje en masa y MRU | hecho (24/12/2026, `15907d3`) |
+| 2E-05 | UD 1 | Apartados nuevos «El método científico» y «Ciencia y pseudociencia», con figura `scientific_method` y ejercicios | hecho (24/12/2026, `ad74488`) |
+| 2E-06 | UD 1 | La tabla de calculadoras y el error típico de EXP pasan a la UD 0; aquí queda una referencia | hecho (24/12/2026, `ad74488`) |
+| 2E-07 | UD 2 | Leyes de los gases solo cualitativas (Boyle-Mariotte, Gay-Lussac y Charles), indicando qué magnitud es constante, con figuras `cualitativa_*`; apartado sobre la presión de un gas | hecho (24/12/2026, `05b391d`) |
+| 2E-08 | UD 2 | Fuera la escala Kelvin, los cálculos con las leyes, sus ejercicios y el anexo de despejar | hecho (24/12/2026, `05b391d`) |
+| 2E-09 | UD 3 | Mezclas, disoluciones y técnicas de separación juntas. En el tronco común, g/L y % en masa con fórmula directa | hecho (24/12/2026, `3591a01`) |
+| 2E-10 | UD 3 | A «Ampliación»: porcentaje en volumen, solubilidad y calcular la cantidad de soluto | hecho (24/12/2026, `3591a01`) |
+| 2E-11 | UD 3 y 6 | Figuras de separación y de cambios físicos y químicos rehechas, con fotos reales (`FigurasSVG/Unit_5_Change_of_Matter/`; autores en `fuentes/fotos/CREDITOS.md`, hay que citarlos) | hecho (24/12/2026: UD 3, `3591a01`; UD 6, `190ec08`) |
+| 2E-12 | UD 4 | Unidad propia para el átomo y la tabla periódica. Apartado nuevo «Los iones», con tabla y 3 ejercicios | hecho (24/12/2026, `49406f7`) |
+| 2E-13 | UD 5 | Apartados nuevos «Metales y no metales» y «Sustancias simples e iones»; regla del orden de lectura; tarjeta hidrógeno → hidruro, oxígeno → óxido; dos tipos de sales binarias | hecho (24/12/2026, `be70ac8`) |
+| 2E-14 | UD 5 | Hidróxidos a «Ampliación» | hecho (24/12/2026, `be70ac8`) |
+| 2E-15 | UD 6 | Empieza con «Cambios físicos y cambios químicos» (antes en la unidad 5) | hecho (24/12/2026, `190ec08`) |
+| 2E-16 | UD 6 | Ajuste solo de ecuaciones sencillas por tanteo; el del aluminio y las cinco más difíciles, a «Ampliación» | hecho (24/12/2026, `190ec08`) |
+| 2E-17 | UD 7 | Fuera las gráficas velocidad-tiempo. Aceleración y MRUA, solo la idea y en «Ampliación», sin ecuaciones de posición | hecho (24/12/2026, `7f2015a`) |
+| 2E-18 | UD 8 | Segunda ley cualitativa, sin cálculos con F = m·a | hecho (24/12/2026, `08159b5`) |
+| 2E-19 | UD 8 | Ley de Hooke con tabla y gráfica (figura `spring_graph`); la constante elástica, a «Ampliación» | hecho (24/12/2026, `08159b5`) |
+| 2E-20 | UD 8 | Apartado nuevo «Los imanes y la brújula» | hecho (24/12/2026, `08159b5`) |
+| 2E-21 | UD 9 | Fuera las magnitudes eléctricas, la ley de Ohm y los circuitos (pasan a la UD 9 de 3.º) | hecho (25/12/2026, `e02dea1`) |
+| 2E-22 | UD 9 | Fuera «Efectos del calor sobre la materia» (calor específico y dilatación), sus ejercicios y su línea del resumen. Comentado en el libro, no borrado | hecho (25/12/2026, `e02dea1`) |
+| 2E-23 | Todas | Vocabulario: en el libro en español las definiciones están en el texto, sin sección; en el inglés queda un glosario inglés-español | hecho (25/12/2026, `e02dea1`, `6f4d286`) |
+| 2E-24 | Todas | Mapa conceptual al inicio de cada unidad (`images/mapas_conceptuales/`). La web ya tiene los suyos: ajustar solo el contenido que ha cambiado | hecho (25/12/2026, `e02dea1`) |
+
+Solo del libro, no se pasa: letra a 12 pt, color de los títulos de las figuras y ajustes de anchura.
+
+---
+
+## 3.º ESO (`src/3ESO/`)
+
+Principales: `Libro_3_ESO_ES.tex` y `Libro_3_ESO_ENG.tex`. Aquí cada archivo sí lleva el número de su unidad.
+
+### Equivalencia de unidades
+
+| UD del libro | Archivos (ES / EN) | De dónde sale en la web (carpeta, número que se ve) |
+|---|---|---|
+| 0 Herramientas matemáticas | `Unidad_0_Herramientas_Matematicas` / `Unit_0_Math_Tools_Libro` | **No existe** |
+| 1 Método científico y medida | `Unidad_1_Metodo_cientifico` / `Unit_1_Scientific_Method_Libro` | `ud1` (1) |
+| 2 Leyes de los gases y disoluciones | `Unidad_2_Sistemas_materiales` / `Unit_2_Material_Systems_Libro` | `ud5` (5) |
+| 3 El átomo y el sistema periódico | `Unidad_3_Tabla_periodica_atomo` / `Unit_3_PT_Atom_Libro` | `ud6` (6) |
+| 4 Formulación inorgánica | `Unidad_4_Formulacion_ES_EN` / `Unit_4_Nomenclature_EN_ES` | `formulacion` (7) |
+| 5 Compuestos, mol y gases ideales | `Unidad_5_Elementos_compuestos` / `Unit_5_*_Libro` | `ud7` (8) |
+| 6 Las reacciones químicas | `Unidad_6_Reacciones_quimicas` / `Unit_6_*_Libro` | `ud8` (9) |
+| 7 Cinemática | `Unidad_7_Cinematica` / `Unit_7_Kinematics_Libro` | `ud2` (2) |
+| 8 Fuerzas y leyes de Newton | `Unidad_8_Dinamica_fuerzas` / `Unit_8_Dynamic_Forces_Libro` | `ud3` (3) |
+| 9 Electricidad y magnetismo | `Unidad_9_Electricidad_Magnetismo` / `Unit_9_Electricity_Magnetism_Libro` | **No existe**; aprovecha la fuerza eléctrica de `ud3` y los circuitos de `ud9` de 2.º |
+| 10 La energía y su uso | `Unidad_10_Energia` / `Unit_10_Energy_Libro` | `ud4` (4) |
+
+**Ojo:** en la web el número que se ve sale de `numero` en `index.jsx`. Se puede cambiar el orden sin renombrar las carpetas ni los ids, como ya se hizo con `formulacion`.
+
+### Cambios
+
+| Código | Unidad | Cambio | Estado en la web |
+|---|---|---|---|
+| 3E-00 | Curso | Orden y números nuevos: UD 1, química (2-6) y física (7-10) | pendiente |
+| 3E-01 | UD 0 | Unidad nueva: potencias, despejar, tablas y gráficas (con la pendiente de la recta) y ecuaciones de segundo grado | pendiente |
+| 3E-02 | UD 1 | Apartado nuevo «La seguridad en el laboratorio y en la red»: normas, pictogramas SGA, etiquetas, seguridad en la red y 3 ejercicios | pendiente |
+| 3E-03 | UD 1 | El despeje de fórmulas se explica en la UD 0, no aquí | pendiente |
+| 3E-04 | UD 2 | «Repaso: leyes de los gases» (Boyle-Mariotte, Gay-Lussac y Charles): enunciado, fórmula, magnitud constante, proporcionalidad y tabla resumen. Sin ejemplos, ejercicios ni ley general | pendiente |
+| 3E-05 | UD 2 | Apartado nuevo «Dilución de una disolución» (C₁·V₁ = C₂·V₂) y 2 ejercicios | pendiente |
+| 3E-06 | UD 2 | Sin las definiciones de materia, átomo, molécula y estado de agregación, ni repaso de las técnicas de separación | pendiente |
+| 3E-07 | UD 3 | Apartado nuevo «La evolución de los modelos atómicos» (Dalton, Thomson, Rutherford y Bohr) y un ejercicio | pendiente |
+| 3E-08 | UD 3 | Apartado nuevo «Electrones de valencia, grupo e iones»: tabla, ejemplo y 2 ejercicios | pendiente |
+| 3E-09 | UD 4 | Unidad rehecha a partir de la de 2.º: estados de oxidación, suma cero, cationes y aniones, peróxidos, hidróxidos, errores frecuentes y repaso final. La web se hizo con `inorganica_apuntes_3_ESO_claude_Libro.tex`, que ya no se incluye | pendiente |
+| 3E-10 | UD 5 | Apartado nuevo «Propiedades y aplicaciones de algunos compuestos», con tabla y 2 ejercicios. Los gases ideales remiten a la UD 2 | pendiente |
+| 3E-11 | UD 6 | Repaso de los cambios físicos y químicos, con un ejercicio | pendiente |
+| 3E-12 | UD 6 | Apartado nuevo «Ley de las proporciones definidas», con ejemplo y 2 ejercicios | pendiente |
+| 3E-13 | UD 6 | Apartado nuevo «Química, medio ambiente y sociedad»: efecto invernadero, lluvia ácida, capa de ozono y 2 ejercicios | pendiente |
+| 3E-14 | UD 7 | La ecuación de la posición del MRUA y sus 7 ejercicios, a «Ampliación» | pendiente |
+| 3E-15 | UD 7 | Signo de la aceleración (figura y ejercicio) y apartado nuevo «Distancia recorrida: el área bajo la gráfica velocidad-tiempo», con 3 ejercicios | pendiente |
+| 3E-16 | UD 8 | Las tres formas de F = m·a; apartados nuevos «La fuerza de rozamiento» (2 ejercicios) y «Las leyes de Newton y la seguridad vial» (3 ejercicios) | pendiente |
+| 3E-17 | UD 8 | La fuerza eléctrica sale de esta unidad y pasa a la UD 9 | pendiente |
+| 3E-18 | UD 9 | Unidad nueva: electrización, fuerza eléctrica cualitativa, magnetismo (Oersted y electroimán), circuitos y ley de Ohm, y obtención de la energía eléctrica. Ley de Coulomb en «Ampliación» | pendiente |
+| 3E-19 | UD 10 | Conservación de la energía cualitativa, con 3 ejercicios. Trabajo, energías con fórmulas, energía mecánica y potencia, a «Ampliación» | pendiente |
+| 3E-20 | UD 10 | Consumo doméstico: E = P·t en kWh y coste, con 3 ejercicios | pendiente |
+| 3E-21 | UD 10 | Impacto ambiental de las fuentes, eólica en Castilla-La Mancha, equilibrio térmico, dilatación, y conductores y aislantes | pendiente |
+| 3E-22 | Casi todas | Sección «Recuerda de 2.º ESO» / «Remember from 2nd ESO» al inicio, en una caja, sin número. La tienen las UD 1-3, 5-8 y 10 | pendiente |
+| 3E-23 | Todas | Vocabulario: definiciones en el texto y, en inglés, glosario inglés-español | pendiente |
+| 3E-24 | Todas | Mapas conceptuales (`Images/mapas_conceptuales/`): ajustar los de la web al contenido nuevo | pendiente |
+
+---
+
+## 4.º ESO (`src/4ESO/`)
+
+Solo en español. En la web está la UD 1; las demás se hacen desde la versión actual del libro. Leer antes `src/4ESO/CLAUDE.md`.
+
+Cambios del libro ya incluidos en los `.tex`: «Recuerda de 3.º ESO» en las UD 1-12 (19/12/2026, en una caja desde el 20/12) y currículo comentado en cada apartado (18/12/2026).
+
+| Código | Unidad nueva en la web | Archivo | Estado en la web |
+|---|---|---|---|
+| 4E-01 | 1 El trabajo científico | `UD1_Trabajo_cientifico.tex` | hecho (25/12/2026, `84337b0`) |
+| 4E-02 | 2 El átomo y la Tabla Periódica | `UD_2_el_atomo_tp.tex` | pendiente |
+| 4E-03 | 3 Enlace químico | `UD3_enlace_quimico.tex` | pendiente |
+| 4E-04 | 4 La química del carbono | `UD4_organica.tex` | pendiente |
+| 4E-05 | 5 La materia y los sistemas materiales | `UD5_Sistema_materiales.tex` | pendiente |
+| 4E-06 | 6 Las reacciones químicas | `UD6_reacciones_quimicas.tex` | pendiente |
+| 4E-07 | 7 Los movimientos rectilíneos | `UD7_movimientos_rectilineos.tex` | pendiente |
+| 4E-08 | 8 Las fuerzas y los cambios de movimiento | `UD8_fuerzas.tex` | pendiente |
+| 4E-09 | 9 El movimiento circular. La gravedad y otras fuerzas | `UD9_movimiento_circular.tex` | pendiente |
+| 4E-10 | 10 Fuerzas en los fluidos | `UD10_fluidos.tex` | pendiente |
+| 4E-11 | 11 Trabajo y energía mecánica | `UD11_energia.tex` | pendiente |
+| 4E-12 | 12 El calor: una forma de transferir energía | `UD12_calor.tex` | pendiente |
+| 4E-13 | 13 Luz y sonido: ondas que transfieren energía | `UD13_luz_sonido.tex` | pendiente |
+
+---
+
+## 1.º Bachillerato, Física y Química (`src/BachFyQ1/`)
+
+Solo en español. En la web no hay unidades: se hacen desde la versión actual del libro. Cada una tiene `FyQ1Bach_UDn_*_Libro.tex` (teoría) y `*_Ejercicios.tex`. Leer antes `progreso_temas.md`.
+
+Cambios del libro ya incluidos en los `.tex`: mapas conceptuales (19/12/2026; la UD 5 no tiene), «Recuerda de la ESO» en una caja (20/12/2026), currículo comentado (18/12/2026) y ajustes de anchura en las UD 1 y 8 (24/12/2026).
+
+| Código | Unidad nueva en la web | Archivos | Estado en la web |
+|---|---|---|---|
+| 1B-01 | 1 Leyes fundamentales de la química | `FyQ1Bach_UD1_Leyes_*` | pendiente |
+| 1B-02 | 2 Disoluciones | `FyQ1Bach_UD2_Disoluciones_*` | pendiente |
+| 1B-03 | 3 Estructura atómica y tabla periódica | `FyQ1Bach_UD3_Estructura_*` | pendiente |
+| 1B-04 | 4 El enlace químico | `FyQ1Bach_UD4_Enlace_*` | pendiente |
+| 1B-05 | 5 Nomenclatura de química inorgánica | `FyQ1Bach_UD5_Nomenclatura_*` | pendiente |
+| 1B-06 | 6 Reacciones químicas | `FyQ1Bach_UD6_Reacciones_*` | pendiente |
+| 1B-07 | 7 La química del carbono | `FyQ1Bach_UD7_Carbono_*` | pendiente |
+| 1B-08 | 8 Principios básicos de cinemática | `FyQ1Bach_UD8_Cinematica_*` | pendiente |
+| 1B-09 | 9 Movimientos rectilíneos, compuestos y circulares | `FyQ1Bach_UD9_Movimientos_*` | pendiente |
+| 1B-10 | 10 Fundamentos de la dinámica | `FyQ1Bach_UD10_Dinamica_*` | pendiente |
+| 1B-11 | 11 Dinámica aplicada | `FyQ1Bach_UD11_DinamicaAplicada_*` | pendiente |
+| 1B-12 | 12 Energía y trabajo | `FyQ1Bach_UD12_Energia_*` | pendiente |
+| 1B-13 | 13 Termodinámica | `FyQ1Bach_UD13_Termodinamica_*` | pendiente |
+
+**Ojo:** en el libro, la UD 6 (Reacciones) va impresa antes que la UD 5 (Nomenclatura).
+
+---
+
+## 2.º Bachillerato, Química (`src/2BachQuimica/`)
+
+| Código | Unidad | Cambio | Estado en la web |
+|---|---|---|---|
+| 2Q-01 | UD 1-10 | Sección «Recuerda de 1.º Bachillerato» al inicio, en una caja (19-20/12/2026) | pendiente |
+| 2Q-02 | UD 0-10 | Mapas conceptuales del libro (19/12/2026): comparar con los de la web | pendiente |
+| 2Q-03 | UD 1-9 | Ejercicios PAU y «Ejercicios que ya puedes hacer» (21/11/2026) | hecho (30/11/2026, `5b0ae0b`) |
+
+## 2.º Bachillerato, Física (`src/2BachFisica/`)
+
+| Código | Unidad | Cambio | Estado en la web |
+|---|---|---|---|
+| 2F-01 | UD 1-8 | Mapas conceptuales del libro (19/12/2026): comparar con los de la web | pendiente |
+| 2F-02 | UD 1-8 | Ejercicios PAU y «Ejercicios que ya puedes hacer» (21/11/2026) | hecho (13/12/2026, `7901976`) |
+
+## Formulación (`src/Formulacion/`)
+
+| Código | Cambio | Estado en la web |
+|---|---|---|
+| FO-01 | Apuntes bilingües nuevos de 3.º (`inorganica_nuevo_3_ESO_ES_EN.tex` y `…_EN_ES.tex`, 21/11/2026): ver si aportan algo al Anexo II de 3.º | pendiente |
+| FO-02 | Ejemplos en hoja de libreta en `inorganica_nuevo.tex` (24/12/2026) | no procede (solo formato) |
+
+## Todos los cursos
+
+| Código | Cambio | Estado en la web |
+|---|---|---|
+| TC-01 | Saberes y criterios de cada apartado en los `.tex` (`[CURRÍCULO …]`) y en `materias_<curso>.md` y `criterios_que_faltan_<curso>.md`. La web tiene currículo de 3.º ESO y de Química: actualizar 3.º con la numeración nueva y ver si se añaden los demás | pendiente |
+
+---
+
+## Registro
+
+Lo más reciente, arriba. Una línea por unidad o cambio: fecha, proyecto, código, qué se hizo y commit.
+
+| Fecha | Proyecto | Código | Qué se hizo | Commit |
+|---|---|---|---|---|
+| 25/12/2026 | WebFyQ | 4E-01 | 4.º ESO, UD 1 «El trabajo científico», nueva: carpeta `fq4eso/ud1`, con el texto y los 51 ejercicios del libro (sin los anexos de actividades de síntesis, prácticas y situaciones de aprendizaje). También el Anexo I, tabla periódica. Anotados W4-01 y W4-02 para el libro | `84337b0` |
+| 25/12/2026 | WebFyQ | W2-11 (resumen) | 2.º ESO, UD 1: línea «Sensibilidad, precisión y exactitud» en el resumen de la web, en inglés y español, como en los libros | `08314b9` |
+| 25/12/2026 | LibrosFyQ | W2-11 (resumen) | 2.º ESO, UD 1 en español: línea «Sensibilidad, precisión y exactitud» en el resumen, como en el libro en inglés | `5557dcc` |
+| 25/12/2026 | LibrosFyQ | W2-11 | 2.º ESO, UD 1 en español: definiciones de sensibilidad, precisión y exactitud al empezar «Los instrumentos de medida», como en el libro en inglés y en la web | `986ba20` |
+| 25/12/2026 | LibrosFyQ | W2-01, W2-02, W2-05 a W2-10 | 2.º ESO, correcciones en los dos libros (ES e EN): textos, figuras `urm_graphs`, `newton_laws` y `deformation`, y mapa conceptual de la UD 8 (también llevaba F = m·a). Los dos libros compilan sin errores. Anotado W2-11 | `f2908fa` |
+| 25/12/2026 | WebFyQ | 2E-21 a 2E-24 | 2.º ESO, UD 9 como el libro: sin efectos del calor, magnitudes eléctricas, ley de Ohm ni circuitos; sus 13 ejercicios, retirados de la unidad pero conservados para lo ya guardado. Las figuras `CalorEspecifico`, `Dilatacion`, `Circuito`, `LeyOhm` y `SerieParalelo` siguen en `ud9/figuras/`, sin usar, para 3.º ESO. Definiciones del vocabulario en el texto (UD 1, 2, 3, 6 y 9); la web conserva su sección de vocabulario bilingüe. Mapa de la UD 9 al día (los demás ya lo estaban). **2.º ESO, terminado en la web** | `e02dea1`, `6f4d286` |
+| 24/12/2026 | WebFyQ | 2E-18, 2E-19 y 2E-20 | 2.º ESO, UD 8 como el libro: segunda ley cualitativa (sin F = m·a), ley de Hooke con la tabla y la gráfica del muelle, sección nueva «Los imanes y la brújula» con cuatro figuras, y la constante elástica en «Ampliación». Los 8 ejercicios de cálculo que ya no están, retirados de la unidad pero conservados para lo ya guardado. Anotados W2-09 y W2-10 para el libro | `08159b5` |
+| 24/12/2026 | WebFyQ | 2E-17 | 2.º ESO, UD 7 como el libro: sin gráficas velocidad-tiempo; aceleración y MRUA, solo la idea, en la sección «Ampliación» con los 2 ejercicios del libro y una animación que compara MRU y MRUA segundo a segundo. Los 5 ejercicios que ya no están (patinete, pelota, velocidad negativa, coche y carrito), retirados de la unidad pero conservados para lo ya guardado. Anotados W2-07 y W2-08 para el libro | `7f2015a` |
+| 24/12/2026 | WebFyQ | 2E-15, 2E-16 y 2E-11 (parte de la UD 6) | 2.º ESO, UD 6 como el libro: ya empezaba con «Cambios físicos y cambios químicos»; ajuste sencillo en el tronco común y sección «Ampliación» con el aluminio y las cinco ecuaciones difíciles; figuras de cambios con ocho fotos y sus autores | `190ec08` |
+| 24/12/2026 | WebFyQ | 2E-13 y 2E-14 | 2.º ESO, UD 5 como el libro: «Metales y no metales», «Sustancias simples e iones», orden de lectura, hidruro / óxido, dos tipos de sales binarias e hidróxidos en «Ampliación». La web añade dos figuras interactivas: la tabla con la escalera y «¿Tipo A o tipo B?» | `be70ac8` |
+| 24/12/2026 | WebFyQ | 2E-12 | 2.º ESO, UD 4 como el libro: apartado «Los iones» con su tabla y 3 ejercicios, y definición de molécula. La web añade una figura interactiva para formar iones | `49406f7` |
+| 24/12/2026 | WebFyQ | 2E-09, 2E-10 y 2E-11 (parte de la UD 3) | 2.º ESO, UD 3 como el libro: dos concentraciones en el tronco común y sección «Ampliación» (% en volumen, solubilidad, cantidad de soluto); figuras de separación rehechas con nueve fotos y sus autores. De 2E-11 falta la UD 6 | `3591a01` |
+| 24/12/2026 | WebFyQ | 2E-07 y 2E-08 | 2.º ESO, UD 2 como el libro: leyes de los gases sin cálculos, con tres animaciones y 3 ejercicios. Los 17 ejercicios de cálculo, retirados de la unidad pero conservados para lo ya guardado. Las figuras de cálculo, la escala Kelvin y el anexo de despejar están en git (`ad74488`), por si sirven para 3E-04 | `05b391d` |
+| 24/12/2026 | WebFyQ | 2E-05 y 2E-06 | 2.º ESO, UD 1 como el libro: método científico, ciencia y pseudociencia (4 ejercicios) y calculadora solo con un enlace a la UD 0. Anotados W2-05 y W2-06 para el libro | `ad74488` |
+| 24/12/2026 | WebFyQ | 2E-01 a 2E-04 | 2.º ESO, UD 0 como el libro: calculadora científica, figura del numerador, fórmulas con concentración, % en masa y MRU, y gráficas sin pendiente. La figura `Pendiente` sigue en `ud0/figuras/Graficas.jsx`, sin usar, para la UD 0 de 3.º ESO. En «2023 – hoy» el signo menos es la tecla `−`, como en el libro | `15907d3` |
+| 24/12/2026 | WebFyQ | 2E-00 | 2.º ESO: unidades 3-6 con el reparto del libro (3 `ud3`, 4 `atomo`, 5 `ud4`, 6 `ud6`; `ud5` desaparece). Solo se ha movido contenido que ya estaba. Equivalencias de ids en `src/util/traslados.js`; el test y las flashcards de la UD 3 empiezan de cero | `0a740d1` |
+| 24/12/2026 | LibrosFyQ | — | Creado este documento con los cambios de los libros del 5/11 al 24/12/2026, y su gemelo en WebFyQ. No se ha cambiado contenido en ningún proyecto | — |
