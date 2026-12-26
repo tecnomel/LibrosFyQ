@@ -27,7 +27,7 @@ Estados: `pendiente` · `en curso` · `hecho` · `no procede` (con el motivo).
 | 2.º ESO | UD 0-9, reordenado el 19-20/12/2026 | UD 0-9 como el libro (25/12/2026) | Nada |
 | 3.º ESO | UD 0-10, reordenado el 20/12/2026 | ud1-ud8 y formulación, con el orden **anterior** | Reordenar, crear la UD 0 y la UD 9 y actualizar el resto |
 | 4.º ESO | UD 1-13 | UD 1-13 y Anexos I y III (26/12/2026) | Nada |
-| 1.º Bach FyQ | UD 1-13 | UD 1-3 y Anexos I y III (26/12/2026) | Crear las UD 4-13 |
+| 1.º Bach FyQ | UD 1-13 | UD 1-4 y Anexos I y III (26/12/2026) | Crear las UD 5-13 |
 | 2.º Bach Química | UD 0-10 | ud0-ud10 | «Recuerda de 1.º Bachillerato» y repasar mapas |
 | 2.º Bach Física | UD 1-8 | ud1-ud8 | Repasar mapas |
 | Formulación | Apuntes | Inorgánica y orgánica | Nada de contenido nuevo |
@@ -180,7 +180,7 @@ Cambios del libro ya incluidos en los `.tex`: mapas conceptuales (19/12/2026; la
 | 1B-01 | 1 Leyes fundamentales de la química | `FyQ1Bach_UD1_Leyes_*` | hecho (26/12/2026, `11f0448`) |
 | 1B-02 | 2 Disoluciones | `FyQ1Bach_UD2_Disoluciones_*` | hecho (26/12/2026, `4c178b0`) |
 | 1B-03 | 3 Estructura atómica y tabla periódica | `FyQ1Bach_UD3_Estructura_*` | hecho (26/12/2026, `c255ead`) |
-| 1B-04 | 4 El enlace químico | `FyQ1Bach_UD4_Enlace_*` | pendiente |
+| 1B-04 | 4 El enlace químico | `FyQ1Bach_UD4_Enlace_*` | hecho (26/12/2026, `7f4d3f8`) |
 | 1B-05 | 5 Nomenclatura de química inorgánica | `FyQ1Bach_UD5_Nomenclatura_*` | pendiente |
 | 1B-06 | 6 Reacciones químicas | `FyQ1Bach_UD6_Reacciones_*` | pendiente |
 | 1B-07 | 7 La química del carbono | `FyQ1Bach_UD7_Carbono_*` | pendiente |
@@ -231,6 +231,7 @@ Lo más reciente, arriba. Una línea por unidad o cambio: fecha, proyecto, códi
 
 | Fecha | Proyecto | Código | Qué se hizo | Commit |
 |---|---|---|---|---|
+| 26/12/2026 | WebFyQ | 1B-04 | 1.º Bachillerato, UD 4 «El enlace químico», nueva: carpeta `fq1bach/ud4`, con el texto y 99 ejercicios del libro. Anotados W1B-32 a W1B-42 para el libro | `7f4d3f8` |
 | 26/12/2026 | WebFyQ | 1B-03 | 1.º Bachillerato, UD 3 «Estructura atómica y tabla periódica», nueva: carpeta `fq1bach/ud3`, con el texto y 109 ejercicios del libro. Anotados W1B-20 a W1B-31 para el libro | `c255ead` |
 | 26/12/2026 | WebFyQ | 1B-02 | 1.º Bachillerato, UD 2 «Disoluciones», nueva: carpeta `fq1bach/ud2`, con el texto y los 107 ejercicios del libro. Anotados W1B-10 a W1B-19 para el libro | `4c178b0` |
 | 26/12/2026 | WebFyQ | 1B-01 | 1.º Bachillerato, UD 1 «Leyes fundamentales de la química», nueva: carpeta `fq1bach/ud1`, con el texto y los 151 ejercicios del libro; y Anexo I (tabla periódica). Anotados W1B-01 a W1B-09 para el libro | `11f0448` |
