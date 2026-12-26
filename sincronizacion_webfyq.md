@@ -164,7 +164,7 @@ Cambios del libro ya incluidos en los `.tex`: «Recuerda de 3.º ESO» en las UD
 | 4E-09 | 9 El movimiento circular. La gravedad y otras fuerzas | `UD9_movimiento_circular.tex` | hecho (26/12/2026, `6eb2181`) |
 | 4E-10 | 10 Fuerzas en los fluidos | `UD10_fluidos.tex` | hecho (26/12/2026, `66884f5`) |
 | 4E-11 | 11 Trabajo y energía mecánica | `UD11_energia.tex` | hecho (26/12/2026, `a968648`) |
-| 4E-12 | 12 El calor: una forma de transferir energía | `UD12_calor.tex` | pendiente |
+| 4E-12 | 12 El calor: una forma de transferir energía | `UD12_calor.tex` | hecho (26/12/2026, `5356569`) |
 | 4E-13 | 13 Luz y sonido: ondas que transfieren energía | `UD13_luz_sonido.tex` | pendiente |
 
 ---
@@ -231,6 +231,7 @@ Lo más reciente, arriba. Una línea por unidad o cambio: fecha, proyecto, códi
 
 | Fecha | Proyecto | Código | Qué se hizo | Commit |
 |---|---|---|---|---|
+| 26/12/2026 | WebFyQ | 4E-12 | 4.º ESO, UD 12 «El calor: una forma de transferir energía», nueva: carpeta `fq4eso/ud12`, con el texto y los 76 ejercicios del libro. Anotados W4-47 y W4-48 para el libro | `5356569` |
 | 26/12/2026 | WebFyQ | 4E-11 | 4.º ESO, UD 11 «Trabajo y energía mecánica», nueva: carpeta `fq4eso/ud11`, con el texto y los 88 ejercicios del libro. Anotados W4-44 a W4-46 para el libro | `a968648` |
 | 26/12/2026 | WebFyQ | 4E-10 | 4.º ESO, UD 10 «Fuerzas en los fluidos», nueva: carpeta `fq4eso/ud10`, con el texto y los 63 ejercicios del libro. Anotados W4-41 a W4-43 para el libro | `66884f5` |
 | 26/12/2026 | WebFyQ | 4E-09 | 4.º ESO, UD 9 «El movimiento circular. La gravedad y otras fuerzas», nueva: carpeta `fq4eso/ud9`, con el texto y los 84 ejercicios del libro. Anotados W4-36 a W4-40 para el libro | `6eb2181` |
