@@ -27,7 +27,7 @@ Estados: `pendiente` · `en curso` · `hecho` · `no procede` (con el motivo).
 | 2.º ESO | UD 0-9, reordenado el 19-20/12/2026 | UD 0-9 como el libro (25/12/2026) | Nada |
 | 3.º ESO | UD 0-10, reordenado el 20/12/2026 | ud1-ud8 y formulación, con el orden **anterior** | Reordenar, crear la UD 0 y la UD 9 y actualizar el resto |
 | 4.º ESO | UD 1-13 | UD 1-13 y Anexos I y III (26/12/2026) | Nada |
-| 1.º Bach FyQ | UD 1-13 | UD 1 y Anexos I y III (26/12/2026) | Crear las UD 2-13 |
+| 1.º Bach FyQ | UD 1-13 | UD 1-2 y Anexos I y III (26/12/2026) | Crear las UD 3-13 |
 | 2.º Bach Química | UD 0-10 | ud0-ud10 | «Recuerda de 1.º Bachillerato» y repasar mapas |
 | 2.º Bach Física | UD 1-8 | ud1-ud8 | Repasar mapas |
 | Formulación | Apuntes | Inorgánica y orgánica | Nada de contenido nuevo |
@@ -178,7 +178,7 @@ Cambios del libro ya incluidos en los `.tex`: mapas conceptuales (19/12/2026; la
 | Código | Unidad nueva en la web | Archivos | Estado en la web |
 |---|---|---|---|
 | 1B-01 | 1 Leyes fundamentales de la química | `FyQ1Bach_UD1_Leyes_*` | hecho (26/12/2026, `11f0448`) |
-| 1B-02 | 2 Disoluciones | `FyQ1Bach_UD2_Disoluciones_*` | pendiente |
+| 1B-02 | 2 Disoluciones | `FyQ1Bach_UD2_Disoluciones_*` | hecho (26/12/2026, `4c178b0`) |
 | 1B-03 | 3 Estructura atómica y tabla periódica | `FyQ1Bach_UD3_Estructura_*` | pendiente |
 | 1B-04 | 4 El enlace químico | `FyQ1Bach_UD4_Enlace_*` | pendiente |
 | 1B-05 | 5 Nomenclatura de química inorgánica | `FyQ1Bach_UD5_Nomenclatura_*` | pendiente |
@@ -231,6 +231,7 @@ Lo más reciente, arriba. Una línea por unidad o cambio: fecha, proyecto, códi
 
 | Fecha | Proyecto | Código | Qué se hizo | Commit |
 |---|---|---|---|---|
+| 26/12/2026 | WebFyQ | 1B-02 | 1.º Bachillerato, UD 2 «Disoluciones», nueva: carpeta `fq1bach/ud2`, con el texto y los 107 ejercicios del libro. Anotados W1B-10 a W1B-19 para el libro | `4c178b0` |
 | 26/12/2026 | WebFyQ | 1B-01 | 1.º Bachillerato, UD 1 «Leyes fundamentales de la química», nueva: carpeta `fq1bach/ud1`, con el texto y los 151 ejercicios del libro; y Anexo I (tabla periódica). Anotados W1B-01 a W1B-09 para el libro | `11f0448` |
 | 26/12/2026 | WebFyQ | 4E-13 | 4.º ESO, UD 13 «Luz y sonido: ondas que transfieren energía», nueva: carpeta `fq4eso/ud13`, con el texto y los 56 ejercicios del libro. Anotados W4-49 y W4-50 para el libro | `de18d23` |
 | 26/12/2026 | WebFyQ | 4E-12 | 4.º ESO, UD 12 «El calor: una forma de transferir energía», nueva: carpeta `fq4eso/ud12`, con el texto y los 76 ejercicios del libro. Anotados W4-47 y W4-48 para el libro | `5356569` |
