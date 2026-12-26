@@ -157,7 +157,7 @@ Cambios del libro ya incluidos en los `.tex`: «Recuerda de 3.º ESO» en las UD
 | 4E-02 | 2 El átomo y la Tabla Periódica | `UD_2_el_atomo_tp.tex` | hecho (26/12/2026, `b2831c3`) |
 | 4E-03 | 3 Enlace químico | `UD3_enlace_quimico.tex` | hecho (26/12/2026, `397a7b7`) |
 | 4E-04 | 4 La química del carbono | `UD4_organica.tex` | hecho (26/12/2026, `243b3af`) |
-| 4E-05 | 5 La materia y los sistemas materiales | `UD5_Sistema_materiales.tex` | pendiente |
+| 4E-05 | 5 La materia y los sistemas materiales | `UD5_Sistema_materiales.tex` | hecho (26/12/2026, `41204ad`) |
 | 4E-06 | 6 Las reacciones químicas | `UD6_reacciones_quimicas.tex` | pendiente |
 | 4E-07 | 7 Los movimientos rectilíneos | `UD7_movimientos_rectilineos.tex` | pendiente |
 | 4E-08 | 8 Las fuerzas y los cambios de movimiento | `UD8_fuerzas.tex` | pendiente |
@@ -231,6 +231,7 @@ Lo más reciente, arriba. Una línea por unidad o cambio: fecha, proyecto, códi
 
 | Fecha | Proyecto | Código | Qué se hizo | Commit |
 |---|---|---|---|---|
+| 26/12/2026 | WebFyQ | 4E-05 | 4.º ESO, UD 5 «La materia y los sistemas materiales», nueva: carpeta `fq4eso/ud5`, con el texto y los 59 ejercicios del libro. Anotados W4-21 a W4-24 para el libro | `41204ad` |
 | 26/12/2026 | WebFyQ | 4E-04 | 4.º ESO, UD 4 «La química del carbono», nueva: carpeta `fq4eso/ud4`, con el texto y los 61 ejercicios del libro. Anotados W4-17 a W4-20 para el libro | `243b3af` |
 | 26/12/2026 | WebFyQ | 4E-03 | 4.º ESO, UD 3 «Enlace químico», nueva: carpeta `fq4eso/ud3`, con el texto y los 82 ejercicios del libro. Anotados W4-11 a W4-16 para el libro | `397a7b7` |
 | 26/12/2026 | WebFyQ | 4E-02 | 4.º ESO, UD 2 «El átomo y la Tabla Periódica», nueva: carpeta `fq4eso/ud2`, con el texto y los 83 ejercicios del libro. Anotados W4-03 a W4-10 para el libro | `b2831c3` |
