@@ -160,7 +160,7 @@ Cambios del libro ya incluidos en los `.tex`: «Recuerda de 3.º ESO» en las UD
 | 4E-05 | 5 La materia y los sistemas materiales | `UD5_Sistema_materiales.tex` | hecho (26/12/2026, `41204ad`) |
 | 4E-06 | 6 Las reacciones químicas | `UD6_reacciones_quimicas.tex` | hecho (26/12/2026, `f082ae9`) |
 | 4E-07 | 7 Los movimientos rectilíneos | `UD7_movimientos_rectilineos.tex` | hecho (26/12/2026, `98b45f8`) |
-| 4E-08 | 8 Las fuerzas y los cambios de movimiento | `UD8_fuerzas.tex` | pendiente |
+| 4E-08 | 8 Las fuerzas y los cambios de movimiento | `UD8_fuerzas.tex` | hecho (26/12/2026, `1703262`) |
 | 4E-09 | 9 El movimiento circular. La gravedad y otras fuerzas | `UD9_movimiento_circular.tex` | pendiente |
 | 4E-10 | 10 Fuerzas en los fluidos | `UD10_fluidos.tex` | pendiente |
 | 4E-11 | 11 Trabajo y energía mecánica | `UD11_energia.tex` | pendiente |
@@ -231,6 +231,7 @@ Lo más reciente, arriba. Una línea por unidad o cambio: fecha, proyecto, códi
 
 | Fecha | Proyecto | Código | Qué se hizo | Commit |
 |---|---|---|---|---|
+| 26/12/2026 | WebFyQ | 4E-08 | 4.º ESO, UD 8 «Las fuerzas y los cambios de movimiento», nueva: carpeta `fq4eso/ud8`, con el texto y los 50 ejercicios del libro. Anotados W4-33 a W4-35 para el libro | `1703262` |
 | 26/12/2026 | WebFyQ | 4E-07 | 4.º ESO, UD 7 «Los movimientos rectilíneos», nueva: carpeta `fq4eso/ud7`, con el texto y los 61 ejercicios del libro. Anotados W4-30 a W4-32 para el libro | `98b45f8` |
 | 26/12/2026 | WebFyQ | 4E-06 | 4.º ESO, UD 6 «Las reacciones químicas», nueva: carpeta `fq4eso/ud6`, con el texto y los 55 ejercicios del libro. Anotados W4-25 a W4-29 para el libro | `f082ae9` |
 | 26/12/2026 | WebFyQ | 4E-05 | 4.º ESO, UD 5 «La materia y los sistemas materiales», nueva: carpeta `fq4eso/ud5`, con el texto y los 59 ejercicios del libro. Anotados W4-21 a W4-24 para el libro | `41204ad` |
