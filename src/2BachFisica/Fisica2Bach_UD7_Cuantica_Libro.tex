@@ -8,16 +8,17 @@
 %   C.4  Naturaleza de la luz: controversias y debates históricos. La luz como onda electromagnética. Espectro
 %        electromagnético. [Apartados: 1]
 %   D.1  Principios fundamentales de la Relatividad especial y sus consecuencias: contracción de la longitud,
-%        dilatación del tiempo, energía y masa relativistas. [Apartados: Para empezar, 8]
+%        dilatación del tiempo, energía y masa relativistas. [Apartados: Para empezar, 8, 8.1, 8.2, 8.3,
+%        9]
 %   D.2  Dualidad onda-corpúsculo y cuantización: hipótesis de De Broglie y efecto fotoeléctrico. Principio de
 %        incertidumbre formulado en base al tiempo y la energía. [Apartados: Para empezar, 2, 3, 4, 5, 6, 6.1,
-%        7, 9, 10, 10.1, 10.2]
+%        6.2, 7, 9, 10, 10.1, 10.2]
 %
 % CRITERIOS DE EVALUACIÓN QUE SE PUEDEN EVALUAR CON ESTE ARCHIVO
 %   1.2  Resolver problemas de manera experimental y analítica, utilizando principios, leyes y teorías de la
-%        física. [Apartados: 3, 4, 5, 6, 6.1, 7, 10, 10.1, 10.2]
+%        física. [Apartados: 3, 4, 5, 6, 6.1, 6.2, 7, 8.1, 8.2, 8.3, 10, 10.1, 10.2]
 %   2.1  Analizar y comprender la evolución de los sistemas naturales, utilizando modelos, leyes y teorías de
-%        la física. [Apartados: 1, 2, 4, 8]
+%        la física. [Apartados: 1, 2, 4, 8, 8.1, 8.2, 8.3]
 %   2.3  Conocer aplicaciones prácticas y productos útiles para la sociedad en el campo tecnológico,
 %        industrial y biosanitario, analizándolos en base a los modelos, las leyes y las teorías de la física.
 %        [Apartados: 1]
@@ -34,7 +35,7 @@
 %   6.1  Identificar los principales avances científicos relacionados con la física que han contribuido a la
 %        formulación de las leyes y teorías aceptadas actualmente en el conjunto de las disciplinas
 %        científicas, como las fases para el entendimiento de las metodologías de la ciencia, su evolución
-%        constante y su universalidad. [Apartados: Para empezar, 2, 3, 4, 5, 6, 6.1, 7, 8]
+%        constante y su universalidad. [Apartados: Para empezar, 2, 3, 4, 5, 6, 6.1, 6.2, 7, 8]
 %
 % Los criterios que faltan en el tema y las actividades para trabajarlos están en criterios_que_faltan_2BachFisica.md.
 % ========================================================================================
@@ -155,7 +156,7 @@ energía infinita. Este fracaso se llamó \azuln{catástrofe ultravioleta} (figu
 
 % >>> ejercicios (pau_clm/referencias.mjs) >>>
 \begin{ejerciciosHasta}
-    \ejgrupo{Ejercicios} \ejref{ej:UD7-05} \ejref{ej:UD7-06}
+    \ejgrupo{Ejercicios} \ejref{ej:UD7-05} \ejref{ej:UD7-06} \ejref{ej:UD7-22}
 \end{ejerciciosHasta}
 % <<< ejercicios <<<
 
@@ -179,6 +180,13 @@ La energía está \textbf{cuantizada}: un oscilador solo puede tener energías \
 tan pequeña, en el mundo cotidiano los saltos son imperceptibles y la energía parece continua. Es habitual expresar estas energías en
 \azuln{electronvoltios}: \(\qty{1}{\electronvolt} = \qty{1.6e-19}{\joule}\), la energía que gana un electrón al acelerarse con una
 diferencia de potencial de \qty{1}{\volt}.
+
+\begin{remark}
+    La fórmula que encontró Planck para la intensidad emitida por unidad de longitud de onda es
+    \[ I(\lambda, T) = \dfrac{2\pi h c^2}{\lambda^5}\,\dfrac{1}{e^{hc/(\lambda k_B T)} - 1} \]
+    donde \(k_B = \qty{1.38e-23}{\joule\per\kelvin}\) es la constante de Boltzmann. No hace falta aprenderla, pero de ella se deducen las leyes de Wien y de
+    Stefan-Boltzmann, y a longitudes de onda largas coincide con la de Rayleigh y Jeans.
+\end{remark}
 
 \begin{exercise}
     Calcula, en julios y en electronvoltios, la energía de un fotón de una emisora de FM de \qty{95}{\mega\hertz}.
@@ -437,9 +445,63 @@ cada electrón llega a un punto concreto de la pantalla, como una partícula; pe
 interferencia, como si cada electrón hubiera pasado por las dos rendijas a la vez. Y si se intenta averiguar por cuál pasa, las franjas
 desaparecen. La mecánica cuántica no dice dónde llegará cada electrón, solo la \textbf{probabilidad} de que llegue a cada punto.
 
+% [CURRÍCULO 6.2] Saberes: D.2 Física cuántica
+%                Criterios: 1.2 Resolver problemas; 6.1 Identificar los avances que llevaron a las teorías actuales
+\subsection{El átomo de Bohr y los espectros}\label{subsec:cua-bohr}
+
+Si se analiza con un prisma la luz que emite un gas a baja presión, no se obtiene un espectro continuo, sino una serie de líneas de colores: es su
+\azuln{espectro de emisión}. Si se hace pasar luz blanca por el gas frío, faltan justo esas mismas líneas: es su \azuln{espectro de absorción}. Cada
+elemento tiene sus propias líneas, como una huella dactilar.
+
+Niels Bohr las explicó en 1913 para el hidrógeno: el electrón solo puede girar en ciertas órbitas, en las que no emite energía, y al saltar de una a otra
+emite o absorbe un fotón. Once años después, De Broglie dio un motivo: si el electrón es una onda, en la órbita tiene que caber un número entero de
+longitudes de onda (figura~\ref{fig:cua-orbita}). Si no, la onda se anularía a sí misma:
+\begin{equation*}
+    2\pi r = n\,\lambda = n\,\dfrac{h}{m v} \qquad\Rightarrow\qquad \boxed{m\,v\,r = n\,\dfrac{h}{2\pi}} \qquad n = 1, 2, 3\ldots
+\end{equation*}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.58\linewidth]{images/UD7/onda_orbita}
+    \caption{El electrón como onda estacionaria en una órbita.}
+    \label{fig:cua-orbita}
+\end{figure}
+
+Igualando la fuerza eléctrica a la centrípeta, \(ke^2/r^2 = mv^2/r\), y combinándola con la condición anterior, se obtienen los radios y las energías
+permitidos del átomo de hidrógeno:
+\begin{centeredequation}
+    \boxed{r_n = a_0\,n^2} \qquad a_0 = \qty{5.29e-11}{\m} \qquad\qquad \boxed{E_n = -\dfrac{\qty{13.6}{\electronvolt}}{n^2}} \label{eq:cua-bohr}
+\end{centeredequation}
+La energía es negativa porque el electrón está ligado. La del nivel \(n = 1\), el \azuln{estado fundamental}, indica que hacen falta \qty{13.6}{\electronvolt}
+para arrancarlo: es la \azuln{energía de ionización}. En un salto entre dos niveles, la energía del fotón es la diferencia (figura~\ref{fig:cua-niveles}):
+\begin{centeredequation}
+    \boxed{h\,\nu = \dfrac{h\,c}{\lambda} = |E_f - E_i|} \label{eq:cua-transicion}
+\end{centeredequation}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.58\linewidth]{images/UD7/niveles_h}
+    \caption{Niveles de energía del hidrógeno y algunas líneas de su espectro de emisión.}
+    \label{fig:cua-niveles}
+\end{figure}
+
+El modelo de Bohr acierta con el hidrógeno, pero falla con los átomos de más electrones. Hoy sabemos que el electrón no describe órbitas: la mecánica
+cuántica habla de orbitales, zonas donde es probable encontrarlo.
+
+\begin{exercise}
+    Calcula la energía, en eV, y la longitud de onda del fotón que emite un átomo de hidrógeno cuando su electrón salta del nivel 3 al 2. ¿De qué color es?
+    \begin{solu}
+        \(E_3 = -\dfrac{13{,}6}{9} = \qty{-1.51}{\electronvolt}\); \(E_2 = -\dfrac{13{,}6}{4} = \qty{-3.40}{\electronvolt}\);
+        \(E_{\text{fotón}} = 3{,}40 - 1{,}51 = \textcolor{red}{\qty{1.89}{\electronvolt}}\).
+
+        \(\lambda = \dfrac{hc}{E} = \dfrac{6{,}63\cdot 10^{-34}\cdot 3\cdot 10^8}{1{,}89\cdot 1{,}6\cdot 10^{-19}} = \textcolor{red}{\qty{658}{\nm}}\): \textcolor{red}{roja}
+        \textcolor{blue}{(es la línea que da su color a muchas nebulosas).}
+    \end{solu}
+\end{exercise}
+
 % >>> ejercicios (pau_clm/referencias.mjs) >>>
 \begin{ejerciciosHasta}
-    \ejgrupo{Ejercicios} \ejref{ej:UD7-04} \ejref{ej:UD7-17} \ejref{ej:UD7-18} \ejref{ej:UD7-19}
+    \ejgrupo{Ejercicios} \ejref{ej:UD7-04} \ejref{ej:UD7-17} \ejref{ej:UD7-18} \ejref{ej:UD7-19} \ejref{ej:UD7-23} \ejref{ej:UD7-24}
     \ejgrupo{PAU} \ejref{pau:2026o-9} \ejref{pau:2026e-9} \ejref{pau:2022o-5} \ejref{pau:2021e-9} \ejref{pau:2020o-9} \ejref{pau:2019o-4} \ejref{pau:2019e-11} \ejref{pau:2017o-11} \ejref{pau:2015e-4} \ejref{pau:2013o-4} \ejref{pau:2013e-5} \ejref{pau:2011o-3} \ejref{pau:2010e-11}
 \end{ejerciciosHasta}
 % <<< ejercicios <<<
@@ -459,6 +521,9 @@ Werner Heisenberg demostró que eso es imposible en el mundo cuántico:
     \end{centeredequation}
     Una relación análoga liga la energía y el tiempo: \(\Delta E\cdot\Delta t \geq h/2\pi\).
 \end{definition}
+
+En algunos textos aparece \(h/4\pi\) en lugar de \(h/2\pi\): es el límite exacto si las incertidumbres se definen como desviaciones típicas. En este libro usamos
+\(h/2\pi\); lo importante es el orden de magnitud.
 
 No es un problema de los aparatos de medida: es una propiedad de la naturaleza. Para observar un electrón hay que iluminarlo, y el fotón
 que rebota le cambia la velocidad; cuanto menor sea su longitud de onda (para precisar la posición), mayor será el golpe. La mecánica
@@ -490,7 +555,7 @@ cuántica, desarrollada por Heisenberg, Schrödinger y Dirac, describe las part�
 
 % [CURRÍCULO 8] Saberes: D.1 Relatividad especial
 %              Criterios: 2.1 Analizar la evolución de los sistemas naturales; 6.1 Identificar los avances que llevaron a las teorías actuales
-\section{Los postulados de la relatividad especial}\label{sec:cua-relatividad}
+\section{La relatividad especial}\label{sec:cua-relatividad}
 
 La otra «nubecilla» era el experimento de Michelson y Morley (1887), que buscaba medir la velocidad de la Tierra respecto del éter, el
 supuesto medio en el que se propagaba la luz. El resultado fue nulo: la luz iba igual de rápido en todas las direcciones. En 1905 Einstein
@@ -501,23 +566,147 @@ resolvió el problema con dos postulados:
     \item \textbf{Constancia de la velocidad de la luz.} La velocidad de la luz en el vacío, \(c\), es la misma para todos los observadores
     inerciales, sea cual sea el movimiento del foco o del observador.
 \end{enumerate}
-De estos postulados se deducen consecuencias asombrosas: el tiempo transcurre más despacio para un reloj en movimiento (dilatación del
-tiempo), las longitudes se contraen en la dirección del movimiento, nada con masa puede alcanzar la velocidad de la luz, y la masa es una
-forma de energía, \(E = mc^2\), que estudiaremos en la próxima unidad.
+De estos postulados se deducen consecuencias asombrosas. Todas dependen del \azuln{factor de Lorentz}, \(\gamma\), que compara la velocidad \(v\) con la de la
+luz:
+\begin{centeredequation}
+    \boxed{\gamma = \dfrac{1}{\sqrt{1 - v^2/c^2}}} \label{eq:cua-gamma}
+\end{centeredequation}
+A las velocidades cotidianas \(\gamma\) es prácticamente 1 y vale la mecánica de Newton. Al acercarse a \(c\) crece sin límite
+(figura~\ref{fig:cua-gamma}).
 
-\paragraph{Espectros atómicos.} Para terminar, una aplicación de la cuantización. Si se analiza con un prisma la luz que emite un gas
-calentado, no se obtiene un espectro continuo, sino una serie de líneas de colores: es su \azuln{espectro de emisión}. Si se hace pasar luz
-blanca por el gas frío, faltan justo esas mismas líneas: es su \azuln{espectro de absorción}. Cada elemento tiene sus propias líneas, como
-una huella dactilar. Bohr las explicó en 1913: los electrones de un átomo solo pueden tener ciertas energías, y al saltar de un nivel a otro
-emiten o absorben un fotón de energía \(h\nu = E_2 - E_1\).
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}
+        \begin{axis}[fisica, width=0.55\linewidth, height=4.8cm, xmin=0, xmax=1.12, ymin=0, ymax=7.6, xlabel={\(v/c\)}, ylabel={\(\gamma\)},
+            xtick={0.2,0.4,0.6,0.8,1}, ytick={1,3,5,7}, samples=200]
+            \addplot[domain=0:0.99, very thick, ocre] {1/sqrt(1-x^2)};
+            \draw[dashed, gray] (axis cs:1,0) -- (axis cs:1,7.4);
+        \end{axis}
+    \end{tikzpicture}
+    \caption{El factor de Lorentz apenas se separa de 1 hasta que la velocidad es una fracción importante de \(c\).}
+    \label{fig:cua-gamma}
+\end{figure}
 
-% [CURRÍCULO 9] Saberes: D.2 Física cuántica
+% [CURRÍCULO 8.1] Saberes: D.1 Relatividad especial
+%                Criterios: 1.2 Resolver problemas; 2.1 Analizar la evolución de los sistemas naturales
+\subsection{Dilatación del tiempo}\label{subsec:cua-tiempo}
+
+Imaginemos un reloj formado por dos espejos entre los que rebota un pulso de luz (figura~\ref{fig:cua-reloj}). Para quien viaja con él, la luz recorre una
+distancia \(2d\) en un tiempo \(\Delta t_0 = 2d/c\). Para quien lo ve pasar con velocidad \(v\), la luz sigue un camino más largo, pero su velocidad es la
+misma; por tanto, tarda más. Aplicando el teorema de Pitágoras:
+\begin{equation*}
+    \left(\dfrac{c\,\Delta t}{2}\right)^2 = d^2 + \left(\dfrac{v\,\Delta t}{2}\right)^2, \quad d = \dfrac{c\,\Delta t_0}{2} \qquad\Rightarrow\qquad \boxed{\Delta t = \gamma\,\Delta t_0}
+\end{equation*}
+\(\Delta t_0\) es el \azuln{tiempo propio}, el que mide un observador para el que los dos sucesos ocurren en el mismo lugar. Cualquier otro mide un tiempo mayor:
+\textbf{un reloj en movimiento atrasa}. No es un defecto del reloj; es el tiempo el que transcurre a otro ritmo. Se ha comprobado con relojes atómicos en
+aviones, y los satélites del GPS tienen que corregirlo.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{images/UD7/reloj_luz}
+    \caption{Reloj de luz visto por alguien que viaja con él (a) y por alguien que lo ve pasar (b).}
+    \label{fig:cua-reloj}
+\end{figure}
+
+\begin{exercise}
+    Ana se va de viaje en una nave a \(0{,}8c\) y su hermano gemelo se queda en la Tierra. Cuando vuelve, el reloj de la nave ha contado 6 años. ¿Cuánto tiempo
+    ha pasado en la Tierra?
+    \begin{solu}
+        \(\gamma = \dfrac{1}{\sqrt{1 - 0{,}8^2}} = 1{,}67\); \(\Delta t = \gamma\,\Delta t_0 = \dfrac{6}{0{,}6} = \textcolor{red}{10\ \text{años}}\): \textcolor{red}{su hermano es ahora 4 años mayor}.
+        \textcolor{blue}{(La situación no es simétrica: Ana ha tenido que frenar y dar la vuelta, y su hermano no ha acelerado).}
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO 8.2] Saberes: D.1 Relatividad especial
+%                Criterios: 1.2 Resolver problemas; 2.1 Analizar la evolución de los sistemas naturales
+\subsection{Contracción de la longitud}\label{subsec:cua-longitud}
+
+La longitud de un objeto en su propio sistema de referencia es su \azuln{longitud propia}, \(L_0\). Quien lo ve moverse con velocidad \(v\) mide una longitud
+menor en la dirección del movimiento (figura~\ref{fig:cua-contraccion}):
+\begin{centeredequation}
+    \boxed{L = \dfrac{L_0}{\gamma} = L_0\,\sqrt{1 - v^2/c^2}} \label{eq:cua-longitud}
+\end{centeredequation}
+Las dimensiones perpendiculares al movimiento no cambian. Las dos consecuencias van unidas: lo que para un observador es un tiempo dilatado, para el otro es una distancia contraída.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.55\linewidth]{images/UD7/contraccion}
+    \caption{Una nave en reposo y la misma nave a \(0{,}8c\): se acorta, pero no se estrecha.}
+    \label{fig:cua-contraccion}
+\end{figure}
+
+\begin{exercise}
+    Una nave mide \qty{90}{\m} en reposo. ¿Cuánto mide para un observador que la ve pasar a \(0{,}8c\)? ¿Y para sus tripulantes?
+    \begin{solu}
+        \(L = L_0\sqrt{1 - v^2/c^2} = 90\cdot 0{,}6 = \textcolor{red}{\qty{54}{\m}}\). \textcolor{red}{Para los tripulantes, \qty{90}{\m}}, \textcolor{blue}{porque la nave está en reposo respecto de ellos.}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Los rayos cósmicos producen muones en la atmósfera, a unos \qty{10}{\km} de altura. Viajan a \(0{,}998c\) y se desintegran, de media, a los
+    \qty{2.2}{\micro\second} de formarse (tiempo propio).
+    \begin{enumerate}[label=\letraminuscula]
+        \item Según la física clásica, ¿qué distancia recorren en ese tiempo? ¿Llegarían al suelo?
+        \item ¿Qué distancia recorren, vistos desde la Tierra, según la relatividad?
+        \item ¿Qué espesor tiene la capa de atmósfera desde el punto de vista del muon?
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\letraminuscula]
+            \item \(d = 0{,}998\cdot 3\cdot 10^8\cdot 2{,}2\cdot 10^{-6} = \textcolor{red}{\qty{659}{\m}}\): \textcolor{red}{casi ninguno llegaría}.
+            \item \(\gamma = \dfrac{1}{\sqrt{1 - 0{,}998^2}} = 15{,}8\); \textcolor{blue}{para nosotros viven \(\Delta t = 15{,}8\cdot 2{,}2 = \qty{34.8}{\micro\second}\) y recorren}
+            \(d = 15{,}8\cdot 659 = \textcolor{red}{\qty{1.04e4}{\m}}\): \textcolor{red}{muchos llegan al suelo}, \textcolor{blue}{y así se observa.}
+            \item \(L = \dfrac{10\,000}{15{,}8} = \textcolor{red}{\qty{632}{\m}}\), \textcolor{blue}{que sí puede recorrer en \qty{2.2}{\micro\second}. Los dos observadores están de acuerdo en
+            que el muon llega.}
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO 8.3] Saberes: D.1 Relatividad especial
+%                Criterios: 1.2 Resolver problemas; 2.1 Analizar la evolución de los sistemas naturales
+\subsection{Masa y energía relativistas}\label{subsec:cua-energia}
+
+A velocidades altas, la cantidad de movimiento crece más deprisa que \(mv\). Si llamamos \(m_0\) a la masa en reposo:
+\begin{centeredequation}
+    \boxed{p = \gamma\,m_0\,v} \label{eq:cua-momento}
+\end{centeredequation}
+A veces se llama \azuln{masa relativista} a \(m = \gamma\,m_0\). Einstein dedujo además que la masa es una forma de energía. Un cuerpo en reposo tiene una energía
+\(E_0\), y si se mueve, su energía total \(E\) incluye también la cinética:
+\begin{centeredequation}
+    E_0 = m_0\,c^2 \qquad\qquad \boxed{E = \gamma\,m_0\,c^2 = E_0 + E_c} \qquad\qquad E_c = (\gamma - 1)\,m_0\,c^2 \label{eq:cua-energia}
+\end{centeredequation}
+La energía y la cantidad de movimiento están relacionadas por \(E^2 = (p\,c)^2 + (m_0c^2)^2\). Para un fotón, \(m_0 = 0\) y queda \(E = pc\), como vimos en el
+efecto Compton.
+
+\begin{remark}
+    \textbf{Nada con masa puede alcanzar la velocidad de la luz}: al acercarse a \(c\), \(\gamma\) tiende a infinito y haría falta una energía infinita. Por eso los
+    grandes aceleradores consumen tanta energía para que las partículas ganen muy poca velocidad. Si \(v\) es mucho menor que \(c\), \((\gamma - 1)\,m_0c^2\)
+    coincide con la expresión de siempre, \(\frac{1}{2}m_0v^2\).
+\end{remark}
+
+La equivalencia entre masa y energía es la clave de la energía nuclear, que estudiaremos en la próxima unidad.
+
+\begin{exercise}
+    Calcula, en MeV, la energía en reposo, la energía total y la energía cinética de un protón que se mueve a \(0{,}6c\) (\(m_p = \qty{1.67e-27}{\kg}\)).
+    \begin{solu}
+        \(E_0 = m_0c^2 = \dfrac{1{,}67\cdot 10^{-27}\cdot (3\cdot 10^8)^2}{1{,}6\cdot 10^{-13}} = \textcolor{red}{\qty{939}{\mega\electronvolt}}\); \(\gamma = \dfrac{1}{\sqrt{1 - 0{,}36}} = 1{,}25\).
+
+        \(E = \gamma E_0 = \textcolor{red}{\qty{1174}{\mega\electronvolt}}\); \(E_c = E - E_0 = \textcolor{red}{\qty{235}{\mega\electronvolt}}\).
+    \end{solu}
+\end{exercise}
+
+% >>> ejercicios (pau_clm/referencias.mjs) >>>
+\begin{ejerciciosHasta}
+    \ejgrupo{Ejercicios} \ejref{ej:UD7-25} \ejref{ej:UD7-26} \ejref{ej:UD7-27} \ejref{ej:UD7-28} \ejref{ej:UD7-29}
+\end{ejerciciosHasta}
+% <<< ejercicios <<<
+
+% [CURRÍCULO 9] Saberes: D.1 Relatividad especial; D.2 Física cuántica
 %              Criterios: 3.2 Usar unidades y gráficas con rigor
 \section{Resumen de fórmulas}\label{sec:cua-resumen}
 
 \begin{table}[H]
     \centering
-    \caption{Fórmulas principales de la física cuántica}
+    \caption{Fórmulas principales de la física cuántica y la relatividad}
     \vspace{-5pt}
     \begin{tabular}{@{}lL{10cm}@{}}
         \toprule
@@ -530,7 +719,11 @@ emiten o absorben un fotón de energía \(h\nu = E_2 - E_1\).
         Efecto fotoeléctrico & \(h\nu = W_0 + E_{c,\text{máx}}\), \quad \(W_0 = h\nu_0\), \quad \(eV_0 = E_{c,\text{máx}}\) \\[3pt]
         Efecto Compton & \(\lambda' - \lambda = \lambda_C(1 - \cos\theta)\), \quad \(\lambda_C = \qty{2.43e-12}{\m}\) \\[3pt]
         De Broglie & \(\lambda = h/(mv)\); \quad partícula acelerada: \(\lambda = h/\sqrt{2mqV}\) \\[3pt]
-        Heisenberg & \(\Delta x\cdot\Delta p \geq h/2\pi\), \quad \(\Delta E\cdot\Delta t \geq h/2\pi\) \\
+        Heisenberg & \(\Delta x\cdot\Delta p \geq h/2\pi\), \quad \(\Delta E\cdot\Delta t \geq h/2\pi\) \\[3pt]
+        Átomo de Bohr & \(r_n = a_0\,n^2\), \quad \(E_n = -\qty{13.6}{\electronvolt}/n^2\), \quad \(h\nu = |E_f - E_i|\) \\[3pt]
+        Factor de Lorentz & \(\gamma = 1/\sqrt{1 - v^2/c^2}\) \\[3pt]
+        Tiempo y longitud & \(\Delta t = \gamma\,\Delta t_0\), \quad \(L = L_0/\gamma\) \\[3pt]
+        Dinámica relativista & \(p = \gamma m_0 v\), \quad \(E = \gamma m_0c^2 = m_0c^2 + E_c\), \quad \(E^2 = (pc)^2 + (m_0c^2)^2\) \\
         \bottomrule
     \end{tabular}
     \label{tab:cua-resumen}

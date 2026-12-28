@@ -16,7 +16,7 @@ Currículo de Castilla-La Mancha (DOCM n.º 134, 14 de julio de 2022).
 | | En el libro | Solo en parte | No aparecen |
 |---|---|---|---|
 | **Criterios** (15) | 11: 1.1, 1.2, 2.1, 2.2, 2.3, 3.2, 3.3, 5.1, 5.2, 6.1, 6.2 | — | 4: 3.1, 4.1, 4.2, 5.3 |
-| **Saberes** (20) | 18: A.1, A.2, A.3, A.4, A.5, B.1, B.2, B.3, B.4, B.5, B.6, C.1, C.2, C.3, C.4, C.5, D.2, D.4 | 1: D.1 | 1: D.3 |
+| **Saberes** (20) | 19: A.1, A.2, A.3, A.4, A.5, B.1, B.2, B.3, B.4, B.5, B.6, C.1, C.2, C.3, C.4, C.5, D.1, D.2, D.4 | 0 | 1: D.3 |
 
 ## 2. Saberes básicos de 2.º de Bachillerato
 
@@ -501,9 +501,13 @@ Archivos: `Fisica2Bach_UD7_Cuantica_Libro.tex`, `Fisica2Bach_UD7_Cuantica_Ejerci
 | **5. El efecto Compton** | D.2 | 1.2, 6.1 |
 | **6. Dualidad onda-corpúsculo. Hipótesis de De Broglie** | D.2 | 1.2, 6.1 |
 | &emsp;6.1. La doble rendija | D.2 | 1.2, 6.1 |
+| &emsp;6.2. El átomo de Bohr y los espectros | D.2 | 1.2, 6.1 |
 | **7. El principio de incertidumbre** | D.2 | 1.2, 6.1 |
-| **8. Los postulados de la relatividad especial** | D.1 | 2.1, 6.1 |
-| **9. Resumen de fórmulas** | D.2 | 3.2 |
+| **8. La relatividad especial** | D.1 | 2.1, 6.1 |
+| &emsp;8.1. Dilatación del tiempo | D.1 | 1.2, 2.1 |
+| &emsp;8.2. Contracción de la longitud | D.1 | 1.2, 2.1 |
+| &emsp;8.3. Masa y energía relativistas | D.1 | 1.2, 2.1 |
+| **9. Resumen de fórmulas** | D.1, D.2 | 3.2 |
 | **10. Prácticas** | D.2 | 1.2, 5.1, 5.2 |
 | &emsp;10.1. Práctica 1: medida de la constante de Planck con LED | D.2 | 1.2, 5.1, 5.2 |
 | &emsp;10.2. Práctica 2: difracción de un láser en una red | D.2 | 1.2, 5.1, 5.2 |
@@ -512,6 +516,7 @@ Archivos: `Fisica2Bach_UD7_Cuantica_Libro.tex`, `Fisica2Bach_UD7_Cuantica_Ejerci
 | &emsp;11.2. Cuerpo negro y fotones | D.2 | 1.2, 3.3 |
 | &emsp;11.3. Efecto fotoeléctrico | D.2 | 1.2, 3.3 |
 | &emsp;11.4. Compton, De Broglie y Heisenberg | D.2 | 1.2, 3.3 |
+| &emsp;11.5. Átomo de Bohr y relatividad | D.1, D.2 | 1.2, 3.3 |
 | **12. Ejercicios PAU CLM** | D.2 | 1.2, 2.2, 3.3 |
 
 **Saberes básicos**
@@ -633,7 +638,6 @@ Archivos: `Fisica2Bach_UD8_Nuclear_Libro.tex`, `Fisica2Bach_UD8_Nuclear_Ejercici
 
 ## 8. Saberes que el libro no trabaja o trabaja solo en parte
 
-- **D.1 (en parte)**: Se enuncian los postulados y las consecuencias de la relatividad, y se usa la equivalencia entre masa y energía. Faltan los cálculos de dilatación del tiempo y contracción de la longitud.
 - **D.3**: No hay ningún apartado sobre el modelo estándar, las partículas fundamentales, los bosones ni los aceleradores.
 
 ## 9. Contenidos del libro que no están en el currículo del curso

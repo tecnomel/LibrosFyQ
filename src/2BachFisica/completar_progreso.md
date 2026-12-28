@@ -13,7 +13,7 @@ un PDF de relatividad y capturas en `images/`). Se va **tema por tema, pidiendo 
 | 4 | Interacción gravitatoria | `UD1_Interaccion_gravitatoria.tex` | **Hecha** (28/12/2026) |
 | 5 | Campo eléctrico | `UD2_Campo_electrico.tex` | **Hecha** (28/12/2026) |
 | 6 | Campo magnético e inducción | `UD3_Campo_Magnetico*.tex`, `UD4_Induccion_magnetica.tex` | **Hecha** (28/12/2026) |
-| 7 | Física cuántica (y relatividad) | `UD7_Fisica_Cuantica*.tex`, `UD9_Fisica_Relativista.pdf` | Pendiente |
+| 7 | Física cuántica (y relatividad) | `UD7_Fisica_Cuantica*.tex`, `UD9_Fisica_Relativista.pdf` | **Hecha** (28/12/2026) |
 | 8 | Física nuclear | `UD8_Fisica_nuclear*.tex` | Pendiente |
 
 Vacíos (0 bytes): `UD10_Fisica_cuantica.tex`, `UD10_Fisica_cuantica_EvAU.tex` y `UD9_Fisica_Relativista_EvAU.tex`. Las secciones de
@@ -76,12 +76,15 @@ Castilla-La Mancha de las fuentes no se añaden: el libro ya tiene los de 2010-2
 - 5 actividades resueltas nuevas (23 en total) y 12 ejercicios nuevos (`ej:UD6-35` a `ej:UD6-46`; 46 en total).
 - 6 figuras nuevas: `producto_vectorial`, `ciclotron`, `espectrometro`, `selector`, `toroide` e `hilos_cuadrado`.
 
-### UD 7. Física cuántica (y relatividad)
-- **Relatividad especial** (currículo D.1): el libro solo tiene los postulados. Faltan el factor γ, la dilatación del tiempo, la
-  contracción de la longitud, el momento lineal, la energía relativista y la relación entre energía y momento, con sus ejercicios.
-- **Átomo de Bohr**: postulados, radio y energía de las órbitas, y transiciones (hoy, un párrafo).
-- Ojo con dos ejemplos del PDF, que tienen errores: el de los muones (con v = 0,99997c, γ ≈ 129 y t ≈ 260 μs, no 76 μs) y el 7.5
-  (el momento del enunciado no coincide con el que se usa en el cálculo).
+### UD 7. Física cuántica (y relatividad) — hecha
+- Teoría: apartado nuevo 6.2 (átomo de Bohr y espectros). El apartado 8 pasa a llamarse «La relatividad especial» y tiene tres subapartados nuevos: dilatación del
+  tiempo, contracción de la longitud, y masa y energía. El saber D.1 del currículo queda completo.
+- También la fórmula de Planck y una nota sobre el principio de incertidumbre: la fuente usa h/4π y el libro, h/2π; se deja h/2π.
+- 5 actividades resueltas nuevas (18 en total) y 8 ejercicios nuevos (`ej:UD7-22` a `ej:UD7-29`; 29 en total).
+- 4 figuras nuevas: `onda_orbita`, `niveles_h`, `reloj_luz` y `contraccion`.
+- Errores de las fuentes que no se han copiado: el ejemplo de los muones (con v = 0,99997c, γ ≈ 129 y t ≈ 260 μs, no 76 μs), el 7.5 del PDF de relatividad (el momento
+  del enunciado no es el del cálculo) y la fórmula de Planck, que lleva σ donde va la constante de Boltzmann.
+- El mapa conceptual no recoge los apartados nuevos.
 
 ### UD 8. Física nuclear
 - La teoría de la fuente ya está en el libro. Ejercicio nuevo posible: litio-7 + hidrógeno, con la energía por mol y la masa de carbón equivalente.

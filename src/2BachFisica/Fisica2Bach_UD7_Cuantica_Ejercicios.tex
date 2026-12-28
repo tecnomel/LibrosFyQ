@@ -5,19 +5,21 @@
 % La numeración de los apartados sigue la del capítulo: continúa la del archivo de teoría.
 %
 % SABERES BÁSICOS QUE SE VEN EN ESTE ARCHIVO
+%   D.1  Principios fundamentales de la Relatividad especial y sus consecuencias: contracción de la longitud,
+%        dilatación del tiempo, energía y masa relativistas. [Apartados: 11.5]
 %   D.2  Dualidad onda-corpúsculo y cuantización: hipótesis de De Broglie y efecto fotoeléctrico. Principio de
-%        incertidumbre formulado en base al tiempo y la energía. [Apartados: 11, 11.1, 11.2, 11.3, 11.4, 12]
+%        incertidumbre formulado en base al tiempo y la energía. [Apartados: 11, 11.1, 11.2, 11.3, 11.4, 11.5, 12]
 %
 % CRITERIOS DE EVALUACIÓN QUE SE PUEDEN EVALUAR CON ESTE ARCHIVO
 %   1.2  Resolver problemas de manera experimental y analítica, utilizando principios, leyes y teorías de la
-%        física. [Apartados: 11, 11.2, 11.3, 11.4, 12]
+%        física. [Apartados: 11, 11.2, 11.3, 11.4, 11.5, 12]
 %   2.1  Analizar y comprender la evolución de los sistemas naturales, utilizando modelos, leyes y teorías de
 %        la física. [Apartados: 11, 11.1]
 %   2.2  Inferir soluciones a problemas generales a partir del análisis de situaciones particulares y las
 %        variables de que dependen. [Apartados: 12]
 %   3.3  Expresar de forma adecuada los resultados, argumentando las soluciones obtenidas, en la resolución de
 %        los ejercicios y problemas que se plantean, bien sea a través de situaciones reales o ideales.
-%        [Apartados: 11, 11.1, 11.2, 11.3, 11.4, 12]
+%        [Apartados: 11, 11.1, 11.2, 11.3, 11.4, 11.5, 12]
 %
 % Los criterios que faltan en el tema y las actividades para trabajarlos están en criterios_que_faltan_2BachFisica.md.
 % ========================================================================================
@@ -107,6 +109,18 @@ Salvo que se indique otra cosa, usa \(h = \qty{6.63e-34}{\joule\second}\), \(c =
     ¿Qué energía, en eV, tienen los fotones de una onda de radio de \qty{6e5}{\hertz}?
     \begin{solu}
         \(E = \dfrac{h\nu}{e} = \dfrac{6{,}63\cdot 10^{-34}\cdot 6\cdot 10^5}{1{,}6\cdot 10^{-19}} = \textcolor{red}{\qty{2.5e-9}{\electronvolt}}\).
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    \ejlabel{ej:UD7-22}
+    La superficie del Sol está a \qty{5800}{\kelvin}. Suponiendo que emite como un cuerpo negro, calcula la potencia que llega a cada metro cuadrado en la
+    parte alta de la atmósfera terrestre (la \emph{constante solar}). Radio del Sol: \qty{6.96e8}{\m}; distancia Tierra-Sol: \qty{1.5e11}{\m}.
+    \begin{solu}
+        En la superficie: \(I_S = \sigma T^4 = 5{,}67\cdot 10^{-8}\cdot 5800^4 = \qty{6.42e7}{\watt\per\m\squared}\).
+
+        \textcolor{blue}{La misma potencia total se reparte en la Tierra sobre una esfera de radio \(D\): \(I_S\cdot 4\pi R^2 = I\cdot 4\pi D^2\).}
+        \[ I = I_S\left(\dfrac{R}{D}\right)^2 = 6{,}42\cdot 10^7\left(\dfrac{6{,}96\cdot 10^8}{1{,}5\cdot 10^{11}}\right)^2 = \textcolor{red}{\qty{1.38e3}{\watt\per\m\squared}} \]
     \end{solu}
 \end{exercise}
 
@@ -247,6 +261,105 @@ Salvo que se indique otra cosa, usa \(h = \qty{6.63e-34}{\joule\second}\), \(c =
     \begin{solu}
         \(\Delta v = \dfrac{h}{2\pi m\,\Delta x} = \dfrac{6{,}63\cdot 10^{-34}}{2\pi\cdot 2\cdot 10^{-6}\cdot 10^{-7}} = \textcolor{red}{\qty{5.3e-22}{\m\per\second}}\):
         \textcolor{blue}{despreciable frente a su velocidad.}
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO 11.5] Saberes: D.1 Relatividad especial; D.2 Física cuántica
+%                 Criterios: 1.2 Resolver problemas; 3.3 Expresar y argumentar los resultados
+\subsection{Átomo de Bohr y relatividad}
+
+\begin{exercise}
+    \ejlabel{ej:UD7-23}
+    El estado fundamental del átomo de hidrógeno tiene una energía de \qty{-13.6}{\electronvolt}.
+    \begin{enumerate}[label=\letraminuscula]
+        \item ¿Qué longitud de onda máxima debe tener un fotón para ionizar el átomo? ¿A qué zona del espectro pertenece?
+        \item ¿Qué longitud de onda tiene el fotón emitido en el salto del nivel 4 al 2? ¿Es visible?
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\letraminuscula]
+            \item \(\lambda = \dfrac{hc}{E} = \dfrac{6{,}63\cdot 10^{-34}\cdot 3\cdot 10^8}{13{,}6\cdot 1{,}6\cdot 10^{-19}} = \textcolor{red}{\qty{91.4}{\nm}}\): \textcolor{red}{ultravioleta}.
+            \item \(E = 13{,}6\left(\dfrac{1}{2^2} - \dfrac{1}{4^2}\right) = \qty{2.55}{\electronvolt}\); \(\lambda = \textcolor{red}{\qty{488}{\nm}}\): \textcolor{red}{sí, azul verdosa}.
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    \ejlabel{ej:UD7-24}
+    Calcula, para el nivel \(n = 2\) del átomo de Bohr, el radio de la órbita, la velocidad del electrón y su longitud de onda. Comprueba que en la órbita caben
+    exactamente dos longitudes de onda (\(a_0 = \qty{5.29e-11}{\m}\)).
+    \begin{solu}
+        \(r = a_0\,n^2 = \textcolor{red}{\qty{2.12e-10}{\m}}\); \(v = \dfrac{n h}{2\pi m r} = \dfrac{2\cdot 6{,}63\cdot 10^{-34}}{2\pi\cdot 9{,}11\cdot 10^{-31}\cdot 2{,}12\cdot 10^{-10}} = \textcolor{red}{\qty{1.09e6}{\m\per\second}}\).
+
+        \(\lambda = \dfrac{h}{mv} = \textcolor{red}{\qty{6.65e-10}{\m}}\); \(\dfrac{2\pi r}{\lambda} = \dfrac{1{,}33\cdot 10^{-9}}{6{,}65\cdot 10^{-10}} = \textcolor{red}{2}\).
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    \ejlabel{ej:UD7-25}
+    Una nave viaja a \(0{,}6c\) hacia una estrella que está a 12 años luz de la Tierra.
+    \begin{enumerate}[label=\letraminuscula]
+        \item ¿Cuánto dura el viaje para los observadores de la Tierra? ¿Y para los tripulantes?
+        \item ¿Qué distancia hay entre la Tierra y la estrella para los tripulantes? Comprueba que el resultado es coherente con el tiempo que miden.
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\letraminuscula]
+            \item Tierra: \(\Delta t = \dfrac{12}{0{,}6} = \textcolor{red}{20\ \text{años}}\). \(\gamma = 1{,}25\); nave (tiempo propio): \(\Delta t_0 = \dfrac{20}{1{,}25} = \textcolor{red}{16\ \text{años}}\).
+            \item \(L = \dfrac{12}{1{,}25} = \textcolor{red}{9{,}6\ \text{años luz}}\); \(\dfrac{9{,}6}{0{,}6} = 16\ \text{años}\), \textcolor{blue}{igual que antes.}
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    \ejlabel{ej:UD7-26}
+    Contesta a estas dos cuestiones sobre los efectos relativistas:
+    \begin{enumerate}[label=\letraminuscula]
+        \item ¿A qué velocidad debe moverse una regla para que su longitud se reduzca a la mitad?
+        \item ¿A qué velocidad se dilata el tiempo un \qty{1}{\percent}?
+    \end{enumerate}
+    \begin{solu}
+        \textcolor{blue}{Despejando de \(\gamma\): \(v = c\,\sqrt{1 - 1/\gamma^2}\).}
+        \begin{enumerate}[label=\letraminuscula]
+            \item \(\gamma = 2 \Rightarrow v = c\,\sqrt{0{,}75} = \textcolor{red}{0{,}866c = \qty{2.60e8}{\m\per\second}}\).
+            \item \(\gamma = 1{,}01 \Rightarrow v = \textcolor{red}{0{,}140c = \qty{4.2e7}{\m\per\second}}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    \ejlabel{ej:UD7-27}
+    Un electrón se mueve a \(0{,}9c\). Calcula su energía en reposo, su energía cinética y su cantidad de movimiento. ¿Qué error se comete si se calcula la energía
+    cinética con la expresión clásica?
+    \begin{solu}
+        \(E_0 = m_0c^2 = \textcolor{red}{\qty{8.20e-14}{\joule} = \qty{0.512}{\mega\electronvolt}}\); \(\gamma = \dfrac{1}{\sqrt{1 - 0{,}81}} = 2{,}29\).
+
+        \(E_c = (\gamma - 1)\,E_0 = \textcolor{red}{\qty{1.06e-13}{\joule} = \qty{0.66}{\mega\electronvolt}}\); \(p = \gamma m_0 v = \textcolor{red}{\qty{5.64e-22}{\kg\m\per\second}}\).
+
+        Clásica: \(\tfrac{1}{2}m_0v^2 = \qty{3.32e-14}{\joule}\), \textcolor{red}{menos de la tercera parte del valor correcto}.
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    \ejlabel{ej:UD7-28}
+    Una partícula tiene una energía total de \qty{5e-13}{\joule} y una cantidad de movimiento de \qty{1.2e-21}{\kg\m\per\second}. Calcula su masa en reposo y su
+    velocidad.
+    \begin{solu}
+        \textcolor{blue}{\(pc = \qty{3.6e-13}{\joule}\). De \(E^2 = (pc)^2 + (m_0c^2)^2\):}
+        \(m_0c^2 = \sqrt{5^2 - 3{,}6^2}\cdot 10^{-13} = \qty{3.47e-13}{\joule} \Rightarrow m_0 = \textcolor{red}{\qty{3.86e-30}{\kg}}\).
+
+        \textcolor{blue}{Dividiendo \(p = \gamma m_0v\) entre \(E = \gamma m_0c^2\):} \(v = \dfrac{p\,c^2}{E} = \dfrac{3{,}6}{5}\,c = \textcolor{red}{0{,}72c}\).
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    \ejlabel{ej:UD7-29}
+    Un electrón y un positrón (su antipartícula, de la misma masa) prácticamente en reposo se aniquilan y producen dos fotones iguales. Calcula la energía, en MeV,
+    y la longitud de onda de cada uno. ¿Por qué no puede producirse un solo fotón?
+    \begin{solu}
+        \textcolor{blue}{La energía en reposo de las dos partículas se reparte entre los dos fotones:} \(E = m_ec^2 = \textcolor{red}{\qty{0.512}{\mega\electronvolt}}\);
+        \(\lambda = \dfrac{hc}{m_ec^2} = \dfrac{h}{m_ec} = \textcolor{red}{\qty{2.43e-12}{\m}}\).
+
+        \textcolor{red}{No se conservaría la cantidad de movimiento}: \textcolor{blue}{al principio es nula, y un fotón siempre la tiene. Dos fotones salen en sentidos opuestos. En esto
+        se basan las imágenes PET de los hospitales.}
     \end{solu}
 \end{exercise}
 
