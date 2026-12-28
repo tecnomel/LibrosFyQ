@@ -11,7 +11,7 @@ un PDF de relatividad y capturas en `images/`). Se va **tema por tema, pidiendo 
 | 2 | Movimiento ondulatorio | `UD5_Movimiento_ondulatorio_…tex` y `…_EvAU.tex` | **Hecha** (28/12/2026) |
 | 3 | Óptica geométrica | `UD6_Optica_Geometrica.tex` y `…_EvAU.tex` | **Hecha** (28/12/2026) |
 | 4 | Interacción gravitatoria | `UD1_Interaccion_gravitatoria.tex` | **Hecha** (28/12/2026) |
-| 5 | Campo eléctrico | `UD2_Campo_electrico.tex` | Pendiente |
+| 5 | Campo eléctrico | `UD2_Campo_electrico.tex` | **Hecha** (28/12/2026) |
 | 6 | Campo magnético e inducción | `UD3_Campo_Magnetico*.tex`, `UD4_Induccion_magnetica.tex` | Pendiente |
 | 7 | Física cuántica (y relatividad) | `UD7_Fisica_Cuantica*.tex`, `UD9_Fisica_Relativista.pdf` | Pendiente |
 | 8 | Física nuclear | `UD8_Fisica_nuclear*.tex` | Pendiente |
@@ -63,10 +63,12 @@ Castilla-La Mancha de las fuentes no se añaden: el libro ya tiene los de 2010-2
 - 3 figuras nuevas: `gauss`, `estrellas` y `dos_masas`.
 - El mapa conceptual de la unidad no se ha tocado: no recoge los dos apartados nuevos.
 
-### UD 5. Campo eléctrico
-- Potencial dentro y fuera de una esfera con carga uniforme (el libro solo da el campo).
-- Ejercicios: hexágono de cargas, dos esferas colgadas de hilos, equilibrio entre la fuerza gravitatoria y la eléctrica, y cálculo de una
-  carga a partir de una componente del campo (comprobar cuáles ya están).
+### UD 5. Campo eléctrico — hecha
+- Teoría: permitividad relativa, el electronvoltio y el potencial dentro y fuera de una esfera (maciza y conductora), con sus gráficas.
+- 1 actividad resuelta nueva (15 en total) y 8 ejercicios nuevos (`ej:UD5-27` a `ej:UD5-34`; 34 en total): fuerza en forma vectorial, carga a partir de una
+  componente del campo, hexágono, ley de Coulomb con proporciones, equilibrio entre gravedad y repulsión, campo nulo, esfera maciza y electronvoltios.
+- Ojo: la fuente da mal el potencial dentro de la esfera maciza. El correcto es V = kQ(3R² − r²)/(2R³).
+- 3 figuras nuevas: `hexagono`, `esferas_tubo` y `campo_nulo`.
 
 ### UD 6. Campo magnético e inducción
 - Campo de un **toroide** (currículo B.4; no está).
