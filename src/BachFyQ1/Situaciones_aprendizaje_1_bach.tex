@@ -1,0 +1,779 @@
+%----------------------------------------------------------------------------------------
+%	Física y Química 1.º Bachillerato — situaciones de aprendizaje de todas las unidades
+%	Documento independiente del libro (FyQ1BachLibroES.tex): se compila solo.
+%	Orden y numeración de los capítulos: los mismos que en el libro (Reacciones, UD 6, antes que Nomenclatura, UD 5).
+%	Cada capítulo es una unidad, con su situación de aprendizaje.
+%	Para moverse por el documento: índice con enlaces, marcadores del PDF y «Ir al índice» en el pie de cada página.
+%	Figuras: las de images/UDn/. El preámbulo es una copia del preámbulo del libro.
+%	Compilar (desde src/BachFyQ1, dos o tres pasadas):
+%	  pdflatex -interaction=nonstopmode -synctex=1 -output-directory=../../out Situaciones_aprendizaje_1_bach.tex
+%----------------------------------------------------------------------------------------
+
+\documentclass[
+    11pt, % Default font size, select one of 10pt, 11pt or 12pt
+    a4paper, % Paper size, use either 'a4paper' for A4 size or 'letterpaper' for US letter size
+]{LegrandOrangeBookES}
+
+\usepackage[spanish,es-noquoting,es-noshorthands,es-tabla]{babel}
+
+\usepackage{estilocrispropioLibro}
+\usepackage{longtable} % tablas largas con formato booktabs
+
+% Color principal del libro: turquesa (1.º Bachillerato). La clase y estilocrispropioLibro lo usan con el nombre «ocre».
+\definecolor{ocre}{RGB}{0, 131, 143}
+
+% Si un párrafo no se puede ajustar (fórmulas en línea, configuraciones electrónicas, nombres químicos largos), TeX estira algo
+% más los espacios en lugar de sacar la línea por el margen. No cambia los párrafos que ya se componían bien.
+\setlength{\emergencystretch}{2em}
+
+% Entradas de las partes en el índice: el diseño de la clase mete la caja con el título (de todo el ancho) en una etiqueta de
+% 1,25 cm y avisa de una caja desbordada de unos 391 pt. Con \rlap se ve igual y no hay aviso. (Copia de
+% \tocentrypartnumbered de LegrandOrangeBookES.cls; se cambia aquí para no tocar la clase del texmf, que comparten otros libros.)
+\renewcommand{\tocentrypartnumbered}[1]{%
+    \setlength\fboxsep{0pt}%
+    \contentslabel[\rlap{%
+        \colorbox{ocre!20}{\strut\parbox[c][.7cm]{1.1cm}{\color{ocre!70}\Large\sffamily\bfseries\centering\thecontentslabel}}%
+        \hspace{4pt}%
+        \colorbox{ocre!40}{\strut\parbox[c][.7cm]{\linewidth-1.25cm}{\centering\Large\sffamily #1}}%
+    }]{1.25cm}%
+}
+
+\providecommand{\sen}{\operatorname{sen}}
+\providecommand{\tg}{\operatorname{tg}}
+
+% Unidades que no trae siunitx
+\DeclareSIUnit\atm{atm}
+\DeclareSIUnit\mmHg{mmHg}
+\DeclareSIUnit\uma{u}
+\DeclareSIUnit\ppm{ppm}
+
+% Estructura atómica (UD3): configuraciones electrónicas en redonda, p. ej. \conf{1s^2\,2s^2\,2p^6},
+% y cajas de orbitales para la regla de Hund, p. ej. \orbcaja{\uparrow\downarrow}\orbcaja{\uparrow}\orbcaja{}
+\newcommand{\conf}[1]{\ensuremath{\mathrm{#1}}}
+\newcommand{\orbcaja}[1]{{\setlength{\fboxsep}{1.2pt}\fbox{\makebox[1.25em]{\strut\ensuremath{#1}}}}\hspace{-\fboxrule}}
+
+% Cinemática (UD8): vectores unitarios y la «d» de las derivadas, p. ej. \vec r = x\,\ivec + y\,\jvec, \dfrac{\dif x}{\dif t}
+\newcommand{\ivec}{\vec{i}}
+\newcommand{\jvec}{\vec{j}}
+\newcommand{\kvec}{\vec{k}}
+\newcommand{\dif}{\mathrm{d}}
+
+% Gráficas de funciones (leyes de los gases, presión de vapor…)
+\pgfplotsset{
+    grafica/.style={
+        width=0.42\linewidth, height=4.6cm,
+        axis lines=left, axis line style={-latex, thick},
+        tick label style={font=\scriptsize}, label style={font=\small},
+        grid=major, grid style={gray!25},
+        samples=120, enlargelimits=false, clip=false,
+    },
+}
+
+\hypersetup{
+    pdftitle={Situaciones de aprendizaje. Física y Química 1.º Bachillerato},
+    pdfauthor={Cristóbal Melero},
+    pdfsubject={Física y Química},
+    pdfkeywords={Física, Química, Bachillerato, situaciones de aprendizaje, ODS, proyectos},
+    pdfcreator={LaTeX},
+}
+
+% Soluciones de cada unidad: marcador del PDF que lleva a su sitio exacto, sin alargar el índice (cambia el \crisUnitHeader del paquete)
+\newcounter{unidadsol}
+\renewcommand{\crisUnitHeader}[3][]{%
+    \stepcounter{unidadsol}%
+    \pdfbookmark[1]{#2. #3}{soluciones.\arabic{unidadsol}}%
+    \section*{#2.~#3}%
+}
+
+% Columnas «Objetivo» y «Material» (multicols) alineadas por arriba
+\AtBeginDocument{\raggedcolumns}
+
+% Enlace al índice en el pie de todas las páginas (también en las de comienzo de capítulo)
+\newcommand{\iralindice}{\hyperlink{indice}{\sffamily\small\textcolor{ocre}{Ir al índice}}}
+\fancyfoot[C]{\iralindice}
+\fancypagestyle{plain}{%
+    \fancyhead{}%
+    \renewcommand{\headrulewidth}{0pt}%
+}
+
+\chapterimage{images/portada_cabeceras/cabecera_general}
+\chapterspaceabove{6.5cm}
+\chapterspacebelow{6.75cm}
+
+\begin{document}
+
+% Fichero de soluciones propio (out/ lo comparten todos los libros)
+\Opensolutionfile{ans}[solucionesSituaciones1Bach]
+
+\titlepage
+{\includegraphics[width=\paperwidth]{images/portada_cabeceras/portada_situaciones_1Bach}}{}
+
+\thispagestyle{empty}
+
+~\vfill
+
+\noindent Copyright \copyright\ 2026 Cristóbal Melero\\ % Copyright notice
+
+\noindent \textsc{Published by CM Editorial}\\ % Publisher
+
+\noindent \textsc{\url{https://webfyq.com}}\\ % URL
+
+\noindent Licenciado bajo la licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (la ``Licencia''). No puede utilizar este archivo salvo en cumplimiento de la Licencia. Puede obtener una copia de la Licencia en \url{https://creativecommons.org/licenses/by-nc-sa/4.0}. Salvo que la legislación aplicable lo exija o se acuerde por escrito, el contenido distribuido bajo esta Licencia se proporciona \textsc{``tal cual'', sin garantías ni condiciones de ningún tipo}, ya sean expresas o implícitas. Consulte la Licencia para conocer el idioma específico que rige los permisos y las limitaciones establecidas en ella.\\
+
+\noindent \textit{Primera edición, 2026}
+
+%----------------------------------------------------------------------------------------
+%	ÍNDICE
+%----------------------------------------------------------------------------------------
+
+\cleardoublepage
+\pagestyle{empty}
+\hypertarget{indice}{}%
+\tableofcontents
+\pagestyle{fancy}
+\cleardoublepage
+
+%----------------------------------------------------------------------------------------
+%	QUÍMICA
+%----------------------------------------------------------------------------------------
+
+\cleardoublepage
+\part{Química}
+
+\chapterspaceabove{6.75cm} % Espacio de arriba de la página al título, en las páginas de capítulo
+\chapterspacebelow{7.25cm} % Espacio del margen superior al comienzo del texto, en las páginas de capítulo
+
+%========================================================================================
+% UD 1. Leyes fundamentales de la química
+% [CURRÍCULO UD 1] Saberes: —
+%               Criterios: 1.3 Identificar problemas y buscar soluciones sostenibles; 4.2 Consultar fuentes fiables y crear contenidos; 5.2 Elaborar productos en equipo; 5.3 Debatir cuestiones ambientales, sociales y éticas
+%========================================================================================
+\chapterimage{images/portada_cabeceras/cabecera_UD1}
+\chapter{Leyes fundamentales de la química}
+
+\section{Mujeres y ciencia (ODS 5)}\label{sec:ud1-ods}
+
+El \textbf{Objetivo de Desarrollo Sostenible 5} busca la \textbf{igualdad de género}: que mujeres y niñas tengan los mismos
+derechos y oportunidades que los hombres y vivan libres de violencia. La Declaración Universal de los Derechos Humanos de 1948
+ya afirmaba que todos los seres humanos nacen libres e iguales en dignidad y derechos. Sin embargo, todavía hay países sin
+leyes que protejan la igualdad, y en la ciencia la desigualdad sigue siendo visible: hasta 2023, menos de 30 mujeres habían
+recibido un premio Nobel de Física, Química o Medicina, frente a varios cientos de hombres, y en el mundo menos del 30\,\% de
+las personas que investigan son mujeres.
+
+\begin{marker}
+    \textbf{Reto:} analizad la presencia de las mujeres en la ciencia y proponed medidas para reducir la brecha de género en
+    las materias científicas de vuestro centro.
+\end{marker}
+
+\begin{enumerate}[label=\numberballred]
+    \item \textbf{Veo, pienso, me pregunto.} Buscad titulares recientes sobre mujeres y ciencia (premios Nobel, puestos de
+    dirección en investigación, porcentaje de investigadoras). De forma individual, anotad qué veis, qué pensáis y qué preguntas
+    os surgen.
+    \item \textbf{Investigación.} Elegid a una de las mujeres premiadas con el Nobel de Química o de Física (Marie Curie,
+    Irène Joliot-Curie, Dorothy Crowfoot Hodgkin, Ada Yonath, Frances Arnold, Emmanuelle Charpentier, Jennifer Doudna,
+    Donna Strickland, Andrea Ghez, Anne L'Huillier…). ¿Por qué recibió el premio? ¿Qué dificultades encontró?
+    \item \textbf{Análisis.} ¿Qué opináis de que tan pocos premios científicos hayan sido para mujeres? ¿Cuál creéis que es
+    el motivo principal? ¿Ocurre lo mismo en todas las disciplinas?
+    \item \textbf{Propuesta.} Redactad un plan de medidas concretas para que en vuestro centro haya un porcentaje igualitario de
+    chicas y chicos en las materias científicas, y presentadlo al resto de la clase.
+\end{enumerate}
+
+%========================================================================================
+% UD 2. Disoluciones
+% [CURRÍCULO UD 2] Saberes: —
+%               Criterios: 1.2 Resolver problemas; 1.3 Identificar problemas y buscar soluciones sostenibles; 4.2 Consultar fuentes fiables y crear contenidos; 5.2 Elaborar productos en equipo; 5.3 Debatir cuestiones ambientales, sociales y éticas; 6.1 Argumentar las repercusiones de las propias acciones; 6.2 Detectar necesidades de la sociedad
+%========================================================================================
+\chapterimage{images/portada_cabeceras/cabecera_UD2}
+\chapter{Disoluciones}
+
+\section{Agua limpia y saneamiento (ODS 6)}\label{sec:ud2-ods}
+
+El \textbf{Objetivo de Desarrollo Sostenible 6} busca garantizar el acceso de todas las personas al agua potable y al
+saneamiento, y una gestión sostenible del agua. España es uno de los países europeos más amenazados por la sequía: los expertos
+advierten de que, con el calentamiento global, los periodos secos serán cada vez más largos. Algunas empresas de abastecimiento
+calculan que cada persona gasta en casa unos \qty{140}{\litre} de agua al día, y se ha propuesto reducir ese consumo a unos
+\qty{100}{\litre}.
+
+\begin{marker}
+    \textbf{Reto:} calculad vuestro consumo de agua y vuestra huella hídrica, y proponed medidas para reducirlos.
+\end{marker}
+
+\begin{enumerate}[label=\numberballred]
+    \item \textbf{¿Cuánta agua consumes cada día?} Estima tu consumo con estos datos aproximados: grifo abierto, \qty{12}{\litre}
+    por minuto; ducha, \qty{60}{\litre} en 5 minutos; cisterna, de 6 a \qty{12}{\litre} por descarga; lavar los platos a mano con
+    el grifo abierto, unos \qty{100}{\litre}. ¿Qué acciones podrías cambiar para reducirlo?
+    \item \textbf{Huella hídrica.} El agua que gastamos no es solo la del grifo: también la que se usa para producir lo que
+    comemos o vestimos. Por ejemplo, producir \qty{1}{\kilo\gram} de carne de ternera requiere unos \qty{15000}{\litre};
+    \qty{1}{\kilo\gram} de chocolate, unos \qty{17000}{\litre}; unos pantalones vaqueros, unos \qty{8000}{\litre}; y
+    \qty{1}{\kilo\gram} de tomates, unos \qty{200}{\litre}. Buscad la huella hídrica de lo que coméis en un día y de la ropa que
+    lleváis puesta.
+    \item \textbf{Las desaladoras.} Investigad cómo funcionan las plantas desaladoras de ósmosis inversa de España: cuánta agua
+    producen, cuánta energía consumen y qué se hace con la salmuera que generan.
+    \item \textbf{Debate.} En pequeños grupos, proponed cuatro acciones cotidianas que reduzcan de verdad el gasto de agua, como
+    consumidores o cambiando hábitos de consumo, y presentadlas al resto de la clase.
+\end{enumerate}
+
+%========================================================================================
+% UD 3. Estructura atómica y tabla periódica
+% [CURRÍCULO UD 3] Saberes: A.2 Estructura electrónica de los átomos
+%              Criterios: 1.1 Explicar fenómenos cotidianos; 1.2 Resolver problemas; 3.3 Usar e interpretar distintos formatos; 4.2 Consultar fuentes fiables y crear contenidos; 5.2 Elaborar productos en equipo
+%========================================================================================
+\chapterimage{images/portada_cabeceras/cabecera_UD3}
+\chapter{Estructura atómica y tabla periódica}
+
+\section{La radiación solar y la atmósfera (ODS 13)}\label{sec:ud3-ods}
+
+El Sol es la mayor fuente de radiación electromagnética de nuestro planeta, y es imprescindible para la vida: es la fuente
+principal de energía, luz y calor. Pero no toda la radiación que emite llega a la superficie: los gases de la atmósfera
+absorben parte de ella. El \textbf{Objetivo de Desarrollo Sostenible 13} (acción por el clima) pide adoptar medidas urgentes
+para combatir el cambio climático, que está muy relacionado con la forma en que los gases atmosféricos absorben la radiación.
+
+\begin{marker}
+    \textbf{Reto:} elaborad un vídeo, un informe o una presentación que explique qué radiación nos llega del Sol, qué gases de la
+    atmósfera la absorben y qué relación tiene todo ello con la vida y con el cambio climático.
+\end{marker}
+
+\begin{enumerate}[label=\numberballred]
+    \item \textbf{Investigad.} Buscad información sobre la distribución espectral de la radiación solar (qué parte es infrarroja,
+    visible y ultravioleta), sobre los gases que forman la atmósfera y el tipo de radiación que absorbe cada uno (ozono, oxígeno,
+    vapor de agua, dióxido de carbono, metano), y sobre el efecto invernadero.
+    \item \textbf{Analizad} tres fenómenos que atenúan la radiación solar o descomponen algunos gases: la \textbf{dispersión}
+    (¿por qué el cielo es azul?), la \textbf{reflexión} o albedo (¿por qué la fusión del hielo polar acelera el calentamiento?) y
+    la \textbf{fotodisociación}.
+    \item \textbf{Calculad.} a) La fotodisociación del oxígeno, \(\ch{O2} + h\nu \rightarrow \ch{2 O}\), necesita
+    \qty{498}{\kilo\joule\per\mol}. ¿Cuál es la longitud de onda máxima de los fotones capaces de producirla? ¿En qué zona del
+    espectro está? b) El ozono, \ch{O3}, se descompone con fotones de longitud de onda de unos \qty{300}{\nm}:
+    \(\ch{O3} + h\nu \rightarrow \ch{O + O2}\). Calcula la energía de uno de esos fotones. ¿Por qué es tan importante para
+    nosotros la capa de ozono?
+    \item \textbf{Comunicad.} Preparad vuestro producto final, que debe incluir: el espectro de la radiación solar; la importancia
+    del Sol para la vida; cómo afectan los fenómenos del punto 2 a la radiación que llega al suelo; qué radiación absorbe cada gas
+    y cómo influye en lo que vemos; su relación con el cambio climático, y alguna curiosidad que os haya llamado la atención.
+\end{enumerate}
+
+\begin{exercise}
+    Resuelve los cálculos del apartado 3 de la situación de aprendizaje.
+    \begin{solu}
+        a) Energía por molécula: \(\dfrac{\qty{498000}{\joule\per\mol}}{\num{6.022e23}} = \qty{8.27e-19}{\joule}\);
+        \(\lambda = \dfrac{h c}{E} = \textcolor{red}{\qty{2.40e-7}{\m} = \qty{240}{\nm}}\), en el \textcolor{red}{ultravioleta}.
+        b) \(E = \dfrac{\num{6.626e-34} \cdot \num{3.00e8}}{\num{300e-9}} = \textcolor{red}{\qty{6.63e-19}{\joule}}\).
+        \textcolor{blue}{El ozono absorbe la radiación ultravioleta más energética, capaz de dañar el ADN y causar cáncer de piel,
+        e impide que llegue a la superficie.}
+    \end{solu}
+\end{exercise}
+
+%========================================================================================
+% UD 4. El enlace químico
+% [CURRÍCULO UD 4] Saberes: A.3 Estabilidad de átomos e iones y enlace
+%               Criterios: 1.2 Resolver problemas; 1.3 Identificar problemas y buscar soluciones sostenibles; 4.2 Consultar fuentes fiables y crear contenidos; 5.2 Elaborar productos en equipo; 6.2 Detectar necesidades de la sociedad
+%========================================================================================
+\chapterimage{images/portada_cabeceras/cabecera_UD4}
+\chapter{El enlace químico}
+
+\section{Del lápiz a la batería (ODS 12)}\label{sec:ud4-ods}
+
+El grafito es, junto con el diamante, una de las formas del carbono. Es gris oscuro, con brillo metálico, y se exfolia con mucha
+facilidad: por eso es el componente principal de las minas de los lápices, de los que se fabrican millones cada día. Pero el
+grafito es también un material estratégico: forma el ánodo de casi todas las baterías de iones de litio de móviles y coches
+eléctricos. El \textbf{Objetivo de Desarrollo Sostenible 12} (producción y consumo responsables) nos pide usar los recursos de
+forma eficiente y reducir los residuos, algo especialmente importante con los materiales escasos.
+
+\begin{marker}
+    \textbf{Reto:} elaborad un ensayo, una presentación o un vídeo sobre el grafito, desde su uso en los lápices hasta su papel en
+    las baterías, y sobre lo que podemos hacer para consumir de forma más responsable los aparatos que lo contienen.
+\end{marker}
+
+\begin{enumerate}[label=\numberballred]
+    \item \textbf{Investigad} el grafito: su descubrimiento, su estructura y sus propiedades; los primeros usos para escribir y la
+    historia del lápiz hasta hoy. ¿Qué significan las letras H, B, HB y F de los lápices, y para qué técnicas artísticas se usa
+    cada uno?
+    \item \textbf{Investigad} los pigmentos de los lápices de colores: su origen, los primeros pigmentos que usó la humanidad y
+    los usos de los lápices de colores en el arte (con algún artista contemporáneo).
+    \item \textbf{Calculad.} a) La distancia entre las láminas del grafito es de \qty{0.335}{\nm}. Si el trazo de un lápiz deja
+    una capa de grafito de \qty{0.5}{\micro\m} de espesor, ¿cuántas láminas hay en ella? b) Una batería de coche eléctrico lleva
+    unos \qty{50}{\kilo\gram} de grafito. ¿Cuántos moles de carbono son? ¿Para cuántos lápices daría, si cada mina tiene
+    \qty{0.8}{\gram} de grafito?
+    \item \textbf{Comunicad.} Vuestro producto final debe incluir: el descubrimiento del grafito y sus características; la
+    historia del lápiz; los pigmentos de los lápices de colores; los principales países productores de grafito y su impacto
+    ambiental, y alguna propuesta concreta de economía circular para los aparatos electrónicos.
+\end{enumerate}
+
+\begin{exercise}
+    Resuelve los cálculos del apartado 3 de la situación de aprendizaje.
+    \begin{solu}
+        a) \(\dfrac{\qty{0.5e-6}{\m}}{\qty{0.335e-9}{\m}} \approx \textcolor{red}{\num{1500} \text{ láminas}}\).
+        b) \(n = \dfrac{\qty{50000}{\gram}}{\qty{12.0}{\gram\per\mol}} = \textcolor{red}{\qty{4.2e3}{\mol}}\) de carbono;
+        \(\dfrac{\num{50000}}{\num{0.8}} = \textcolor{red}{\num{62500} \text{ lápices}}\).
+    \end{solu}
+\end{exercise}
+
+%========================================================================================
+% UD 6. Reacciones químicas
+% [CURRÍCULO UD 6] Saberes: B.2 Clasificación de las reacciones químicas; B.4 Estequiometría y procesos industriales
+%               Criterios: 1.2 Resolver problemas; 1.3 Identificar problemas y buscar soluciones sostenibles; 4.2 Consultar fuentes fiables y crear contenidos; 5.2 Elaborar productos en equipo; 6.1 Argumentar las repercusiones de las propias acciones; 6.2 Detectar necesidades de la sociedad
+%========================================================================================
+\chapterimage{images/portada_cabeceras/cabecera_UD6}
+\chapter{Reacciones químicas}
+
+\section{Química verde (ODS 7, 12 y 13)}\label{sec:ud6-ods}
+
+La industria química transforma materias primas en productos que mejoran nuestra vida y genera empleo y riqueza. Pero los
+productos químicos liberados al medio ambiente han causado pérdida de biodiversidad, contaminación de aguas y suelos, el deterioro
+de la capa de ozono o el aumento del efecto invernadero, además de consumir muchos recursos no renovables. La \textbf{química verde},
+cuyas bases establecieron \textbf{Paul Anastas} y \textbf{John Warner} en 1998 con sus «doce principios», propone diseñar los
+productos y los procesos para prevenir la contaminación desde el origen, durante todo su ciclo de vida.
+
+Los \textbf{Objetivos de Desarrollo Sostenible 7} (energía asequible y no contaminante), \textbf{12} (producción y consumo
+responsables) y \textbf{13} (acción por el clima) están muy relacionados con la industria química. La Unión Europea, a través del
+\textbf{Pacto Verde Europeo}, se ha propuesto ser climáticamente neutra en 2050.
+
+\begin{marker}
+    \textbf{Reto:} elaborad un mural (físico o digital) con propuestas de la química verde que os parezcan más interesantes para
+    reducir el impacto ambiental de la industria química, explicando a qué principios responden.
+\end{marker}
+
+\begin{enumerate}[label=\numberballred]
+    \item \textbf{Investigad} los doce principios de la química verde y la trayectoria de sus «padres fundadores». Elegid un producto
+    químico cotidiano (un detergente, un plástico, un fármaco) y analizad qué principios cumple o podría cumplir.
+    \item \textbf{Investigad} un proceso industrial clásico, la obtención del ácido nítrico por el \textbf{método Ostwald}, cuyas
+    etapas son:
+    \ch{NH3 + O2 -> NO + H2O}; \ch{NO + O2 -> NO2}; \ch{NO2 + H2O -> HNO3 + NO}. ¿Qué residuos genera? ¿Cómo se
+    aprovecha el \ch{NO} de la última etapa?
+    \item \textbf{Calculad.} Ajustad las tres reacciones del método Ostwald. Si se parte de \qty{1000}{\litre} de amoníaco medidos
+    en condiciones normales y el rendimiento global es del 85\,\%, ¿qué masa de ácido nítrico del 60\,\% en masa se obtiene?
+    (Supón que el \ch{NO} de la tercera etapa no se recicla.)
+    \item \textbf{Comunicad.} El mural debe incluir: los doce principios ilustrados con ejemplos; el análisis del producto elegido;
+    el proceso Ostwald con sus impactos y alguna mejora sostenible, y una propuesta de consumo responsable para el día a día
+    (reducir, reutilizar y reciclar; alimentación y movilidad sostenibles).
+\end{enumerate}
+
+\begin{exercise}
+    Resuelve los cálculos del apartado 3 de la situación de aprendizaje.
+    \begin{solu}
+        \textcolor{blue}{Ajustadas: \ch{4 NH3 + 5 O2 -> 4 NO + 6 H2O}; \ch{2 NO + O2 -> 2 NO2};
+        \ch{3 NO2 + H2O -> 2 HNO3 + NO}. Cada mol de \ch{NH3} da 1 mol de \ch{NO} y 1 de \ch{NO2}, y cada 3 de \ch{NO2} dan 2 de
+        \ch{HNO3}: \(n(\ch{NH3}) = 1000/\num{22.4} = \qty{44.6}{\mol}\); \(n(\ch{HNO3}) = \num{44.6} \cdot \frac{2}{3} \cdot
+        \num{0.85} = \qty{25.3}{\mol}\), es decir, \(\num{25.3} \cdot 63 = \qty{1594}{\gram}\) de \ch{HNO3} puro.}
+        \(\dfrac{1594}{\num{0.60}} = \textcolor{red}{\qty{2.66}{\kilo\gram}}\) de ácido del 60\,\%.
+    \end{solu}
+\end{exercise}
+
+%----------------------------------------------------------------------------------------
+%	NOMENCLATURA
+%----------------------------------------------------------------------------------------
+
+\cleardoublepage
+\part{Nomenclatura}
+
+%========================================================================================
+% UD 5. Nomenclatura de química inorgánica
+% [CURRÍCULO UD 5] Saberes: A.4 Nomenclatura inorgánica
+%              Criterios: 1.2 Resolver problemas; 1.3 Identificar problemas y buscar soluciones sostenibles; 3.2 Nombrar y formular según la IUPAC; 4.2 Consultar fuentes fiables y crear contenidos; 5.2 Elaborar productos en equipo; 6.2 Detectar necesidades de la sociedad
+%========================================================================================
+\chapterimage{images/portada_cabeceras/cabecera_UD5}
+\chapter{Nomenclatura de química inorgánica}
+
+\section{Productos de limpieza seguros (ODS 3)}\label{sec:ud5-ods}
+
+Cada año, los servicios de información toxicológica atienden miles de consultas por intoxicaciones con productos de limpieza
+domésticos. Muchas se deben a una costumbre peligrosa: \textbf{mezclar productos} pensando que así limpian más. Al mezclar lejía
+(hipoclorito de sodio) con salfumán (cloruro de hidrógeno en disolución) se desprende \textbf{dicloro}, un gas tóxico; y al
+mezclarla con limpiadores amoniacales se forman cloraminas, también irritantes. El \textbf{Objetivo de Desarrollo Sostenible 3}
+(salud y bienestar) incluye reducir las muertes y enfermedades causadas por productos químicos peligrosos.
+
+\begin{marker}
+    \textbf{Reto:} elaborad una guía (cartel, folleto o vídeo) para las familias del centro sobre el uso seguro de los productos
+    de limpieza, con el nombre correcto y la fórmula de sus componentes principales.
+\end{marker}
+
+\begin{enumerate}[label=\numberballred]
+    \item \textbf{Investigad} la composición de los productos de limpieza más comunes (lejía, salfumán, amoniaco, desatascadores,
+    lavavajillas, limpiacristales\dots) y escribid la fórmula y el nombre IUPAC de sus componentes inorgánicos.
+    \item \textbf{Investigad} el significado de los pictogramas de peligro (reglamento CLP) y qué productos no deben mezclarse
+    nunca y por qué.
+    \item \textbf{Calculad.} a) La reacción entre la lejía y el salfumán es
+    \ch{NaClO + 2 HCl -> NaCl + Cl2 + H2O}. Nombrad todas las sustancias. b) Una lejía tiene \qty{40}{\gram} de cloro activo por
+    litro, que equivale a \qty{42}{\gram} de \ch{NaClO} por litro. Si se mezcla un vaso (\qty{200}{\milli\litre}) con salfumán
+    en exceso, ¿cuántos moles de \ch{Cl2} se forman? ¿Qué volumen ocupan a \qty{20}{\degreeCelsius} y \qty{1}{\atm}?
+    \item \textbf{Comunicad.} La guía debe incluir: los productos más habituales con su fórmula y su nombre correcto; las mezclas
+    peligrosas y sus consecuencias; los pictogramas; qué hacer en caso de intoxicación (teléfono del Servicio de Información
+    Toxicológica, 91 562 04 20), y alternativas más seguras y respetuosas con el medio ambiente.
+\end{enumerate}
+
+\begin{exercise}
+    Resuelve los cálculos del apartado 3 de la situación de aprendizaje (\(M(\ch{NaClO}) = \qty{74.5}{\gram\per\mol}\),
+    \(R = \qty{0.082}{\atm\litre\per\mol\per\kelvin}\)).
+    \begin{solu}
+        a) \textcolor{red}{Hipoclorito de sodio (oxidoclorato de sodio), cloruro de hidrógeno, cloruro de sodio, dicloro y agua.}
+        b) \(m(\ch{NaClO}) = 42 \cdot 0{,}200 = \qty{8.4}{\gram}\); \(n = \dfrac{8{,}4}{74{,}5} = \qty{0.113}{\mol}\) de \ch{NaClO},
+        que dan \textcolor{red}{\qty{0.113}{\mol} de \ch{Cl2}} (relación 1:1).
+        \(V = \dfrac{nRT}{p} = \dfrac{0{,}113 \cdot 0{,}082 \cdot 293}{1} = \textcolor{red}{\qty{2.7}{\litre}}\) de un gas tóxico.
+    \end{solu}
+\end{exercise}
+
+\fussy
+
+%========================================================================================
+% UD 7. La química del carbono
+% [CURRÍCULO UD 7] Saberes: C.1 Propiedades de los compuestos orgánicos
+%               Criterios: 1.2 Resolver problemas; 1.3 Identificar problemas y buscar soluciones sostenibles; 4.2 Consultar fuentes fiables y crear contenidos; 5.2 Elaborar productos en equipo; 6.1 Argumentar las repercusiones de las propias acciones; 6.2 Detectar necesidades de la sociedad
+%========================================================================================
+\chapterimage{images/portada_cabeceras/cabecera_UD7}
+\chapter{La química del carbono}
+
+\section{Plásticos, del petróleo al océano (ODS 12 y 14)}\label{sec:ud7-ods}
+
+Desde que se popularizaron a mediados del siglo \textsc{xx}, los \textbf{plásticos} han cambiado nuestra forma de vivir: envases,
+ropa, coches, aparatos médicos o electrónica. Se fabrican cada año más de 400 millones de toneladas, casi todas a partir del
+petróleo, y la mitad se usan una sola vez. Solo una pequeña parte se recicla; el resto se quema, se acumula en vertederos o acaba en
+la naturaleza: unos 10 millones de toneladas llegan cada año al mar, donde se rompen en \textbf{microplásticos} que entran en la
+cadena alimentaria.
+
+Los \textbf{Objetivos de Desarrollo Sostenible 12} (producción y consumo responsables) y \textbf{14} (vida submarina) piden reducir
+los residuos y la contaminación marina. La Unión Europea ya ha prohibido algunos plásticos de un solo uso, como pajitas, cubiertos y
+bastoncillos.
+
+\begin{marker}
+    \textbf{Reto:} elaborad una guía ilustrada (mural o presentación) sobre los plásticos de vuestro día a día: de qué están hechos,
+    cómo se reconocen, qué pasa con ellos al tirarlos y cómo podemos reducir su uso.
+\end{marker}
+
+\begin{enumerate}[label=\numberballred]
+    \item \textbf{Investigad} los siete códigos de identificación de los plásticos (el número dentro del triángulo de flechas): PET,
+    PEAD, PVC, PEBD, PP, PS y otros. Buscad el monómero de cada uno y si es de adición o de condensación.
+    \item \textbf{Recoged} los envases de plástico de vuestra casa durante una semana. Clasificadlos por su código y pesadlos.
+    \item \textbf{Calculad} el \ch{CO2} que se emitiría si se quemara todo ese plástico (ver el ejercicio siguiente) y comparadlo
+    con el de un trayecto en coche.
+    \item \textbf{Comunicad}: incluid las alternativas (reutilizar, reciclar, bioplásticos, consumo a granel) y una propuesta para
+    reducir el plástico en el centro.
+\end{enumerate}
+
+\begin{exercise}
+    a) Ajusta la combustión del polietileno, tomando como fórmula la unidad \ch{C2H4}. b) ¿Qué masa de \ch{CO2} produce la
+    incineración de \qty{1.5}{\kilo\gram} de envases de polietileno? c) Un coche emite unos \qty{120}{\gram} de \ch{CO2} por
+    kilómetro. ¿A cuántos kilómetros equivale?
+    \begin{solu}
+        a) \textcolor{red}{\ch{C2H4 + 3 O2 -> 2 CO2 + 2 H2O}}. b) \textcolor{blue}{\(n(\ch{C2H4}) = 1500/28 = \qty{53.6}{\mol}\);
+        \(n(\ch{CO2}) = 2 \cdot 53{,}6 = \qty{107}{\mol}\).} \(m = 107 \cdot 44 = \textcolor{red}{\qty{4.7}{\kilo\gram}}\).
+        c) \(4700/120 = \textcolor{red}{\qty{39}{\kilo\metre}}\).
+    \end{solu}
+\end{exercise}
+
+\fussy
+
+%----------------------------------------------------------------------------------------
+%	FÍSICA
+%----------------------------------------------------------------------------------------
+
+\cleardoublepage
+\part{Física}
+
+%========================================================================================
+% UD 8. Principios básicos de cinemática
+% [CURRÍCULO UD 8] Saberes: D.1 Variables cinemáticas en función del tiempo
+%              Criterios: 1.2 Resolver problemas; 1.3 Identificar problemas y buscar soluciones sostenibles; 3.3 Usar e interpretar distintos formatos; 4.2 Consultar fuentes fiables y crear contenidos; 5.2 Elaborar productos en equipo; 6.1 Argumentar las repercusiones de las propias acciones; 6.2 Detectar necesidades de la sociedad
+%========================================================================================
+\chapterimage{images/portada_cabeceras/cabecera_UD8}
+\chapter{Principios básicos de cinemática}
+
+\section{Movilidad sostenible en tu ciudad (ODS 11)}\label{sec:ud8-ods}
+
+Más de la mitad de la población mundial vive ya en ciudades, y se calcula que en 2050 lo harán casi siete de cada diez personas. El
+\textbf{Objetivo de Desarrollo Sostenible 11} (ciudades y comunidades sostenibles) busca que las ciudades sean inclusivas, seguras,
+resilientes y sostenibles. Uno de sus grandes retos es la \textbf{movilidad}: el tráfico es una de las principales fuentes de
+contaminación del aire, de ruido y de emisiones de gases de efecto invernadero en las ciudades. Además, los productos que consumimos
+recorren cada vez más kilómetros desde donde se producen hasta nuestra mesa: consumir \textbf{productos de proximidad} reduce
+también las emisiones del transporte.
+
+\begin{marker}
+    \textbf{Reto:} elaborad un \textbf{plan de movilidad sostenible} para llegar al instituto, con datos de vuestra propia clase,
+    y presentadlo al resto del centro (o al ayuntamiento).
+\end{marker}
+
+\begin{enumerate}[label=\numberballred]
+    \item \textbf{Investigad.} ¿Cómo ha cambiado la población de las ciudades y de los pueblos de España en el último siglo? ¿Qué
+    tipo de municipios han ganado habitantes y cuáles los han perdido? ¿Cómo afecta esto a la sostenibilidad?
+    \item \textbf{Medid.} Haced una encuesta en clase: distancia de casa al instituto, medio de transporte y tiempo que se tarda.
+    Calculad la rapidez media de cada medio de transporte.
+    \item \textbf{Calculad.} Usad los valores aproximados de la tabla~\ref{tab:ud8-movilidad} para estimar el tiempo de cada
+    trayecto con cada medio y las emisiones de \ch{CO2} de toda la clase durante un curso (unos 175 días lectivos, ida y vuelta).
+    \item \textbf{Comunicad.} El plan debe incluir: los resultados de la encuesta, los cálculos, un mapa con rutas seguras para ir
+    a pie o en bicicleta y propuestas concretas (caminos escolares, aparcabicis, consumo de productos locales\ldots).
+\end{enumerate}
+
+\begin{table}[H]
+    \centering
+    \caption{Rapidez media en ciudad y emisiones aproximadas de \ch{CO2} por persona y kilómetro}
+    \vspace{-5pt}
+    \begin{tabular}{@{}lcc@{}}
+        \toprule
+        \textbf{Medio} & \textbf{Rapidez media (km/h)} & \textbf{Emisiones (g de \ch{CO2}/km)} \\
+        \midrule
+        A pie & 5 & 0 \\[3pt]
+        Bicicleta & 15 & 0 \\[3pt]
+        Autobús urbano & 18 & 70 \\[3pt]
+        Coche (una persona) & 25 & 140 \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:ud8-movilidad}
+\end{table}
+
+\begin{exercise}
+    Una alumna vive a \qty{2.4}{\km} del instituto. a) ¿Cuánto tarda en llegar a pie, en bicicleta y en coche, según la
+    tabla~\ref{tab:ud8-movilidad}? b) ¿Cuánto \ch{CO2} emite en un curso si la llevan en coche (ida y vuelta, 175 días)? c) ¿Por
+    qué la rapidez media del coche en la ciudad es tan baja, si puede ir a \qty{50}{\km\per\hour}?
+    \begin{solu}
+        a) \(t = e / v_m\): \textcolor{red}{a pie, \(\num{2.4}/5 = \qty{0.48}{\hour} \approx \qty{29}{\minute}\); en bicicleta,
+        \qty{9.6}{\minute}; en coche, \qty{5.8}{\minute}} (más el tiempo de aparcar). b) \(m = 2 \cdot \num{2.4} \cdot 140 \cdot 175 =
+        \qty{117600}{\gram} \approx \textcolor{red}{\qty{118}{\kilo\gram}}\) de \ch{CO2}. c) \textcolor{red}{Porque la rapidez media
+        incluye las paradas en semáforos, los atascos y las aceleraciones y frenadas}: el coche pasa mucho tiempo parado.
+    \end{solu}
+\end{exercise}
+
+%========================================================================================
+% UD 9. Movimientos rectilíneos, compuestos y circulares
+% [CURRÍCULO UD 9] Saberes: D.1 Variables cinemáticas en función del tiempo; D.2 Movimientos rectilíneo y circular
+%              Criterios: 1.2 Resolver problemas; 1.3 Identificar problemas y buscar soluciones sostenibles; 3.3 Usar e interpretar distintos formatos; 4.2 Consultar fuentes fiables y crear contenidos; 5.2 Elaborar productos en equipo; 6.1 Argumentar las repercusiones de las propias acciones; 6.2 Detectar necesidades de la sociedad
+%========================================================================================
+\chapterimage{images/portada_cabeceras/cabecera_UD9}
+\chapter{Movimientos rectilíneos, compuestos y circulares}
+
+\section{Velocidad, seguridad y clima (ODS 13)}\label{sec:ud9-ods}
+
+Los vehículos de combustión son una de las principales fuentes de los gases de efecto invernadero y de la contaminación del aire en
+las ciudades. Por eso muchas ciudades han creado \textbf{zonas de bajas emisiones}, en las que solo pueden circular los vehículos con
+ciertos \textbf{distintivos ambientales} de la DGT (0, ECO, C y B, según sus emisiones), y han reducido los límites de velocidad: la
+mayoría de las calles urbanas de un solo carril por sentido están limitadas a \qty{30}{\km\per\hour} desde 2021, y hay calles
+escolares limitadas a \qty{20}{\km\per\hour}. El \textbf{ODS 13} (acción por el clima) pide adoptar medidas urgentes para combatir el
+cambio climático y sus efectos.
+
+Reducir la velocidad tiene además otra ventaja que podemos calcular con la cinemática: la \textbf{distancia de detención}. Cuando un
+conductor ve un peligro, tarda un tiempo en reaccionar (alrededor de \qty{1}{\s}) durante el que el coche sigue a la misma velocidad
+(MRU), y después frena (MRUA).
+
+\begin{marker}
+    \textbf{Reto:} preparad por grupos un informe sobre las medidas de movilidad y clima de vuestra localidad, con cálculos que
+    muestren por qué se limita la velocidad en las ciudades.
+\end{marker}
+
+\begin{enumerate}[label=\numberballred]
+    \item \textbf{Investigad.} ¿Qué medidas ha tomado vuestro ayuntamiento para reducir la contaminación del tráfico? ¿Qué significa
+    cada distintivo ambiental y dónde se exige?
+    \item \textbf{Calculad} la distancia de detención de un coche a 20, 30, 50 y \qty{70}{\km\per\hour}, con un tiempo de reacción de
+    \qty{1}{\s} y una aceleración de frenado de \qty{-7}{\m\per\s\squared}. Representadla frente a la velocidad.
+    \item \textbf{Comparad} los coches de combustión, los eléctricos de batería y los de pila de combustible de hidrógeno: cuatro
+    semejanzas y cuatro diferencias (energía que usan, emisiones, autonomía, precio, infraestructura de recarga).
+    \item \textbf{Comunicad} vuestras conclusiones con cinco acciones por el clima relacionadas con el transporte que podáis llevar a
+    cabo vosotros mismos.
+\end{enumerate}
+
+\begin{exercise}
+    Resuelve el apartado 2 de la situación de aprendizaje. ¿Por cuánto se multiplica la distancia de detención al pasar de 30 a
+    \qty{50}{\km\per\hour}?
+    \begin{solu}
+        \textcolor{blue}{\(d = v\,t_r + \dfrac{v^2}{2 \cdot 7}\), con \(v\) en m/s.} \textcolor{red}{A \qty{20}{\km\per\hour}
+        (\qty{5.56}{\m\per\s}): \(\num{5.6} + \num{2.2} = \qty{7.8}{\m}\); a 30 (\num{8.33}): \(\num{8.3} + \num{5.0} =
+        \qty{13.3}{\m}\); a 50 (\num{13.9}): \(\num{13.9} + \num{13.8} = \qty{27.7}{\m}\); a 70 (\num{19.4}): \(\num{19.4} +
+        \num{27.0} = \qty{46.4}{\m}\).} La distancia \textcolor{red}{se multiplica por más de 2} (\(\num{27.7}/\num{13.3} =
+        \num{2.1}\)): la parte de frenado crece con el cuadrado de la velocidad.
+    \end{solu}
+\end{exercise}
+
+%========================================================================================
+% UD 10. Fundamentos de la dinámica
+% [CURRÍCULO UD 10] Saberes: E.2 Mecánica vectorial de una partícula; E.3 Momento lineal e impulso mecánico
+%               Criterios: 1.1 Explicar fenómenos cotidianos; 1.2 Resolver problemas; 4.2 Consultar fuentes fiables y crear contenidos; 5.2 Elaborar productos en equipo
+%========================================================================================
+\chapterimage{images/portada_cabeceras/cabecera_UD10}
+\chapter{Fundamentos de la dinámica}
+
+\section{Cohetes espaciales y cohetes de agua (ODS 9)}\label{sec:ud10-cohetes}
+
+Un cohete es un vehículo diseñado para llevar cargas útiles, como satélites, sondas o personas, de la Tierra al espacio. Su
+funcionamiento se basa en la \textbf{tercera ley de Newton}: los motores queman una gran cantidad de combustible y expulsan los gases a
+gran velocidad hacia abajo; los gases, a su vez, empujan al cohete hacia arriba. Visto de otro modo, es la \textbf{conservación del
+momento lineal}: el momento que ganan los gases hacia abajo lo gana el cohete hacia arriba. Los cohetes reutilizables, que aterrizan
+para volver a usarse, son un buen ejemplo de la innovación que promueve el \textbf{ODS 9} (industria, innovación e infraestructura).
+
+\begin{marker}
+    \textbf{Reto:} por grupos, investigad sobre los cohetes y construid un \textbf{cohete de agua} con materiales reciclados. Grabad un
+    vídeo del lanzamiento y preparad un informe que explique su funcionamiento con las leyes de la dinámica.
+\end{marker}
+
+\begin{enumerate}[label=\numberballred]
+    \item \textbf{Investigad sobre Newton}: su biografía, los científicos que lo inspiraron, sus experimentos y cómo formuló las leyes
+    de la dinámica.
+    \item \textbf{Investigad sobre los cohetes}: historia y científicos destacados, partes de un cohete, cómo funcionan y cohetes
+    actuales y futuros.
+    \item \textbf{Relacionad los cohetes con la dinámica}: el empuje y el peso, la velocidad de salida de los gases, la masa del cohete
+    y de la carga útil, la velocidad de escape. ¿El empuje tiene que ser mayor que el peso?
+    \item \textbf{Construid el cohete de agua} con una botella de plástico, aletas de cartón, agua y una bomba de bicicleta con un tapón
+    adaptado. Diseñad la plataforma de lanzamiento, haced un presupuesto y lanzadlo en un lugar despejado y con supervisión.
+\end{enumerate}
+
+\begin{exercise}
+    a) Un cohete de \qty{2.6e6}{\kg} produce al despegar un empuje de \qty{39}{\mega\newton}. Calcula su aceleración inicial. ¿Qué
+    ocurriría si el empuje fuera menor que su peso? b) Un cohete expulsa cada segundo \qty{1200}{\kg} de gases a \qty{3000}{\m\per\s}.
+    Calcula el empuje con el teorema del impulso. c) En un cohete de agua de \qty{0.3}{\kg} (vacío), sale \qty{0.5}{\kg} de agua a
+    \qty{15}{\m\per\s} en muy poco tiempo. Estima la velocidad que adquiere el cohete (sin tener en cuenta el peso ni el aire).
+    \begin{solu}
+        a) \(a = \dfrac{F - m\,g}{m} = \dfrac{\num{39e6}}{\num{2.6e6}} - \num{9.8} = \textcolor{red}{\qty{5.2}{\m\per\s\squared}}\).
+        \textcolor{red}{Si el empuje fuera menor que el peso, el cohete no despegaría.} b) \(F = \dfrac{\Delta p}{\Delta t} =
+        \dfrac{1200 \cdot 3000}{1} = \textcolor{red}{\qty{3.6e6}{\newton}}\). c) Conservación del momento lineal:
+        \(\num{0.3}\,v = \num{0.5} \cdot 15 \Rightarrow \textcolor{red}{v = \qty{25}{\m\per\s}}\) (el valor real es menor, porque el
+        agua sale poco a poco y actúan el peso y el rozamiento con el aire).
+    \end{solu}
+\end{exercise}
+
+%========================================================================================
+% UD 11. Dinámica aplicada
+% [CURRÍCULO UD 11] Saberes: E.2 Mecánica vectorial de una partícula
+%               Criterios: 1.1 Explicar fenómenos cotidianos; 1.2 Resolver problemas; 4.2 Consultar fuentes fiables y crear contenidos; 5.2 Elaborar productos en equipo; 6.2 Detectar necesidades de la sociedad
+%========================================================================================
+\chapterimage{images/portada_cabeceras/cabecera_UD11}
+\chapter{Dinámica aplicada}
+
+\section{Satélites al servicio del planeta (ODS 17)}\label{sec:ud11-ods}
+
+Desde que la Unión Soviética lanzó el \textbf{Sputnik 1} el 4 de octubre de 1957, el primer satélite artificial, miles de satélites
+orbitan la Tierra. Hoy dependemos de ellos para las comunicaciones, la navegación por GPS y Galileo, la predicción meteorológica, la
+vigilancia del medio ambiente o la respuesta ante catástrofes. Según la ONU, los datos de observación de la Tierra ayudan a cumplir
+muchas de las metas de los Objetivos de Desarrollo Sostenible: permiten medir el cambio climático, detectar la contaminación del aire y
+del agua o mejorar la agricultura.
+
+La exploración del espacio es también un ejemplo del \textbf{ODS 17} (alianzas para lograr los objetivos): la Estación Espacial
+Internacional es fruto de la colaboración de las agencias de Estados Unidos, Rusia, Europa, Japón y Canadá, y la Oficina de Asuntos del
+Espacio Ultraterrestre de la ONU (UNOOSA) promueve el uso pacífico del espacio y lleva el registro de los objetos lanzados, para
+evitar acumular más basura espacial.
+
+\begin{marker}
+    \textbf{Reto:} por grupos, preparad un mural o una presentación sobre una misión espacial europea (por ejemplo, Galileo, Copernicus,
+    Meteosat de Tercera Generación o Rosetta): para qué sirve, qué órbita sigue y qué física hay detrás.
+\end{marker}
+
+\begin{enumerate}[label=\numberballred]
+    \item \textbf{Investigad} qué es una órbita baja, una órbita media y una órbita geoestacionaria, y qué tipo de satélites usa cada una.
+    \item \textbf{Calculad} la altura de la órbita geoestacionaria (periodo de un día sidéreo, \qty{86164}{\s}) y el periodo de la
+    Estación Espacial, a \qty{420}{\km} de altura.
+    \item \textbf{Analizad} el problema de la basura espacial: ¿por qué los restos se quedan en órbita durante años?
+    \item \textbf{Comunicad} vuestro trabajo explicando cómo ayudan los satélites a lograr al menos tres ODS.
+\end{enumerate}
+
+\begin{exercise}
+    Resuelve el apartado 2 de la situación de aprendizaje. ¿A qué velocidad se mueve un satélite geoestacionario?
+    \begin{solu}
+        \textcolor{blue}{De \(T = 2\pi\sqrt{r^3/(G\,M_T)}\):} \(r = \sqrt[3]{\dfrac{G\,M_T\,T^2}{4\pi^2}} = \textcolor{red}{\qty{4.22e7}{\m}}\),
+        es decir, a unos \textcolor{red}{\qty{35800}{\km}} de altura; \(v = \dfrac{2\pi r}{T} = \textcolor{red}{\qty{3.07}{\km\per\s}}\).
+        Estación Espacial: \(r = \qty{6.79e6}{\m}\), \(T = \textcolor{red}{\qty{92.9}{\minute}}\).
+    \end{solu}
+\end{exercise}
+
+%========================================================================================
+% UD 12. Energía y trabajo
+% [CURRÍCULO UD 12] Saberes: F.1 Trabajo, potencia y rendimiento; F.2 Energía cinética, potencial y mecánica
+%               Criterios: 1.1 Explicar fenómenos cotidianos; 1.2 Resolver problemas; 1.3 Identificar problemas y buscar soluciones sostenibles; 4.2 Consultar fuentes fiables y crear contenidos; 5.2 Elaborar productos en equipo; 6.2 Detectar necesidades de la sociedad
+%========================================================================================
+\chapterimage{images/portada_cabeceras/cabecera_UD12}
+\chapter{Energía y trabajo}
+
+\section{Guardar la energía del sol y del viento (ODS 7)}\label{sec:ud12-ods}
+
+El \textbf{ODS 7} pide garantizar el acceso a una energía asequible, segura, sostenible y moderna para todos. Desde 2010, más de mil
+millones de personas han conseguido electricidad, pero cientos de millones todavía viven sin ella. Al mismo tiempo, para frenar el
+cambio climático hay que \textbf{descarbonizar}: sustituir el carbón, el petróleo y el gas por energías renovables. España tiene un
+gran potencial solar y eólico, y empresas españolas han sido líderes mundiales en este sector.
+
+Pero el sol y el viento no siempre están disponibles cuando hace falta la energía. Una solución son las \textbf{centrales hidroeléctricas
+de bombeo}: cuando sobra electricidad (por ejemplo, a mediodía, con mucha producción solar), se usa para bombear agua desde un embalse
+inferior a otro superior; cuando falta, se deja caer el agua y se genera electricidad. Funcionan como una enorme «batería» de energía
+potencial gravitatoria. Muy cerca de Almansa, en Cortes de Pallás (Valencia), está el complejo de La Muela, uno de los mayores de Europa,
+con un desnivel de unos \qty{500}{\m} entre sus depósitos.
+
+\begin{marker}
+    \textbf{Reto:} por grupos, preparad un informe sobre cómo almacenar la energía renovable para que llegue a todos a cualquier hora.
+\end{marker}
+
+\begin{enumerate}[label=\numberballred]
+    \item \textbf{Investigad} distintas formas de almacenar energía: centrales de bombeo, baterías, hidrógeno verde, sales fundidas en
+    centrales termosolares. ¿Qué transformaciones de energía hay en cada una?
+    \item \textbf{Calculad} la energía que almacena una central de bombeo (ejercicio siguiente).
+    \item \textbf{Analizad} el impacto ambiental de las renovables, con sus ventajas e inconvenientes frente a las no renovables, y qué
+    es una vivienda bioclimática.
+    \item \textbf{Comunicad} vuestras propuestas para un consumo de energía más sostenible y responsable en vuestro centro.
+\end{enumerate}
+
+\begin{exercise}
+    El depósito superior de una central de bombeo almacena \qty{2e7}{\m\cubed} de agua con un desnivel de \qty{500}{\m}. a) ¿Qué
+    energía potencial almacena, en julios y en kWh? b) Si el rendimiento del ciclo completo (bombear y turbinar) es del \qty{75}{\percent},
+    ¿qué energía eléctrica devuelve? c) ¿A cuántos hogares podría abastecer durante un día, si cada uno consume \qty{3500}{\kilo\watt\hour}
+    al año?
+    \begin{solu}
+        a) \(E_p = \num{2e10} \cdot \num{9.8} \cdot 500 = \textcolor{red}{\qty{9.8e13}{\joule}} = \textcolor{red}{\qty{2.7e7}{\kilo\watt\hour}}\)
+        (27~GWh). b) \(\textcolor{red}{\qty{2.0e7}{\kilo\watt\hour}}\). c) Cada hogar consume \qty{9.6}{\kilo\watt\hour} al día:
+        unos \textcolor{red}{2,1 millones de hogares}.
+    \end{solu}
+\end{exercise}
+
+%========================================================================================
+% UD 13. Termodinámica
+% [CURRÍCULO UD 13] Saberes: F.3 Variables termodinámicas y transferencias de energía
+%               Criterios: 1.1 Explicar fenómenos cotidianos; 1.2 Resolver problemas; 1.3 Identificar problemas y buscar soluciones sostenibles; 4.2 Consultar fuentes fiables y crear contenidos; 5.2 Elaborar productos en equipo; 6.1 Argumentar las repercusiones de las propias acciones; 6.2 Detectar necesidades de la sociedad
+%========================================================================================
+\chapterimage{images/portada_cabeceras/cabecera_UD13}
+\chapter{Termodinámica}
+
+\section{El deshielo del Ártico (ODS 13 y 14)}\label{sec:ud13-ods}
+
+El \textbf{ODS 13} pide adoptar medidas urgentes para combatir el cambio climático, y el \textbf{ODS 14}, conservar los océanos y los
+mares. Ambos están relacionados con el calor. En el último siglo, el aumento del efecto invernadero ha elevado la temperatura media
+del planeta más de \qty{1}{\degreeCelsius}, y el Ártico se calienta unas tres o cuatro veces más deprisa que el resto del mundo: desde
+1979 ha perdido en torno a un tercio de su hielo marino en verano. Una de las causas es la \textbf{amplificación ártica}: el hielo y
+la nieve reflejan la mayor parte de la luz solar, pero el agua del mar, más oscura, la absorbe; al fundirse el hielo, el océano
+absorbe más radiación, se calienta y funde todavía más hielo.
+
+Las consecuencias no son solo ambientales (subida del nivel del mar, pérdida de hábitats de especies como el oso polar o la
+morsa), también económicas y geopolíticas: por ejemplo, se abren nuevas rutas marítimas por el Ártico. Se estima que cada
+tonelada de \ch{CO2} emitida provoca la desaparición de unos \qty{3}{\m\squared} de hielo ártico en verano. Por eso es importante
+conocer nuestra \textbf{huella de carbono}, la cantidad de gases de efecto invernadero que emitimos con nuestras actividades.
+
+\begin{marker}
+    \textbf{Reto:} por grupos, investigad la relación entre el calor, el deshielo y nuestra huella de carbono, y grabad un podcast
+    de un máximo de tres minutos para la radio escolar.
+\end{marker}
+
+\begin{enumerate}[label=\numberballred]
+    \item \textbf{Investigad} cuánto calor hace falta para fundir el hielo (ejercicio siguiente) y por qué el agua del mar
+    tarda tanto en enfriarse y en calentarse (su calor específico).
+    \item \textbf{Calculad} vuestra huella de carbono con una calculadora en línea (por ejemplo, la del Ministerio para la
+    Transición Ecológica) y comparadla con la media española.
+    \item \textbf{Proponed} medidas para reducirla a nivel individual y en el centro: transporte, alimentación, calefacción y
+    aire acondicionado, consumo eléctrico.
+    \item \textbf{Comunicad}: escribid un guion argumentado y grabad el podcast (con Audacity o una aplicación gratuita del móvil).
+\end{enumerate}
+
+\begin{exercise}
+    a) ¿Qué energía hace falta para fundir \qty{1}{\tonne} de hielo a \qty{0}{\degreeCelsius}? b) ¿Y para fundir un bloque de hielo
+    marino de \qty{3}{\m\squared} de superficie y \qty{1.5}{\m} de espesor? Densidad del hielo: \qty{917}{\kg\per\m\cubed}.
+    c) ¿Durante cuánto tiempo tendría que funcionar un radiador de \qty{2}{\kilo\watt} para suministrar esa energía?
+    \begin{solu}
+        a) \(Q = m\,L_f = 1000 \cdot \num{3.34e5} = \textcolor{red}{\qty{3.34e8}{\joule}}\). b) \(m = 917 \cdot 3 \cdot \num{1.5} =
+        \qty{4127}{\kg}\); \(Q = \textcolor{red}{\qty{1.38e9}{\joule}}\). c) \(t = \dfrac{\num{1.38e9}}{2000} = \qty{6.9e5}{\s}
+        \approx \textcolor{red}{8 días}\).
+    \end{solu}
+\end{exercise}
+
+%----------------------------------------------------------------------------------------
+%	SOLUCIONES
+%----------------------------------------------------------------------------------------
+
+\cleardoublepage
+\part{Soluciones}
+
+\chapterimage{images/portada_cabeceras/cabecera_general}
+\chapter{Soluciones}
+
+\Closesolutionfile{ans}
+
+{\sloppy\setlength{\emergencystretch}{3em}%
+\IfFileExists{solucionesSituaciones1Bach.tex}{\input{solucionesSituaciones1Bach}}{}\par}
+
+\end{document}

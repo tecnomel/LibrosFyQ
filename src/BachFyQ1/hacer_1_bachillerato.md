@@ -1,0 +1,4 @@
+- quiero que crees dos archivos:
+    - [x] Practicas_1_Bach.tex y en este archivo muevas las secciones de prácricas de todos los temas, 
+    - [x] Siatuaciones_aprendizaje_1_bach.tex aquí debes mover las secciones de situaciones de aprendizaje de todos los temas
+- [x] CAda archivo debe ser independiente que me permita navegar por las prácticas de cada unidad, hacerlo para los dos archivos.

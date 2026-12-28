@@ -14,6 +14,8 @@ mkdir -p ../svg
 # nombre del PDF : página HTML?parámetros
 LISTA="
 portada_1BachFyQ:portada.html
+portada_practicas_1Bach:portada.html?doc=practicas
+portada_situaciones_1Bach:portada.html?doc=situaciones
 cabecera_general:cabecera.html?escena=general
 cabecera_UD1:cabecera.html?escena=estados
 cabecera_UD2:cabecera.html?escena=mezclas

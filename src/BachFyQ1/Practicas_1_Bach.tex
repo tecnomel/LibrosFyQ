@@ -1,0 +1,1426 @@
+%----------------------------------------------------------------------------------------
+%	Física y Química 1.º Bachillerato — prácticas de todas las unidades
+%	Documento independiente del libro (FyQ1BachLibroES.tex): se compila solo.
+%	Orden y numeración de los capítulos: los mismos que en el libro (Reacciones, UD 6, antes que Nomenclatura, UD 5).
+%	Cada capítulo es una unidad y cada apartado (\section), una práctica.
+%	Para moverse por el documento: índice con enlaces, marcadores del PDF y «Ir al índice» en el pie de cada página.
+%	Figuras: las de images/UDn/. El preámbulo es una copia del preámbulo del libro.
+%	Compilar (desde src/BachFyQ1, dos o tres pasadas):
+%	  pdflatex -interaction=nonstopmode -synctex=1 -output-directory=../../out Practicas_1_Bach.tex
+%----------------------------------------------------------------------------------------
+
+\documentclass[
+    11pt, % Default font size, select one of 10pt, 11pt or 12pt
+    a4paper, % Paper size, use either 'a4paper' for A4 size or 'letterpaper' for US letter size
+]{LegrandOrangeBookES}
+
+\usepackage[spanish,es-noquoting,es-noshorthands,es-tabla]{babel}
+
+\usepackage{estilocrispropioLibro}
+\usepackage{longtable} % tablas largas con formato booktabs
+
+% Color principal del libro: turquesa (1.º Bachillerato). La clase y estilocrispropioLibro lo usan con el nombre «ocre».
+\definecolor{ocre}{RGB}{0, 131, 143}
+
+% Si un párrafo no se puede ajustar (fórmulas en línea, configuraciones electrónicas, nombres químicos largos), TeX estira algo
+% más los espacios en lugar de sacar la línea por el margen. No cambia los párrafos que ya se componían bien.
+\setlength{\emergencystretch}{2em}
+
+% Entradas de las partes en el índice: el diseño de la clase mete la caja con el título (de todo el ancho) en una etiqueta de
+% 1,25 cm y avisa de una caja desbordada de unos 391 pt. Con \rlap se ve igual y no hay aviso. (Copia de
+% \tocentrypartnumbered de LegrandOrangeBookES.cls; se cambia aquí para no tocar la clase del texmf, que comparten otros libros.)
+\renewcommand{\tocentrypartnumbered}[1]{%
+    \setlength\fboxsep{0pt}%
+    \contentslabel[\rlap{%
+        \colorbox{ocre!20}{\strut\parbox[c][.7cm]{1.1cm}{\color{ocre!70}\Large\sffamily\bfseries\centering\thecontentslabel}}%
+        \hspace{4pt}%
+        \colorbox{ocre!40}{\strut\parbox[c][.7cm]{\linewidth-1.25cm}{\centering\Large\sffamily #1}}%
+    }]{1.25cm}%
+}
+
+\providecommand{\sen}{\operatorname{sen}}
+\providecommand{\tg}{\operatorname{tg}}
+
+% Unidades que no trae siunitx
+\DeclareSIUnit\atm{atm}
+\DeclareSIUnit\mmHg{mmHg}
+\DeclareSIUnit\uma{u}
+\DeclareSIUnit\ppm{ppm}
+
+% Estructura atómica (UD3): configuraciones electrónicas en redonda, p. ej. \conf{1s^2\,2s^2\,2p^6},
+% y cajas de orbitales para la regla de Hund, p. ej. \orbcaja{\uparrow\downarrow}\orbcaja{\uparrow}\orbcaja{}
+\newcommand{\conf}[1]{\ensuremath{\mathrm{#1}}}
+\newcommand{\orbcaja}[1]{{\setlength{\fboxsep}{1.2pt}\fbox{\makebox[1.25em]{\strut\ensuremath{#1}}}}\hspace{-\fboxrule}}
+
+% Cinemática (UD8): vectores unitarios y la «d» de las derivadas, p. ej. \vec r = x\,\ivec + y\,\jvec, \dfrac{\dif x}{\dif t}
+\newcommand{\ivec}{\vec{i}}
+\newcommand{\jvec}{\vec{j}}
+\newcommand{\kvec}{\vec{k}}
+\newcommand{\dif}{\mathrm{d}}
+
+% Gráficas de funciones (leyes de los gases, presión de vapor…)
+\pgfplotsset{
+    grafica/.style={
+        width=0.42\linewidth, height=4.6cm,
+        axis lines=left, axis line style={-latex, thick},
+        tick label style={font=\scriptsize}, label style={font=\small},
+        grid=major, grid style={gray!25},
+        samples=120, enlargelimits=false, clip=false,
+    },
+}
+
+\hypersetup{
+    pdftitle={Prácticas. Física y Química 1.º Bachillerato},
+    pdfauthor={Cristóbal Melero},
+    pdfsubject={Física y Química},
+    pdfkeywords={Física, Química, Bachillerato, prácticas, laboratorio, experimentos},
+    pdfcreator={LaTeX},
+}
+
+% Soluciones de cada unidad: marcador del PDF que lleva a su sitio exacto, sin alargar el índice (cambia el \crisUnitHeader del paquete)
+\newcounter{unidadsol}
+\renewcommand{\crisUnitHeader}[3][]{%
+    \stepcounter{unidadsol}%
+    \pdfbookmark[1]{#2. #3}{soluciones.\arabic{unidadsol}}%
+    \section*{#2.~#3}%
+}
+
+% Columnas «Objetivo» y «Material» (multicols) alineadas por arriba
+\AtBeginDocument{\raggedcolumns}
+
+% Enlace al índice en el pie de todas las páginas (también en las de comienzo de capítulo)
+\newcommand{\iralindice}{\hyperlink{indice}{\sffamily\small\textcolor{ocre}{Ir al índice}}}
+\fancyfoot[C]{\iralindice}
+\fancypagestyle{plain}{%
+    \fancyhead{}%
+    \renewcommand{\headrulewidth}{0pt}%
+}
+
+\chapterimage{images/portada_cabeceras/cabecera_general}
+\chapterspaceabove{6.5cm}
+\chapterspacebelow{6.75cm}
+
+\begin{document}
+
+% Fichero de soluciones propio (out/ lo comparten todos los libros)
+\Opensolutionfile{ans}[solucionesPracticas1Bach]
+
+\titlepage
+{\includegraphics[width=\paperwidth]{images/portada_cabeceras/portada_practicas_1Bach}}{}
+
+\thispagestyle{empty}
+
+~\vfill
+
+\noindent Copyright \copyright\ 2026 Cristóbal Melero\\ % Copyright notice
+
+\noindent \textsc{Published by CM Editorial}\\ % Publisher
+
+\noindent \textsc{\url{https://webfyq.com}}\\ % URL
+
+\noindent Licenciado bajo la licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (la ``Licencia''). No puede utilizar este archivo salvo en cumplimiento de la Licencia. Puede obtener una copia de la Licencia en \url{https://creativecommons.org/licenses/by-nc-sa/4.0}. Salvo que la legislación aplicable lo exija o se acuerde por escrito, el contenido distribuido bajo esta Licencia se proporciona \textsc{``tal cual'', sin garantías ni condiciones de ningún tipo}, ya sean expresas o implícitas. Consulte la Licencia para conocer el idioma específico que rige los permisos y las limitaciones establecidas en ella.\\
+
+\noindent \textit{Primera edición, 2026}
+
+%----------------------------------------------------------------------------------------
+%	ÍNDICE
+%----------------------------------------------------------------------------------------
+
+\cleardoublepage
+\pagestyle{empty}
+\hypertarget{indice}{}%
+\tableofcontents
+\pagestyle{fancy}
+\cleardoublepage
+
+%----------------------------------------------------------------------------------------
+%	QUÍMICA
+%----------------------------------------------------------------------------------------
+
+\cleardoublepage
+\part{Química}
+
+\chapterspaceabove{6.75cm} % Espacio de arriba de la página al título, en las páginas de capítulo
+\chapterspacebelow{7.25cm} % Espacio del margen superior al comienzo del texto, en las páginas de capítulo
+
+%========================================================================================
+% UD 1. Leyes fundamentales de la química
+% [CURRÍCULO UD 1] Saberes: B.3 Cantidades de materia: gases y disoluciones
+%               Criterios: 1.1 Explicar fenómenos cotidianos; 2.1 Formular y verificar hipótesis; 4.2 Consultar fuentes fiables y crear contenidos
+%========================================================================================
+\chapterimage{images/portada_cabeceras/cabecera_UD1}
+\chapter{Leyes fundamentales de la química}\label{sec:ud1-practicas}
+
+% [CURRÍCULO UD 1, práctica 1] Saberes: B.3 Cantidades de materia: gases y disoluciones
+%                 Criterios: 1.1 Explicar fenómenos cotidianos; 2.1 Formular y verificar hipótesis
+\section{La ley de Boyle-Mariotte con una nube}
+
+\begin{multicols}{2}
+    \textbf{Objetivo}
+    \begin{itemize}
+        \item Comprobar en casa la ley de Boyle-Mariotte.
+    \end{itemize}
+    \columnbreak
+    \textbf{Material}
+    \begin{itemize}
+        \item Una jeringuilla grande (de 20 a \qty{50}{\milli\litre}) sin aguja.
+        \item Nubes de golosina o un trozo de esponja de baño.
+        \item Cinta adhesiva.
+    \end{itemize}
+\end{multicols}
+
+\textbf{Procedimiento}
+\begin{enumerate}[label=\numberballgreen]
+    \item \textbf{Parte 1.} Saca el émbolo, mete una nube en la jeringuilla (recórtala si no cabe) y vuelve a colocar el émbolo
+    hasta que casi toque la nube. Tapa bien la boquilla con cinta adhesiva.
+    \item Tira del émbolo hacia fuera todo lo que puedas y observa la nube. Después vuelve a empujarlo hasta la posición
+    inicial (figura~\ref{fig:ud1-practica-boyle}).
+    \item \textbf{Parte 2.} Destapa la boquilla, empuja el émbolo hasta que toque la nube y vuelve a taparla. Ahora empuja el
+    émbolo: la nube se encoge. Al soltarlo, vuelve a su estado inicial.
+\end{enumerate}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{images/UD1/practica_boyle}
+    \caption{Al tirar del émbolo con la boquilla tapada, el aire de la jeringuilla se expande, su presión baja y la nube se
+    hincha.}
+    \label{fig:ud1-practica-boyle}
+\end{figure}
+
+\begin{exercise}
+    a) Explica qué le sucede a la nube en cada parte del experimento. b) Utiliza la ley de Boyle-Mariotte para justificarlo.
+    \begin{solu}
+        a) \textcolor{red}{Al tirar del émbolo la nube se hincha mucho; al empujarlo, se encoge}; en ambos casos recupera su tamaño al
+        volver a la posición inicial. b) \textcolor{blue}{La nube está llena de burbujas de aire. Al tirar del émbolo aumenta el volumen
+        de la jeringuilla y, como \(p V\) es constante a temperatura constante, la presión del aire que rodea la nube baja.} El
+        aire de las burbujas, a más presión que el de fuera, se expande hasta igualar presiones: \textcolor{red}{la nube crece}. Al
+        empujar el émbolo ocurre lo contrario: sube la presión y el aire de las burbujas se comprime.
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO UD 1, práctica 2] Saberes: B.3 Cantidades de materia: gases y disoluciones
+%                 Criterios: 1.1 Explicar fenómenos cotidianos; 2.1 Formular y verificar hipótesis; 4.2 Consultar fuentes fiables y crear contenidos
+\section{¿Qué tienen que ver los tsunamis con los gases?}
+
+\begin{multicols}{2}
+    \textbf{Objetivo}
+    \begin{itemize}
+        \item Observar cómo un cambio de temperatura de un gas produce un cambio de presión capaz de mover agua.
+    \end{itemize}
+    \columnbreak
+    \textbf{Material y reactivos}
+    \begin{itemize}
+        \item Plato hondo, vaso de vidrio estrecho, mechero de cocina.
+        \item Alcohol de 70°, colorante alimentario y agua.
+    \end{itemize}
+\end{multicols}
+
+\textbf{Procedimiento}
+\begin{enumerate}[label=\numberballgreen]
+    \item Echa agua en el plato hasta cubrir dos dedos de profundidad, añade dos gotas de colorante y remueve.
+    \item Humedece con un poco de alcohol el interior del vaso y enciéndelo con el mechero. \textbf{Hazlo con un adulto y lejos de
+    materiales que puedan arder.}
+    \item Coloca enseguida el vaso boca abajo en el plato y observa lo que sucede (puedes grabarlo en vídeo y verlo a cámara
+    lenta).
+\end{enumerate}
+
+\begin{exercise}
+    a) Describe lo que ocurre. b) Explica, con las leyes de los gases, por qué sube el agua dentro del vaso.
+    c) Busca información: ¿cómo se forman los tsunamis reales? ¿Tendría sentido un sistema de alerta de tsunamis en España?
+    \begin{solu}
+        a) \textcolor{red}{La llama se apaga y el agua del plato entra con rapidez en el vaso}, formando una «ola» en el plato.
+        b) \textcolor{blue}{La combustión calienta el aire del vaso. Al apagarse la llama, el gas se enfría a volumen casi constante y,
+        por la ley de Gay-Lussac, su presión baja} (además, parte del vapor de agua formado se condensa). \textcolor{red}{La presión
+        atmosférica, mayor que la del interior, empuja el agua hacia dentro} hasta igualar presiones.
+        c) \textcolor{red}{Los tsunamis se producen sobre todo por terremotos submarinos} que desplazan bruscamente grandes masas de agua;
+        también por erupciones o deslizamientos. Sí tiene sentido: el golfo de Cádiz y el Mediterráneo han sufrido tsunamis
+        (como el que siguió al terremoto de Lisboa de 1755), y España cuenta con un sistema de alerta.
+    \end{solu}
+\end{exercise}
+
+%========================================================================================
+% UD 2. Disoluciones
+% [CURRÍCULO UD 2] Saberes: B.3 Cantidades de materia: gases y disoluciones
+%              Criterios: 1.1 Explicar fenómenos cotidianos; 1.2 Resolver problemas; 2.1 Formular y verificar hipótesis; 3.4 Experimentar con seguridad
+%========================================================================================
+\chapterimage{images/portada_cabeceras/cabecera_UD2}
+\chapter{Disoluciones}\label{sec:ud2-practicas}
+
+% [CURRÍCULO UD 2, práctica 1] Saberes: B.3 Cantidades de materia: gases y disoluciones
+%                Criterios: 1.2 Resolver problemas; 2.1 Formular y verificar hipótesis; 3.4 Experimentar con seguridad
+\section{Preparación de una disolución de sulfato de cobre(II)}
+
+\begin{multicols}{2}
+    \textbf{Objetivo}
+    \begin{itemize}
+        \item Preparar \qty{250}{\mL} de una disolución de \ch{CuSO4} \qty{0.1}{\mol\per\litre} y, a partir de ella, otra diluida.
+    \end{itemize}
+    \columnbreak
+    \textbf{Material y reactivos}
+    \begin{itemize}
+        \item Balanza, vidrio de reloj, espátula, vaso de precipitados, varilla, embudo, frasco lavador, cuentagotas, pipeta
+        con aspirador y matraces aforados de 250 y \qty{100}{\mL}.
+        \item Sulfato de cobre(II) anhidro y agua destilada.
+    \end{itemize}
+\end{multicols}
+
+\textbf{Procedimiento}
+\begin{enumerate}[label=\numberballgreen]
+    \item Calcula la masa de \ch{CuSO4} necesaria, \(m = c \cdot V \cdot M\), y prepara la disolución siguiendo los pasos de la
+    figura~\ref{fig:ud2-prep-solido}. \textbf{Usa guantes y gafas: el sulfato de cobre es nocivo.}
+    \item Calcula el volumen de esa disolución que necesitas para preparar \qty{100}{\mL} de disolución
+    \qty{0.02}{\mol\per\litre}. Tómalo con la pipeta, viértelo en el matraz de \qty{100}{\mL} y enrasa.
+    \item Compara el color de las dos disoluciones y etiquétalas.
+\end{enumerate}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{images/UD2/preparacion_solido}
+    \caption{Pasos para preparar una disolución a partir de un soluto sólido.}
+    \label{fig:ud2-prep-solido}
+\end{figure}
+
+\begin{exercise}
+    a) ¿Qué volumen de la disolución \qty{0.1}{\mol\per\litre} necesitas en el paso 2? b) ¿Por qué el color de la disolución
+    diluida es más claro? c) Si al enrasar el menisco queda por encima de la marca, ¿la concentración será mayor o menor que la
+    calculada?
+    \begin{solu}
+        a) \(V_1 = \dfrac{\num{0.02} \cdot 100}{\num{0.1}} = \textcolor{red}{\qty{20}{\mL}}\). b) \textcolor{red}{Hay menos iones
+        \ch{Cu^2+} (responsables del color azul) por unidad de volumen}. c) \textcolor{red}{Menor}: el mismo soluto ocupa un volumen
+        mayor.
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO UD 2, práctica 2] Saberes: B.3 Cantidades de materia: gases y disoluciones
+%                Criterios: 1.1 Explicar fenómenos cotidianos; 2.1 Formular y verificar hipótesis
+\section{¿Cómo enfriar una lata de refresco en menos de diez minutos?}
+
+\begin{multicols}{2}
+    \textbf{Objetivo}
+    \begin{itemize}
+        \item Comprobar el descenso del punto de congelación del agua al añadir sal o alcohol.
+    \end{itemize}
+    \columnbreak
+    \textbf{Material}
+    \begin{itemize}
+        \item Tres cuencos grandes, tres latas iguales de la misma bebida, hielo picado, sal, \qty{100}{\mL} de alcohol y un
+        termómetro.
+    \end{itemize}
+\end{multicols}
+
+\textbf{Procedimiento}
+\begin{enumerate}[label=\numberballgreen]
+    \item \textbf{Cuenco 1}: un puñado de hielo picado que cubra el fondo y un poco de agua.
+    \item \textbf{Cuenco 2}: la misma cantidad de hielo y agua, y un buen puñado de sal.
+    \item \textbf{Cuenco 3}: la misma cantidad de hielo, \qty{100}{\mL} de agua y \qty{100}{\mL} de alcohol.
+    \item Introduce una lata en cada cuenco, espera diez minutos y mide la temperatura de cada mezcla y de cada bebida.
+\end{enumerate}
+
+\begin{exercise}
+    a) ¿En qué cuencos baja más la temperatura? ¿Por qué? b) ¿Qué propiedad coligativa explica el experimento? c) Cita otra
+    situación cotidiana en la que se use para enfriar o descongelar algo.
+    \begin{solu}
+        a) \textcolor{red}{En los cuencos 2 y 3}: la sal o el alcohol disueltos bajan el punto de congelación del agua; el hielo
+        sigue fundiendo por debajo de \qty{0}{\degreeCelsius} y, para fundir, toma calor de la mezcla y de la lata, que se enfrían
+        mucho más que con hielo solo. b) \textcolor{red}{El descenso crioscópico}. c) \textcolor{red}{Echar sal en las carreteras
+        heladas, los anticongelantes de los coches} o las heladeras artesanas de hielo y sal.
+    \end{solu}
+\end{exercise}
+
+%========================================================================================
+% UD 3. Estructura atómica y tabla periódica
+% [CURRÍCULO UD 3] Saberes: A.2 Estructura electrónica de los átomos; B.3 Cantidades de materia: gases y disoluciones
+%              Criterios: 1.1 Explicar fenómenos cotidianos; 2.1 Formular y verificar hipótesis; 3.4 Experimentar con seguridad
+%========================================================================================
+\chapterimage{images/portada_cabeceras/cabecera_UD3}
+\chapter{Estructura atómica y tabla periódica}\label{sec:ud3-practicas}
+
+% [CURRÍCULO UD 3, práctica 1] Saberes: A.2 Estructura electrónica de los átomos
+%                Criterios: 1.1 Explicar fenómenos cotidianos; 2.1 Formular y verificar hipótesis; 3.4 Experimentar con seguridad
+\section{El color de los átomos: ensayo a la llama}
+
+\begin{multicols}{2}
+    \textbf{Objetivo}
+    \begin{itemize}
+        \item Identificar algunos metales por el color que dan a la llama y relacionarlo con su espectro de emisión.
+    \end{itemize}
+    \columnbreak
+    \textbf{Material y reactivos}
+    \begin{itemize}
+        \item Mechero Bunsen, asa de platino o nicromo (o palillos de madera mojados), vidrios de reloj y ácido clorhídrico diluido.
+        \item Cloruros de litio, sodio, potasio, calcio, estroncio, bario y cobre(II).
+    \end{itemize}
+\end{multicols}
+
+\textbf{Procedimiento}
+\begin{enumerate}[label=\numberballgreen]
+    \item Limpia el asa mojándola en ácido clorhídrico diluido y metiéndola en la llama hasta que no dé color.
+    \item Toma una pequeña cantidad de una de las sales con el asa y acércala a la zona más caliente de la llama. Anota el color.
+    \item Limpia el asa y repite con las demás sales. Si dispones de un espectroscopio de bolsillo (o de uno hecho con un CD),
+    observa la luz de cada llama a través de él.
+\end{enumerate}
+\textbf{Trabaja con gafas y bata, y con el pelo recogido. Las sales de bario y de cobre son tóxicas.}
+
+\begin{exercise}
+    a) Completa una tabla con el color que da cada metal (los esperados son: litio, rojo carmín; sodio, amarillo intenso;
+    potasio, violeta pálido; calcio, rojo anaranjado; estroncio, rojo; bario, verde amarillento; cobre, verde azulado).
+    b) Explica, con el modelo de Bohr, por qué cada metal da un color diferente. c) ¿Por qué no sirve este ensayo para identificar
+    los metales de una mezcla de sodio y potasio a simple vista?
+    \begin{solu}
+        b) \textcolor{red}{El calor de la llama excita los electrones a niveles superiores; al volver a niveles inferiores emiten
+        fotones de energías concretas}, que dependen de los niveles de cada elemento: cada metal emite su propio conjunto de
+        longitudes de onda (su espectro). c) \textcolor{red}{El amarillo del sodio es tan intenso que tapa el violeta del potasio};
+        hay que mirar la llama a través de un vidrio azul de cobalto, que absorbe el amarillo, o con un espectroscopio.
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO UD 3, práctica 2] Saberes: B.3 Cantidades de materia: gases y disoluciones
+%                Criterios: 1.1 Explicar fenómenos cotidianos; 2.1 Formular y verificar hipótesis
+\section{Química en la cocina: piruletas de azúcar cristalizado}
+
+\begin{multicols}{2}
+    \textbf{Objetivo}
+    \begin{itemize}
+        \item Formar grandes cristales de azúcar (sacarosa, \ch{C12H22O11}) alrededor de un palito de madera, aprovechando que su
+        solubilidad aumenta con la temperatura.
+    \end{itemize}
+    \columnbreak
+    \textbf{Material}
+    \begin{itemize}
+        \item \qty{750}{\gram} de azúcar y \qty{250}{\mL} de agua embotellada o destilada, un cazo, vasos de vidrio altos,
+        palitos de brocheta, pinzas, papel de horno y, si quieres, colorante alimentario y esencias.
+    \end{itemize}
+\end{multicols}
+
+\textbf{Procedimiento}
+\begin{enumerate}[label=\numberballgreen]
+    \item Calienta el agua en el cazo y ve añadiendo el azúcar poco a poco, sin dejar de remover, hasta disolverlo todo: se
+    obtiene una disolución muy concentrada. Hiérvela 2 minutos y retírala del fuego para que se temple.
+    \item Humedece un extremo de cada palito y rebózalo en azúcar: esos granos servirán de «semilla» para los cristales.
+    \item Reparte el almíbar en los vasos (puedes añadir unas gotas de colorante) y deja que se enfríe un poco.
+    \item Introduce un palito en cada vaso, sujeto con una pinza para que no toque ni el fondo ni las paredes, y tapa el vaso con
+    papel de horno.
+    \item Deja reposar al menos 7 días. Después, rompe con cuidado la costra de la superficie, saca la piruleta y déjala secar
+    colgada unas horas.
+\end{enumerate}
+\textbf{Truco}: si quieres cristales grandes, deja que el almíbar se enfríe lo más despacio posible.
+
+\begin{exercise}
+    a) ¿Por qué se forman los cristales al enfriarse la disolución? ¿Qué papel tiene la evaporación del agua durante los días de
+    espera? b) ¿Por qué un enfriamiento lento da cristales más grandes? c) Busca algún proceso natural en el que se formen
+    cristales de manera parecida (por ejemplo, las geodas de amatista o las estalactitas).
+    \begin{solu}
+        a) \textcolor{red}{La solubilidad del azúcar disminuye al bajar la temperatura}: la disolución queda sobresaturada y el
+        exceso de azúcar se deposita de forma ordenada sobre los granos del palito. \textcolor{red}{Al evaporarse el agua, la
+        disolución se concentra aún más} y sigue cristalizando. b) \textcolor{red}{Las moléculas tienen tiempo de colocarse
+        ordenadamente sobre unos pocos cristales}, que crecen, en lugar de formarse muchos cristales pequeños a la vez.
+        c) \textcolor{red}{En las geodas, el agua con sílice disuelta se filtra en cavidades de las rocas y, al evaporarse o
+        enfriarse, deposita cristales de cuarzo durante miles de años.}
+    \end{solu}
+\end{exercise}
+
+%========================================================================================
+% UD 4. El enlace químico
+% [CURRÍCULO UD 4] Saberes: A.3 Estabilidad de átomos e iones y enlace
+%               Criterios: 1.1 Explicar fenómenos cotidianos; 2.1 Formular y verificar hipótesis; 3.4 Experimentar con seguridad
+%========================================================================================
+\chapterimage{images/portada_cabeceras/cabecera_UD4}
+\chapter{El enlace químico}\label{sec:ud4-practicas}
+
+% [CURRÍCULO UD 4, práctica 1] Saberes: A.3 Estabilidad de átomos e iones y enlace
+%                 Criterios: 1.1 Explicar fenómenos cotidianos; 2.1 Formular y verificar hipótesis; 3.4 Experimentar con seguridad
+\section{¿Qué enlace tiene? Clasificar sustancias por sus propiedades}
+
+\noindent\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Objetivo}
+    \begin{itemize}
+        \item Clasificar varias sustancias según su tipo de enlace a partir de su solubilidad, su conductividad eléctrica y su
+        facilidad para fundirse.
+    \end{itemize}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Material y reactivos}
+    \begin{itemize}
+        \item Pila de \qty{9}{\volt}, un led (o una bombilla pequeña), cables con pinzas, dos electrodos de grafito o de cobre,
+        vasos de precipitados, tubos de ensayo, mechero y cucharilla metálica.
+        \item Agua destilada, aceite o hexano, sal común, azúcar, parafina (o una vela), arena fina, una lámina de cobre o un
+        clavo y la mina de un lápiz.
+    \end{itemize}
+\end{minipage}
+
+\textbf{Procedimiento}
+\begin{enumerate}[label=\numberballgreen]
+    \item Monta un circuito con la pila, el led y los dos electrodos separados. Comprueba que el led se enciende al juntar los
+    electrodos.
+    \item \textbf{Conductividad en sólido}: toca con los electrodos la lámina de cobre, la mina de lápiz, un montoncito de sal,
+    de azúcar, de parafina y de arena. Anota si el led se enciende.
+    \item \textbf{Solubilidad}: pon una punta de espátula de cada sólido en un tubo con agua destilada y en otro con aceite o
+    hexano. Agita y anota si se disuelve.
+    \item \textbf{Conductividad en disolución}: introduce los electrodos en el agua destilada sola y después en cada disolución
+    acuosa. Anota el resultado.
+    \item \textbf{Punto de fusión}: calienta con cuidado una pequeña cantidad de cada sólido en la cucharilla y anota si funde
+    fácilmente o no.
+\end{enumerate}
+\textbf{Trabaja con gafas y bata. El hexano es inflamable: mantenlo lejos de la llama. No calientes el aceite.}
+
+\begin{exercise}
+    a) Recoge los resultados en una tabla y clasifica cada sustancia como iónica, metálica, covalente molecular o cristal
+    covalente. b) ¿Por qué hay que comprobar antes que el agua destilada no conduce? c) ¿Qué sustancia te ha parecido más difícil
+    de clasificar? ¿Por qué?
+    \begin{solu}
+        a) \textcolor{red}{Iónica: la sal} (no conduce sólida, sí disuelta; soluble en agua; no funde en la cucharilla).
+        \textcolor{red}{Metálica: el cobre} (conduce en sólido). \textcolor{red}{Moleculares: el azúcar} (polar: soluble en agua,
+        su disolución no conduce, funde y se carameliza con facilidad) \textcolor{red}{y la parafina} (apolar: soluble en hexano,
+        funde enseguida). \textcolor{red}{Cristal covalente: la arena} (\ch{SiO2}: insoluble, no conduce, no funde) \textcolor{red}{y
+        el grafito de la mina}, que conduce aunque no es un metal. b) \textcolor{red}{Para asegurarnos de que la corriente se debe a
+        los iones del soluto} y no a impurezas del agua. c) \textcolor{red}{Respuesta abierta}; suele ser el grafito, que conduce
+        como un metal pero es un cristal covalente.
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO UD 4, práctica 2] Saberes: A.3 Estabilidad de átomos e iones y enlace
+%                 Criterios: 1.1 Explicar fenómenos cotidianos; 2.1 Formular y verificar hipótesis
+\section{Química en la cocina: un chorro de agua que se dobla}
+
+\noindent\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Objetivo}
+    \begin{itemize}
+        \item Comprobar que las moléculas de agua son polares y compararlas con las de un líquido apolar.
+    \end{itemize}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Material}
+    \begin{itemize}
+        \item Un grifo, un peine de plástico o un globo, un jersey de lana (o el pelo seco), una bureta o una botella de plástico con
+        un agujerito en el tapón, aceite de girasol y un vaso.
+    \end{itemize}
+\end{minipage}
+
+\textbf{Procedimiento}
+\begin{enumerate}[label=\numberballgreen]
+    \item Abre el grifo de forma que salga un chorro muy fino y continuo.
+    \item Frota con fuerza el peine o el globo con la lana o con el pelo, para cargarlo eléctricamente.
+    \item Acerca el peine al chorro de agua, sin tocarlo, y observa qué ocurre.
+    \item Repite la experiencia con un chorro fino de aceite que caiga de la botella al vaso.
+\end{enumerate}
+\textbf{Truco}: la experiencia sale mejor los días secos; si hay mucha humedad, el peine se descarga enseguida.
+
+\begin{exercise}
+    a) ¿Qué le ocurre al chorro de agua al acercarle el peine? ¿Y al de aceite? b) Explícalo a partir de la polaridad de las
+    moléculas. c) ¿Se curvaría el chorro de agua hacia el peine tanto si este tiene carga positiva como negativa? ¿Por qué?
+    \begin{solu}
+        a) \textcolor{red}{El chorro de agua se curva claramente hacia el peine; el de aceite apenas se desvía.}
+        b) \textcolor{red}{Las moléculas de agua son dipolos}: se orientan con el extremo de carga opuesta hacia el peine y son
+        atraídas. \textcolor{red}{Las del aceite son prácticamente apolares} y casi no notan la carga. c) \textcolor{red}{Sí}: si el
+        peine es negativo, las moléculas le acercan su extremo positivo (los H), y si es positivo, su extremo negativo (el O); en
+        los dos casos la atracción gana a la repulsión, porque el extremo más cercano está más cerca.
+    \end{solu}
+\end{exercise}
+
+%========================================================================================
+% UD 6. Reacciones químicas
+% [CURRÍCULO UD 6] Saberes: B.1 Leyes fundamentales de la química; B.2 Clasificación de las reacciones químicas; B.4 Estequiometría y procesos industriales
+%              Criterios: 1.1 Explicar fenómenos cotidianos; 1.2 Resolver problemas; 2.1 Formular y verificar hipótesis; 2.3 Integrar las leyes en la validación de hipótesis; 3.4 Experimentar con seguridad; 4.2 Consultar fuentes fiables y crear contenidos
+%========================================================================================
+\chapterimage{images/portada_cabeceras/cabecera_UD6}
+\chapter{Reacciones químicas}\label{sec:ud6-practicas}
+
+% [CURRÍCULO UD 6, práctica 1] Saberes: B.1 Leyes fundamentales de la química; B.4 Estequiometría y procesos industriales
+%                Criterios: 1.2 Resolver problemas; 2.1 Formular y verificar hipótesis; 2.3 Integrar las leyes en la validación de hipótesis; 3.4 Experimentar con seguridad
+\section{Bicarbonato y vinagre: ¿quién es el reactivo limitante?}
+
+\noindent\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Objetivo}
+    \begin{itemize}
+        \item Comprobar experimentalmente el concepto de reactivo limitante con la reacción del bicarbonato de sodio y el ácido
+        acético del vinagre.
+    \end{itemize}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Material y reactivos}
+    \begin{itemize}
+        \item Cinco botellas pequeñas de plástico iguales, cinco globos, embudo, probeta, balanza y cucharilla.
+        \item Bicarbonato de sodio (\ch{NaHCO3}) y vinagre (ácido acético al 5\,\% en masa, \(d \approx \qty{1}{\gram\per\mL}\)).
+    \end{itemize}
+\end{minipage}
+
+\textbf{Procedimiento}
+\begin{enumerate}[label=\numberballgreen]
+    \item Echa en cada botella \qty{50}{\mL} de vinagre.
+    \item Con el embudo, pon en cada globo una cantidad distinta de bicarbonato: 1, 2, 3, 4 y \qty{6}{\gram}.
+    \item Ajusta la boca de cada globo a una botella sin dejar caer el bicarbonato. Después, levanta los globos a la vez para que el
+    bicarbonato caiga en el vinagre.
+    \item Cuando acabe el burbujeo, compara el tamaño de los globos y observa si queda bicarbonato sin reaccionar en el fondo.
+\end{enumerate}
+\textbf{Trabaja con gafas.} La reacción es: \ch{NaHCO3(s) + CH3COOH(aq) -> CH3COONa(aq) + H2O(l) + CO2(g) ^}.
+
+\begin{exercise}
+    a) Calcula los moles de ácido acético que hay en \qty{50}{\mL} de vinagre y la masa de bicarbonato que reacciona exactamente con
+    ellos. b) ¿En qué globos es limitante el bicarbonato y en cuáles el ácido? ¿Qué observarás? c) ¿Qué volumen de \ch{CO2} se
+    obtiene como máximo a \qty{20}{\degreeCelsius} y \qty{1}{\atm}?
+    \begin{solu}
+        a) \textcolor{blue}{\(m(\text{ácido}) = 50 \cdot \num{0.05} = \qty{2.5}{\gram}\); \(n = \num{2.5}/60 = \qty{0.0417}{\mol}\).}
+        \(m(\ch{NaHCO3}) = \num{0.0417} \cdot 84 = \textcolor{red}{\qty{3.5}{\gram}}\). b) \textcolor{red}{Con 1, 2 y \qty{3}{\gram}
+        el limitante es el bicarbonato}: los globos crecen cada vez más y no sobra sólido. \textcolor{red}{Con 4 y \qty{6}{\gram}, el
+        ácido}: los dos globos se inflan igual (el máximo) y queda bicarbonato en el fondo. c) \(V = \dfrac{\num{0.0417} \cdot
+        \num{0.082} \cdot 293}{1} = \textcolor{red}{\qty{1.0}{\litre}}\).
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO UD 6, práctica 2] Saberes: B.2 Clasificación de las reacciones químicas
+%                Criterios: 1.1 Explicar fenómenos cotidianos; 2.1 Formular y verificar hipótesis; 4.2 Consultar fuentes fiables y crear contenidos
+\section{Química en la cocina: falso caviar de cacao}
+
+\noindent\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Objetivo}
+    \begin{itemize}
+        \item Experimentar con una técnica de «cocina molecular», la gelificación en aceite frío, para obtener perlas parecidas al
+        caviar.
+    \end{itemize}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Material}
+    \begin{itemize}
+        \item \qty{30}{\gram} de cacao en polvo, \qty{50}{\gram} de azúcar, \qty{250}{\mL} de agua y \qty{2}{\gram} de agar-agar.
+        \item Aceite de girasol, un vaso alto, un cazo, una jeringuilla grande y un colador.
+    \end{itemize}
+\end{minipage}
+
+\textbf{Procedimiento}
+\begin{enumerate}[label=\numberballgreen]
+    \item Enfría el aceite en el vaso alto: en la nevera desde la noche anterior o media hora en el congelador. Debe estar a menos
+    de \qty{4}{\degreeCelsius}.
+    \item Mezcla en el cazo el cacao, el azúcar, el agua y el agar-agar y llévalo a ebullición, removiendo suavemente para no meter
+    aire.
+    \item Deja templar la mezcla al baño María (sin que llegue a cuajar) y carga la jeringuilla.
+    \item Deja caer gotas en el aceite frío: al bajar, se enfrían y se convierten en perlas de gel que se depositan en el fondo.
+    \item Cuela las perlas y acláralas con agua para quitarles el aceite.
+\end{enumerate}
+\textbf{Truco}: se puede sustituir el cacao por zumo de naranja, granadina o té matcha.
+
+\begin{exercise}
+    a) El agar-agar se disuelve en caliente (hacia \qty{90}{\degreeCelsius}) y gelifica al enfriarse (hacia \qty{40}{\degreeCelsius}),
+    y el proceso se puede repetir. ¿Es un cambio químico o físico? b) ¿Por qué se usa aceite y no agua fría? c) Investiga qué es la
+    esferificación con alginato y calcio, otra técnica de cocina molecular, y si es un proceso físico o químico.
+    \begin{solu}
+        a) \textcolor{red}{Físico}: es reversible y las moléculas del agar no cambian; solo forman una red que atrapa el agua al
+        enfriarse. b) \textcolor{red}{Porque la mezcla es acuosa y no se mezcla con el aceite}: cada gota conserva su forma
+        esférica mientras gelifica; en agua se disolvería. c) \textcolor{red}{Respuesta abierta}: el alginato de sodio (extraído
+        de algas pardas) reacciona con los iones \ch{Ca^2+} y forma una membrana de alginato de calcio insoluble alrededor de la
+        gota: es una \textcolor{red}{reacción química} (un intercambio de iones).
+    \end{solu}
+\end{exercise}
+
+%----------------------------------------------------------------------------------------
+%	NOMENCLATURA
+%----------------------------------------------------------------------------------------
+
+\cleardoublepage
+\part{Nomenclatura}
+
+%========================================================================================
+% UD 5. Nomenclatura de química inorgánica
+% [CURRÍCULO UD 5] Saberes: A.4 Nomenclatura inorgánica; B.1 Leyes fundamentales de la química
+%              Criterios: 1.1 Explicar fenómenos cotidianos; 1.2 Resolver problemas; 2.1 Formular y verificar hipótesis; 3.2 Nombrar y formular según la IUPAC; 3.4 Experimentar con seguridad
+%========================================================================================
+\chapterimage{images/portada_cabeceras/cabecera_UD5}
+\chapter{Nomenclatura de química inorgánica}\label{sec:ud5-practicas}
+
+% [CURRÍCULO UD 5, práctica 1] Saberes: A.4 Nomenclatura inorgánica
+%                Criterios: 1.1 Explicar fenómenos cotidianos; 3.2 Nombrar y formular según la IUPAC
+\section{Química en casa: la química de las etiquetas}
+
+\noindent\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Objetivo}
+    \begin{itemize}
+        \item Identificar compuestos inorgánicos en las etiquetas de productos cotidianos, escribir su fórmula y nombrarlos
+        correctamente.
+    \end{itemize}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Material}
+    \begin{itemize}
+        \item Envases o fotografías de las etiquetas de productos de limpieza, de higiene, de alimentación y de jardinería:
+        lejía, salfumán, pasta de dientes, sal yodada, bicarbonato, agua mineral, abono, productos para piscinas\dots
+    \end{itemize}
+\end{minipage}
+
+\textbf{Procedimiento}
+\begin{enumerate}[label=\numberballgreen]
+    \item Busca en cada etiqueta la composición o los ingredientes y anota los compuestos inorgánicos que aparezcan.
+    \item Para cada uno, escribe su fórmula, el tipo de compuesto y su nombre en al menos dos sistemas de nomenclatura.
+    \item Señala los nombres de las etiquetas que no siguen las normas de la IUPAC y corrígelos.
+    \item Anota los pictogramas de peligro de cada producto y las advertencias de uso.
+\end{enumerate}
+\textbf{No abras ni mezcles los productos: trabaja solo con las etiquetas.}
+
+\begin{exercise}
+    Algunos compuestos que suelen aparecer en las etiquetas son: hipoclorito de sodio (lejía), fluoruro de sodio (pasta de
+    dientes), yoduro de potasio (sal yodada), «bicarbonato sódico», «cloruro magnésico» y «sulfato cálcico» (aguas minerales) y
+    nitrato de amonio (abonos). a) Escribe sus fórmulas. b) Corrige los nombres que no siguen las normas de la IUPAC. c) ¿Qué tipo
+    de compuesto es cada uno?
+    \begin{solu}
+        a) \textcolor{red}{\ch{NaClO}, \ch{NaF}, \ch{KI}, \ch{NaHCO3}, \ch{MgCl2}, \ch{CaSO4}, \ch{NH4NO3}}. b)
+        \textcolor{red}{Hidrogenocarbonato de sodio, cloruro de magnesio y sulfato de calcio} (no se usan los adjetivos
+        «sódico», «magnésico», «cálcico»). c) \textcolor{red}{\ch{NaF}, \ch{KI} y \ch{MgCl2}: sales binarias; \ch{NaClO},
+        \ch{CaSO4} y \ch{NH4NO3}: oxosales; \ch{NaHCO3}: sal ácida.}
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO UD 5, práctica 2] Saberes: A.4 Nomenclatura inorgánica; B.1 Leyes fundamentales de la química
+%                Criterios: 1.2 Resolver problemas; 2.1 Formular y verificar hipótesis; 3.2 Nombrar y formular según la IUPAC; 3.4 Experimentar con seguridad
+\section{¿Cuánta agua tiene una sal hidratada?}
+
+\noindent\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Objetivo}
+    \begin{itemize}
+        \item Determinar experimentalmente el número de moléculas de agua de hidratación del sulfato de cobre(II).
+    \end{itemize}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Material y reactivos}
+    \begin{itemize}
+        \item Crisol de porcelana (o cápsula), triángulo de arcilla, trípode, mechero, pinzas, desecador y balanza de
+        precisión (\qty{0.01}{\gram}).
+        \item Sulfato de cobre(II) hidratado (cristales azules) y unas gotas de agua.
+    \end{itemize}
+\end{minipage}
+
+\textbf{Procedimiento}
+\begin{enumerate}[label=\numberballgreen]
+    \item Pesa el crisol limpio y seco (\(m_1\)). Añade unos \qty{2}{\gram} de sulfato de cobre hidratado, triturado, y pesa
+    de nuevo (\(m_2\)).
+    \item Calienta suavemente, removiendo con una varilla, hasta que todo el sólido pase de azul a blanco grisáceo. Evita
+    calentar al rojo: el sulfato se descompondría.
+    \item Deja enfriar el crisol en el desecador y pésalo (\(m_3\)). Calienta otra vez unos minutos y vuelve a pesar, hasta que
+    la masa no cambie.
+    \item Deja caer unas gotas de agua sobre el sólido blanco y observa qué ocurre.
+\end{enumerate}
+\textbf{Usa gafas y pinzas: el crisol quema. El sulfato de cobre es nocivo: lávate las manos al terminar.}
+
+\begin{exercise}
+    En una práctica se obtuvieron \(m_1 = \qty{24.36}{\gram}\), \(m_2 = \qty{26.41}{\gram}\) y \(m_3 = \qty{25.67}{\gram}\).
+    a) Calcula la masa de sal anhidra y la de agua perdida. b) Calcula los moles de cada una y la fórmula de la sal hidratada
+    (\(M(\ch{CuSO4}) = \qty{159.6}{\gram\per\mol}\)). c) Nombra la sal. d) ¿Qué ocurre al añadir agua al sólido blanco?
+    \begin{solu}
+        a) \(m(\ch{CuSO4}) = 25{,}67 - 24{,}36 = \textcolor{red}{\qty{1.31}{\gram}}\); \(m(\ch{H2O}) = 26{,}41 - 25{,}67 =
+        \textcolor{red}{\qty{0.74}{\gram}}\). b) \(n(\ch{CuSO4}) = \dfrac{1{,}31}{159{,}6} = \qty{8.21e-3}{\mol}\);
+        \(n(\ch{H2O}) = \dfrac{0{,}74}{18{,}0} = \qty{4.11e-2}{\mol}\). Relación: \(\dfrac{4{,}11 \cdot 10^{-2}}{8{,}21 \cdot
+        10^{-3}} = 5{,}0\): \textcolor{red}{\ch{CuSO4 * 5 H2O}}. c) \textcolor{red}{Sulfato de cobre(II) pentahidrato}
+        (tetraoxidosulfato de cobre---agua (1/5)). d) \textcolor{red}{El sólido vuelve a ponerse azul y se calienta}: la sal se
+        hidrata de nuevo, desprendiendo energía.
+    \end{solu}
+\end{exercise}
+
+%========================================================================================
+% UD 7. La química del carbono
+% [CURRÍCULO UD 7] Saberes: C.1 Propiedades de los compuestos orgánicos; C.2 Nomenclatura orgánica
+%               Criterios: 1.1 Explicar fenómenos cotidianos; 2.1 Formular y verificar hipótesis; 3.2 Nombrar y formular según la IUPAC
+%========================================================================================
+\chapterimage{images/portada_cabeceras/cabecera_UD7}
+\chapter{La química del carbono}\label{sec:ud7-practicas}
+
+% [CURRÍCULO UD 7, práctica 1] Saberes: C.1 Propiedades de los compuestos orgánicos; C.2 Nomenclatura orgánica
+%                 Criterios: 1.1 Explicar fenómenos cotidianos; 2.1 Formular y verificar hipótesis; 3.2 Nombrar y formular según la IUPAC
+\section{Modelos moleculares con plastilina: isómeros}
+
+\noindent\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Objetivo}
+    \begin{itemize}
+        \item Construir modelos de moléculas orgánicas para ver su forma en el espacio y comprobar que fórmulas moleculares iguales
+        pueden dar estructuras distintas.
+    \end{itemize}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Material}
+    \begin{itemize}
+        \item Plastilina de cuatro colores (negro para C, blanco para H, rojo para O y verde para Cl).
+        \item Palillos de dientes y un transportador de ángulos.
+    \end{itemize}
+\end{minipage}
+
+\textbf{Procedimiento}
+\begin{enumerate}[label=\numberballgreen]
+    \item Haz bolas de plastilina: las de C, algo más grandes que las de H.
+    \item Construye el metano clavando cuatro palillos en una bola negra de forma que estén lo más separados posible. Mide el ángulo
+    entre dos palillos.
+    \item Construye el butano y el metilpropano (\ch{C4H10}). Gira los enlaces sencillos del butano: ¿cambia la molécula?
+    \item Construye los dos isómeros del \ch{C2H6O}: el etanol y el dimetil éter.
+    \item Para los dobles enlaces, une dos carbonos con dos palillos y construye el \emph{cis}- y el
+    \emph{trans}-1,2-dicloroeteno. Intenta girar el doble enlace.
+\end{enumerate}
+
+\begin{exercise}
+    a) ¿Qué ángulo aproximado has medido en el metano? ¿Cuál es el teórico? b) ¿Por qué girar los enlaces del butano no da un
+    isómero nuevo y en el 1,2-dicloroeteno sí hay dos isómeros? c) Construye todos los isómeros del \ch{C3H6Cl2} y nómbralos.
+    \begin{solu}
+        a) \textcolor{red}{Unos \ang{110}; el teórico es \ang{109.5}}. b) \textcolor{red}{Los enlaces sencillos giran libremente:
+        las distintas posiciones son la misma molécula. El doble enlace no puede girar}, así que los Cl quedan fijos al mismo lado o
+        en lados opuestos. c) \textcolor{red}{1,1-dicloropropano, 1,2-dicloropropano, 1,3-dicloropropano y 2,2-dicloropropano}
+        (el 1,2- tiene además un carbono quiral).
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO UD 7, práctica 2] Saberes: C.1 Propiedades de los compuestos orgánicos
+%                 Criterios: 1.1 Explicar fenómenos cotidianos
+\section{Química en la cocina: fruta caramelizada}
+
+\noindent\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Objetivo}
+    \begin{itemize}
+        \item Observar la \textbf{caramelización} del azúcar, una serie de reacciones de descomposición de la sacarosa por el calor, y
+        preparar un tentempié de fruta.
+    \end{itemize}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Material}
+    \begin{itemize}
+        \item \qty{150}{\gram} de fruta (manzana, pera, plátano\ldots), \qty{300}{\gram} de azúcar moreno o panela, una cucharada de
+        miel y \qty{25}{\gram} de mantequilla.
+        \item Sartén antiadherente, espátula, termómetro de cocina y papel de horno.
+    \end{itemize}
+\end{minipage}
+
+\textbf{Procedimiento}
+\begin{enumerate}[label=\numberballgreen]
+    \item Lava la fruta, quítale las semillas y trocéala.
+    \item Derrite la mantequilla en la sartén a fuego medio y añade la fruta, removiendo con suavidad.
+    \item Añade el azúcar y la miel sin dejar de remover. Controla la temperatura con el termómetro: la caramelización empieza
+    hacia los \qty{160}{\degreeCelsius}, pero \textbf{no debe superar los \qty{175}{\degreeCelsius}}, porque el azúcar se quema y
+    amarga.
+    \item Cuando la fruta tome color dorado, apaga el fuego, espera unos minutos y separa los trozos sobre el papel de horno. Deja
+    enfriar. \textbf{Cuidado}: el caramelo caliente produce quemaduras graves.
+\end{enumerate}
+\textbf{Truco}: un poco de agua retrasa la caramelización (se tiene que evaporar antes) y la hace más controlable.
+
+\begin{exercise}
+    a) Al calentarla, la sacarosa (\ch{C12H22O11}) se descompone en glucosa y fructosa, que pierden agua y forman compuestos de color y
+    sabor nuevos. ¿Es un cambio físico o químico? b) ¿Qué grupos funcionales tienen la glucosa y la fructosa? c) Un caramelo duro
+    puesto en un molde se vuelve líquido con el tiempo. Busca por qué.
+    \begin{solu}
+        a) \textcolor{red}{Químico}: se forman sustancias nuevas, de distinto color y sabor, y no se puede volver atrás.
+        b) \textcolor{red}{La glucosa tiene un grupo aldehído y cinco hidroxilos; la fructosa, un grupo cetona y cinco hidroxilos}.
+        c) \textcolor{red}{Respuesta abierta}: el caramelo es higroscópico y absorbe agua del aire, que disuelve el azúcar.
+    \end{solu}
+\end{exercise}
+
+%----------------------------------------------------------------------------------------
+%	FÍSICA
+%----------------------------------------------------------------------------------------
+
+\cleardoublepage
+\part{Física}
+
+%========================================================================================
+% UD 8. Principios básicos de cinemática
+% [CURRÍCULO UD 8] Saberes: D.1 Variables cinemáticas en función del tiempo
+%              Criterios: 1.1 Explicar fenómenos cotidianos; 1.2 Resolver problemas; 2.1 Formular y verificar hipótesis; 3.3 Usar e interpretar distintos formatos
+%========================================================================================
+\chapterimage{images/portada_cabeceras/cabecera_UD8}
+\chapter{Principios básicos de cinemática}\label{sec:ud8-practicas}
+
+% [CURRÍCULO UD 8, práctica 1] Saberes: D.1 Variables cinemáticas en función del tiempo
+%                Criterios: 1.1 Explicar fenómenos cotidianos; 1.2 Resolver problemas; 2.1 Formular y verificar hipótesis
+\section{Un aerodeslizador casero}
+
+\noindent\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Objetivo}
+    \begin{itemize}
+        \item Construir un aerodeslizador con materiales sencillos, describir su movimiento (trayectoria, desplazamiento y espacio
+        recorrido) y medir su rapidez media.
+    \end{itemize}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Material}
+    \begin{itemize}
+        \item Un CD o DVD viejo, un trozo de cartón, una botella de plástico con tapón de rosca, un globo mediano, pegamento
+        termofusible, un punzón, cinta métrica y cronómetro (o el móvil).
+    \end{itemize}
+\end{minipage}
+
+\medskip
+Un \textbf{aerodeslizador} se desplaza sobre un colchón de aire que él mismo expulsa hacia el suelo. Como apenas toca la superficie,
+el rozamiento es muy pequeño y se mueve con mucha facilidad. Los de verdad pueden superar los \qty{100}{\km\per\hour} y se usan como
+vehículos de rescate, de transporte entre islas o militares.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.55\textwidth]{images/UD8/aerodeslizador}
+    \caption{Esquema del aerodeslizador casero: el aire del globo sale por debajo del CD y lo hace flotar.}
+    \label{fig:ud8-aerodeslizador}
+\end{figure}
+
+\textbf{Procedimiento}
+\begin{enumerate}[label=\numberballgreen]
+    \item Recorta un círculo de cartón del tamaño del CD (sin el agujero central) y haz con el punzón varios agujeritos en su zona
+    central.
+    \item Corta la parte superior de la botella, en forma de cono, y haz un agujero de unos \qty{3}{\mm} en el tapón.
+    \item Pega el cono de la botella sobre el cartón, tapando los agujeritos, y el cartón sobre el CD, de modo que el aire solo
+    pueda salir por el agujero central del disco.
+    \item Infla el globo, retuerce la boquilla para que no se escape el aire y encájalo en el tapón.
+    \item Coloca el aerodeslizador en una mesa lisa, suelta el globo y dale un pequeño impulso.
+    \item Diseña un circuito y mide las distancias recorridas y los tiempos que tarda en recorrerlas. Repite cada medida cinco veces.
+    \item Si puedes, graba el movimiento con el móvil y analízalo con un programa de análisis de vídeo, como Tracker.
+\end{enumerate}
+
+\begin{exercise}
+    a) ¿Por qué el aerodeslizador se mueve con tanta facilidad? ¿Qué ocurre cuando se acaba el aire del globo? b) Describe su
+    trayectoria y dibuja el desplazamiento y el espacio recorrido en un recorrido de ida y vuelta. c) En cinco medidas, el
+    aerodeslizador tarda 2,3; 2,5; 2,4; 2,6 y \qty{2.2}{\s} en recorrer \qty{1.20}{\m} en línea recta. Calcula el tiempo medio y su
+    rapidez media. d) Organiza en una tabla los resultados de tus propias medidas.
+    \begin{solu}
+        a) \textcolor{red}{Porque el colchón de aire evita casi todo el rozamiento con la mesa}; cuando se acaba el aire, el CD
+        toca la mesa y se frena enseguida. b) \textcolor{red}{Respuesta abierta}: en un recorrido de ida y vuelta el desplazamiento
+        es nulo y el espacio recorrido es el doble de la distancia. c) \(\bar t = \dfrac{\num{12.0}}{5} = \textcolor{red}{\qty{2.4}{\s}}\);
+        \(v_m = \dfrac{\num{1.20}}{\num{2.4}} = \textcolor{red}{\qty{0.50}{\m\per\s}}\). d) \textcolor{red}{Respuesta abierta}.
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO UD 8, práctica 2] Saberes: D.1 Variables cinemáticas en función del tiempo
+%                Criterios: 1.2 Resolver problemas; 2.1 Formular y verificar hipótesis; 3.3 Usar e interpretar distintos formatos
+\section{De la velocidad media a la instantánea con un vídeo}
+
+\noindent\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Objetivo}
+    \begin{itemize}
+        \item Obtener la posición de un móvil en función del tiempo a partir de un vídeo y calcular su velocidad y su aceleración.
+    \end{itemize}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Material}
+    \begin{itemize}
+        \item Una tabla larga o un carril inclinado, una canica o un coche de juguete, una cinta métrica y un móvil con cámara;
+        programa Tracker (gratuito) o una hoja de cálculo.
+    \end{itemize}
+\end{minipage}
+
+\textbf{Procedimiento}
+\begin{enumerate}[label=\numberballgreen]
+    \item Inclina ligeramente la tabla y pega a su lado la cinta métrica, que servirá de escala.
+    \item Graba con el móvil, fijo y perpendicular a la tabla, cómo baja la canica soltada desde el reposo.
+    \item Con Tracker, marca la posición de la canica fotograma a fotograma (o pausa el vídeo cada pocos fotogramas y lee la cinta).
+    \item Anota en una tabla las parejas (\(t\), \(x\)) y representa \(x\) frente a \(t\).
+\end{enumerate}
+
+\begin{table}[H]
+    \centering
+    \caption{Posición de una canica que baja por un carril inclinado, obtenida de un vídeo}
+    \vspace{-5pt}
+    \begin{tabular}{@{}lcccccc@{}}
+        \toprule
+        \(\boldsymbol{t}\) \textbf{(s)} & 0 & \num{0.2} & \num{0.4} & \num{0.6} & \num{0.8} & \num{1.0} \\
+        \midrule
+        \(\boldsymbol{x}\) \textbf{(cm)} & 0 & 4 & 16 & 36 & 64 & 100 \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:ud8-canica}
+\end{table}
+
+\begin{exercise}
+    Con los datos de la tabla~\ref{tab:ud8-canica}: a) calcula la velocidad media en cada intervalo de \qty{0.2}{\s}; b) asigna
+    cada velocidad media al instante central de su intervalo y representa \(v\) frente a \(t\). ¿Qué forma tiene la gráfica?
+    c) Comprueba que \(x(t) = 100\,t^2\) (en cm y s) y obtén, derivando, \(v(t)\) y \(a(t)\). d) ¿Por qué la velocidad media en un
+    intervalo coincide aquí con la instantánea en su punto medio?
+    \begin{solu}
+        a) \(\textcolor{red}{20, 60, 100, 140~\text{y}~\qty{180}{\cm\per\s}}\). b) En \(t = \numlist{0.1;0.3;0.5;0.7;0.9}~\unit{\s}\):
+        los puntos están \textcolor{red}{alineados en una recta que pasa por el origen}, \(v = 200\,t\). c) \(x(0{,}4) = 100 \cdot
+        \num{0.16} = 16\) \ldots\ se cumple; \(\textcolor{red}{v = 200\,t~\unit{\cm\per\s}}\) y \(\textcolor{red}{a = \qty{200}{\cm\per\s\squared}
+        = \qty{2}{\m\per\s\squared}}\), constante. d) \textcolor{red}{Porque la velocidad cambia de forma lineal con el tiempo}
+        (aceleración constante): su valor medio en un intervalo es el valor en el instante central.
+    \end{solu}
+\end{exercise}
+
+%========================================================================================
+% UD 9. Movimientos rectilíneos, compuestos y circulares
+% [CURRÍCULO UD 9] Saberes: D.2 Movimientos rectilíneo y circular; D.3 Movimiento compuesto
+%              Criterios: 1.2 Resolver problemas; 2.1 Formular y verificar hipótesis; 2.3 Integrar las leyes en la validación de hipótesis
+%========================================================================================
+\chapterimage{images/portada_cabeceras/cabecera_UD9}
+\chapter{Movimientos rectilíneos, compuestos y circulares}\label{sec:ud9-practicas}
+
+% [CURRÍCULO UD 9, práctica 1] Saberes: D.2 Movimientos rectilíneo y circular
+%                Criterios: 1.2 Resolver problemas; 2.1 Formular y verificar hipótesis
+\section{¿A qué altura está tu ventana?}
+
+\noindent\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Objetivo}
+    \begin{itemize}
+        \item Observar un movimiento de caída libre y usar sus ecuaciones para medir una altura.
+    \end{itemize}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Material}
+    \begin{itemize}
+        \item Tapones de plástico o pelotas de goma, un cronómetro (o el móvil) y un cuaderno.
+    \end{itemize}
+\end{minipage}
+
+\textbf{Procedimiento}
+\begin{enumerate}[label=\numberballgreen]
+    \item Asómate a una ventana (o al hueco de una escalera) con permiso y comprueba que \textbf{no hay nadie debajo}.
+    \item Suelta un tapón sin impulso. Un compañero, abajo y a un lado, pone en marcha el cronómetro al verlo salir y lo para cuando
+    toca el suelo. (Mejor aún: grabadlo en vídeo y medid el tiempo fotograma a fotograma.)
+    \item Repite la medida cinco veces y calcula el tiempo medio.
+    \item Repite el procedimiento desde varios pisos y anota los resultados en una tabla (piso, tiempo medio, altura calculada).
+\end{enumerate}
+
+\begin{exercise}
+    a) Explica cómo calcular la altura de la ventana sin medirla directamente. b) Los tiempos medidos desde un segundo piso son
+    1,08; 1,15; 1,10; 1,12 y \qty{1.05}{\s}. Calcula el tiempo medio, la altura y la velocidad con la que llega el tapón al suelo.
+    c) ¿Llega más deprisa al suelo si se suelta desde más arriba? d) Si conoces la altura real del edificio por los planos, ¿cómo
+    podrías comprobar el valor de \(g\)? ¿Qué errores influyen en el resultado?
+    \begin{solu}
+        a) \textcolor{red}{Midiendo el tiempo de caída}: \(h = \frac{1}{2}\,g\,t^2\). b) \(\bar t = \dfrac{\num{5.50}}{5} =
+        \textcolor{red}{\qty{1.10}{\s}}\); \(h = \num{4.9} \cdot \num{1.10}^2 = \textcolor{red}{\qty{5.9}{\m}}\); \(v = \num{9.8} \cdot
+        \num{1.10} = \textcolor{red}{\qty{10.8}{\m\per\s}}\). c) \textcolor{red}{Sí}: \(v = \sqrt{2gh}\) crece con la altura.
+        d) \(\textcolor{red}{g = 2h/t^2}\). Influyen el tiempo de reacción de quien cronometra (el error más importante) y el
+        rozamiento con el aire, que es mayor cuanto más ligero sea el objeto.
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO UD 9, práctica 2] Saberes: D.3 Movimiento compuesto
+%                Criterios: 1.2 Resolver problemas; 2.1 Formular y verificar hipótesis; 2.3 Integrar las leyes en la validación de hipótesis
+\section{La velocidad de una canica a partir de su alcance}
+
+\noindent\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Objetivo}
+    \begin{itemize}
+        \item Comprobar que el tiro horizontal es la composición de un MRU y una caída libre, y medir una velocidad sin cronómetro.
+    \end{itemize}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Material}
+    \begin{itemize}
+        \item Una mesa, un carril (o un trozo de canaleta) para hacer una rampa, una canica, papel blanco, papel de calco, cinta
+        adhesiva y una cinta métrica.
+    \end{itemize}
+\end{minipage}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/UD9/mesa_rampa}
+    \caption{La canica sale de la mesa con velocidad horizontal y cae describiendo media parábola.}
+    \label{fig:ud9-mesa}
+\end{figure}
+
+\textbf{Procedimiento}
+\begin{enumerate}[label=\numberballgreen]
+    \item Coloca la rampa sobre la mesa de modo que la canica salga por el borde con velocidad horizontal. Mide la altura \(h\) de la
+    mesa.
+    \item Pega en el suelo una hoja de papel blanco con papel de calco encima, donde caiga la canica: cada impacto deja una marca.
+    \item Suelta la canica siempre desde el mismo punto de la rampa, unas diez veces, y mide la distancia \(x\) desde la vertical del
+    borde de la mesa hasta el centro de las marcas.
+    \item Repite la experiencia soltándola desde otras alturas de la rampa.
+\end{enumerate}
+
+\begin{exercise}
+    a) Demuestra que la velocidad con la que la canica sale de la mesa es \(v_0 = x\sqrt{\dfrac{g}{2h}}\). b) Con una mesa de
+    \qty{80}{\cm} de altura, la canica cae a \qty{48}{\cm} del borde. Calcula el tiempo de caída y la velocidad de salida. c) ¿Qué
+    ocurre con el alcance si la canica sale con el doble de velocidad? ¿Y con el tiempo de caída?
+    \begin{solu}
+        a) \textcolor{blue}{Tiempo de caída: \(h = \frac{1}{2}\,g\,t^2 \Rightarrow t = \sqrt{2h/g}\); avance horizontal: \(x = v_0\,t\).}
+        Despejando, \(\textcolor{red}{v_0 = x/t = x\sqrt{g/(2h)}}\). b) \(t = \sqrt{\num{1.6}/\num{9.8}} = \textcolor{red}{\qty{0.404}{\s}}\);
+        \(v_0 = \dfrac{\num{0.48}}{\num{0.404}} = \textcolor{red}{\qty{1.19}{\m\per\s}}\). c) \textcolor{red}{El alcance se duplica,
+        pero el tiempo de caída no cambia}: solo depende de la altura.
+    \end{solu}
+\end{exercise}
+
+%========================================================================================
+% UD 10. Fundamentos de la dinámica
+% [CURRÍCULO UD 10] Saberes: E.2 Mecánica vectorial de una partícula
+%              Criterios: 1.1 Explicar fenómenos cotidianos; 1.2 Resolver problemas; 2.1 Formular y verificar hipótesis; 2.3 Integrar las leyes en la validación de hipótesis
+%========================================================================================
+\chapterimage{images/portada_cabeceras/cabecera_UD10}
+\chapter{Fundamentos de la dinámica}\label{sec:ud10-practicas}
+
+% [CURRÍCULO UD 10, práctica 1] Saberes: E.2 Mecánica vectorial de una partícula
+%                Criterios: 1.1 Explicar fenómenos cotidianos; 2.1 Formular y verificar hipótesis
+\section{Las tres leyes de la dinámica en casa}
+
+\noindent\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Objetivo}
+    \begin{itemize}
+        \item Comprobar las tres leyes de Newton con materiales caseros.
+    \end{itemize}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Material}
+    \begin{itemize}
+        \item Un vaso, una cartulina, una moneda, un coche de juguete, una cuerda, unos bloques o piezas de construcción, una pajita, un
+        globo y cinta adhesiva.
+    \end{itemize}
+\end{minipage}
+
+\textbf{Procedimiento}
+\begin{enumerate}[label=\numberballgreen]
+    \item \textbf{Primera ley.} Tapa el vaso con la cartulina y pon la moneda encima, sobre la boca del vaso. Da un golpe seco y
+    horizontal a la cartulina con el dedo: la cartulina sale disparada y la moneda cae dentro del vaso.
+    \item \textbf{Segunda ley.} Ata el coche de juguete a una cuerda que pase por el borde de una mesa y cuelga del otro extremo unos
+    bloques. Al soltarlos, el peso de los bloques acelera el coche. Repite la experiencia con más bloques colgando y, después,
+    cargando el coche con más masa, y observa cómo cambia la aceleración.
+    \item \textbf{Tercera ley.} Pasa una cuerda larga por la pajita y átala tensa entre dos puntos de una habitación. Infla el globo
+    sin cerrarlo, sujétalo con cinta adhesiva a la pajita y suéltalo: el aire sale hacia atrás y el globo avanza hacia delante por la
+    cuerda.
+\end{enumerate}
+
+\begin{exercise}
+    a) ¿Por qué la moneda no sale despedida junto con la cartulina? ¿Qué ocurre si empujas la cartulina despacio? b) En la segunda
+    experiencia, ¿qué ocurre con la aceleración si se duplican los bloques que cuelgan? ¿Y si se duplica la masa del coche?
+    c) Identifica la acción y la reacción en el globo. ¿Qué le ocurriría al globo si no estuviera en la cuerda?
+    \begin{solu}
+        a) \textcolor{red}{Por inercia}: el golpe es tan breve que el rozamiento apenas actúa y la moneda sigue en reposo; al quitar la
+        cartulina, cae por su peso. Si se empuja despacio, el rozamiento actúa más tiempo y la moneda se mueve con la cartulina.
+        b) \textcolor{red}{Aumenta} (aunque no llega a duplicarse, porque también aumenta la masa total que se acelera);
+        \textcolor{red}{disminuye}. c) \textcolor{red}{Acción: el globo empuja el aire hacia atrás; reacción: el aire empuja el globo
+        hacia delante.} Sin la cuerda, el globo se movería de forma desordenada porque la dirección del chorro cambia continuamente.
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO UD 10, práctica 2] Saberes: E.2 Mecánica vectorial de una partícula
+%                Criterios: 1.2 Resolver problemas; 2.1 Formular y verificar hipótesis; 2.3 Integrar las leyes en la validación de hipótesis
+\section{La segunda ley con un carrito}
+
+\noindent\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Objetivo}
+    \begin{itemize}
+        \item Medir la aceleración de un carrito arrastrado por una masa que cuelga y compararla con la que predice la segunda ley.
+    \end{itemize}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Material}
+    \begin{itemize}
+        \item Un carrito de laboratorio (o un coche de juguete con buenas ruedas), una polea, hilo, pesas, una balanza, una cinta
+        métrica y un cronómetro (o el móvil para grabar en vídeo).
+    \end{itemize}
+\end{minipage}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\textwidth]{images/UD10/practica_carrito}
+    \caption{El peso de la masa que cuelga acelera todo el sistema: el carrito y la propia masa.}
+    \label{fig:ud10-carrito}
+\end{figure}
+
+\textbf{Procedimiento}
+\begin{enumerate}[label=\numberballgreen]
+    \item Mide con la balanza la masa \(M\) del carrito y la masa \(m\) que vas a colgar.
+    \item Monta el dispositivo de la figura~\ref{fig:ud10-carrito} y marca en la mesa una distancia \(d = \qty{1}{\m}\).
+    \item Suelta el carrito desde el reposo y mide el tiempo \(t\) que tarda en recorrer esa distancia. Repite la medida tres veces y
+    calcula el tiempo medio. La aceleración es \(a = 2d/t^2\).
+    \item Cambia la masa que cuelga (y luego la carga del carrito) y anota los resultados en una tabla.
+\end{enumerate}
+
+\begin{exercise}
+    a) Demuestra que, sin rozamiento, la aceleración del sistema es \(a = \dfrac{m\,g}{M + m}\). b) Con \(M = \qty{450}{\g}\) y
+    \(m = \qty{50}{\g}\), un grupo mide un tiempo medio de \qty{1.50}{\s} para recorrer \qty{1}{\m}. Calcula la aceleración medida
+    y la teórica. c) ¿A qué puede deberse la diferencia? Calcula la fuerza de rozamiento que la explicaría.
+    \begin{solu}
+        a) \textcolor{blue}{Sobre el sistema (carrito y pesa), la fuerza neta es el peso de la pesa, y la masa que se acelera es la
+        total:} \(\textcolor{red}{m\,g = (M + m)\,a}\). b) Medida: \(a = \dfrac{2 \cdot 1}{\num{1.50}^2} =
+        \textcolor{red}{\qty{0.89}{\m\per\s\squared}}\); teórica: \(a = \dfrac{\num{0.05} \cdot \num{9.8}}{\num{0.5}} =
+        \textcolor{red}{\qty{0.98}{\m\per\s\squared}}\). c) Al \textcolor{red}{rozamiento} (y a los errores al cronometrar):
+        \(F_r = m\,g - (M + m)\,a = \num{0.49} - \num{0.5} \cdot \num{0.889} = \textcolor{red}{\qty{0.046}{\newton}}\).
+    \end{solu}
+\end{exercise}
+
+%========================================================================================
+% UD 11. Dinámica aplicada
+% [CURRÍCULO UD 11] Saberes: E.2 Mecánica vectorial de una partícula
+%              Criterios: 1.2 Resolver problemas; 2.1 Formular y verificar hipótesis; 2.3 Integrar las leyes en la validación de hipótesis
+%========================================================================================
+\chapterimage{images/portada_cabeceras/cabecera_UD11}
+\chapter{Dinámica aplicada}\label{sec:ud11-practicas}
+
+% [CURRÍCULO UD 11, práctica 1] Saberes: E.2 Mecánica vectorial de una partícula
+%                Criterios: 1.2 Resolver problemas; 2.1 Formular y verificar hipótesis
+\section{El coeficiente de rozamiento estático con un libro}
+
+\noindent\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Objetivo}
+    \begin{itemize}
+        \item Medir el coeficiente de rozamiento estático entre distintos objetos y la tapa de un libro.
+    \end{itemize}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Material}
+    \begin{itemize}
+        \item Un libro grande de tapa dura, una regla, una moneda, un móvil (con y sin funda) y otros objetos pequeños.
+    \end{itemize}
+\end{minipage}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\textwidth]{images/UD11/practica_libro}
+    \caption{Se levanta la tapa del libro hasta que el objeto empieza a deslizar.}
+    \label{fig:ud11-libro}
+\end{figure}
+
+\textbf{Procedimiento}
+\begin{enumerate}[label=\numberballgreen]
+    \item Coloca el libro cerrado sobre la mesa y pon la moneda cerca del borde superior de la tapa.
+    \item Levanta poco a poco la tapa hasta que la moneda empiece a deslizar. En ese momento, mide la altura \(A\) del borde de la tapa y
+    la distancia horizontal \(B\) desde el lomo hasta la vertical de ese borde.
+    \item Repite la medida tres veces y calcula la media. Haz lo mismo con los demás objetos.
+\end{enumerate}
+
+\begin{exercise}
+    a) Demuestra que, justo cuando el objeto empieza a deslizar, \(\mu_e = \tg\alpha = A/B\). b) Con la moneda, un grupo mide
+    \(A = \qty{6.2}{\cm}\) y \(B = \qty{21.0}{\cm}\); con el móvil en su funda de goma, \(A = \qty{12.8}{\cm}\) y \(B = \qty{17.5}{\cm}\).
+    Calcula los coeficientes y el ángulo en el caso de la moneda. c) ¿Influye la masa del objeto? ¿Y el tamaño de la superficie de
+    contacto?
+    \begin{solu}
+        a) \textcolor{blue}{En el límite, \(m\,g\sen\alpha = \mu_e\,m\,g\cos\alpha\).} \(\textcolor{red}{\mu_e = \tg\alpha}\), y
+        \(\tg\alpha = A/B\). b) Moneda: \(\mu_e = \textcolor{red}{\num{0.30}}\) (\(\alpha = \textcolor{red}{\num{16.4}^\circ}\));
+        móvil: \(\mu_e = \textcolor{red}{\num{0.73}}\). c) \textcolor{red}{No}: la masa se simplifica, y el coeficiente apenas depende del
+        área de contacto; \textcolor{red}{depende de los materiales} y de lo rugosos que sean.
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO UD 11, práctica 2] Saberes: E.2 Mecánica vectorial de una partícula
+%                Criterios: 1.2 Resolver problemas; 2.1 Formular y verificar hipótesis; 2.3 Integrar las leyes en la validación de hipótesis
+\section{Medir \texorpdfstring{\(g\)}{g} con una máquina de Atwood}
+
+\noindent\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Objetivo}
+    \begin{itemize}
+        \item Construir una máquina de Atwood y usarla para medir la aceleración de la gravedad.
+    \end{itemize}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Material}
+    \begin{itemize}
+        \item Una polea ligera (o el carrete de una caña de pescar), hilo resistente, dos vasos de plástico, arena o monedas, una
+        balanza, una cinta métrica y un cronómetro.
+    \end{itemize}
+\end{minipage}
+
+\textbf{Procedimiento}
+\begin{enumerate}[label=\numberballgreen]
+    \item Sujeta la polea a un soporte alto, pasa el hilo por ella y ata un vaso en cada extremo.
+    \item Llena los vasos con arena hasta que tengan masas un poco distintas (por ejemplo, \qty{260}{\g} y \qty{240}{\g}).
+    \item Coloca el vaso más pesado a \qty{1}{\m} del suelo, suéltalo desde el reposo y mide el tiempo que tarda en llegar al suelo.
+    Repite cinco veces y calcula la media.
+\end{enumerate}
+
+\begin{exercise}
+    a) Demuestra que \(g = a\,\dfrac{m_1 + m_2}{m_1 - m_2}\), con \(a = 2d/t^2\). b) Con \(m_1 = \qty{260}{\g}\), \(m_2 = \qty{240}{\g}\) y
+    \(d = \qty{1.00}{\m}\), el tiempo medio es de \qty{2.27}{\s}. Calcula \(g\) y el error relativo respecto a \qty{9.8}{\m\per\s\squared}.
+    c) ¿Por qué conviene que las masas sean parecidas? ¿Qué factores no hemos tenido en cuenta?
+    \begin{solu}
+        a) Despejando \(g\) de \(a = \dfrac{m_1 - m_2}{m_1 + m_2}\,g\). b) \(a = \dfrac{2}{\num{2.27}^2} = \qty{0.388}{\m\per\s\squared}\);
+        \(g = \num{0.388} \cdot \dfrac{500}{20} = \textcolor{red}{\qty{9.70}{\m\per\s\squared}}\); error relativo \(\textcolor{red}{\qty{1}{\percent}}\).
+        c) \textcolor{red}{Para que la aceleración sea pequeña y el tiempo, fácil de medir.} No hemos tenido en cuenta el
+        \textcolor{red}{rozamiento de la polea, su masa ni la del hilo}.
+    \end{solu}
+\end{exercise}
+
+%========================================================================================
+% UD 12. Energía y trabajo
+% [CURRÍCULO UD 12] Saberes: F.1 Trabajo, potencia y rendimiento; F.2 Energía cinética, potencial y mecánica
+%              Criterios: 1.1 Explicar fenómenos cotidianos; 1.2 Resolver problemas; 2.1 Formular y verificar hipótesis; 3.1 Usar y relacionar sistemas de unidades
+%========================================================================================
+\chapterimage{images/portada_cabeceras/cabecera_UD12}
+\chapter{Energía y trabajo}\label{sec:ud12-practicas}
+
+% [CURRÍCULO UD 12, práctica 1] Saberes: F.2 Energía cinética, potencial y mecánica
+%                Criterios: 1.1 Explicar fenómenos cotidianos; 1.2 Resolver problemas; 2.1 Formular y verificar hipótesis
+\section{De energía elástica a energía cinética: un carrete de vasos}
+
+\noindent\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Objetivo}
+    \begin{itemize}
+        \item Comprobar cómo la energía potencial elástica de una goma retorcida se transforma en energía cinética.
+    \end{itemize}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Material}
+    \begin{itemize}
+        \item Dos vasos de plástico, una pajita, cinta aislante, cuatro gomas elásticas, un clip, un punzón, dos arandelas, tijeras y
+        una cinta métrica.
+    \end{itemize}
+\end{minipage}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\textwidth]{images/UD12/practica_carrete}
+    \caption{Carrete de vasos: al soltarlo, la goma se desenrolla y el carrete avanza.}
+    \label{fig:ud12-carrete}
+\end{figure}
+
+\textbf{Procedimiento}
+\begin{enumerate}[label=\numberballgreen]
+    \item Con cuidado, haz un pequeño agujero con el punzón en el centro del fondo de cada vaso.
+    \item Une dos gomas para formar una más larga y pásala por el interior de los vasos, sacando un extremo por cada agujero. En un
+    extremo, pasa la goma por una arandela y sujétala con el clip; en el otro, pásala por la otra arandela y engánchala a la pajita.
+    \item Une las bocas de los vasos con dos vueltas de cinta aislante. La goma debe quedar algo tensa.
+    \item Gira la pajita un número de vueltas (10, 20, 30\dots) para retorcer la goma. Apoya el carrete en el suelo sin soltar la
+    pajita, suéltala y mide la distancia que recorre. Repite cada medida tres veces.
+\end{enumerate}
+
+\begin{exercise}
+    a) Describe las transformaciones de energía que se producen desde que giras la pajita hasta que el carrete se para. b) Un grupo
+    obtiene estas distancias medias: 10 vueltas, \qty{0.8}{\m}; 20 vueltas, \qty{1.7}{\m}; 30 vueltas, \qty{2.4}{\m}. ¿Qué relación
+    observas? c) ¿Por qué acaba parándose el carrete? ¿Se ha perdido la energía?
+    \begin{solu}
+        a) \textcolor{red}{Química} (de los músculos) \(\rightarrow\) \textcolor{red}{potencial elástica} de la goma \(\rightarrow\)
+        \textcolor{red}{cinética} del carrete \(\rightarrow\) \textcolor{red}{térmica} por el rozamiento. b) La distancia es
+        \textcolor{red}{aproximadamente proporcional} al número de vueltas: cuanto más se retuerce la goma, más energía almacena.
+        c) \textcolor{red}{Por el rozamiento}; la energía no se pierde, se transforma en energía térmica (se degrada).
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO UD 12, práctica 2] Saberes: F.1 Trabajo, potencia y rendimiento
+%                Criterios: 1.2 Resolver problemas; 2.1 Formular y verificar hipótesis; 3.1 Usar y relacionar sistemas de unidades
+\section{¿Cuál es nuestra potencia?}
+
+\noindent\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Objetivo}
+    \begin{itemize}
+        \item Calcular la potencia que desarrollamos al subir unas escaleras andando y corriendo.
+    \end{itemize}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Material}
+    \begin{itemize}
+        \item Un tramo de escaleras, una cinta métrica, un cronómetro (o el móvil) y una báscula.
+    \end{itemize}
+\end{minipage}
+
+\textbf{Procedimiento}
+\begin{enumerate}[label=\numberballgreen]
+    \item Mide la altura de un escalón y cuenta los escalones del tramo para calcular la altura total \(h\). Anota tu masa \(m\).
+    \item Un compañero cronometra el tiempo que tardas en subir el tramo andando. Repite la medida subiendo deprisa (¡con cuidado!).
+    \item Calcula el trabajo que haces contra el peso, \(W = m\,g\,h\), y la potencia, \(P = W/t\), en vatios y en caballos de vapor.
+\end{enumerate}
+
+\begin{exercise}
+    Una alumna de \qty{60}{\kg} sube 20 escalones de \qty{17}{\cm} en \qty{8.5}{\s} andando y en \qty{3.2}{\s} corriendo. a) Calcula el
+    trabajo y la potencia en cada caso. b) ¿Por qué el trabajo es el mismo? c) ¿Es mayor el trabajo realmente hecho por sus músculos?
+    \begin{solu}
+        a) \(h = \qty{3.4}{\m}\); \(W = \textcolor{red}{\qty{2.0e3}{\joule}}\) en los dos casos; andando, \(P = \textcolor{red}{\qty{235}{\watt}}\);
+        corriendo, \(P = \textcolor{red}{\qty{625}{\watt}}\) (\num{0.85}~CV). b) \textcolor{red}{Solo depende de la masa y de la
+        altura}, no del tiempo. c) \textcolor{red}{Sí}: el rendimiento de los músculos es bajo (en torno al \qty{25}{\percent}) y gran
+        parte de la energía química se transforma en calor.
+    \end{solu}
+\end{exercise}
+
+%========================================================================================
+% UD 13. Termodinámica
+% [CURRÍCULO UD 13] Saberes: F.3 Variables termodinámicas y transferencias de energía
+%              Criterios: 1.1 Explicar fenómenos cotidianos; 1.2 Resolver problemas; 2.1 Formular y verificar hipótesis
+%========================================================================================
+\chapterimage{images/portada_cabeceras/cabecera_UD13}
+\chapter{Termodinámica}\label{sec:ud13-practicas}
+
+% [CURRÍCULO UD 13, práctica 1] Saberes: F.3 Variables termodinámicas y transferencias de energía
+%                Criterios: 1.1 Explicar fenómenos cotidianos; 2.1 Formular y verificar hipótesis
+\section{Una nube en una botella}
+
+\noindent\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Objetivo}
+    \begin{itemize}
+        \item Comprobar que una expansión casi adiabática enfría un gas y relacionarlo con el primer principio y con la formación de
+        las nubes.
+    \end{itemize}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Material}
+    \begin{itemize}
+        \item Una botella de plástico de \qty{2}{\litre} con tapón, un poco de agua tibia, una cerilla (o alcohol de farmacia) y,
+        si se dispone de ella, una bomba de bicicleta con un tapón perforado y una válvula.
+    \end{itemize}
+\end{minipage}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\textwidth]{images/UD13/practica_nube}
+    \caption{Al descomprimir el aire de la botella, se enfría y se forma una nube.}
+    \label{fig:ud13-nube}
+\end{figure}
+
+\textbf{Procedimiento}
+\begin{enumerate}[label=\numberballgreen]
+    \item Echa un dedo de agua tibia en la botella y agítala para que el aire se cargue de vapor. Vacía el agua.
+    \item Enciende una cerilla, apágala y mete el humo en la botella (las partículas de humo sirven de núcleos de condensación,
+    como el polvo en la atmósfera). Tapa la botella. Con la supervisión del profesor, se puede usar en su lugar unas gotas de alcohol.
+    \item Comprime el aire: aprieta la botella con fuerza unos segundos, o bombea aire con la bomba de bicicleta.
+    \item Suelta la botella de golpe (o quita el tapón): en el interior aparece una nube. Si vuelves a apretar, desaparece.
+\end{enumerate}
+
+\begin{exercise}
+    a) Aplica el primer principio a la compresión y a la expansión del aire de la botella. ¿Por qué podemos considerar que los
+    procesos son adiabáticos? b) ¿Por qué aparece la nube? c) Relaciona la experiencia con la formación de las nubes al ascender el
+    aire en la atmósfera.
+    \begin{solu}
+        a) Son tan rápidos que \textcolor{red}{no da tiempo a intercambiar calor}: \(Q \approx 0\) y \(\Delta U = W\). Al
+        comprimir, \(W > 0\): \(U\) y la temperatura aumentan. Al expandirse, \(W < 0\): \textcolor{red}{\(U\) y la temperatura
+        disminuyen}. b) Al enfriarse, el aire no puede contener tanto vapor y este \textcolor{red}{se condensa} en gotitas sobre las
+        partículas de humo. c) El aire que asciende encuentra \textcolor{red}{menor presión, se expande casi adiabáticamente y se
+        enfría} (unos \qty{10}{\degreeCelsius} por kilómetro si está seco: es el gradiente adiabático); al llegar al punto de rocío, el
+        vapor se condensa y se forma la nube.
+    \end{solu}
+\end{exercise}
+
+% [CURRÍCULO UD 13, práctica 2] Saberes: F.3 Variables termodinámicas y transferencias de energía
+%                Criterios: 1.2 Resolver problemas; 2.1 Formular y verificar hipótesis
+\section{Calor específico de un metal}
+
+\noindent\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Objetivo}
+    \begin{itemize}
+        \item Determinar el calor específico de un metal mediante un calorímetro e identificar el metal.
+    \end{itemize}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+    \textbf{Material}
+    \begin{itemize}
+        \item Un calorímetro (o un vaso de poliestireno con tapa), un termómetro, una balanza, un vaso de precipitados, un hornillo, hilo y una
+        pieza metálica de unos \qty{150}{\g}.
+    \end{itemize}
+\end{minipage}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\textwidth]{images/UD13/practica_calor_especifico}
+    \caption{Medida del calor específico de un metal.}
+    \label{fig:ud13-practica-ce}
+\end{figure}
+
+\textbf{Procedimiento}
+\begin{enumerate}[label=\numberballgreen]
+    \item Pesa la pieza metálica (\(m_1\)), átala con un hilo y sumérgela en agua hirviendo varios minutos: su temperatura será
+    \(T_1 = \qty{100}{\degreeCelsius}\).
+    \item Echa en el calorímetro una masa conocida de agua (\(m_2\), por ejemplo \qty{200}{\g}) y mide su temperatura, \(T_2\).
+    \item Pasa rápidamente la pieza al calorímetro, tápalo, agita y anota la temperatura máxima que alcanza: es \(T_{eq}\).
+    \item Con el balance \(m_1\,c_1\,(T_{eq} - T_1) + m_2\,c_{\text{agua}}\,(T_{eq} - T_2) = 0\), calcula \(c_1\) y compáralo con
+    los valores tabulados, en \unit{\joule\per\kg\per\kelvin}: aluminio, 900; hierro, 460; cobre, 385; plata, 234; plomo, 130.
+\end{enumerate}
+
+\begin{exercise}
+    En la práctica, una pieza de \qty{150}{\g} a \qty{100}{\degreeCelsius} se introduce en \qty{200}{\g} de agua a \qty{20}{\degreeCelsius},
+    y el equilibrio se alcanza a \qty{25.2}{\degreeCelsius}. a) Calcula el calor específico del metal. ¿De qué metal se trata? b) ¿El
+    valor obtenido será algo mayor o algo menor que el real si el calorímetro pierde calor? ¿Por qué?
+    \begin{solu}
+        a) \(c_1 = \dfrac{m_2\,c_{\text{agua}}\,(T_{eq} - T_2)}{m_1\,(T_1 - T_{eq})} = \dfrac{\num{0.2} \cdot 4180 \cdot \num{5.2}}{\num{0.15}
+        \cdot \num{74.8}} = \textcolor{red}{\qty{387}{\joule\per\kg\per\kelvin}}\): es \textcolor{red}{cobre}. b)
+        \textcolor{red}{Menor}: parte del calor del metal se pierde, el agua se calienta menos de lo que debería y parece que el metal
+        cedió menos energía.
+    \end{solu}
+\end{exercise}
+
+%----------------------------------------------------------------------------------------
+%	SOLUCIONES
+%----------------------------------------------------------------------------------------
+
+\cleardoublepage
+\part{Soluciones}
+
+\chapterimage{images/portada_cabeceras/cabecera_general}
+\chapter{Soluciones}
+
+\Closesolutionfile{ans}
+
+{\sloppy\setlength{\emergencystretch}{3em}%
+\IfFileExists{solucionesPracticas1Bach.tex}{\input{solucionesPracticas1Bach}}{}\par}
+
+\end{document}

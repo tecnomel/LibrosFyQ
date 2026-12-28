@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<!-- Portada del libro de Física y Química de 1.º Bachillerato (A4). render.sh la imprime a PDF vectorial (portada_1BachFyQ.pdf). -->
+<!-- Portada del libro de Física y Química de 1.º Bachillerato (A4). render.sh la imprime a PDF vectorial (portada_1BachFyQ.pdf).
+     Con ?doc=practicas y ?doc=situaciones salen las portadas de los dos documentos aparte. -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -16,6 +17,10 @@
 <svg id="s" xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 2100 2970"></svg>
 <script>
     const svg = document.getElementById('s');
+    const DOC = {
+        practicas: { titulo: ['Prácticas'], lema: 'Física y Química · Experimentos de laboratorio y de casa' },
+        situaciones: { titulo: ['Situaciones de', 'aprendizaje'], tamTitulo: 215, lema: 'Física y Química · Retos y proyectos (ODS)' },
+    }[new URLSearchParams(location.search).get('doc')] ?? {};
     semilla(1808);
     iniciar(svg, PALETAS.turquesa);
     portada(svg, {
@@ -23,6 +28,7 @@
         curso: '1.º Bachillerato',
         anchoCurso: 860,
         lema: 'De las leyes de la química al movimiento',
+        ...DOC,
         centro: 'IES José Conde García',
         pie: 'Almansa · Curso 2026/2027',
         arte(p) {

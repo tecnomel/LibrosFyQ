@@ -4,7 +4,7 @@ Para cada tema: los criterios de evaluación que no se pueden evaluar solo con e
 
 El texto completo de los criterios y lo que se trabaja en cada apartado están en [materias_1BachFyQ.md](materias_1BachFyQ.md).
 
-Las prácticas y la situación de aprendizaje de cada tema ya se han tenido en cuenta: **si no se hacen en clase, faltan también los criterios que cubren ellas** (están en la tabla de cada unidad de `materias_1BachFyQ.md`).
+Las prácticas (`Practicas_1_Bach.tex`) y las situaciones de aprendizaje (`Situaciones_aprendizaje_1_bach.tex`), que son documentos aparte del libro, ya se han tenido en cuenta: **si no se hacen en clase, faltan también los criterios que cubren ellas** (están en la tabla de cada unidad de `materias_1BachFyQ.md`).
 
 ## Criterios que no aparecen en ningún tema
 

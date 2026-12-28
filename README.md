@@ -16,7 +16,7 @@ Está pensado para ir creciendo con más cursos.
 | Química 2.º Bachillerato | `src/2BachQuimica/` | `Qumica2BAchLibroES.pdf` | ES |
 | Formulación inorgánica y orgánica | `src/Formulacion/` | apuntes y hojas de ejercicios (`inorganica_nuevo_2ESO.pdf`…) | ES / EN |
 | Física 2.º Bachillerato | `src/2BachFisica/` | `Fisica2BachLibroES.pdf` (en curso: UD1) | ES |
-| Física y Química 1.º Bachillerato | `src/BachFyQ1/` | `FyQ1BachLibroES.pdf` (completo: UD1-UD13) | ES |
+| Física y Química 1.º Bachillerato | `src/BachFyQ1/` | `FyQ1BachLibroES.pdf` (completo: UD1-UD13), `Practicas_1_Bach.pdf`, `Situaciones_aprendizaje_1_bach.pdf` | ES |
 
 ## Estructura
 

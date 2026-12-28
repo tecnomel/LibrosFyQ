@@ -7,7 +7,7 @@ Currículo de Castilla-La Mancha (DOCM n.º 134, 14 de julio de 2022).
 - **Solo se asocia lo que sale en el libro compilado.** Lo que está comentado en el `.tex` no cuenta.
 - Los códigos de los saberes (**A.1**, **B.2**…) siguen el orden del currículo oficial, que no los numera.
 - Cada tema tiene dos archivos: teoría (`_Libro`) y ejercicios (`_Ejercicios`). Los apartados de ejercicios siguen la numeración del capítulo.
-- Las prácticas y la situación de aprendizaje de cada tema están dentro del libro, así que **sí cuentan**.
+- Las prácticas y las situaciones de aprendizaje están en dos documentos aparte, `Practicas_1_Bach.tex` y `Situaciones_aprendizaje_1_bach.tex` (desde el 26/12/2026). **Sí cuentan**: van al final de la tabla de cada unidad.
 - Los temas se nombran por el número de su archivo. En el libro, Reacciones químicas (`UD6`) va antes que Nomenclatura (`UD5`): **en el PDF, la UD 6 es el capítulo 5 y la UD 5 es el capítulo 6**.
 - Los criterios que faltan en cada tema, con actividades para trabajarlos, están en [criterios_que_faltan_1BachFyQ.md](criterios_que_faltan_1BachFyQ.md).
 
@@ -185,27 +185,27 @@ Archivos: `FyQ1Bach_UD1_Leyes_Libro.tex`, `FyQ1Bach_UD1_Leyes_Ejercicios.tex`
 | &emsp;9.4. Gases reales | B.3 | 1.2, 3.1 |
 | **10. Mezclas de gases** | B.3 | 1.2 |
 | **11. Química en la vida: ¿cómo funciona una olla a presión?** | B.3 | 1.1 |
-| **12. Prácticas: química en la cocina** | B.3 | 1.1, 2.1, 4.2 |
-| &emsp;12.1. La ley de Boyle-Mariotte con una nube | B.3 | 1.1, 2.1 |
-| &emsp;12.2. ¿Qué tienen que ver los tsunamis con los gases? | B.3 | 1.1, 2.1, 4.2 |
-| **13. Situación de aprendizaje: mujeres y ciencia (ODS 5)** | — | 1.3, 4.2, 5.2, 5.3 |
-| **14. Ejercicios resueltos** | B.1, B.3 | 1.2 |
-| **15. Ejercicios de aplicación** | B.1, B.3 | 1.1, 1.2 |
-| &emsp;15.1. Leyes ponderales y volumétricas | B.1 | 1.2 |
-| &emsp;15.2. Cantidad de sustancia | B.1, B.3 | 1.2 |
-| &emsp;15.3. Fórmula empírica y molecular | B.1 | 1.2 |
-| &emsp;15.4. Leyes de los gases | B.1, B.3 | 1.2 |
-| &emsp;15.5. Teoría cinético-molecular | B.3 | 1.1 |
-| &emsp;15.6. Ecuación de los gases ideales | B.1, B.3 | 1.2 |
-| &emsp;15.7. Densidad de los gases | B.1, B.3 | 1.2 |
-| &emsp;15.8. Mezclas de gases y presiones parciales | B.1, B.3 | 1.2 |
-| **16. Ejercicios de ampliación** | B.1, B.3 | 1.2 |
-| &emsp;16.1. Leyes ponderales y volumétricas | B.1, B.3 | 1.2 |
-| &emsp;16.2. Cantidad de sustancia y fórmulas | B.1, B.3 | 1.2 |
-| &emsp;16.3. Leyes de los gases | B.1, B.3 | 1.2 |
-| &emsp;16.4. Ecuación de los gases ideales | B.1, B.3 | 1.2 |
-| &emsp;16.5. Densidad de los gases | B.1, B.3 | 1.2 |
-| &emsp;16.6. Mezclas de gases y presiones parciales | B.1, B.3 | 1.2 |
+| **12. Ejercicios resueltos** | B.1, B.3 | 1.2 |
+| **13. Ejercicios de aplicación** | B.1, B.3 | 1.1, 1.2 |
+| &emsp;13.1. Leyes ponderales y volumétricas | B.1 | 1.2 |
+| &emsp;13.2. Cantidad de sustancia | B.1, B.3 | 1.2 |
+| &emsp;13.3. Fórmula empírica y molecular | B.1 | 1.2 |
+| &emsp;13.4. Leyes de los gases | B.1, B.3 | 1.2 |
+| &emsp;13.5. Teoría cinético-molecular | B.3 | 1.1 |
+| &emsp;13.6. Ecuación de los gases ideales | B.1, B.3 | 1.2 |
+| &emsp;13.7. Densidad de los gases | B.1, B.3 | 1.2 |
+| &emsp;13.8. Mezclas de gases y presiones parciales | B.1, B.3 | 1.2 |
+| **14. Ejercicios de ampliación** | B.1, B.3 | 1.2 |
+| &emsp;14.1. Leyes ponderales y volumétricas | B.1, B.3 | 1.2 |
+| &emsp;14.2. Cantidad de sustancia y fórmulas | B.1, B.3 | 1.2 |
+| &emsp;14.3. Leyes de los gases | B.1, B.3 | 1.2 |
+| &emsp;14.4. Ecuación de los gases ideales | B.1, B.3 | 1.2 |
+| &emsp;14.5. Densidad de los gases | B.1, B.3 | 1.2 |
+| &emsp;14.6. Mezclas de gases y presiones parciales | B.1, B.3 | 1.2 |
+| **Prácticas** (`Practicas_1_Bach.tex`) | B.3 | 1.1, 2.1, 4.2 |
+| &emsp;Práctica 1. La ley de Boyle-Mariotte con una nube | B.3 | 1.1, 2.1 |
+| &emsp;Práctica 2. ¿Qué tienen que ver los tsunamis con los gases? | B.3 | 1.1, 2.1, 4.2 |
+| **Situación de aprendizaje: mujeres y ciencia (ODS 5)** (`Situaciones_aprendizaje_1_bach.tex`) | — | 1.3, 4.2, 5.2, 5.3 |
 
 **Saberes básicos**
 
@@ -252,20 +252,20 @@ Archivos: `FyQ1Bach_UD2_Disoluciones_Libro.tex`, `FyQ1Bach_UD2_Disoluciones_Ejer
 | &emsp;7.2. Aumento del punto de ebullición y descenso del punto de congelación | B.3 | 1.1, 1.2 |
 | &emsp;7.3. Presión osmótica | B.3 | 1.1, 1.2 |
 | **8. Química en la vida: cómo limpiar la casa con productos de la cocina** | B.3 | 1.1, 1.2 |
-| **9. Prácticas** | B.3 | 1.1, 1.2, 2.1, 3.4 |
-| &emsp;9.1. Preparación de una disolución de sulfato de cobre(II) | B.3 | 1.2, 2.1, 3.4 |
-| &emsp;9.2. ¿Cómo enfriar una lata de refresco en menos de diez minutos? | B.3 | 1.1, 2.1 |
-| **10. Situación de aprendizaje: agua limpia y saneamiento (ODS 6)** | — | 1.2, 1.3, 4.2, 5.2, 5.3, 6.1, 6.2 |
-| **11. Ejercicios resueltos** | B.3 | 1.2 |
-| **12. Ejercicios de aplicación** | B.3 | 1.2 |
-| &emsp;12.1. Porcentaje en masa, en volumen y concentración en masa | B.3 | 1.2 |
-| &emsp;12.2. Concentración molar, molalidad y fracción molar | B.3 | 1.2 |
-| &emsp;12.3. Preparación de disoluciones | B.3 | 1.2 |
-| &emsp;12.4. Solubilidad | B.3 | 1.2 |
-| &emsp;12.5. Propiedades coligativas | B.3 | 1.2 |
-| **13. Ejercicios de ampliación** | B.3 | 1.2 |
-| &emsp;13.1. ¿Quieres ser enfermero o enfermera por un día? | B.3 | 1.2 |
-| &emsp;13.2. Propiedades coligativas | B.3 | 1.2 |
+| **9. Ejercicios resueltos** | B.3 | 1.2 |
+| **10. Ejercicios de aplicación** | B.3 | 1.2 |
+| &emsp;10.1. Porcentaje en masa, en volumen y concentración en masa | B.3 | 1.2 |
+| &emsp;10.2. Concentración molar, molalidad y fracción molar | B.3 | 1.2 |
+| &emsp;10.3. Preparación de disoluciones | B.3 | 1.2 |
+| &emsp;10.4. Solubilidad | B.3 | 1.2 |
+| &emsp;10.5. Propiedades coligativas | B.3 | 1.2 |
+| **11. Ejercicios de ampliación** | B.3 | 1.2 |
+| &emsp;11.1. ¿Quieres ser enfermero o enfermera por un día? | B.3 | 1.2 |
+| &emsp;11.2. Propiedades coligativas | B.3 | 1.2 |
+| **Prácticas** (`Practicas_1_Bach.tex`) | B.3 | 1.1, 1.2, 2.1, 3.4 |
+| &emsp;Práctica 1. Preparación de una disolución de sulfato de cobre(II) | B.3 | 1.2, 2.1, 3.4 |
+| &emsp;Práctica 2. ¿Cómo enfriar una lata de refresco en menos de diez minutos? | B.3 | 1.1, 2.1 |
+| **Situación de aprendizaje: agua limpia y saneamiento (ODS 6)** (`Situaciones_aprendizaje_1_bach.tex`) | — | 1.2, 1.3, 4.2, 5.2, 5.3, 6.1, 6.2 |
 
 **Saberes básicos**
 
@@ -322,21 +322,21 @@ Archivos: `FyQ1Bach_UD3_Estructura_Libro.tex`, `FyQ1Bach_UD3_Estructura_Ejercici
 | &emsp;6.3. Tabla periódica y configuración electrónica | A.1, A.2 | 1.1, 1.2 |
 | &emsp;6.4. Propiedades periódicas | A.1, A.2 | 1.1, 1.2, 3.3 |
 | **7. Química en la vida: del daltonismo al color de los átomos** | A.2 | 1.1, 1.2, 4.2 |
-| **8. Prácticas** | A.2, B.3 | 1.1, 2.1, 3.4 |
-| &emsp;8.1. El color de los átomos: ensayo a la llama | A.2 | 1.1, 2.1, 3.4 |
-| &emsp;8.2. Química en la cocina: piruletas de azúcar cristalizado | B.3 | 1.1, 2.1 |
-| **9. Situación de aprendizaje: la radiación solar y la atmósfera (ODS 13)** | A.2 | 1.1, 1.2, 3.3, 4.2, 5.2 |
-| **10. Ejercicios resueltos** | A.1, A.2 | 1.2 |
-| **11. Ejercicios de aplicación** | A.1, A.2 | 1.1, 1.2 |
-| &emsp;11.1. Modelos atómicos | A.2 | 1.1 |
-| &emsp;11.2. Masa atómica | A.2 | 1.2 |
-| &emsp;11.3. Espectros atómicos | A.2 | 1.2 |
-| &emsp;11.4. Números cuánticos | A.2 | 1.2 |
-| &emsp;11.5. Configuración electrónica | A.2 | 1.2 |
-| &emsp;11.6. Propiedades periódicas | A.1, A.2 | 1.1, 1.2 |
-| **12. Ejercicios de ampliación** | A.1, A.2 | 1.2 |
-| &emsp;12.1. Estructura atómica | A.1, A.2 | 1.2 |
-| &emsp;12.2. Tabla periódica | A.1, A.2 | 1.2 |
+| **8. Ejercicios resueltos** | A.1, A.2 | 1.2 |
+| **9. Ejercicios de aplicación** | A.1, A.2 | 1.1, 1.2 |
+| &emsp;9.1. Modelos atómicos | A.2 | 1.1 |
+| &emsp;9.2. Masa atómica | A.2 | 1.2 |
+| &emsp;9.3. Espectros atómicos | A.2 | 1.2 |
+| &emsp;9.4. Números cuánticos | A.2 | 1.2 |
+| &emsp;9.5. Configuración electrónica | A.2 | 1.2 |
+| &emsp;9.6. Propiedades periódicas | A.1, A.2 | 1.1, 1.2 |
+| **10. Ejercicios de ampliación** | A.1, A.2 | 1.2 |
+| &emsp;10.1. Estructura atómica | A.1, A.2 | 1.2 |
+| &emsp;10.2. Tabla periódica | A.1, A.2 | 1.2 |
+| **Prácticas** (`Practicas_1_Bach.tex`) | A.2, B.3 | 1.1, 2.1, 3.4 |
+| &emsp;Práctica 1. El color de los átomos: ensayo a la llama | A.2 | 1.1, 2.1, 3.4 |
+| &emsp;Práctica 2. Química en la cocina: piruletas de azúcar cristalizado | B.3 | 1.1, 2.1 |
+| **Situación de aprendizaje: la radiación solar y la atmósfera (ODS 13)** (`Situaciones_aprendizaje_1_bach.tex`) | A.2 | 1.1, 1.2, 3.3, 4.2, 5.2 |
 
 **Saberes básicos**
 
@@ -386,19 +386,19 @@ Archivos: `FyQ1Bach_UD4_Enlace_Libro.tex`, `FyQ1Bach_UD4_Enlace_Ejercicios.tex`
 | **8. Propiedades de las sustancias** | A.3 | 1.1, 3.3 |
 | &emsp;8.1. Materiales de interés estratégico | A.3 | 1.1, 4.2, 6.2 |
 | **9. Química en la vida: pegarse como un gecko** | A.3 | 1.1, 4.2 |
-| **10. Prácticas** | A.3 | 1.1, 2.1, 3.4 |
-| &emsp;10.1. ¿Qué enlace tiene? Clasificar sustancias por sus propiedades | A.3 | 1.1, 2.1, 3.4 |
-| &emsp;10.2. Química en la cocina: un chorro de agua que se dobla | A.3 | 1.1, 2.1 |
-| **11. Situación de aprendizaje: del lápiz a la batería (ODS 12)** | A.3 | 1.2, 1.3, 4.2, 5.2, 6.2 |
-| **12. Ejercicios resueltos** | A.3 | 1.1, 1.2 |
-| **13. Ejercicios de aplicación** | A.3 | 1.1, 1.2 |
-| &emsp;13.1. Enlace iónico | A.3 | 1.1, 1.2 |
-| &emsp;13.2. Enlace metálico | A.3 | 1.1, 1.2 |
-| &emsp;13.3. Enlace covalente | A.3 | 1.1, 1.2 |
-| &emsp;13.4. Sustancias covalentes moleculares | A.3 | 1.1, 1.2 |
-| **14. Ejercicios de ampliación** | A.3 | 1.1, 1.2 |
-| &emsp;14.1. El enlace químico | A.3 | 1.1, 1.2 |
-| &emsp;14.2. Sustancias moleculares y fuerzas intermoleculares | A.3 | 1.1, 1.2 |
+| **10. Ejercicios resueltos** | A.3 | 1.1, 1.2 |
+| **11. Ejercicios de aplicación** | A.3 | 1.1, 1.2 |
+| &emsp;11.1. Enlace iónico | A.3 | 1.1, 1.2 |
+| &emsp;11.2. Enlace metálico | A.3 | 1.1, 1.2 |
+| &emsp;11.3. Enlace covalente | A.3 | 1.1, 1.2 |
+| &emsp;11.4. Sustancias covalentes moleculares | A.3 | 1.1, 1.2 |
+| **12. Ejercicios de ampliación** | A.3 | 1.1, 1.2 |
+| &emsp;12.1. El enlace químico | A.3 | 1.1, 1.2 |
+| &emsp;12.2. Sustancias moleculares y fuerzas intermoleculares | A.3 | 1.1, 1.2 |
+| **Prácticas** (`Practicas_1_Bach.tex`) | A.3 | 1.1, 2.1, 3.4 |
+| &emsp;Práctica 1. ¿Qué enlace tiene? Clasificar sustancias por sus propiedades | A.3 | 1.1, 2.1, 3.4 |
+| &emsp;Práctica 2. Química en la cocina: un chorro de agua que se dobla | A.3 | 1.1, 2.1 |
+| **Situación de aprendizaje: del lápiz a la batería (ODS 12)** (`Situaciones_aprendizaje_1_bach.tex`) | A.3 | 1.2, 1.3, 4.2, 5.2, 6.2 |
 
 **Saberes básicos**
 
@@ -456,23 +456,23 @@ Archivos: `FyQ1Bach_UD6_Reacciones_Libro.tex`, `FyQ1Bach_UD6_Reacciones_Ejercici
 | &emsp;7.3. Nuevos materiales | B.4 | 1.1 |
 | &emsp;7.4. La química verde | B.2, B.4 | 1.1, 1.2, 6.2 |
 | **8. Química en la vida: ¡al baño María!** | F.3 | 1.1, 1.2 |
-| **9. Prácticas** | B.1, B.2, B.4 | 1.1, 1.2, 2.1, 2.3, 3.4, 4.2 |
-| &emsp;9.1. Bicarbonato y vinagre: ¿quién es el reactivo limitante? | B.1, B.4 | 1.2, 2.1, 2.3, 3.4 |
-| &emsp;9.2. Química en la cocina: falso caviar de cacao | B.2 | 1.1, 2.1, 4.2 |
-| **10. Situación de aprendizaje: química verde (ODS 7, 12 y 13)** | B.2, B.4 | 1.2, 1.3, 4.2, 5.2, 6.1, 6.2 |
-| **11. Ejercicios resueltos** | B.1, B.4 | 1.2 |
-| **12. Ejercicios de aplicación** | B.1, B.2, B.3, B.4, F.3 | 1.1, 1.2 |
-| &emsp;12.1. Reacciones y ecuaciones químicas | B.1, B.2 | 1.1, 1.2 |
-| &emsp;12.2. Cálculos estequiométricos | B.1, B.4 | 1.2 |
-| &emsp;12.3. Sustancias en disolución | B.3, B.4 | 1.2 |
-| &emsp;12.4. Reactivo limitante | B.1, B.4 | 1.2 |
-| &emsp;12.5. Rendimiento | B.1, B.4 | 1.2 |
-| &emsp;12.6. Riqueza | B.1, B.4 | 1.2 |
-| &emsp;12.7. Energía de las reacciones | F.3 | 1.2 |
-| &emsp;12.8. Industria química | B.2, B.4 | 1.1, 1.2 |
-| **13. Ejercicios de ampliación** | B.1, B.2, B.4 | 1.1, 1.2 |
-| &emsp;13.1. Reacciones y cálculos estequiométricos | B.1, B.4 | 1.2 |
-| &emsp;13.2. La industria química | B.2, B.4 | 1.1, 1.2 |
+| **9. Ejercicios resueltos** | B.1, B.4 | 1.2 |
+| **10. Ejercicios de aplicación** | B.1, B.2, B.3, B.4, F.3 | 1.1, 1.2 |
+| &emsp;10.1. Reacciones y ecuaciones químicas | B.1, B.2 | 1.1, 1.2 |
+| &emsp;10.2. Cálculos estequiométricos | B.1, B.4 | 1.2 |
+| &emsp;10.3. Sustancias en disolución | B.3, B.4 | 1.2 |
+| &emsp;10.4. Reactivo limitante | B.1, B.4 | 1.2 |
+| &emsp;10.5. Rendimiento | B.1, B.4 | 1.2 |
+| &emsp;10.6. Riqueza | B.1, B.4 | 1.2 |
+| &emsp;10.7. Energía de las reacciones | F.3 | 1.2 |
+| &emsp;10.8. Industria química | B.2, B.4 | 1.1, 1.2 |
+| **11. Ejercicios de ampliación** | B.1, B.2, B.4 | 1.1, 1.2 |
+| &emsp;11.1. Reacciones y cálculos estequiométricos | B.1, B.4 | 1.2 |
+| &emsp;11.2. La industria química | B.2, B.4 | 1.1, 1.2 |
+| **Prácticas** (`Practicas_1_Bach.tex`) | B.1, B.2, B.4 | 1.1, 1.2, 2.1, 2.3, 3.4, 4.2 |
+| &emsp;Práctica 1. Bicarbonato y vinagre: ¿quién es el reactivo limitante? | B.1, B.4 | 1.2, 2.1, 2.3, 3.4 |
+| &emsp;Práctica 2. Química en la cocina: falso caviar de cacao | B.2 | 1.1, 2.1, 4.2 |
+| **Situación de aprendizaje: química verde (ODS 7, 12 y 13)** (`Situaciones_aprendizaje_1_bach.tex`) | B.2, B.4 | 1.2, 1.3, 4.2, 5.2, 6.1, 6.2 |
 
 **Saberes básicos**
 
@@ -528,25 +528,25 @@ Archivos: `FyQ1Bach_UD5_Nomenclatura_Libro.tex`, `FyQ1Bach_UD5_Nomenclatura_Ejer
 | &emsp;6.5. Sales ácidas | A.4 | 3.2 |
 | &emsp;6.6. Sales hidratadas | A.4 | 3.2 |
 | **7. Química en la vida: de la alquimia a la IUPAC** | A.4 | 1.1, 3.2 |
-| **8. Prácticas** | A.4, B.1 | 1.1, 1.2, 2.1, 3.2, 3.4 |
-| &emsp;8.1. Química en casa: la química de las etiquetas | A.4 | 1.1, 3.2 |
-| &emsp;8.2. ¿Cuánta agua tiene una sal hidratada? | A.4, B.1 | 1.2, 2.1, 3.2, 3.4 |
-| **9. Situación de aprendizaje: productos de limpieza seguros (ODS 3)** | A.4 | 1.2, 1.3, 3.2, 4.2, 5.2, 6.2 |
-| **10. Ejercicios resueltos** | A.4 | 3.2 |
-| **11. Ejercicios de aplicación** | A.4 | 3.2 |
-| &emsp;11.1. Conceptos previos | A.4 | 3.2 |
-| &emsp;11.2. Sustancias simples e iones | A.4 | 3.2 |
-| &emsp;11.3. Compuestos binarios con hidrógeno | A.4 | 3.2 |
-| &emsp;11.4. Compuestos binarios con oxígeno | A.4 | 3.2 |
-| &emsp;11.5. Sales binarias | A.4 | 3.2 |
-| &emsp;11.6. Hidróxidos | A.4 | 3.2 |
-| &emsp;11.7. Oxoácidos | A.4 | 3.2 |
-| &emsp;11.8. Oxoaniones | A.4 | 3.2 |
-| &emsp;11.9. Oxosales | A.4 | 3.2 |
-| &emsp;11.10. Sales ácidas y sales hidratadas | A.4 | 3.2 |
-| **12. Ejercicios de ampliación** | A.4 | 3.2 |
-| &emsp;12.1. Compuestos binarios | A.4 | 3.2 |
-| &emsp;12.2. Compuestos ternarios y cuaternarios | A.4 | 3.2 |
+| **8. Ejercicios resueltos** | A.4 | 3.2 |
+| **9. Ejercicios de aplicación** | A.4 | 3.2 |
+| &emsp;9.1. Conceptos previos | A.4 | 3.2 |
+| &emsp;9.2. Sustancias simples e iones | A.4 | 3.2 |
+| &emsp;9.3. Compuestos binarios con hidrógeno | A.4 | 3.2 |
+| &emsp;9.4. Compuestos binarios con oxígeno | A.4 | 3.2 |
+| &emsp;9.5. Sales binarias | A.4 | 3.2 |
+| &emsp;9.6. Hidróxidos | A.4 | 3.2 |
+| &emsp;9.7. Oxoácidos | A.4 | 3.2 |
+| &emsp;9.8. Oxoaniones | A.4 | 3.2 |
+| &emsp;9.9. Oxosales | A.4 | 3.2 |
+| &emsp;9.10. Sales ácidas y sales hidratadas | A.4 | 3.2 |
+| **10. Ejercicios de ampliación** | A.4 | 3.2 |
+| &emsp;10.1. Compuestos binarios | A.4 | 3.2 |
+| &emsp;10.2. Compuestos ternarios y cuaternarios | A.4 | 3.2 |
+| **Prácticas** (`Practicas_1_Bach.tex`) | A.4, B.1 | 1.1, 1.2, 2.1, 3.2, 3.4 |
+| &emsp;Práctica 1. Química en casa: la química de las etiquetas | A.4 | 1.1, 3.2 |
+| &emsp;Práctica 2. ¿Cuánta agua tiene una sal hidratada? | A.4, B.1 | 1.2, 2.1, 3.2, 3.4 |
+| **Situación de aprendizaje: productos de limpieza seguros (ODS 3)** (`Situaciones_aprendizaje_1_bach.tex`) | A.4 | 1.2, 1.3, 3.2, 4.2, 5.2, 6.2 |
 
 **Saberes básicos**
 
@@ -611,22 +611,22 @@ Archivos: `FyQ1Bach_UD7_Carbono_Libro.tex`, `FyQ1Bach_UD7_Carbono_Ejercicios.tex
 | &emsp;10.2. Compuestos orgánicos de síntesis | C.1 | 1.1 |
 | &emsp;10.3. Los compuestos orgánicos en los seres vivos | C.1 | 1.1 |
 | **11. Química en la vida: las mil caras del carbono** | C.1 | 1.1, 1.2 |
-| **12. Prácticas** | C.1, C.2 | 1.1, 2.1, 3.2 |
-| &emsp;12.1. Modelos moleculares con plastilina: isómeros | C.1, C.2 | 1.1, 2.1, 3.2 |
-| &emsp;12.2. Química en la cocina: fruta caramelizada | C.1 | 1.1 |
-| **13. Situación de aprendizaje: plásticos, del petróleo al océano (ODS 12 y 14)** | C.1 | 1.2, 1.3, 4.2, 5.2, 6.1, 6.2 |
-| **14. Ejercicios resueltos** | C.1, C.2 | 1.2, 3.2 |
-| **15. Ejercicios de aplicación** | C.1, C.2 | 1.1, 1.2, 3.2 |
-| &emsp;15.1. Fórmulas de los compuestos del carbono | C.1 | 1.2 |
-| &emsp;15.2. Generalidades | C.1, C.2 | 1.2, 3.2 |
-| &emsp;15.3. Hidrocarburos | C.1, C.2 | 1.2, 3.2 |
-| &emsp;15.4. Compuestos oxigenados | C.1, C.2 | 1.2, 3.2 |
-| &emsp;15.5. Compuestos nitrogenados | C.1, C.2 | 1.2, 3.2 |
-| &emsp;15.6. Compuestos con varios grupos funcionales | C.1, C.2 | 1.2, 3.2 |
-| &emsp;15.7. Isomería | C.1, C.2 | 1.2, 3.2 |
-| &emsp;15.8. Importancia de los compuestos del carbono | C.1 | 1.1 |
-| **16. Ejercicios de ampliación** | C.1, C.2 | 1.2, 3.2 |
-| **17. Autoevaluación** | C.1, C.2 | 1.2, 3.2 |
+| **12. Ejercicios resueltos** | C.1, C.2 | 1.2, 3.2 |
+| **13. Ejercicios de aplicación** | C.1, C.2 | 1.1, 1.2, 3.2 |
+| &emsp;13.1. Fórmulas de los compuestos del carbono | C.1 | 1.2 |
+| &emsp;13.2. Generalidades | C.1, C.2 | 1.2, 3.2 |
+| &emsp;13.3. Hidrocarburos | C.1, C.2 | 1.2, 3.2 |
+| &emsp;13.4. Compuestos oxigenados | C.1, C.2 | 1.2, 3.2 |
+| &emsp;13.5. Compuestos nitrogenados | C.1, C.2 | 1.2, 3.2 |
+| &emsp;13.6. Compuestos con varios grupos funcionales | C.1, C.2 | 1.2, 3.2 |
+| &emsp;13.7. Isomería | C.1, C.2 | 1.2, 3.2 |
+| &emsp;13.8. Importancia de los compuestos del carbono | C.1 | 1.1 |
+| **14. Ejercicios de ampliación** | C.1, C.2 | 1.2, 3.2 |
+| **15. Autoevaluación** | C.1, C.2 | 1.2, 3.2 |
+| **Prácticas** (`Practicas_1_Bach.tex`) | C.1, C.2 | 1.1, 2.1, 3.2 |
+| &emsp;Práctica 1. Modelos moleculares con plastilina: isómeros | C.1, C.2 | 1.1, 2.1, 3.2 |
+| &emsp;Práctica 2. Química en la cocina: fruta caramelizada | C.1 | 1.1 |
+| **Situación de aprendizaje: plásticos, del petróleo al océano (ODS 12 y 14)** (`Situaciones_aprendizaje_1_bach.tex`) | C.1 | 1.2, 1.3, 4.2, 5.2, 6.1, 6.2 |
 
 **Saberes básicos**
 
@@ -674,19 +674,19 @@ Archivos: `FyQ1Bach_UD8_Cinematica_Libro.tex`, `FyQ1Bach_UD8_Cinematica_Ejercici
 | &emsp;5.2. La aceleración instantánea | D.1 | 1.1, 1.2 |
 | &emsp;5.3. Componentes intrínsecas de la aceleración | D.1, D.2 | 1.1, 1.2 |
 | **6. Física en la vida: ¿competiciones más justas gracias a la tecnología?** | D.1 | 1.1, 1.2, 5.3 |
-| **7. Prácticas** | D.1 | 1.1, 1.2, 2.1, 3.3 |
-| &emsp;7.1. Un aerodeslizador casero | D.1 | 1.1, 1.2, 2.1 |
-| &emsp;7.2. De la velocidad media a la instantánea con un vídeo | D.1 | 1.2, 2.1, 3.3 |
-| **8. Situación de aprendizaje: movilidad sostenible en tu ciudad (ODS 11)** | D.1 | 1.2, 1.3, 3.3, 4.2, 5.2, 6.1, 6.2 |
-| **9. Ejercicios resueltos** | D.1 | 1.2 |
-| **10. Ejercicios de aplicación** | D.1 | 1.1, 1.2 |
-| &emsp;10.1. Cuestiones teóricas | D.1 | 1.1 |
-| &emsp;10.2. Trayectoria, posición y desplazamiento | D.1 | 1.2 |
-| &emsp;10.3. Velocidad | D.1 | 1.2 |
-| &emsp;10.4. Aceleración | D.1 | 1.2 |
-| **11. Ejercicios de ampliación** | D.1 | 1.2 |
-| **12. Olimpiadas de Física** | D.1 | 1.2 |
-| **13. Autoevaluación** | D.1 | 1.2 |
+| **7. Ejercicios resueltos** | D.1 | 1.2 |
+| **8. Ejercicios de aplicación** | D.1 | 1.1, 1.2 |
+| &emsp;8.1. Cuestiones teóricas | D.1 | 1.1 |
+| &emsp;8.2. Trayectoria, posición y desplazamiento | D.1 | 1.2 |
+| &emsp;8.3. Velocidad | D.1 | 1.2 |
+| &emsp;8.4. Aceleración | D.1 | 1.2 |
+| **9. Ejercicios de ampliación** | D.1 | 1.2 |
+| **10. Olimpiadas de Física** | D.1 | 1.2 |
+| **11. Autoevaluación** | D.1 | 1.2 |
+| **Prácticas** (`Practicas_1_Bach.tex`) | D.1 | 1.1, 1.2, 2.1, 3.3 |
+| &emsp;Práctica 1. Un aerodeslizador casero | D.1 | 1.1, 1.2, 2.1 |
+| &emsp;Práctica 2. De la velocidad media a la instantánea con un vídeo | D.1 | 1.2, 2.1, 3.3 |
+| **Situación de aprendizaje: movilidad sostenible en tu ciudad (ODS 11)** (`Situaciones_aprendizaje_1_bach.tex`) | D.1 | 1.2, 1.3, 3.3, 4.2, 5.2, 6.1, 6.2 |
 
 **Saberes básicos**
 
@@ -729,23 +729,23 @@ Archivos: `FyQ1Bach_UD9_Movimientos_Libro.tex`, `FyQ1Bach_UD9_Movimientos_Ejerci
 | &emsp;4.2. Movimiento circular uniforme (MCU) | D.2 | 1.1, 1.2 |
 | &emsp;4.3. Movimiento circular uniformemente acelerado (MCUA) | D.2 | 1.1, 1.2 |
 | **5. Física en la vida: el AVE y la alta velocidad** | D.2 | 1.2, 4.2 |
-| **6. Prácticas** | D.2, D.3 | 1.2, 2.1, 2.3 |
-| &emsp;6.1. ¿A qué altura está tu ventana? | D.2 | 1.2, 2.1 |
-| &emsp;6.2. La velocidad de una canica a partir de su alcance | D.3 | 1.2, 2.1, 2.3 |
-| **7. Situación de aprendizaje: velocidad, seguridad y clima (ODS 13)** | D.1, D.2 | 1.2, 1.3, 3.3, 4.2, 5.2, 6.1, 6.2 |
-| **8. Ejercicios resueltos** | D.1, D.2, D.3 | 1.2 |
-| **9. Ejercicios de aplicación** | D.2, D.3 | 1.2, 3.3 |
-| &emsp;9.1. Movimiento rectilíneo uniforme | D.2 | 1.2, 3.3 |
-| &emsp;9.2. Movimiento rectilíneo uniformemente acelerado | D.2 | 1.2 |
-| &emsp;9.3. Caída libre y lanzamiento vertical | D.2 | 1.2 |
-| &emsp;9.4. Composición de movimientos | D.3 | 1.2 |
-| &emsp;9.5. Tiro horizontal | D.3 | 1.2 |
-| &emsp;9.6. Tiro parabólico | D.3 | 1.2 |
-| &emsp;9.7. Movimiento circular uniforme | D.2 | 1.2 |
-| &emsp;9.8. Movimiento circular uniformemente acelerado | D.2 | 1.2 |
-| **10. Ejercicios de ampliación** | D.1, D.2, D.3 | 1.2 |
-| **11. Olimpiadas de Física** | D.1, D.2, D.3 | 1.2 |
-| **12. Autoevaluación** | D.1, D.2, D.3 | 1.2 |
+| **6. Ejercicios resueltos** | D.1, D.2, D.3 | 1.2 |
+| **7. Ejercicios de aplicación** | D.2, D.3 | 1.2, 3.3 |
+| &emsp;7.1. Movimiento rectilíneo uniforme | D.2 | 1.2, 3.3 |
+| &emsp;7.2. Movimiento rectilíneo uniformemente acelerado | D.2 | 1.2 |
+| &emsp;7.3. Caída libre y lanzamiento vertical | D.2 | 1.2 |
+| &emsp;7.4. Composición de movimientos | D.3 | 1.2 |
+| &emsp;7.5. Tiro horizontal | D.3 | 1.2 |
+| &emsp;7.6. Tiro parabólico | D.3 | 1.2 |
+| &emsp;7.7. Movimiento circular uniforme | D.2 | 1.2 |
+| &emsp;7.8. Movimiento circular uniformemente acelerado | D.2 | 1.2 |
+| **8. Ejercicios de ampliación** | D.1, D.2, D.3 | 1.2 |
+| **9. Olimpiadas de Física** | D.1, D.2, D.3 | 1.2 |
+| **10. Autoevaluación** | D.1, D.2, D.3 | 1.2 |
+| **Prácticas** (`Practicas_1_Bach.tex`) | D.2, D.3 | 1.2, 2.1, 2.3 |
+| &emsp;Práctica 1. ¿A qué altura está tu ventana? | D.2 | 1.2, 2.1 |
+| &emsp;Práctica 2. La velocidad de una canica a partir de su alcance | D.3 | 1.2, 2.1, 2.3 |
+| **Situación de aprendizaje: velocidad, seguridad y clima (ODS 13)** (`Situaciones_aprendizaje_1_bach.tex`) | D.1, D.2 | 1.2, 1.3, 3.3, 4.2, 5.2, 6.1, 6.2 |
 
 **Saberes básicos**
 
@@ -804,20 +804,20 @@ Archivos: `FyQ1Bach_UD10_Dinamica_Libro.tex`, `FyQ1Bach_UD10_Dinamica_Ejercicios
 | &emsp;7.2. Momento de una fuerza y momento angular | E.1 | 1.1, 1.2 |
 | &emsp;7.3. Conservación del momento angular | E.1 | 1.1, 1.2 |
 | **8. Física en la vida: el bosón de Higgs y el CERN** | E.3 | 1.1, 1.2, 4.2 |
-| **9. Prácticas** | E.2 | 1.1, 1.2, 2.1, 2.3 |
-| &emsp;9.1. Las tres leyes de la dinámica en casa | E.2 | 1.1, 2.1 |
-| &emsp;9.2. La segunda ley con un carrito | E.2 | 1.2, 2.1, 2.3 |
-| **10. Situación de aprendizaje: cohetes espaciales y cohetes de agua (ODS 9)** | E.2, E.3 | 1.1, 1.2, 4.2, 5.2 |
-| **11. Ejercicios resueltos** | E.1, E.2, E.3 | 1.2 |
-| **12. Ejercicios de aplicación** | E.1, E.2, E.3 | 1.1, 1.2 |
-| &emsp;12.1. Las fuerzas | E.2 | 1.1, 1.2 |
-| &emsp;12.2. Componer y descomponer fuerzas | E.1, E.2 | 1.2 |
-| &emsp;12.3. El equilibrio | E.1 | 1.2 |
-| &emsp;12.4. Las leyes de Newton | E.2 | 1.1, 1.2 |
-| &emsp;12.5. Momento lineal | E.3 | 1.2 |
-| &emsp;12.6. Momento angular | E.1 | 1.2 |
-| **13. Ejercicios de ampliación** | E.1, E.2, E.3 | 1.2 |
-| **14. Autoevaluación** | E.1, E.2, E.3 | 1.2 |
+| **9. Ejercicios resueltos** | E.1, E.2, E.3 | 1.2 |
+| **10. Ejercicios de aplicación** | E.1, E.2, E.3 | 1.1, 1.2 |
+| &emsp;10.1. Las fuerzas | E.2 | 1.1, 1.2 |
+| &emsp;10.2. Componer y descomponer fuerzas | E.1, E.2 | 1.2 |
+| &emsp;10.3. El equilibrio | E.1 | 1.2 |
+| &emsp;10.4. Las leyes de Newton | E.2 | 1.1, 1.2 |
+| &emsp;10.5. Momento lineal | E.3 | 1.2 |
+| &emsp;10.6. Momento angular | E.1 | 1.2 |
+| **11. Ejercicios de ampliación** | E.1, E.2, E.3 | 1.2 |
+| **12. Autoevaluación** | E.1, E.2, E.3 | 1.2 |
+| **Prácticas** (`Practicas_1_Bach.tex`) | E.2 | 1.1, 1.2, 2.1, 2.3 |
+| &emsp;Práctica 1. Las tres leyes de la dinámica en casa | E.2 | 1.1, 2.1 |
+| &emsp;Práctica 2. La segunda ley con un carrito | E.2 | 1.2, 2.1, 2.3 |
+| **Situación de aprendizaje: cohetes espaciales y cohetes de agua (ODS 9)** (`Situaciones_aprendizaje_1_bach.tex`) | E.2, E.3 | 1.1, 1.2, 4.2, 5.2 |
 
 **Saberes básicos**
 
@@ -862,20 +862,20 @@ Archivos: `FyQ1Bach_UD11_DinamicaAplicada_Libro.tex`, `FyQ1Bach_UD11_DinamicaApl
 | &emsp;7.1. El movimiento de los satélites | E.2 | 1.1, 1.2 |
 | &emsp;7.2. Coches en las curvas | E.2 | 1.1, 1.2 |
 | **8. Física en la vida: ¿se cumplen las leyes de la física en el cine?** | E.2, E.3 | 1.1, 1.2 |
-| **9. Prácticas** | E.2 | 1.2, 2.1, 2.3 |
-| &emsp;9.1. El coeficiente de rozamiento estático con un libro | E.2 | 1.2, 2.1 |
-| &emsp;9.2. Medir g con una máquina de Atwood | E.2 | 1.2, 2.1, 2.3 |
-| **10. Situación de aprendizaje: satélites al servicio del planeta (ODS 17)** | E.2 | 1.1, 1.2, 4.2, 5.2, 6.2 |
-| **11. Ejercicios resueltos** | E.2 | 1.2 |
-| **12. Ejercicios de aplicación** | E.2 | 1.2 |
-| &emsp;12.1. Fuerzas a distancia | E.2 | 1.2 |
-| &emsp;12.2. Fuerzas de contacto | E.2 | 1.2 |
-| &emsp;12.3. Dinámica del movimiento rectilíneo | E.2 | 1.2 |
-| &emsp;12.4. Cuerpos enlazados | E.2 | 1.2 |
-| &emsp;12.5. Dinámica del movimiento circular | E.2 | 1.2 |
-| **13. Ejercicios de ampliación** | E.2 | 1.2 |
-| **14. Olimpiadas de Física** | E.2 | 1.2 |
-| **15. Autoevaluación** | E.2 | 1.2 |
+| **9. Ejercicios resueltos** | E.2 | 1.2 |
+| **10. Ejercicios de aplicación** | E.2 | 1.2 |
+| &emsp;10.1. Fuerzas a distancia | E.2 | 1.2 |
+| &emsp;10.2. Fuerzas de contacto | E.2 | 1.2 |
+| &emsp;10.3. Dinámica del movimiento rectilíneo | E.2 | 1.2 |
+| &emsp;10.4. Cuerpos enlazados | E.2 | 1.2 |
+| &emsp;10.5. Dinámica del movimiento circular | E.2 | 1.2 |
+| **11. Ejercicios de ampliación** | E.2 | 1.2 |
+| **12. Olimpiadas de Física** | E.2 | 1.2 |
+| **13. Autoevaluación** | E.2 | 1.2 |
+| **Prácticas** (`Practicas_1_Bach.tex`) | E.2 | 1.2, 2.1, 2.3 |
+| &emsp;Práctica 1. El coeficiente de rozamiento estático con un libro | E.2 | 1.2, 2.1 |
+| &emsp;Práctica 2. Medir g con una máquina de Atwood | E.2 | 1.2, 2.1, 2.3 |
+| **Situación de aprendizaje: satélites al servicio del planeta (ODS 17)** (`Situaciones_aprendizaje_1_bach.tex`) | E.2 | 1.1, 1.2, 4.2, 5.2, 6.2 |
 
 **Saberes básicos**
 
@@ -921,20 +921,20 @@ Archivos: `FyQ1Bach_UD12_Energia_Libro.tex`, `FyQ1Bach_UD12_Energia_Ejercicios.t
 | &emsp;7.1. Potencia | F.1 | 1.1, 1.2, 3.1 |
 | &emsp;7.2. Rendimiento | F.1 | 1.1, 1.2, 3.1 |
 | **8. Física en la vida: ITER, un sol en la Tierra** | F.1 | 1.1, 1.2, 4.2 |
-| **9. Prácticas** | F.1, F.2 | 1.1, 1.2, 2.1, 3.1 |
-| &emsp;9.1. De energía elástica a energía cinética: un carrete de vasos | F.2 | 1.1, 1.2, 2.1 |
-| &emsp;9.2. ¿Cuál es nuestra potencia? | F.1 | 1.2, 2.1, 3.1 |
-| **10. Situación de aprendizaje: guardar la energía del sol y del viento (ODS 7)** | F.1, F.2 | 1.1, 1.2, 1.3, 4.2, 5.2, 6.2 |
-| **11. Ejercicios resueltos** | F.1, F.2 | 1.2 |
-| **12. Ejercicios de aplicación** | F.1, F.2 | 1.1, 1.2 |
-| &emsp;12.1. La energía: concepto y tipos | F.2 | 1.1, 1.2 |
-| &emsp;12.2. El trabajo | F.1 | 1.2 |
-| &emsp;12.3. La energía cinética | F.2 | 1.2 |
-| &emsp;12.4. La energía potencial | F.2 | 1.2 |
-| &emsp;12.5. La energía mecánica | F.2 | 1.2 |
-| &emsp;12.6. Potencia y rendimiento | F.1 | 1.2 |
-| **13. Ejercicios de ampliación** | F.1, F.2 | 1.2 |
-| **14. Autoevaluación** | F.1, F.2 | 1.2 |
+| **9. Ejercicios resueltos** | F.1, F.2 | 1.2 |
+| **10. Ejercicios de aplicación** | F.1, F.2 | 1.1, 1.2 |
+| &emsp;10.1. La energía: concepto y tipos | F.2 | 1.1, 1.2 |
+| &emsp;10.2. El trabajo | F.1 | 1.2 |
+| &emsp;10.3. La energía cinética | F.2 | 1.2 |
+| &emsp;10.4. La energía potencial | F.2 | 1.2 |
+| &emsp;10.5. La energía mecánica | F.2 | 1.2 |
+| &emsp;10.6. Potencia y rendimiento | F.1 | 1.2 |
+| **11. Ejercicios de ampliación** | F.1, F.2 | 1.2 |
+| **12. Autoevaluación** | F.1, F.2 | 1.2 |
+| **Prácticas** (`Practicas_1_Bach.tex`) | F.1, F.2 | 1.1, 1.2, 2.1, 3.1 |
+| &emsp;Práctica 1. De energía elástica a energía cinética: un carrete de vasos | F.2 | 1.1, 1.2, 2.1 |
+| &emsp;Práctica 2. ¿Cuál es nuestra potencia? | F.1 | 1.2, 2.1, 3.1 |
+| **Situación de aprendizaje: guardar la energía del sol y del viento (ODS 7)** (`Situaciones_aprendizaje_1_bach.tex`) | F.1, F.2 | 1.1, 1.2, 1.3, 4.2, 5.2, 6.2 |
 
 **Saberes básicos**
 
@@ -987,21 +987,21 @@ Archivos: `FyQ1Bach_UD13_Termodinamica_Libro.tex`, `FyQ1Bach_UD13_Termodinamica_
 | &emsp;7.2. El segundo principio | F.3 | 1.1, 1.2 |
 | &emsp;7.3. Máquinas térmicas | F.3 | 1.1, 1.2 |
 | **8. Física en la vida: energía solar fotovoltaica y termodinámica** | F.3 | 1.1, 1.2, 4.2 |
-| **9. Prácticas** | F.3 | 1.1, 1.2, 2.1 |
-| &emsp;9.1. Una nube en una botella | F.3 | 1.1, 2.1 |
-| &emsp;9.2. Calor específico de un metal | F.3 | 1.2, 2.1 |
-| **10. Situación de aprendizaje: el deshielo del Ártico (ODS 13 y 14)** | F.3 | 1.1, 1.2, 1.3, 4.2, 5.2, 6.1, 6.2 |
-| **11. Ejercicios resueltos** | F.3 | 1.2 |
-| **12. Ejercicios de aplicación** | F.3 | 1.1, 1.2 |
-| &emsp;12.1. Introducción a la termodinámica | F.3 | 1.1, 1.2 |
-| &emsp;12.2. El principio cero de la termodinámica | F.3 | 1.1, 1.2 |
-| &emsp;12.3. Mecanismos de propagación del calor | F.3 | 1.1, 1.2 |
-| &emsp;12.4. Transferencia de energía mediante calor | F.3 | 1.2 |
-| &emsp;12.5. Transferencia de energía mediante trabajo | F.3 | 1.2 |
-| &emsp;12.6. Primer principio de la termodinámica | F.3 | 1.2 |
-| &emsp;12.7. Segundo principio de la termodinámica | F.3 | 1.2 |
-| **13. Ejercicios de ampliación** | F.3 | 1.2 |
-| **14. Autoevaluación** | F.3 | 1.2 |
+| **9. Ejercicios resueltos** | F.3 | 1.2 |
+| **10. Ejercicios de aplicación** | F.3 | 1.1, 1.2 |
+| &emsp;10.1. Introducción a la termodinámica | F.3 | 1.1, 1.2 |
+| &emsp;10.2. El principio cero de la termodinámica | F.3 | 1.1, 1.2 |
+| &emsp;10.3. Mecanismos de propagación del calor | F.3 | 1.1, 1.2 |
+| &emsp;10.4. Transferencia de energía mediante calor | F.3 | 1.2 |
+| &emsp;10.5. Transferencia de energía mediante trabajo | F.3 | 1.2 |
+| &emsp;10.6. Primer principio de la termodinámica | F.3 | 1.2 |
+| &emsp;10.7. Segundo principio de la termodinámica | F.3 | 1.2 |
+| **11. Ejercicios de ampliación** | F.3 | 1.2 |
+| **12. Autoevaluación** | F.3 | 1.2 |
+| **Prácticas** (`Practicas_1_Bach.tex`) | F.3 | 1.1, 1.2, 2.1 |
+| &emsp;Práctica 1. Una nube en una botella | F.3 | 1.1, 2.1 |
+| &emsp;Práctica 2. Calor específico de un metal | F.3 | 1.2, 2.1 |
+| **Situación de aprendizaje: el deshielo del Ártico (ODS 13 y 14)** (`Situaciones_aprendizaje_1_bach.tex`) | F.3 | 1.1, 1.2, 1.3, 4.2, 5.2, 6.1, 6.2 |
 
 **Saberes básicos**
 

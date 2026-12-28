@@ -27,7 +27,7 @@ Estados: `pendiente` · `en curso` · `hecho` · `no procede` (con el motivo).
 | 2.º ESO | UD 0-9, reordenado el 19-20/12/2026 | UD 0-9 como el libro (25/12/2026) | Nada |
 | 3.º ESO | UD 0-10, reordenado el 20/12/2026 | ud1-ud8 y formulación, con el orden **anterior** | Reordenar, crear la UD 0 y la UD 9 y actualizar el resto |
 | 4.º ESO | UD 1-13 | UD 1-13 y Anexos I y III (26/12/2026) | Nada |
-| 1.º Bach FyQ | UD 1-13 | UD 1-4 y Anexos I y III (26/12/2026) | Crear las UD 5-13 |
+| 1.º Bach FyQ | UD 1-13 | UD 1-9, Prácticas y Situaciones de aprendizaje de las UD 1-9 y Anexos I y III (27/12/2026) | Crear las UD 10-13, con sus prácticas y situaciones de aprendizaje |
 | 2.º Bach Química | UD 0-10 | ud0-ud10 | «Recuerda de 1.º Bachillerato» y repasar mapas |
 | 2.º Bach Física | UD 1-8 (ampliadas el 28/12/2026) | ud1-ud8 | Ampliación y mapas pasados a la web (2F-03 a 2F-11) |
 | Formulación | Apuntes | Inorgánica y orgánica | Nada de contenido nuevo |
@@ -171,7 +171,7 @@ Cambios del libro ya incluidos en los `.tex`: «Recuerda de 3.º ESO» en las UD
 
 ## 1.º Bachillerato, Física y Química (`src/BachFyQ1/`)
 
-Solo en español. En la web no hay unidades: se hacen desde la versión actual del libro. Cada una tiene `FyQ1Bach_UDn_*_Libro.tex` (teoría) y `*_Ejercicios.tex`. Leer antes `progreso_temas.md`.
+Solo en español. En la web no hay unidades: se hacen desde la versión actual del libro. Cada una tiene `FyQ1Bach_UDn_*_Libro.tex` (teoría) y `*_Ejercicios.tex`. Las prácticas y las situaciones de aprendizaje de todas las unidades están en `Practicas_1_Bach.tex` y `Situaciones_aprendizaje_1_bach.tex` (un capítulo por unidad; ver «Cambios de 1B-14»). Leer antes `progreso_temas.md`.
 
 Cambios del libro ya incluidos en los `.tex`: mapas conceptuales (19/12/2026; la UD 5 no tiene), «Recuerda de la ESO» en una caja (20/12/2026), currículo comentado (18/12/2026) y ajustes de anchura en las UD 1 y 8 (24/12/2026).
 
@@ -181,17 +181,26 @@ Cambios del libro ya incluidos en los `.tex`: mapas conceptuales (19/12/2026; la
 | 1B-02 | 2 Disoluciones | `FyQ1Bach_UD2_Disoluciones_*` | hecho (26/12/2026, `4c178b0`) |
 | 1B-03 | 3 Estructura atómica y tabla periódica | `FyQ1Bach_UD3_Estructura_*` | hecho (26/12/2026, `c255ead`) |
 | 1B-04 | 4 El enlace químico | `FyQ1Bach_UD4_Enlace_*` | hecho (26/12/2026, `7f4d3f8`) |
-| 1B-05 | 5 Nomenclatura de química inorgánica | `FyQ1Bach_UD5_Nomenclatura_*` | pendiente |
-| 1B-06 | 6 Reacciones químicas | `FyQ1Bach_UD6_Reacciones_*` | pendiente |
-| 1B-07 | 7 La química del carbono | `FyQ1Bach_UD7_Carbono_*` | pendiente |
-| 1B-08 | 8 Principios básicos de cinemática | `FyQ1Bach_UD8_Cinematica_*` | pendiente |
-| 1B-09 | 9 Movimientos rectilíneos, compuestos y circulares | `FyQ1Bach_UD9_Movimientos_*` | pendiente |
+| 1B-05 | 5 Nomenclatura de química inorgánica | `FyQ1Bach_UD5_Nomenclatura_*` | hecho (27/12/2026, `12cf9d1`) |
+| 1B-06 | 6 Reacciones químicas | `FyQ1Bach_UD6_Reacciones_*` | hecho (27/12/2026, `7c60f6f`) |
+| 1B-07 | 7 La química del carbono | `FyQ1Bach_UD7_Carbono_*` | hecho (27/12/2026, `6b661c8`) |
+| 1B-08 | 8 Principios básicos de cinemática | `FyQ1Bach_UD8_Cinematica_*` | hecho (27/12/2026, `259a834`) |
+| 1B-09 | 9 Movimientos rectilíneos, compuestos y circulares | `FyQ1Bach_UD9_Movimientos_*` | hecho (27/12/2026, `837d796`) |
 | 1B-10 | 10 Fundamentos de la dinámica | `FyQ1Bach_UD10_Dinamica_*` | pendiente |
 | 1B-11 | 11 Dinámica aplicada | `FyQ1Bach_UD11_DinamicaAplicada_*` | pendiente |
 | 1B-12 | 12 Energía y trabajo | `FyQ1Bach_UD12_Energia_*` | pendiente |
 | 1B-13 | 13 Termodinámica | `FyQ1Bach_UD13_Termodinamica_*` | pendiente |
+| 1B-14 | 1-13: prácticas y situaciones de aprendizaje en dos documentos aparte (26/12/2026) | `Practicas_1_Bach.tex`, `Situaciones_aprendizaje_1_bach.tex` | hecho en las UD 1-4 (26/12/2026, `9797e81`): apartados propios `fq1bach/practicas` y `fq1bach/situaciones`; las de las UD 5-13, con cada unidad |
 
 **Ojo:** en el libro, la UD 6 (Reacciones) va impresa antes que la UD 5 (Nomenclatura).
+
+**Cambios de 1B-14:**
+
+- Los dos documentos se compilan solos, con el orden de capítulos del libro (la UD 6 es el capítulo 5 y la UD 5, el 6). Hay 26 prácticas (2 por unidad, con un ejercicio cada una) y 13 situaciones de aprendizaje (con un ejercicio en las UD 3-13).
+- El texto es el mismo, salvo dos prácticas que citaban el libro: la 2 de la UD 13 da los calores específicos de los metales en el propio texto, y la 1 de la UD 2 da la fórmula \(m = c \cdot V \cdot M\) y repite la figura de la preparación.
+- En el libro, un ejercicio de la UD 10 (el truco del mantel) y el texto de los hidratos de la UD 5 citan ahora las prácticas por su nombre.
+- **Cambia la numeración del libro**: los apartados «Ejercicios resueltos» y siguientes tienen dos números menos, y sus ejercicios, 2 menos en las UD 1 y 2 y 3 menos en las UD 3-13. Los números de línea de los `_Libro.tex` y `_Ejercicios.tex` que citan las notas W1B anteriores ya no coinciden: buscar por el texto. W1B-19 (en parte) y W1B-37 se aplican ahora en `Practicas_1_Bach.tex`.
+- En las UD 5-13, que faltan en la web, tomar las prácticas y las situaciones de los documentos nuevos.
 
 ---
 
@@ -259,6 +268,13 @@ Lo más reciente, arriba. Una línea por unidad o cambio: fecha, proyecto, códi
 | 28/12/2026 | LibrosFyQ | 2F-05 | 2.º Bach Física, UD 3: ampliación con las fuentes nuevas (sistemas de lentes, ojo y cámara, acomodación, aumento de la lupa, anteojos y telescopios, 2 actividades resueltas, 11 ejercicios y 8 figuras) | `99d33d8` |
 | 28/12/2026 | LibrosFyQ | 2F-04 | 2.º Bach Física, UD 2: ampliación con las fuentes nuevas (ecuación e intensidad de las ondas electromagnéticas, tubos sonoros, 3 actividades resueltas y 8 ejercicios) | `00dc73e` |
 | 28/12/2026 | LibrosFyQ | 2F-03 | 2.º Bach Física, UD 1: ampliación con las fuentes nuevas (fase inicial, oscilaciones no centradas en el origen, energía en función del tiempo y 6 ejercicios). Análisis de lo que falta en las UD 2-8 en `src/2BachFisica/completar_progreso.md` | `fdbfa14` |
+| 27/12/2026 | WebFyQ | 1B-09 | 1.º Bachillerato, UD 9 «Movimientos rectilíneos, compuestos y circulares», nueva: carpeta `fq1bach/ud9`, con el texto y 93 ejercicios del libro, sus dos prácticas y su situación de aprendizaje. Anotados W1B-73 a W1B-76 para el libro | `837d796` |
+| 27/12/2026 | WebFyQ | 1B-08 | 1.º Bachillerato, UD 8 «Principios básicos de cinemática», nueva: carpeta `fq1bach/ud8`, con el texto y 87 ejercicios del libro, sus dos prácticas y su situación de aprendizaje. Anotados W1B-68 a W1B-72 para el libro | `259a834` |
+| 27/12/2026 | WebFyQ | 1B-07 | 1.º Bachillerato, UD 7 «La química del carbono», nueva: carpeta `fq1bach/ud7`, con el texto y 84 ejercicios del libro, sus dos prácticas y su situación de aprendizaje. Anotados W1B-59 a W1B-67 para el libro | `6b661c8` |
+| 27/12/2026 | WebFyQ | 1B-06 | 1.º Bachillerato, UD 6 «Reacciones químicas», nueva: carpeta `fq1bach/ud6`, con el texto y 106 ejercicios del libro, sus dos prácticas y su situación de aprendizaje. Anotados W1B-48 a W1B-58 para el libro | `7c60f6f` |
+| 27/12/2026 | WebFyQ | 1B-05 | 1.º Bachillerato, UD 5 «Nomenclatura de química inorgánica», nueva: carpeta `fq1bach/ud5`, con el texto y 73 ejercicios del libro, sus dos prácticas y su situación de aprendizaje. Anotados W1B-45 a W1B-47 para el libro | `12cf9d1` |
+| 26/12/2026 | LibrosFyQ | 1B-14 | 1.º Bachillerato: prácticas y situaciones de aprendizaje de las 13 unidades movidas a dos documentos independientes (`Practicas_1_Bach.tex` y `Situaciones_aprendizaje_1_bach.tex`). Cambia la numeración de los apartados y ejercicios finales de cada unidad | sin commit |
+| 26/12/2026 | WebFyQ | 1B-14 | 1.º Bachillerato, UD 1-4: prácticas y situaciones de aprendizaje separadas de las unidades, en dos apartados propios solo para profesorado. Anotados W1B-43 y W1B-44 para el libro | `9797e81` |
 | 26/12/2026 | WebFyQ | 1B-04 | 1.º Bachillerato, UD 4 «El enlace químico», nueva: carpeta `fq1bach/ud4`, con el texto y 99 ejercicios del libro. Anotados W1B-32 a W1B-42 para el libro | `7f4d3f8` |
 | 26/12/2026 | WebFyQ | 1B-03 | 1.º Bachillerato, UD 3 «Estructura atómica y tabla periódica», nueva: carpeta `fq1bach/ud3`, con el texto y 109 ejercicios del libro. Anotados W1B-20 a W1B-31 para el libro | `c255ead` |
 | 26/12/2026 | WebFyQ | 1B-02 | 1.º Bachillerato, UD 2 «Disoluciones», nueva: carpeta `fq1bach/ud2`, con el texto y los 107 ejercicios del libro. Anotados W1B-10 a W1B-19 para el libro | `4c178b0` |
