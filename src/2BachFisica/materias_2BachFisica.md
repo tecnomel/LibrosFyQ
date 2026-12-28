@@ -16,7 +16,7 @@ Currículo de Castilla-La Mancha (DOCM n.º 134, 14 de julio de 2022).
 | | En el libro | Solo en parte | No aparecen |
 |---|---|---|---|
 | **Criterios** (15) | 11: 1.1, 1.2, 2.1, 2.2, 2.3, 3.2, 3.3, 5.1, 5.2, 6.1, 6.2 | — | 4: 3.1, 4.1, 4.2, 5.3 |
-| **Saberes** (20) | 17: A.1, A.2, A.3, A.4, A.5, B.1, B.2, B.3, B.5, B.6, C.1, C.2, C.3, C.4, C.5, D.2, D.4 | 2: B.4, D.1 | 1: D.3 |
+| **Saberes** (20) | 18: A.1, A.2, A.3, A.4, A.5, B.1, B.2, B.3, B.4, B.5, B.6, C.1, C.2, C.3, C.4, C.5, D.2, D.4 | 1: D.1 | 1: D.3 |
 
 ## 2. Saberes básicos de 2.º de Bachillerato
 
@@ -437,6 +437,7 @@ Archivos: `Fisica2Bach_UD6_Magnetismo_Libro.tex`, `Fisica2Bach_UD6_Magnetismo_Ej
 | **1. Imanes y campo magnético** | B.5 | 2.1 |
 | **2. Fuerza sobre una carga en movimiento: ley de Lorentz** | B.1 | 1.2, 2.1 |
 | **3. Movimiento de cargas en un campo magnético** | B.1 | 1.2, 2.3 |
+| &emsp;3.1. Ciclotrón, espectrómetro de masas y selector de velocidades | B.1 | 1.2, 2.3 |
 | **4. Fuerza sobre una corriente: ley de Laplace** | B.1 | 1.2 |
 | &emsp;4.1. Momento sobre una espira. El motor eléctrico | B.6 | 1.2, 2.3 |
 | **5. Campos magnéticos creados por corrientes** | B.4 | 1.2, 2.1 |
@@ -449,6 +450,7 @@ Archivos: `Fisica2Bach_UD6_Magnetismo_Libro.tex`, `Fisica2Bach_UD6_Magnetismo_Ej
 | &emsp;6.1. Flujo magnético | B.6 | 1.2, 2.1 |
 | &emsp;6.2. Experiencias de Faraday y Henry | B.6 | 2.1, 6.1 |
 | &emsp;6.3. Ley de Faraday-Lenz | B.6 | 1.2, 2.1 |
+| &emsp;6.4. Autoinducción | B.6 | 1.2, 2.1 |
 | **7. Aplicaciones de la inducción** | B.6 | 1.2, 2.3 |
 | &emsp;7.1. El alternador | B.6 | 1.2, 2.3 |
 | &emsp;7.2. El transformador | B.6 | 1.2, 2.3 |
@@ -631,7 +633,6 @@ Archivos: `Fisica2Bach_UD8_Nuclear_Libro.tex`, `Fisica2Bach_UD8_Nuclear_Ejercici
 
 ## 8. Saberes que el libro no trabaja o trabaja solo en parte
 
-- **B.4 (en parte)**: Se ven el hilo, la espira y el solenoide. Falta el toro.
 - **D.1 (en parte)**: Se enuncian los postulados y las consecuencias de la relatividad, y se usa la equivalencia entre masa y energía. Faltan los cálculos de dilatación del tiempo y contracción de la longitud.
 - **D.3**: No hay ningún apartado sobre el modelo estándar, las partículas fundamentales, los bosones ni los aceleradores.
 

@@ -12,7 +12,7 @@ un PDF de relatividad y capturas en `images/`). Se va **tema por tema, pidiendo 
 | 3 | Óptica geométrica | `UD6_Optica_Geometrica.tex` y `…_EvAU.tex` | **Hecha** (28/12/2026) |
 | 4 | Interacción gravitatoria | `UD1_Interaccion_gravitatoria.tex` | **Hecha** (28/12/2026) |
 | 5 | Campo eléctrico | `UD2_Campo_electrico.tex` | **Hecha** (28/12/2026) |
-| 6 | Campo magnético e inducción | `UD3_Campo_Magnetico*.tex`, `UD4_Induccion_magnetica.tex` | Pendiente |
+| 6 | Campo magnético e inducción | `UD3_Campo_Magnetico*.tex`, `UD4_Induccion_magnetica.tex` | **Hecha** (28/12/2026) |
 | 7 | Física cuántica (y relatividad) | `UD7_Fisica_Cuantica*.tex`, `UD9_Fisica_Relativista.pdf` | Pendiente |
 | 8 | Física nuclear | `UD8_Fisica_nuclear*.tex` | Pendiente |
 
@@ -70,11 +70,11 @@ Castilla-La Mancha de las fuentes no se añaden: el libro ya tiene los de 2010-2
 - Ojo: la fuente da mal el potencial dentro de la esfera maciza. El correcto es V = kQ(3R² − r²)/(2R³).
 - 3 figuras nuevas: `hexagono`, `esferas_tubo` y `campo_nulo`.
 
-### UD 6. Campo magnético e inducción
-- Campo de un **toroide** (currículo B.4; no está).
-- Desarrollar el ciclotrón y el espectrógrafo de masas (hoy, una frase) y el selector de velocidades (solo sale en ejercicios).
-- **Autoinducción**: coeficiente L y el henrio (no está).
-- Repaso del producto vectorial. Ejercicios de hilos en los vértices de un cuadrado o un triángulo y fuerzas en forma vectorial.
+### UD 6. Campo magnético e inducción — hecha
+- Teoría: cálculo del producto vectorial, el gauss, apartado nuevo 3.1 (ciclotrón, espectrómetro de masas y selector de velocidades), toroide y permeabilidad
+  relativa (5.4) y apartado nuevo 6.4 (autoinducción). El saber B.4 del currículo queda completo.
+- 5 actividades resueltas nuevas (23 en total) y 12 ejercicios nuevos (`ej:UD6-35` a `ej:UD6-46`; 46 en total).
+- 6 figuras nuevas: `producto_vectorial`, `ciclotron`, `espectrometro`, `selector`, `toroide` e `hilos_cuadrado`.
 
 ### UD 7. Física cuántica (y relatividad)
 - **Relatividad especial** (currículo D.1): el libro solo tiene los postulados. Faltan el factor γ, la dilatación del tiempo, la

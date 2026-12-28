@@ -7,24 +7,24 @@
 % SABERES BÁSICOS QUE SE VEN EN ESTE ARCHIVO
 %   B.1  Campos eléctrico y magnético: tratamiento vectorial, determinación de las variables cinemáticas y
 %        dinámicas de cargas eléctricas libres en presencia de estos campos. Fenómenos naturales y
-%        aplicaciones tecnológicas en los que se aprecian estos efectos. [Apartados: 2, 3, 4, 8]
+%        aplicaciones tecnológicas en los que se aprecian estos efectos. [Apartados: 2, 3, 3.1, 4, 8]
 %   B.4  Campos magnéticos generados por hilos con corriente eléctrica en distintas configuraciones
 %        geométricas: rectilíneos, espiras, solenoides o toros. Interacción con cargas eléctricas libres
 %        presentes en su entorno. [Apartados: Para empezar, 5, 5.1, 5.2, 5.3, 5.4, 5.5, 8, 9, 9.2]
 %   B.5  Líneas de campo eléctrico y magnético producido por distribuciones de carga sencillas, imanes e hilos
 %        con corriente eléctrica en distintas configuraciones geométricas. [Apartados: 1, 5.2, 5.3, 5.4]
 %   B.6  Generación de la fuerza electromotriz: funcionamiento de motores, generadores y transformadores a
-%        partir de sistemas donde se produce una variación del flujo magnético. [Apartados: 4.1, 6, 6.1, 6.2,
+%        partir de sistemas donde se produce una variación del flujo magnético. [Apartados: 4.1, 6, 6.1, 6.2, 6.4,
 %        6.3, 7, 7.1, 7.2, 8, 9, 9.1]
 %
 % CRITERIOS DE EVALUACIÓN QUE SE PUEDEN EVALUAR CON ESTE ARCHIVO
 %   1.2  Resolver problemas de manera experimental y analítica, utilizando principios, leyes y teorías de la
-%        física. [Apartados: 2, 3, 4, 4.1, 5, 5.1, 5.2, 5.3, 5.4, 5.5, 6, 6.1, 6.3, 7, 7.1, 7.2, 9, 9.2]
+%        física. [Apartados: 2, 3, 3.1, 4, 4.1, 5, 5.1, 5.2, 5.3, 5.4, 5.5, 6, 6.1, 6.3, 6.4, 7, 7.1, 7.2, 9, 9.2]
 %   2.1  Analizar y comprender la evolución de los sistemas naturales, utilizando modelos, leyes y teorías de
-%        la física. [Apartados: 1, 2, 5, 5.1, 5.2, 5.3, 5.4, 5.5, 6, 6.1, 6.2, 6.3, 9, 9.1]
+%        la física. [Apartados: 1, 2, 5, 5.1, 5.2, 5.3, 5.4, 5.5, 6, 6.1, 6.2, 6.3, 6.4, 9, 9.1]
 %   2.3  Conocer aplicaciones prácticas y productos útiles para la sociedad en el campo tecnológico,
 %        industrial y biosanitario, analizándolos en base a los modelos, las leyes y las teorías de la física.
-%        [Apartados: 3, 4.1, 7, 7.1, 7.2]
+%        [Apartados: 3, 3.1, 4.1, 7, 7.1, 7.2]
 %   3.2  Utilizar de manera rigurosa las unidades de las variables físicas en diferentes sistemas de unidades,
 %        empleando correctamente su notación y sus equivalencias, así como la elaboración e interpretación
 %        adecuada de gráficas que relacionan variables físicas, posibilitando una comunicación efectiva con
@@ -132,9 +132,25 @@ sentido contrario (figura~\ref{fig:mag-lorentz}).
     \label{fig:mag-lorentz}
 \end{figure}
 
+\paragraph{Cálculo del producto vectorial.} Si conocemos las componentes de los vectores, el producto vectorial se calcula con un determinante:
+\begin{equation*}
+    \vec v\times\vec B = \begin{vmatrix} \vec{i} & \vec{j} & \vec{k} \\ v_x & v_y & v_z \\ B_x & B_y & B_z \end{vmatrix}
+    = (v_yB_z - v_zB_y)\,\vec{i} - (v_xB_z - v_zB_x)\,\vec{j} + (v_xB_y - v_yB_x)\,\vec{k}
+\end{equation*}
+Si los vectores tienen pocas componentes, es más rápido usar los productos de los vectores unitarios (figura~\ref{fig:mag-producto}):
+\(\vec{i}\times\vec{j} = \vec{k}\), \(\vec{j}\times\vec{k} = \vec{i}\), \(\vec{k}\times\vec{i} = \vec{j}\). Si se cambia el orden, cambia el signo
+(\(\vec{j}\times\vec{i} = -\vec{k}\)), y el producto de un vector por sí mismo es nulo.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.22\linewidth]{images/UD6/producto_vectorial}
+    \caption{El producto de dos vectores unitarios seguidos, en el sentido de las flechas, es el tercero. En sentido contrario lleva signo menos.}
+    \label{fig:mag-producto}
+\end{figure}
+
 \paragraph{Unidad.} La unidad de \(B\) en el SI es el \azuln{tesla} (\unit{\tesla}): el campo que ejerce una fuerza de
 \qty{1}{\newton} sobre una carga de \qty{1}{\coulomb} que se mueve a \qty{1}{\m\per\second} perpendicularmente a él,
-\(\qty{1}{\tesla} = \qty{1}{\newton\per\ampere\per\m}\). Es una unidad grande: el campo magnético terrestre es de unos
+\(\qty{1}{\tesla} = \qty{1}{\newton\per\ampere\per\m}\). También se usa el \emph{gauss}, \(\qty{1}{\tesla} = \num{e4}\ \text{G}\). El tesla es una unidad grande: el campo magnético terrestre es de unos
 \qty{5e-5}{\tesla}, un imán de nevera crea unos \qty{0.01}{\tesla} y una resonancia magnética, entre \qty{1.5}{\tesla} y
 \qty{3}{\tesla}.
 
@@ -173,7 +189,7 @@ sentido contrario (figura~\ref{fig:mag-lorentz}).
 
 % >>> ejercicios (pau_clm/referencias.mjs) >>>
 \begin{ejerciciosHasta}
-    \ejgrupo{Ejercicios} \ejref{ej:UD6-01} \ejref{ej:UD6-02} \ejref{ej:UD6-03} \ejref{ej:UD6-05} \ejref{ej:UD6-08} \ejref{ej:UD6-10} \ejref{ej:UD6-12}
+    \ejgrupo{Ejercicios} \ejref{ej:UD6-01} \ejref{ej:UD6-02} \ejref{ej:UD6-03} \ejref{ej:UD6-05} \ejref{ej:UD6-08} \ejref{ej:UD6-10} \ejref{ej:UD6-12} \ejref{ej:UD6-35}
     \ejgrupo{PAU} \ejref{pau:2012o-4}
 \end{ejerciciosHasta}
 % <<< ejercicios <<<
@@ -195,8 +211,7 @@ frecuencia del movimiento (la \azuln{frecuencia ciclotrón}) no dependen de la v
 \begin{centeredequation}
     \omega = \dfrac{v}{R} = \dfrac{|q|\,B}{m} \qquad\qquad T = \dfrac{2\pi m}{|q|\,B} \qquad\qquad f = \dfrac{|q|\,B}{2\pi m} \label{eq:mag-ciclotron}
 \end{centeredequation}
-En esto se basan el \emph{ciclotrón} (un acelerador de partículas) y el \emph{espectrómetro de masas}, que separa los isótopos
-de un elemento por el radio de su trayectoria.
+En esto se basan el ciclotrón y el espectrómetro de masas, que veremos en el apartado~\ref{subsec:mag-ciclotron}.
 
 \begin{figure}[H]
     \centering
@@ -233,9 +248,90 @@ partículas del viento solar en el campo magnético terrestre; al llegar a la at
     \end{solu}
 \end{exercise}
 
+% [CURRÍCULO 3.1] Saberes: B.1 Campos eléctrico y magnético y movimiento de cargas
+%                Criterios: 1.2 Resolver problemas; 2.3 Conocer aplicaciones prácticas
+\subsection{Ciclotrón, espectrómetro de masas y selector de velocidades}\label{subsec:mag-ciclotron}
+
+\paragraph{El ciclotrón.} Es un acelerador de partículas inventado por Ernest Lawrence hacia 1930. Tiene dos electrodos huecos en forma de D, las
+\azuln{des}, dentro de un campo magnético uniforme perpendicular a ellas (figura~\ref{fig:mag-des}). Dentro de cada D la partícula describe una
+semicircunferencia; al pasar de una a otra, un campo eléctrico la acelera. Como cada vez va más deprisa, el radio aumenta. El tiempo que tarda en
+recorrer cada semicircunferencia, en cambio, es siempre el mismo, así que basta con aplicar una tensión alterna cuya frecuencia sea la frecuencia
+ciclotrón. La velocidad máxima depende del radio \(R\) de las des:
+\begin{centeredequation}
+    f = \dfrac{|q|\,B}{2\pi m} \qquad\qquad \boxed{v_{\text{máx}} = \dfrac{|q|\,B\,R}{m}} \qquad\qquad E_{c,\text{máx}} = \dfrac{q^2B^2R^2}{2m} \label{eq:mag-des}
+\end{centeredequation}
+Los ciclotrones se usan en los hospitales para fabricar los isótopos radiactivos de las pruebas PET. A velocidades próximas a la de la luz estas
+expresiones dejan de valer y hay que usar otros aceleradores.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{images/UD6/ciclotron}
+    \caption{Ciclotrón. El campo eléctrico entre las des acelera la partícula y el magnético la hace girar.}
+    \label{fig:mag-des}
+\end{figure}
+
+\paragraph{El espectrómetro de masas.} Sirve para medir la masa de los iones y separar isótopos. Los iones se aceleran con una diferencia de potencial
+\(V\) y entran perpendicularmente en un campo magnético, donde describen una semicircunferencia hasta llegar a un detector
+(figura~\ref{fig:mag-espectrometro}). De \(|q|V = \frac{1}{2}mv^2\) y \(R = mv/(|q|B)\) se obtiene:
+\begin{centeredequation}
+    \boxed{\dfrac{|q|}{m} = \dfrac{2V}{B^2R^2}} \label{eq:mag-espectrometro}
+\end{centeredequation}
+A igual carga, los iones de mayor masa describen semicircunferencias mayores. El cociente \(|q|/m\) es la \azuln{carga específica}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.56\linewidth]{images/UD6/espectrometro}
+    \caption{Espectrómetro de masas con dos isótopos (\(m_2 > m_1\)) de carga positiva.}
+    \label{fig:mag-espectrometro}
+\end{figure}
+
+\paragraph{El selector de velocidades.} Combina un campo eléctrico y otro magnético, perpendiculares entre sí y a la velocidad de las partículas, de modo que
+las dos fuerzas tengan sentidos opuestos (figura~\ref{fig:mag-selector}). Solo siguen en línea recta las partículas para las que se compensan:
+\begin{centeredequation}
+    |q|\,E = |q|\,v\,B \qquad\Rightarrow\qquad \boxed{v = \dfrac{E}{B}} \label{eq:mag-selector}
+\end{centeredequation}
+No depende ni de la carga ni de la masa. Las demás se desvían y no pasan por la rendija de salida.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.62\linewidth]{images/UD6/selector}
+    \caption{Selector de velocidades. A las partículas más rápidas las desvía la fuerza magnética; a las más lentas, la eléctrica.}
+    \label{fig:mag-selector}
+\end{figure}
+
+\begin{exercise}
+    Un ciclotrón tiene unas des de \qty{30}{\cm} de radio y un campo magnético de \qty{1.2}{\tesla}. Si se usa para acelerar protones, calcula la frecuencia
+    de la tensión alterna, la velocidad con la que salen y su energía cinética en MeV (\(m_p = \qty{1.67e-27}{\kg}\)).
+    \begin{solu}
+        \(f = \dfrac{qB}{2\pi m} = \dfrac{1{,}6\cdot 10^{-19}\cdot 1{,}2}{2\pi\cdot 1{,}67\cdot 10^{-27}} = \textcolor{red}{\qty{1.83e7}{\hertz}}\);
+        \(v = \dfrac{qBR}{m} = \textcolor{red}{\qty{3.45e7}{\m\per\second}}\).
+
+        \(E_c = \tfrac{1}{2}mv^2 = \qty{9.93e-13}{\joule} = \textcolor{red}{\qty{6.2}{\mega\electronvolt}}\).
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    En un espectrómetro de masas se aceleran con \qty{8000}{\volt} iones \ch{Ne+} de neón-20 y neón-22, que entran en un campo de \qty{0.25}{\tesla}. ¿A qué
+    distancia uno de otro llegan al detector? (Masas: \qty{3.32e-26}{\kg} y \qty{3.65e-26}{\kg}).
+    \begin{solu}
+        \textcolor{blue}{Despejando el radio, \(R = \dfrac{1}{B}\sqrt{\dfrac{2mV}{q}}\):}
+        \[ R_{20} = \dfrac{1}{0{,}25}\sqrt{\dfrac{2\cdot 3{,}32\cdot 10^{-26}\cdot 8000}{1{,}6\cdot 10^{-19}}} = \qty{0.2305}{\m} \qquad R_{22} = \qty{0.2417}{\m} \]
+        \textcolor{blue}{Llegan al detector a una distancia \(2R\) de la entrada:} \(2\,(R_{22} - R_{20}) = \textcolor{red}{\qty{0.022}{\m} = \qty{2.2}{\cm}}\).
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Un selector de velocidades tiene un campo eléctrico de \qty{3e4}{\volt\per\m} y uno magnético de \qty{0.15}{\tesla}. ¿Qué velocidad selecciona? ¿Sirve también
+    para electrones, sin cambiar los campos?
+    \begin{solu}
+        \(v = \dfrac{E}{B} = \dfrac{3\cdot 10^4}{0{,}15} = \textcolor{red}{\qty{2e5}{\m\per\second}}\).
+        \textcolor{red}{Sí}: \textcolor{blue}{con carga negativa las dos fuerzas cambian de sentido a la vez y se siguen compensando.}
+    \end{solu}
+\end{exercise}
+
 % >>> ejercicios (pau_clm/referencias.mjs) >>>
 \begin{ejerciciosHasta}
-    \ejgrupo{Ejercicios} \ejref{ej:UD6-04} \ejref{ej:UD6-09} \ejref{ej:UD6-11} \ejref{ej:UD6-13}
+    \ejgrupo{Ejercicios} \ejref{ej:UD6-04} \ejref{ej:UD6-09} \ejref{ej:UD6-11} \ejref{ej:UD6-13} \ejref{ej:UD6-36} \ejref{ej:UD6-37} \ejref{ej:UD6-38} \ejref{ej:UD6-39}
     \ejgrupo{PAU} \ejref{pau:2027m-2} \ejref{pau:2026e-5} \ejref{pau:2025o-2} \ejref{pau:2024o-10} \ejref{pau:2024o-4} \ejref{pau:2023e-9} \ejref{pau:2022e-3} \ejref{pau:2021o-4} \ejref{pau:2021e-4} \ejref{pau:2019o-8} \ejref{pau:2019e-8} \ejref{pau:2018o-9} \ejref{pau:2018e-8} \ejref{pau:2016o-2} \ejref{pau:2016e-2} \ejref{pau:2014o-8} \ejref{pau:2014o-4} \ejref{pau:2013e-8} \ejref{pau:2012o-8} \ejref{pau:2012e-4} \ejref{pau:2011o-8} \ejref{pau:2011e-9} \ejref{pau:2011e-1} \ejref{pau:2010o-7} \ejref{pau:2010o-3}
 \end{ejerciciosHasta}
 % <<< ejercicios <<<
@@ -445,13 +541,38 @@ contribuye el lado \(AC\), de longitud \(l\), por dentro. Si hay \(n = N/L\) esp
     \label{fig:mag-solenoide}
 \end{figure}
 
-Si el solenoide se enrolla sobre un núcleo de hierro, el campo se multiplica cientos de veces: es un \textbf{electroimán}.
-
 \begin{exercise}
     ¿Qué longitud debe tener un solenoide de 800 espiras, por el que circulan \qty{1.5}{\ampere}, para que el campo en su interior
     sea de \qty{6e-3}{\tesla}?
     \begin{solu}
         \(L = \dfrac{\mu_0 N I}{B} = \dfrac{4\pi\cdot 10^{-7}\cdot 800\cdot 1{,}5}{6\cdot 10^{-3}} = \textcolor{red}{\qty{0.251}{\m}}\).
+    \end{solu}
+\end{exercise}
+
+\paragraph{Campo de un toroide.} Un \rojon{toroide} es un solenoide cerrado en forma de anillo (figura~\ref{fig:mag-toroide}). Las líneas de campo son
+circunferencias dentro de las espiras. Aplicamos la ley de Ampère a la de radio \(R\), que rodea las \(N\) espiras:
+\begin{equation*}
+    B\cdot 2\pi R = \mu_0\,N\,I \qquad\Rightarrow\qquad \boxed{B = \dfrac{\mu_0\,N\,I}{2\pi R}}
+\end{equation*}
+Fuera del toroide el campo es nulo, porque la corriente neta que atraviesa una circunferencia exterior es cero. Por eso se usa en circuitos electrónicos,
+donde interesa que una bobina no afecte a las demás.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.36\linewidth]{images/UD6/toroide}
+    \caption{Toroide y circunferencia de radio \(R\) para aplicar la ley de Ampère.}
+    \label{fig:mag-toroide}
+\end{figure}
+
+\paragraph{El medio.} Todas las fórmulas anteriores son para el vacío (y, prácticamente, el aire). En otro medio hay que cambiar \(\mu_0\) por
+\(\mu = \mu_r\,\mu_0\), donde \(\mu_r\) es la \azuln{permeabilidad relativa}. En los materiales ferromagnéticos \(\mu_r\) vale cientos o miles, y por eso
+un solenoide enrollado sobre un núcleo de hierro crea un campo mucho mayor: es un \textbf{electroimán}.
+
+\begin{exercise}
+    Un toroide de \qty{10}{\cm} de radio medio tiene 500 espiras por las que circulan \qty{2}{\ampere}. ¿Cuánto vale el campo en su interior? ¿Y si se enrolla
+    sobre un núcleo de permeabilidad relativa 400?
+    \begin{solu}
+        \(B = \dfrac{\mu_0 N I}{2\pi R} = 2\cdot 10^{-7}\,\dfrac{500\cdot 2}{0{,}1} = \textcolor{red}{\qty{2e-3}{\tesla}}\); con el núcleo, \(B = 400\cdot 2\cdot 10^{-3} = \textcolor{red}{\qty{0.8}{\tesla}}\).
     \end{solu}
 \end{exercise}
 
@@ -490,7 +611,7 @@ al revés que las cargas.
 
 % >>> ejercicios (pau_clm/referencias.mjs) >>>
 \begin{ejerciciosHasta}
-    \ejgrupo{Ejercicios} \ejref{ej:UD6-17} \ejref{ej:UD6-18} \ejref{ej:UD6-19} \ejref{ej:UD6-20} \ejref{ej:UD6-21}
+    \ejgrupo{Ejercicios} \ejref{ej:UD6-17} \ejref{ej:UD6-18} \ejref{ej:UD6-19} \ejref{ej:UD6-20} \ejref{ej:UD6-21} \ejref{ej:UD6-40} \ejref{ej:UD6-41} \ejref{ej:UD6-42} \ejref{ej:UD6-43}
     \ejgrupo{PAU} \ejref{pau:2024e-4} \ejref{pau:2023e-3} \ejref{pau:2021e-6} \ejref{pau:2020o-7} \ejref{pau:2020e-4} \ejref{pau:2018o-2} \ejref{pau:2017o-9} \ejref{pau:2017o-2} \ejref{pau:2016o-9} \ejref{pau:2016e-10} \ejref{pau:2013o-8} \ejref{pau:2013e-4}
 \end{ejerciciosHasta}
 % <<< ejercicios <<<
@@ -611,9 +732,52 @@ corriente circula en sentido antihorario, creando un campo saliente.
     \end{solu}
 \end{exercise}
 
+% [CURRÍCULO 6.4] Saberes: B.6 Fuerza electromotriz: motores, generadores y transformadores
+%                Criterios: 1.2 Resolver problemas; 2.1 Analizar la evolución de los sistemas naturales
+\subsection{Autoinducción}\label{subsec:mag-autoinduccion}
+
+La corriente de un circuito crea un campo magnético cuyas líneas atraviesan el propio circuito. Si la corriente cambia, cambia ese flujo y se induce una fem
+en él mismo: es la \rojon{autoinducción}. El flujo total es proporcional a la intensidad, y la constante de proporcionalidad es el \azuln{coeficiente de
+autoinducción} \(L\):
+\begin{centeredequation}
+    \Phi_{\text{total}} = L\,I \qquad\Rightarrow\qquad \boxed{\varepsilon = -\,L\,\dfrac{dI}{dt}} \label{eq:mag-autoinduccion}
+\end{centeredequation}
+Se mide en \azuln{henrios}: \(\qty{1}{\henry} = \qty{1}{\weber\per\ampere} = \qty{1}{\volt\second\per\ampere}\). Solo depende de la forma del circuito y del medio. En
+un solenoide de longitud \(l\), sección \(S\) y \(N\) espiras, el flujo total es \(N B S\) con \(B = \mu N I/l\), y queda:
+\begin{centeredequation}
+    \boxed{L = \dfrac{\mu\,N^2\,S}{l}} \label{eq:mag-L}
+\end{centeredequation}
+
+Según la ley de Lenz, la fem autoinducida se opone a los cambios de la corriente. Por eso, en un circuito con una bobina la intensidad no alcanza de golpe
+su valor final al cerrar el interruptor, ni se anula de golpe al abrirlo (figura~\ref{fig:mag-autoinduccion}). Si se corta muy deprisa la corriente de una
+bobina grande, la fem puede ser tan alta que salte una chispa: así se encienden las bujías de un motor de gasolina.
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}
+        \begin{axis}[fisica, width=0.6\linewidth, height=4.4cm, xmin=0, xmax=10.5, ymin=0, ymax=1.3, xlabel={\(t\)}, ylabel={\(I\)},
+            xtick={0.01,5}, xticklabels={se cierra,se abre}, ytick={1}, yticklabels={\(I_{\text{máx}}\)}, samples=80]
+            \addplot[domain=0:5, very thick, ocre] {1-exp(-1.2*x)};
+            \addplot[domain=5:10, very thick, ocre] {exp(-1.2*(x-5))};
+            \draw[dashed, gray] (axis cs:0,1) -- (axis cs:5,1) -- (axis cs:5,0);
+        \end{axis}
+    \end{tikzpicture}
+    \caption{Intensidad en un circuito con una bobina al cerrarlo y al abrirlo.}
+    \label{fig:mag-autoinduccion}
+\end{figure}
+
+\begin{exercise}
+    Una bobina tiene un coeficiente de autoinducción de \qty{80}{\milli\henry}. La corriente que la recorre aumenta de forma uniforme de 0 a \qty{2}{\ampere} en
+    \qty{0.1}{\second}. Calcula el flujo total al final y la fem inducida. ¿Qué sentido tiene?
+    \begin{solu}
+        \(\Phi = L I = 0{,}08\cdot 2 = \textcolor{red}{\qty{0.16}{\weber}}\); \(\varepsilon = -L\,\dfrac{\Delta I}{\Delta t} = -0{,}08\cdot\dfrac{2}{0{,}1} = \textcolor{red}{\qty{-1.6}{\volt}}\).
+        \textcolor{red}{Es contraria a la corriente}, \textcolor{blue}{porque se opone a que aumente.}
+    \end{solu}
+\end{exercise}
+
 % >>> ejercicios (pau_clm/referencias.mjs) >>>
 \begin{ejerciciosHasta}
-    \ejgrupo{Ejercicios} \ejref{ej:UD6-06} \ejref{ej:UD6-07} \ejref{ej:UD6-22} \ejref{ej:UD6-23} \ejref{ej:UD6-25} \ejref{ej:UD6-26} \ejref{ej:UD6-27} \ejref{ej:UD6-28} \ejref{ej:UD6-29} \ejref{ej:UD6-30}
+    \ejgrupo{Ejercicios} \ejref{ej:UD6-06} \ejref{ej:UD6-07} \ejref{ej:UD6-22} \ejref{ej:UD6-23} \ejref{ej:UD6-25} \ejref{ej:UD6-26} \ejref{ej:UD6-27} \ejref{ej:UD6-28} \ejref{ej:UD6-29} \ejref{ej:UD6-30} \ejref{ej:UD6-44} \ejref{ej:UD6-45} \ejref{ej:UD6-46}
     \ejgrupo{PAU} \ejref{pau:2027m-3} \ejref{pau:2025e-4c} \ejref{pau:2023o-3} \ejref{pau:2022o-12} \ejref{pau:2022o-3} \ejref{pau:2022e-8} \ejref{pau:2021o-12} \ejref{pau:2021e-11} \ejref{pau:2020o-4} \ejref{pau:2020e-11} \ejref{pau:2019e-6} \ejref{pau:2018e-6} \ejref{pau:2017e-12} \ejref{pau:2017e-2} \ejref{pau:2016e-12} \ejref{pau:2015o-8} \ejref{pau:2015e-8} \ejref{pau:2015e-6} \ejref{pau:2014o-6} \ejref{pau:2013o-6} \ejref{pau:2013e-6} \ejref{pau:2012e-8}
 \end{ejerciciosHasta}
 % <<< ejercicios <<<
@@ -723,13 +887,17 @@ conserva, \(V_1 I_1 = V_2 I_2\), así que las intensidades están en razón inve
         \midrule
         Ley de Lorentz & \(\vec F = q(\vec v\times\vec B)\), \quad \(F = |q| v B\sen\varphi\); \quad con \(\vec E\): \(\vec F = q(\vec E + \vec v\times\vec B)\) \\[3pt]
         Movimiento circular & \(R = m v/(|q| B)\), \quad \(T = 2\pi m/(|q| B)\) \\[3pt]
+        Ciclotrón y espectrómetro & \(v_{\text{máx}} = |q|BR/m\); \quad \(|q|/m = 2V/(B^2R^2)\) \\[3pt]
+        Selector de velocidades & \(v = E/B\) \\[3pt]
         Ley de Laplace & \(\vec F = I(\vec L\times\vec B)\), \quad \(F = I L B\sen\alpha\) \\[3pt]
         Espira en un campo & \(\vec M = \vec m\times\vec B\), \quad \(\vec m = N I\vec S\) \\[3pt]
         Hilo, espira, solenoide & \(B = \mu_0 I/(2\pi r)\); \quad \(B = \mu_0 I/(2R)\); \quad \(B = \mu_0 N I/L\) \\[3pt]
+        Toroide & \(B = \mu_0 N I/(2\pi R)\); \quad en un medio, \(\mu = \mu_r\,\mu_0\) \\[3pt]
         Ley de Ampère & \(\oint\vec B\cdot d\vec l = \mu_0\sum I\), \quad \(\mu_0 = 4\pi\cdot 10^{-7}\ \unit{\tesla\m\per\ampere}\) \\[3pt]
         Corrientes paralelas & \(F/L = \mu_0 I_1 I_2/(2\pi d)\) \\[3pt]
         Flujo magnético & \(\Phi = \vec B\cdot\vec S = B S\cos\alpha\) \quad (\unit{\weber}) \\[3pt]
         Faraday-Lenz & \(\varepsilon = -N\,d\Phi/dt\); \quad varilla: \(\varepsilon = B l v\) \\[3pt]
+        Autoinducción & \(\varepsilon = -L\,dI/dt\); \quad solenoide: \(L = \mu N^2S/l\) \quad (\unit{\henry}) \\[3pt]
         Alternador & \(\varepsilon = N B S\omega\sen\omega t\) \\[3pt]
         Transformador & \(V_2/V_1 = N_2/N_1 = I_1/I_2\) \\
         \bottomrule
