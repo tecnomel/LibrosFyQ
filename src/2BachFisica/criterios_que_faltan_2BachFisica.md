@@ -22,7 +22,7 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 | UD 1. Movimiento armónico simple | 1.1, 3.1, 4.1, 4.2, 5.3, 6.2 |
 | UD 2. Movimiento ondulatorio | 1.1, 3.1, 4.1, 4.2, 5.3, 6.2 |
 | UD 3. Óptica geométrica | 1.1, 3.1, 4.1, 4.2, 5.3 |
-| UD 4. Interacción gravitatoria | 1.1, 2.3, 3.1, 4.1, 4.2, 5.3, 6.2 |
+| UD 4. Interacción gravitatoria | 1.1, 3.1, 4.1, 4.2, 5.3, 6.2 |
 | UD 5. Campo eléctrico | 1.1, 2.3, 3.1, 4.1, 4.2, 5.3, 6.2 |
 | UD 6. Campo magnético e inducción electromagnética | 1.1, 3.1, 4.1, 4.2, 5.3, 6.2 |
 | UD 7. Física cuántica | 1.1, 3.1, 4.1, 4.2, 5.3, 6.2 |
@@ -131,7 +131,6 @@ El libro por sí solo no da ninguna ocasión de evaluarlos: conviene empezar por
 **Criterios que faltan**
 
 - **1.1** Reconocer la relevancia de la física
-- **2.3** Conocer aplicaciones prácticas
 - **3.1** Analizar críticamente procesos del entorno y de los medios
 - **4.1** Elaborar e intercambiar materiales divulgativos
 - **4.2** Usar los medios de forma crítica

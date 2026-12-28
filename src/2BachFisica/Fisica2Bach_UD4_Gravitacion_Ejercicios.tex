@@ -181,6 +181,85 @@ Salvo que se indique otra cosa, usa \(G = \qty{6.67e-11}{\newton\m\squared\per\k
     \end{solu}
 \end{exercise}
 
+\begin{exercise}
+    \ejlabel{ej:UD4-32}
+    Dos estrellas de masas \(M\) y \(0{,}64M\) están separadas una distancia \(d\).
+    \begin{enumerate}[label=\letraminuscula]
+        \item ¿En qué punto de la recta que las une es nulo el campo gravitatorio? Expresa su posición en función de \(d\) y calcúlala si
+        \(d = 12\) años luz.
+        \item ¿Es nulo también el potencial en ese punto?
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\letraminuscula]
+            \item \textcolor{blue}{Entre las dos estrellas los campos tienen sentidos opuestos. A una distancia \(x\) de la primera:}
+            \[ G\,\dfrac{M}{x^2} = G\,\dfrac{0{,}64M}{(d - x)^2} \;\Rightarrow\; \dfrac{d - x}{x} = \sqrt{0{,}64} = 0{,}8 \;\Rightarrow\; \textcolor{red}{x = \dfrac{d}{1{,}8} = 0{,}556\,d} \]
+            Con \(d = 12\) años luz, \(\textcolor{red}{x = 6{,}67}\) \textcolor{red}{años luz} de la estrella de mayor masa.
+            \item \textcolor{red}{No.} \textcolor{blue}{El potencial es un escalar y los dos sumandos son negativos: solo se anula en el infinito.}
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    \ejlabel{ej:UD4-33}
+    Dos masas de \qty{2}{\kg} están en los puntos \((-4, 0)\) y \((4, 0)\) (en metros).
+    \begin{enumerate}[label=\letraminuscula]
+        \item Calcula el vector campo que crea cada una en el punto \(P(0, 3)\) y el campo total.
+        \item Calcula el potencial en \(P\).
+        \item ¿Hay algún punto en el que se anule el campo? ¿Y el potencial?
+    \end{enumerate}
+    \begin{solu}
+        \begin{center}
+            \includegraphics[width=0.48\linewidth]{images/UD4/dos_masas}
+        \end{center}
+        \begin{enumerate}[label=\letraminuscula]
+            \item \textcolor{blue}{Cada masa está a \(\sqrt{4^2 + 3^2} = \qty{5}{\m}\) de \(P\):} \(g_1 = g_2 = G\,\dfrac{2}{25} = \qty{5.34e-12}{\newton\per\kg}\).
+            \textcolor{blue}{Los vectores unitarios que van de \(P\) a las masas son \((-0{,}8;\,-0{,}6)\) y \((0{,}8;\,-0{,}6)\):}
+            \[ \textcolor{red}{\vec g_1 = (-4{,}27\,\vec{i} - 3{,}20\,\vec{j})\cdot 10^{-12}\ \unit{\newton\per\kg}} \qquad \textcolor{red}{\vec g_2 = (4{,}27\,\vec{i} - 3{,}20\,\vec{j})\cdot 10^{-12}\ \unit{\newton\per\kg}} \]
+            \[ \textcolor{red}{\vec g = -6{,}40\cdot 10^{-12}\,\vec{j}\ \unit{\newton\per\kg}} \]
+            \item \(V = -2\,G\,\dfrac{2}{5} = \textcolor{red}{\qty{-5.34e-11}{\joule\per\kg}}\).
+            \item \textcolor{red}{El campo se anula en el origen}, \textcolor{blue}{el punto medio: los dos campos son iguales y opuestos.}
+            \textcolor{red}{El potencial no se anula en ningún punto} \textcolor{blue}{(solo tiende a cero en el infinito).}
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    \ejlabel{ej:UD4-34}
+    Un planeta esférico de \qty{6000}{\km} de radio tiene un núcleo de \qty{3000}{\km} de radio y densidad \qty{10000}{\kg\per\m\cubed}. El resto, el
+    manto, tiene una densidad de \qty{4000}{\kg\per\m\cubed}. Usa el teorema de Gauss para calcular la intensidad del campo en la superficie del
+    núcleo y en la del planeta.
+    \begin{solu}
+        \textcolor{blue}{Superficie del núcleo: solo cuenta la masa del núcleo.}
+        \[ M_n = 10^4\cdot\dfrac{4}{3}\pi(3\cdot 10^6)^3 = \qty{1.13e24}{\kg} \qquad g = G\,\dfrac{M_n}{r^2} = 6{,}67\cdot 10^{-11}\cdot\dfrac{1{,}13\cdot 10^{24}}{(3\cdot 10^6)^2} = \textcolor{red}{\qty{8.4}{\newton\per\kg}} \]
+        \textcolor{blue}{Superficie del planeta: hay que sumar la masa del manto.}
+        \[ M_m = 4000\cdot\dfrac{4}{3}\pi\left[(6\cdot 10^6)^3 - (3\cdot 10^6)^3\right] = \qty{3.17e24}{\kg} \]
+        \[ g = 6{,}67\cdot 10^{-11}\cdot\dfrac{(1{,}13 + 3{,}17)\cdot 10^{24}}{(6\cdot 10^6)^2} = \textcolor{red}{\qty{8.0}{\newton\per\kg}} \]
+        \textcolor{blue}{Al bajar hasta el núcleo la gravedad aumenta un poco: la densidad no es uniforme. En la Tierra ocurre algo parecido.}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    \ejlabel{ej:UD4-35}
+    Imagina un túnel que atraviesa la Tierra de lado a lado pasando por el centro. Se deja caer por él un cuerpo desde la superficie, sin
+    rozamiento. Supón que la densidad de la Tierra es uniforme (\(g_0 = \qty{9.8}{\newton\per\kg}\), \(R_T = \qty{6370}{\km}\)).
+    \begin{enumerate}[label=\letraminuscula]
+        \item Demuestra que el movimiento es armónico simple.
+        \item ¿Cuánto tarda en llegar al otro lado?
+        \item ¿Con qué velocidad pasa por el centro?
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\letraminuscula]
+            \item \textcolor{blue}{Dentro de la Tierra \(g = \dfrac{g_0}{R_T}\,r\), dirigido hacia el centro. La aceleración es} \(\textcolor{red}{a = -\dfrac{g_0}{R_T}\,r}\),
+            \textcolor{red}{proporcional a la distancia al centro y de sentido contrario:} \textcolor{blue}{es un m.a.s. de amplitud \(R_T\) con \(\omega^2 = g_0/R_T\).}
+            \item \(T = 2\pi\sqrt{\dfrac{R_T}{g_0}} = 2\pi\sqrt{\dfrac{6{,}37\cdot 10^6}{9{,}8}} = \qty{5066}{\second}\).
+
+            \textcolor{blue}{Llega al otro lado en medio período:}
+            \(\textcolor{red}{\qty{2533}{\second} \approx \qty{42}{\minute}}\).
+            \item \textcolor{blue}{Es la velocidad máxima:} \(v = \omega R_T = \sqrt{g_0R_T} = \textcolor{red}{\qty{7.9e3}{\m\per\second}}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
 % [CURRÍCULO 11.3] Saberes: A.3 Energía en el campo gravitatorio
 %                 Criterios: 1.2 Resolver problemas; 3.3 Expresar y argumentar los resultados
 \subsection{Energía y potencial}
@@ -224,9 +303,9 @@ Salvo que se indique otra cosa, usa \(G = \qty{6.67e-11}{\newton\m\squared\per\k
     \end{solu}
 \end{exercise}
 
-% [CURRÍCULO 11.4] Saberes: A.3 Energía en el campo gravitatorio; A.4 Leyes del movimiento de planetas y satélites
+% [CURRÍCULO 11.4] Saberes: A.3 Energía en el campo gravitatorio; A.4 Leyes del movimiento de planetas y satélites; A.5 Cosmología y astrofísica
 %                 Criterios: 1.2 Resolver problemas; 3.3 Expresar y argumentar los resultados
-\subsection{Satélites}
+\subsection{Satélites, astrofísica y cosmología}
 
 \begin{exercise}
     \ejlabel{ej:UD4-19}
@@ -371,6 +450,61 @@ Salvo que se indique otra cosa, usa \(G = \qty{6.67e-11}{\newton\m\squared\per\k
             \item \(E_c = \dfrac{G M m}{2r} = \textcolor{red}{\qty{3.38e9}{\joule}}\); \(T = 2\pi\sqrt{\dfrac{r^3}{GM}} = \textcolor{red}{\qty{1.98}{h}}\).
             \item \(E_p = -2E_c = \textcolor{red}{\qty{-6.76e9}{\joule}}\); \(E_m = -E_c = \textcolor{red}{\qty{-3.38e9}{\joule}}\).
             \item \textcolor{blue}{\(r_2 = \qty{3.897e6}{\m}\):} \(\Delta E = \dfrac{G M m}{2}\left(\dfrac{1}{r_1} - \dfrac{1}{r_2}\right) = \textcolor{red}{\qty{8.4e7}{\joule}}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    \ejlabel{ej:UD4-36}
+    Una estrella gira alrededor del centro de la Vía Láctea con un período de 16 años. Suponiendo que su órbita es circular, de \qty{1.5e14}{\m} de
+    radio, calcula la masa del objeto que hay en el centro y compárala con la del Sol (\(M_S = \qty{1.99e30}{\kg}\)). Si es un agujero negro, ¿cuál
+    es su radio de Schwarzschild?
+    \begin{solu}
+        \textcolor{blue}{\(T = 16\cdot 3{,}156\cdot 10^7 = \qty{5.05e8}{\second}\). Por la tercera ley de Kepler:}
+        \[ M = \dfrac{4\pi^2r^3}{G T^2} = \dfrac{4\pi^2(1{,}5\cdot 10^{14})^3}{6{,}67\cdot 10^{-11}(5{,}05\cdot 10^8)^2} = \textcolor{red}{\qty{7.8e36}{\kg}} \]
+        \(\dfrac{M}{M_S} = \textcolor{red}{3{,}9\cdot 10^6}\): \textcolor{red}{unos cuatro millones de soles.}
+
+        \(R_S = \dfrac{2GM}{c^2} = \dfrac{2\cdot 6{,}67\cdot 10^{-11}\cdot 7{,}8\cdot 10^{36}}{(3\cdot 10^8)^2} = \textcolor{red}{\qty{1.2e10}{\m}}\)
+        \textcolor{blue}{(menos de la décima parte de la distancia de la Tierra al Sol).}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    \ejlabel{ej:UD4-37}
+    El Sol gira alrededor del centro de la galaxia a \qty{230}{\km\per\second} en una órbita de unos \qty{2.5e20}{\m} de radio.
+    \begin{enumerate}[label=\letraminuscula]
+        \item ¿Cuántos años tarda en dar una vuelta?
+        \item Calcula la masa de la galaxia que hay en el interior de su órbita.
+        \item Una estrella situada al doble de distancia gira también a \qty{230}{\km\per\second}. ¿Qué indica eso sobre la masa de la galaxia?
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\letraminuscula]
+            \item \(T = \dfrac{2\pi r}{v} = \dfrac{2\pi\cdot 2{,}5\cdot 10^{20}}{2{,}3\cdot 10^5} = \qty{6.83e15}{\second} = \textcolor{red}{2{,}2\cdot 10^8\ \text{años}}\).
+            \item \textcolor{blue}{La fuerza gravitatoria es la centrípeta, \(v^2 = GM/r\):}
+            \(M = \dfrac{v^2r}{G} = \dfrac{(2{,}3\cdot 10^5)^2\cdot 2{,}5\cdot 10^{20}}{6{,}67\cdot 10^{-11}} = \textcolor{red}{\qty{2.0e41}{\kg}}\)
+            \textcolor{blue}{(unos cien mil millones de soles).}
+            \item \textcolor{blue}{Con la misma \(v\) y el doble de \(r\), \(M = v^2r/G\) sale el doble:} \textcolor{red}{entre las dos órbitas hay tanta masa como
+            en el interior de la del Sol.} \textcolor{blue}{Las estrellas que se ven en esa zona no bastan: es un indicio de la materia oscura.}
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    \ejlabel{ej:UD4-38}
+    Una galaxia se aleja de nosotros a \qty{3500}{\km\per\second} (\(H_0 = \qty{70}{\km\per\second}\) por megapársec; \(\qty{1}{Mpc} = \qty{3.09e22}{\m}\)).
+    \begin{enumerate}[label=\letraminuscula]
+        \item ¿A qué distancia está, en megapársecs y en años luz?
+        \item El hidrógeno emite una luz roja de \qty{656.3}{\nm}. ¿Con qué longitud de onda nos llega desde esa galaxia? Para velocidades mucho
+        menores que \(c\), \(\Delta\lambda/\lambda = v/c\).
+        \item Si las galaxias se hubieran alejado siempre a la misma velocidad, ¿cuánto tiempo habría pasado desde que estaban todas juntas?
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\letraminuscula]
+            \item \(d = \dfrac{v}{H_0} = \dfrac{3500}{70} = \textcolor{red}{\qty{50}{Mpc}}\); \(50\cdot 3{,}26\cdot 10^6 = \textcolor{red}{1{,}63\cdot 10^8\ \text{años luz}}\).
+            \item \(\Delta\lambda = 656{,}3\cdot\dfrac{3{,}5\cdot 10^6}{3\cdot 10^8} = \qty{7.7}{\nm} \Rightarrow \textcolor{red}{\lambda = \qty{664.0}{\nm}}\)
+            \textcolor{blue}{(mayor: corrimiento al rojo).}
+            \item \(t = \dfrac{d}{v} = \dfrac{1}{H_0} = \dfrac{3{,}09\cdot 10^{22}}{7\cdot 10^4} = \qty{4.4e17}{\second} = \textcolor{red}{1{,}4\cdot 10^{10}\ \text{años}}\),
+            \textcolor{blue}{muy parecido a la edad aceptada del universo (\num{13800} millones de años).}
         \end{enumerate}
     \end{solu}
 \end{exercise}

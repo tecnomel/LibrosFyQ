@@ -10,7 +10,7 @@ un PDF de relatividad y capturas en `images/`). Se va **tema por tema, pidiendo 
 | 1 | Movimiento armónico simple | `UD5_Movimiento_ondulatorio_…tex`, apartado 1 | **Hecha** (28/12/2026) |
 | 2 | Movimiento ondulatorio | `UD5_Movimiento_ondulatorio_…tex` y `…_EvAU.tex` | **Hecha** (28/12/2026) |
 | 3 | Óptica geométrica | `UD6_Optica_Geometrica.tex` y `…_EvAU.tex` | **Hecha** (28/12/2026) |
-| 4 | Interacción gravitatoria | `UD1_Interaccion_gravitatoria.tex` | Pendiente |
+| 4 | Interacción gravitatoria | `UD1_Interaccion_gravitatoria.tex` | **Hecha** (28/12/2026) |
 | 5 | Campo eléctrico | `UD2_Campo_electrico.tex` | Pendiente |
 | 6 | Campo magnético e inducción | `UD3_Campo_Magnetico*.tex`, `UD4_Induccion_magnetica.tex` | Pendiente |
 | 7 | Física cuántica (y relatividad) | `UD7_Fisica_Cuantica*.tex`, `UD9_Fisica_Relativista.pdf` | Pendiente |
@@ -52,11 +52,16 @@ Castilla-La Mancha de las fuentes no se añaden: el libro ya tiene los de 2010-2
 - 8 figuras nuevas, redibujadas con el sistema del libro (HTML → PDF vectorial y SVG) a partir de las capturas de la fuente.
 - No se añaden los problemas de la fuente que ya tenían equivalente (una sola lente, imagen igual que el objeto, lente para un ojo miope).
 
-### UD 4. Interacción gravitatoria
-- La teoría de la fuente ya está en el libro. Solo falta el teorema de Gauss para el campo gravitatorio, que justifica la variación de g
-  con la profundidad.
-- Currículo A.5, cosmología y astrofísica: no está en el libro **ni en las fuentes**; habría que redactarlo.
-- Ejercicios: relación entre la g de Marte y la de la Tierra, punto de campo nulo y dos masas en coordenadas (comprobar si ya están).
+### UD 4. Interacción gravitatoria — hecha
+- Teoría: apartado nuevo 5.5, teorema de Gauss para el campo gravitatorio (campo fuera y dentro de un astro y en una esfera hueca).
+- Teoría: apartado nuevo 8.4, «Astrofísica y cosmología», para el saber A.5 del currículo, que no se trabajaba. **No está en las fuentes: es de
+  redacción propia** y conviene que Cristóbal lo revise. Con él también se trabaja el criterio 2.3 en esta unidad.
+- 2 actividades resueltas nuevas en la teoría (18 en total) y 7 ejercicios nuevos (`ej:UD4-32` a `ej:UD4-38`; 38 en total). El 32 y el 33 salen de la
+  fuente (punto de campo nulo y dos masas en coordenadas), con los datos cambiados; los demás son propios (planeta con núcleo, túnel que
+  atraviesa la Tierra, agujero negro del centro de la galaxia, masa de la galaxia y ley de Hubble-Lemaître).
+- La relación entre la g de Marte y la de la Tierra no se añade: ya hay uno igual con la Luna (`ej:UD4-12`).
+- 3 figuras nuevas: `gauss`, `estrellas` y `dos_masas`.
+- El mapa conceptual de la unidad no se ha tocado: no recoge los dos apartados nuevos.
 
 ### UD 5. Campo eléctrico
 - Potencial dentro y fuera de una esfera con carga uniforme (el libro solo da el campo).

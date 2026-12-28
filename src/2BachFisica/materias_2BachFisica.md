@@ -16,7 +16,7 @@ Currículo de Castilla-La Mancha (DOCM n.º 134, 14 de julio de 2022).
 | | En el libro | Solo en parte | No aparecen |
 |---|---|---|---|
 | **Criterios** (15) | 11: 1.1, 1.2, 2.1, 2.2, 2.3, 3.2, 3.3, 5.1, 5.2, 6.1, 6.2 | — | 4: 3.1, 4.1, 4.2, 5.3 |
-| **Saberes** (20) | 16: A.1, A.2, A.3, A.4, B.1, B.2, B.3, B.5, B.6, C.1, C.2, C.3, C.4, C.5, D.2, D.4 | 2: B.4, D.1 | 2: A.5, D.3 |
+| **Saberes** (20) | 17: A.1, A.2, A.3, A.4, A.5, B.1, B.2, B.3, B.5, B.6, C.1, C.2, C.3, C.4, C.5, D.2, D.4 | 2: B.4, D.1 | 1: D.3 |
 
 ## 2. Saberes básicos de 2.º de Bachillerato
 
@@ -28,7 +28,7 @@ Entre paréntesis, los temas del libro en los que aparece cada uno.
 - **A.2** Momento angular de un objeto en un campo gravitatorio: cálculo, relación con las fuerzas centrales y aplicación de su conservación en el estudio de su movimiento. *(temas: 4)*
 - **A.3** Energía mecánica de un objeto sometido a un campo gravitatorio: deducción del tipo de movimiento que posee, cálculo del trabajo o los balances energéticos existentes en desplazamientos entre distintas posiciones, velocidades y tipos de trayectorias. *(temas: 4)*
 - **A.4** Leyes que se verifican en el movimiento planetario y extrapolación al movimiento de satélites y cuerpos celestes. *(temas: 4)*
-- **A.5** Introducción a la cosmología y la astrofísica como aplicación del campo gravitatorio: implicación de la física en la evolución de objetos astronómicos, del conocimiento del universo y repercusión de la investigación en estos ámbitos en la industria, la tecnología, la economía y en la sociedad. *(ningún tema)*
+- **A.5** Introducción a la cosmología y la astrofísica como aplicación del campo gravitatorio: implicación de la física en la evolución de objetos astronómicos, del conocimiento del universo y repercusión de la investigación en estos ámbitos en la industria, la tecnología, la economía y en la sociedad. *(tema: 4)*
 
 ### B. Campo electromagnético
 
@@ -69,7 +69,7 @@ Adoptar los modelos, teorías y leyes aceptados de la física como base de estud
 
 - **2.1** Analizar y comprender la evolución de los sistemas naturales, utilizando modelos, leyes y teorías de la física. *(temas: 1, 2, 3, 4, 5, 6, 7, 8)*
 - **2.2** Inferir soluciones a problemas generales a partir del análisis de situaciones particulares y las variables de que dependen. *(temas: 1, 2, 3, 4, 5, 6, 7, 8)*
-- **2.3** Conocer aplicaciones prácticas y productos útiles para la sociedad en el campo tecnológico, industrial y biosanitario, analizándolos en base a los modelos, las leyes y las teorías de la física. *(temas: 1, 2, 3, 6, 7, 8)*
+- **2.3** Conocer aplicaciones prácticas y productos útiles para la sociedad en el campo tecnológico, industrial y biosanitario, analizándolos en base a los modelos, las leyes y las teorías de la física. *(temas: 1, 2, 3, 4, 6, 7, 8)*
 
 ### Competencia específica 3. Usar el lenguaje y las matemáticas de la física
 
@@ -132,7 +132,7 @@ La misma información por competencia específica, con los temas de 2.º de Bach
 | Competencia específica | Descriptores | Criterios y temas del libro |
 |---|---|---|
 | **1.** Usar las teorías y leyes para resolver problemas | STEM1, STEM2, STEM3, CD5 | **1.1**: 8<br>**1.2**: 1, 2, 3, 4, 5, 6, 7, 8 |
-| **2.** Usar los modelos para predecir y buscar soluciones | STEM2, STEM5, CPSAA2, CC4 | **2.1**: 1, 2, 3, 4, 5, 6, 7, 8<br>**2.2**: 1, 2, 3, 4, 5, 6, 7, 8<br>**2.3**: 1, 2, 3, 6, 7, 8 |
+| **2.** Usar los modelos para predecir y buscar soluciones | STEM2, STEM5, CPSAA2, CC4 | **2.1**: 1, 2, 3, 4, 5, 6, 7, 8<br>**2.2**: 1, 2, 3, 4, 5, 6, 7, 8<br>**2.3**: 1, 2, 3, 4, 6, 7, 8 |
 | **3.** Usar el lenguaje y las matemáticas de la física | CCL1, CCL5, STEM1, STEM4, CD3 | **3.1**: ningún tema<br>**3.2**: 1, 2, 3, 4, 5, 6, 7, 8<br>**3.3**: 1, 2, 3, 4, 5, 6, 7, 8 |
 | **4.** Usar recursos y plataformas digitales y divulgar | STEM3, STEM5, CD1, CD3, CPSAA4 | **4.1**: ningún tema<br>**4.2**: ningún tema |
 | **5.** Experimentar, razonar y cooperar | STEM1, CPSAA3.2, CC4, CE3 | **5.1**: 1, 2, 3, 4, 5, 6, 7, 8<br>**5.2**: 1, 2, 3, 4, 5, 6, 7, 8<br>**5.3**: ningún tema |
@@ -331,23 +331,25 @@ Archivos: `Fisica2Bach_UD4_Gravitacion_Libro.tex`, `Fisica2Bach_UD4_Gravitacion_
 | &emsp;5.2. Intensidad del campo gravitatorio | A.1 | 1.2, 2.1 |
 | &emsp;5.3. Líneas del campo gravitatorio | A.1 | 1.2, 2.1 |
 | &emsp;5.4. El campo gravitatorio terrestre | A.1 | 1.2, 2.1 |
+| &emsp;5.5. Teorema de Gauss para el campo gravitatorio | A.1 | 1.2, 2.1 |
 | **6. Energía potencial gravitatoria** | A.3 | 1.2, 2.1 |
 | &emsp;6.1. La fuerza gravitatoria es conservativa | A.3 | 1.2, 2.1 |
 | &emsp;6.2. Energía potencial | A.3 | 1.2, 2.1 |
 | **7. Potencial gravitatorio** | A.3 | 1.2, 2.1 |
-| **8. Movimiento de planetas y satélites** | A.3, A.4 | 1.2, 2.1 |
+| **8. Movimiento de planetas y satélites** | A.3, A.4, A.5 | 1.2, 2.1 |
 | &emsp;8.1. Velocidad orbital y período | A.3, A.4 | 1.2, 2.1 |
 | &emsp;8.2. Energía de un satélite en órbita | A.3, A.4 | 1.2, 2.1 |
 | &emsp;8.3. Velocidad de escape | A.3, A.4 | 1.2, 2.1 |
-| **9. Resumen de fórmulas** | A.1, A.2, A.3, A.4 | 3.2 |
+| &emsp;8.4. Astrofísica y cosmología | A.5 | 1.2, 2.1, 2.3, 6.1 |
+| **9. Resumen de fórmulas** | A.1, A.2, A.3, A.4, A.5 | 3.2 |
 | **10. Prácticas** | A.1, A.4 | 1.2, 5.1, 5.2 |
 | &emsp;10.1. Práctica 1: la tercera ley de Kepler con las lunas de Júpiter | A.4 | 1.2, 5.1, 5.2 |
 | &emsp;10.2. Práctica 2: medida de g y de la masa de la Tierra | A.1 | 1.2, 5.1, 5.2 |
-| **11. Ejercicios** | A.1, A.2, A.3, A.4 | 1.2, 3.3 |
+| **11. Ejercicios** | A.1, A.2, A.3, A.4, A.5 | 1.2, 3.3 |
 | &emsp;11.1. Leyes de Kepler y momento angular | A.2, A.4 | 1.2, 3.3 |
 | &emsp;11.2. Gravitación universal y campo gravitatorio | A.1 | 1.2, 3.3 |
 | &emsp;11.3. Energía y potencial | A.3 | 1.2, 3.3 |
-| &emsp;11.4. Satélites | A.3, A.4 | 1.2, 3.3 |
+| &emsp;11.4. Satélites, astrofísica y cosmología | A.3, A.4, A.5 | 1.2, 3.3 |
 | **12. Ejercicios PAU CLM** | A.1, A.2, A.3, A.4 | 1.2, 2.2, 3.3 |
 
 **Saberes básicos**
@@ -356,19 +358,21 @@ Archivos: `Fisica2Bach_UD4_Gravitacion_Libro.tex`, `Fisica2Bach_UD4_Gravitacion_
 - **A.2**: Momento angular de un objeto en un campo gravitatorio: cálculo, relación con las fuerzas centrales y aplicación de su conservación en el estudio de su movimiento.
 - **A.3**: Energía mecánica de un objeto sometido a un campo gravitatorio: deducción del tipo de movimiento que posee, cálculo del trabajo o los balances energéticos existentes en desplazamientos entre distintas posiciones, velocidades y tipos de trayectorias.
 - **A.4**: Leyes que se verifican en el movimiento planetario y extrapolación al movimiento de satélites y cuerpos celestes.
+- **A.5**: Introducción a la cosmología y la astrofísica como aplicación del campo gravitatorio: implicación de la física en la evolución de objetos astronómicos, del conocimiento del universo y repercusión de la investigación en estos ámbitos en la industria, la tecnología, la economía y en la sociedad.
 
 **Criterios de evaluación**
 
 - **1.2** Resolver problemas
 - **2.1** Analizar la evolución de los sistemas naturales
 - **2.2** Inferir soluciones generales
+- **2.3** Conocer aplicaciones prácticas
 - **3.2** Usar unidades y gráficas con rigor
 - **3.3** Expresar y argumentar los resultados
 - **5.1** Medir y relacionar variables
 - **5.2** Reproducir procesos en el laboratorio y hacer el informe
 - **6.1** Identificar los avances que llevaron a las teorías actuales
 
-**Criterios que faltan**: 1.1, 2.3, 3.1, 4.1, 4.2, 5.3, 6.2
+**Criterios que faltan**: 1.1, 3.1, 4.1, 4.2, 5.3, 6.2
 
 ### UD 5. Campo eléctrico
 
@@ -588,7 +592,7 @@ Archivos: `Fisica2Bach_UD8_Nuclear_Libro.tex`, `Fisica2Bach_UD8_Nuclear_Ejercici
 | **1.2** Resolver problemas | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | **2.1** Analizar la evolución de los sistemas naturales | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | **2.2** Inferir soluciones generales | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| **2.3** Conocer aplicaciones prácticas | ✓ | ✓ | ✓ |  |  | ✓ | ✓ | ✓ |
+| **2.3** Conocer aplicaciones prácticas | ✓ | ✓ | ✓ | ✓ |  | ✓ | ✓ | ✓ |
 | **3.1** Analizar críticamente procesos del entorno y de los medios |  |  |  |  |  |  |  |  |
 | **3.2** Usar unidades y gráficas con rigor | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | **3.3** Expresar y argumentar los resultados | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -608,7 +612,7 @@ Archivos: `Fisica2Bach_UD8_Nuclear_Libro.tex`, `Fisica2Bach_UD8_Nuclear_Ejercici
 | **A.2** Momento angular y fuerzas centrales |  |  |  | ✓ |  |  |  |  |
 | **A.3** Energía en el campo gravitatorio |  |  |  | ✓ |  |  |  |  |
 | **A.4** Leyes del movimiento de planetas y satélites |  |  |  | ✓ |  |  |  |  |
-| **A.5** Cosmología y astrofísica |  |  |  |  |  |  |  |  |
+| **A.5** Cosmología y astrofísica |  |  |  | ✓ |  |  |  |  |
 | **B.1** Campos eléctrico y magnético y movimiento de cargas |  |  |  |  | ✓ | ✓ |  |  |
 | **B.2** Intensidad del campo eléctrico y flujo |  |  |  |  | ✓ |  |  |  |
 | **B.3** Energía y potencial eléctrico |  |  |  |  | ✓ |  |  |  |
@@ -627,7 +631,6 @@ Archivos: `Fisica2Bach_UD8_Nuclear_Libro.tex`, `Fisica2Bach_UD8_Nuclear_Ejercici
 
 ## 8. Saberes que el libro no trabaja o trabaja solo en parte
 
-- **A.5**: No hay ningún apartado de cosmología ni de astrofísica: evolución de las estrellas, expansión del universo, agujeros negros…
 - **B.4 (en parte)**: Se ven el hilo, la espira y el solenoide. Falta el toro.
 - **D.1 (en parte)**: Se enuncian los postulados y las consecuencias de la relatividad, y se usa la equivalencia entre masa y energía. Faltan los cálculos de dilatación del tiempo y contracción de la longitud.
 - **D.3**: No hay ningún apartado sobre el modelo estándar, las partículas fundamentales, los bosones ni los aceleradores.
