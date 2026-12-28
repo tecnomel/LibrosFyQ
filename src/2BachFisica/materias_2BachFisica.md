@@ -16,7 +16,7 @@ Currículo de Castilla-La Mancha (DOCM n.º 134, 14 de julio de 2022).
 | | En el libro | Solo en parte | No aparecen |
 |---|---|---|---|
 | **Criterios** (15) | 11: 1.1, 1.2, 2.1, 2.2, 2.3, 3.2, 3.3, 5.1, 5.2, 6.1, 6.2 | — | 4: 3.1, 4.1, 4.2, 5.3 |
-| **Saberes** (20) | 19: A.1, A.2, A.3, A.4, A.5, B.1, B.2, B.3, B.4, B.5, B.6, C.1, C.2, C.3, C.4, C.5, D.1, D.2, D.4 | 0 | 1: D.3 |
+| **Saberes** (20) | 20: todos | 0 | 0 |
 
 ## 2. Saberes básicos de 2.º de Bachillerato
 
@@ -51,7 +51,7 @@ Entre paréntesis, los temas del libro en los que aparece cada uno.
 
 - **D.1** Principios fundamentales de la Relatividad especial y sus consecuencias: contracción de la longitud, dilatación del tiempo, energía y masa relativistas. *(temas: 7, 8)*
 - **D.2** Dualidad onda-corpúsculo y cuantización: hipótesis de De Broglie y efecto fotoeléctrico. Principio de incertidumbre formulado en base al tiempo y la energía. *(temas: 7)*
-- **D.3** Modelo estándar en la física de partículas. Clasificaciones de las partículas fundamentales. Las interacciones fundamentales como procesos de intercambio de partículas (bosones). Aceleradores de partículas. *(ningún tema)*
+- **D.3** Modelo estándar en la física de partículas. Clasificaciones de las partículas fundamentales. Las interacciones fundamentales como procesos de intercambio de partículas (bosones). Aceleradores de partículas. *(temas: 8)*
 - **D.4** Núcleos atómicos y estabilidad de isótopos. Radiactividad natural y otros procesos nucleares. Aplicaciones en los campos de la ingeniería, la tecnología y la salud. *(temas: 8)*
 
 ## 3. Competencias específicas y criterios de evaluación de 2.º de Bachillerato
@@ -559,8 +559,10 @@ Archivos: `Fisica2Bach_UD8_Nuclear_Libro.tex`, `Fisica2Bach_UD8_Nuclear_Ejercici
 | **5. Reacciones nucleares. Fisión y fusión** | D.4 | 2.1 |
 | &emsp;5.1. Fisión nuclear | D.4 | 1.2, 2.1, 6.1 |
 | &emsp;5.2. Fusión nuclear | D.4 | 2.1 |
-| **6. Radiactividad artificial y aplicaciones** | D.4 | 1.1, 2.3 |
-| **7. Resumen de fórmulas** | D.4 | 3.2 |
+| **6. Radiactividad artificial, aplicaciones y partículas** | D.4 | 1.1, 2.3 |
+| &emsp;6.1. El modelo estándar | D.3 | 1.2, 2.1, 6.1 |
+| &emsp;6.2. Aceleradores de partículas | D.3 | 1.1, 1.2, 2.3 |
+| **7. Resumen de fórmulas** | D.3, D.4 | 3.2 |
 | **8. Prácticas** | D.4 | 5.1, 5.2 |
 | &emsp;8.1. Práctica 1: simulación de la desintegración con dados | D.4 | 5.1, 5.2 |
 | &emsp;8.2. Práctica 2: radiactividad ambiental | D.4 | 5.1, 5.2 |
@@ -569,11 +571,13 @@ Archivos: `Fisica2Bach_UD8_Nuclear_Libro.tex`, `Fisica2Bach_UD8_Nuclear_Ejercici
 | &emsp;9.2. Radiactividad y reacciones nucleares | D.4 | 1.2, 3.3 |
 | &emsp;9.3. Ley de la desintegración | D.4 | 1.2, 3.3 |
 | &emsp;9.4. Fisión y fusión | D.4 | 1.2, 3.3 |
+| &emsp;9.5. Partículas y aceleradores | D.3 | 1.2, 3.3 |
 | **10. Ejercicios PAU CLM** | D.4 | 1.2, 2.2, 3.3 |
 
 **Saberes básicos**
 
 - **D.1**: Principios fundamentales de la Relatividad especial y sus consecuencias: contracción de la longitud, dilatación del tiempo, energía y masa relativistas.
+- **D.3**: Modelo estándar en la física de partículas. Clasificaciones de las partículas fundamentales. Las interacciones fundamentales como procesos de intercambio de partículas (bosones). Aceleradores de partículas.
 - **D.4**: Núcleos atómicos y estabilidad de isótopos. Radiactividad natural y otros procesos nucleares. Aplicaciones en los campos de la ingeniería, la tecnología y la salud.
 
 **Criterios de evaluación**
@@ -633,12 +637,12 @@ Archivos: `Fisica2Bach_UD8_Nuclear_Libro.tex`, `Fisica2Bach_UD8_Nuclear_Ejercici
 | **C.5** Formación de imágenes y sistemas ópticos |  |  | ✓ |  |  |  |  |  |
 | **D.1** Relatividad especial |  |  |  |  |  |  | ✓ | ✓ |
 | **D.2** Física cuántica |  |  |  |  |  |  | ✓ |  |
-| **D.3** Modelo estándar y aceleradores |  |  |  |  |  |  |  |  |
+| **D.3** Modelo estándar y aceleradores |  |  |  |  |  |  |  | ✓ |
 | **D.4** Núcleo, radiactividad y aplicaciones |  |  |  |  |  |  |  | ✓ |
 
 ## 8. Saberes que el libro no trabaja o trabaja solo en parte
 
-- **D.3**: No hay ningún apartado sobre el modelo estándar, las partículas fundamentales, los bosones ni los aceleradores.
+Ninguno: los 20 saberes del currículo se trabajan en algún tema.
 
 ## 9. Contenidos del libro que no están en el currículo del curso
 

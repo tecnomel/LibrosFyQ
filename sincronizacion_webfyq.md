@@ -29,7 +29,7 @@ Estados: `pendiente` · `en curso` · `hecho` · `no procede` (con el motivo).
 | 4.º ESO | UD 1-13 | UD 1-13 y Anexos I y III (26/12/2026) | Nada |
 | 1.º Bach FyQ | UD 1-13 | UD 1-4 y Anexos I y III (26/12/2026) | Crear las UD 5-13 |
 | 2.º Bach Química | UD 0-10 | ud0-ud10 | «Recuerda de 1.º Bachillerato» y repasar mapas |
-| 2.º Bach Física | UD 1-8 (ampliándose desde el 28/12/2026) | ud1-ud8 | Ampliación de las UD 1-7 (2F-03 a 2F-09) y repasar mapas |
+| 2.º Bach Física | UD 1-8 (ampliadas el 28/12/2026) | ud1-ud8 | Ampliación de las UD 1-8 (2F-03 a 2F-10) y repasar mapas |
 | Formulación | Apuntes | Inorgánica y orgánica | Nada de contenido nuevo |
 
 La comparación se ha hecho por apartados e historial de los dos proyectos, no ejercicio a ejercicio. Antes de cambiar una unidad hay que comparar su `.tex` con la carpeta de la web.
@@ -216,6 +216,7 @@ Cambios del libro ya incluidos en los `.tex`: mapas conceptuales (19/12/2026; la
 | 2F-07 | UD 5 | Ampliación con las fuentes nuevas (28/12/2026). Teoría: permitividad relativa, el electronvoltio y «Potencial de una esfera cargada» (final de «Aplicaciones» de Gauss, con dos gráficas pgfplots de E y V para esfera maciza y conductora); 1 actividad resuelta (generador de Van de Graaff) y 1 fila en el resumen. 8 ejercicios nuevos: `ej:UD5-27` a `ej:UD5-34` (27-32 al final de «Fuerza y campo»; 33 y 34 al final de «Potencial y energía»). Figuras nuevas en `images/UD5/`: `hexagono`, `esferas_tubo` y `campo_nulo` (enunciados del 29, 31 y 32) | pendiente |
 | 2F-08 | UD 6 | Ampliación con las fuentes nuevas (28/12/2026). Teoría: cálculo del producto vectorial y el gauss (en «Ley de Lorentz»); apartado nuevo «Ciclotrón, espectrómetro de masas y selector de velocidades» (3.1); toroide y permeabilidad relativa (en «Ley de Ampère», 5.4; completa el saber B.4); apartado nuevo «Autoinducción» (6.4, con gráfica pgfplots); 5 actividades resueltas y 4 filas en el resumen. 12 ejercicios nuevos: `ej:UD6-35` a `ej:UD6-46` (35-39 fuerzas y movimiento; 40-43 campos creados por corrientes; 44-46 flujo e inducción). Figuras nuevas en `images/UD6/`: `producto_vectorial`, `ciclotron`, `espectrometro`, `selector`, `toroide` e `hilos_cuadrado` (enunciado del 40) | pendiente |
 | 2F-09 | UD 7 | Ampliación con las fuentes nuevas (28/12/2026). Teoría: apartado nuevo «El átomo de Bohr y los espectros» (6.2; sustituye al párrafo «Espectros atómicos», que estaba al final del apartado 8); el apartado 8 pasa a llamarse «La relatividad especial», con el factor de Lorentz (gráfica pgfplots) y los subapartados «Dilatación del tiempo» (8.1), «Contracción de la longitud» (8.2) y «Masa y energía relativistas» (8.3) (completa el saber D.1); fórmula de Planck y nota sobre h/4π en Heisenberg; 5 actividades resueltas y 4 filas en el resumen. 8 ejercicios nuevos: `ej:UD7-22` (al final de «Cuerpo negro y fotones») y `ej:UD7-23` a `ej:UD7-29` (subapartado nuevo «Átomo de Bohr y relatividad»). Figuras nuevas en `images/UD7/`: `onda_orbita`, `niveles_h`, `reloj_luz` y `contraccion` | pendiente |
+| 2F-10 | UD 8 | Ampliación (28/12/2026). Teoría: el apartado 6 pasa a llamarse «Radiactividad artificial, aplicaciones y partículas» y tiene dos subapartados nuevos, «El modelo estándar» (6.1, con tabla de interacciones) y «Aceleradores de partículas» (6.2) (saber D.3 del currículo); 2 actividades resueltas y 1 fila en el resumen. 5 ejercicios nuevos: `ej:UD8-23` (al final de «Fisión y fusión») y `ej:UD8-24` a `ej:UD8-27` (subapartado nuevo «Partículas y aceleradores»). Figuras nuevas en `images/UD8/`: `modelo_estandar`, `quarks` y `colisionador` | pendiente |
 
 ## Formulación (`src/Formulacion/`)
 
@@ -238,7 +239,8 @@ Lo más reciente, arriba. Una línea por unidad o cambio: fecha, proyecto, códi
 
 | Fecha | Proyecto | Código | Qué se hizo | Commit |
 |---|---|---|---|---|
-| 28/12/2026 | LibrosFyQ | 2F-09 | 2.º Bach Física, UD 7: ampliación (relatividad especial, átomo de Bohr, 5 actividades resueltas, 8 ejercicios y 4 figuras) | commit «2.º Bach Física, UD 7» |
+| 28/12/2026 | LibrosFyQ | 2F-10 | 2.º Bach Física, UD 8: ampliación (modelo estándar y aceleradores, 2 actividades resueltas, 5 ejercicios y 3 figuras) | commit «2.º Bach Física, UD 8» |
+| 28/12/2026 | LibrosFyQ | 2F-09 | 2.º Bach Física, UD 7: ampliación (relatividad especial, átomo de Bohr, 5 actividades resueltas, 8 ejercicios y 4 figuras) | `262fc7e` |
 | 28/12/2026 | LibrosFyQ | 2F-08 | 2.º Bach Física, UD 6: ampliación (ciclotrón, espectrómetro de masas, selector de velocidades, toroide, autoinducción, 5 actividades resueltas, 12 ejercicios y 6 figuras) | `00e75a8` |
 | 28/12/2026 | LibrosFyQ | 2F-07 | 2.º Bach Física, UD 5: ampliación (campo eléctrico: potencial de una esfera, electronvoltio, 1 actividad resuelta, 8 ejercicios y 3 figuras) | `f833c68` |
 | 28/12/2026 | LibrosFyQ | 2F-06 | 2.º Bach Física, UD 4: ampliación (teorema de Gauss, astrofísica y cosmología, 2 actividades resueltas, 7 ejercicios y 3 figuras) | `5e5be7f` |

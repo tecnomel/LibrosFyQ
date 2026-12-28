@@ -14,7 +14,7 @@ un PDF de relatividad y capturas en `images/`). Se va **tema por tema, pidiendo 
 | 5 | Campo eléctrico | `UD2_Campo_electrico.tex` | **Hecha** (28/12/2026) |
 | 6 | Campo magnético e inducción | `UD3_Campo_Magnetico*.tex`, `UD4_Induccion_magnetica.tex` | **Hecha** (28/12/2026) |
 | 7 | Física cuántica (y relatividad) | `UD7_Fisica_Cuantica*.tex`, `UD9_Fisica_Relativista.pdf` | **Hecha** (28/12/2026) |
-| 8 | Física nuclear | `UD8_Fisica_nuclear*.tex` | Pendiente |
+| 8 | Física nuclear | `UD8_Fisica_nuclear*.tex` | **Hecha** (28/12/2026) |
 
 Vacíos (0 bytes): `UD10_Fisica_cuantica.tex`, `UD10_Fisica_cuantica_EvAU.tex` y `UD9_Fisica_Relativista_EvAU.tex`. Las secciones de
 Andalucía, Asturias y Canarias de `UD3_Campo_Magnetico_EvAU.tex` solo tienen huecos numerados, sin enunciados.
@@ -86,10 +86,14 @@ Castilla-La Mancha de las fuentes no se añaden: el libro ya tiene los de 2010-2
   del enunciado no es el del cálculo) y la fórmula de Planck, que lleva σ donde va la constante de Boltzmann.
 - El mapa conceptual no recoge los apartados nuevos.
 
-### UD 8. Física nuclear
-- La teoría de la fuente ya está en el libro. Ejercicio nuevo posible: litio-7 + hidrógeno, con la energía por mol y la masa de carbón equivalente.
-- Currículo D.3, modelo estándar y aceleradores: no está en el libro **ni en las fuentes**; habría que redactarlo.
+### UD 8. Física nuclear — hecha
+- Teoría: dos subapartados nuevos en el 6, «El modelo estándar» y «Aceleradores de partículas», para el saber D.3 del currículo, que no se trabajaba.
+  **No está en las fuentes: es de redacción propia** y conviene que Cristóbal lo revise. Con él, los 20 saberes del currículo están en el libro.
+- 2 actividades resueltas nuevas (10 en total) y 5 ejercicios nuevos (`ej:UD8-23` a `ej:UD8-27`; 27 en total). El 23 (boro-11 e hidrógeno) sale de la fuente, con otro
+  núcleo; los demás son propios.
+- 3 figuras nuevas: `modelo_estandar`, `quarks` y `colisionador`.
 - Ojo: la fuente da mal las masas del protón y del neutrón (2,01456 u y 2,01734 u, que son las de dos de cada uno).
+- El mapa conceptual no recoge los apartados nuevos.
 
 ## Cambios en las herramientas
 
