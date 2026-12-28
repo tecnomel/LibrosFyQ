@@ -1,0 +1,7 @@
+- En la dirección C:\Users\Usuario\OneDrive - Consejería de Educación, Cultura y Deportes Castilla La-Mancha\PyCharm\Latex\LibrosFyQ\Fuentes Fisica 2Bach tienes más fuentes sobre apuntesd e Física de 2º bach.
+- Quiero que:
+    - Con esas fuentes dadas completes el libro de C:\Users\Usuario\OneDrive - Consejería de Educación, Cultura y Deportes Castilla La-Mancha\PyCharm\Latex\LibrosFyQ\src\2BachFisica 
+    - analice lo que falta en cada unidad para completarlo.
+    - lleva un registro de los temas realizados y completados en formado .md
+    - actualiza C:\Users\Usuario\OneDrive - Consejería de Educación, Cultura y Deportes Castilla La-Mancha\PyCharm\Latex\LibrosFyQ\sincronizacion_webfyq.md para que los cambios queden registrados.
+- Ve tema por tema y pidiendo continuar para hacerlo en varias sesiones
