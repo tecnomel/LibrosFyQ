@@ -9,7 +9,7 @@ un PDF de relatividad y capturas en `images/`). Se va **tema por tema, pidiendo 
 |---|---|---|---|
 | 1 | Movimiento armónico simple | `UD5_Movimiento_ondulatorio_…tex`, apartado 1 | **Hecha** (28/12/2026) |
 | 2 | Movimiento ondulatorio | `UD5_Movimiento_ondulatorio_…tex` y `…_EvAU.tex` | **Hecha** (28/12/2026) |
-| 3 | Óptica geométrica | `UD6_Optica_Geometrica.tex` y `…_EvAU.tex` | Pendiente |
+| 3 | Óptica geométrica | `UD6_Optica_Geometrica.tex` y `…_EvAU.tex` | **Hecha** (28/12/2026) |
 | 4 | Interacción gravitatoria | `UD1_Interaccion_gravitatoria.tex` | Pendiente |
 | 5 | Campo eléctrico | `UD2_Campo_electrico.tex` | Pendiente |
 | 6 | Campo magnético e inducción | `UD3_Campo_Magnetico*.tex`, `UD4_Induccion_magnetica.tex` | Pendiente |
@@ -18,6 +18,9 @@ un PDF de relatividad y capturas en `images/`). Se va **tema por tema, pidiendo 
 
 Vacíos (0 bytes): `UD10_Fisica_cuantica.tex`, `UD10_Fisica_cuantica_EvAU.tex` y `UD9_Fisica_Relativista_EvAU.tex`. Las secciones de
 Andalucía, Asturias y Canarias de `UD3_Campo_Magnetico_EvAU.tex` solo tienen huecos numerados, sin enunciados.
+
+**Figuras:** todas las de lo que se añade van dentro del libro, en `images/UDn/` (HTML en `html/`, PDF vectorial y `svg/`). No se enlaza ni se
+copia ninguna captura de `Fuentes Fisica 2Bach/images/`: se redibujan.
 
 ## Qué falta en cada unidad
 
@@ -41,9 +44,13 @@ Castilla-La Mancha de las fuentes no se añaden: el libro ya tiene los de 2010-2
 - La fuente da la intensidad como I = cεE²; con E₀ (la amplitud) el valor medio lleva un factor 1/2, y así está en el libro.
 - La reflexión y la refracción de la luz de esta fuente se dejan para la UD 3.
 
-### UD 3. Óptica geométrica
-- Telescopio reflector, anteojo de Kepler y anteojo de Galileo (faltan del todo) y la analogía del ojo con la cámara fotográfica.
-- Ejercicios: sistemas de dos lentes (la fuente trae varios de Madrid) y dos posiciones del objeto con la misma ampliación.
+### UD 3. Óptica geométrica — hecha
+- Teoría: sistemas de dos lentes, comparación del ojo con la cámara fotográfica, zona de visión nítida y amplitud de acomodación, aumento
+  angular de la lupa, y apartado nuevo 9.3 «Anteojos y telescopios» (Kepler, Galileo y reflector de Newton). Tres filas más en el resumen.
+- 2 actividades resueltas nuevas en la teoría (27 en total) y 11 ejercicios nuevos (`ej:UD3-29` a `ej:UD3-39`; 39 en total). Los 29-35 salen de
+  los de la fuente (espejos planos y Comunidad de Madrid), con los datos cambiados y recalculados; los 36-39 son propios.
+- 8 figuras nuevas, redibujadas con el sistema del libro (HTML → PDF vectorial y SVG) a partir de las capturas de la fuente.
+- No se añaden los problemas de la fuente que ya tenían equivalente (una sola lente, imagen igual que el objeto, lente para un ojo miope).
 
 ### UD 4. Interacción gravitatoria
 - La teoría de la fuente ya está en el libro. Solo falta el teorema de Gauss para el campo gravitatorio, que justifica la variación de g

@@ -280,6 +280,7 @@ Archivos: `Fisica2Bach_UD3_Optica_Libro.tex`, `Fisica2Bach_UD3_Optica_Ejercicios
 | **9. Instrumentos ópticos** | C.5 | 1.2, 2.3 |
 | &emsp;9.1. La lupa | C.5 | 1.2, 2.3 |
 | &emsp;9.2. El microscopio | C.5 | 1.2, 2.3 |
+| &emsp;9.3. Anteojos y telescopios | C.5 | 1.2, 2.3, 6.1 |
 | **10. Resumen de fórmulas** | C.4, C.5 | 3.2 |
 | **11. Prácticas de laboratorio** | C.5 | 1.2, 5.1, 5.2 |
 | &emsp;11.1. Práctica 1: ley de Snell y ángulo límite | C.5 | 1.2, 5.1, 5.2 |
@@ -288,7 +289,7 @@ Archivos: `Fisica2Bach_UD3_Optica_Libro.tex`, `Fisica2Bach_UD3_Optica_Ejercicios
 | &emsp;12.1. Naturaleza de la luz, reflexión y refracción | C.4, C.5 | 1.2, 3.3 |
 | &emsp;12.2. Lámina y prisma | C.5 | 1.2, 3.3 |
 | &emsp;12.3. Dioptrios y espejos | C.5 | 1.2, 3.3 |
-| &emsp;12.4. Lentes | C.5 | 1.2, 3.3 |
+| &emsp;12.4. Lentes, ojo e instrumentos ópticos | C.5 | 1.2, 3.3 |
 | **13. Ejercicios PAU CLM** | C.4, C.5 | 1.2, 2.2, 3.2, 3.3, 5.1 |
 
 **Saberes básicos**
