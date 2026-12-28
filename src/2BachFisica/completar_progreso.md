@@ -61,7 +61,7 @@ Castilla-La Mancha de las fuentes no se añaden: el libro ya tiene los de 2010-2
   atraviesa la Tierra, agujero negro del centro de la galaxia, masa de la galaxia y ley de Hubble-Lemaître).
 - La relación entre la g de Marte y la de la Tierra no se añade: ya hay uno igual con la Luna (`ej:UD4-12`).
 - 3 figuras nuevas: `gauss`, `estrellas` y `dos_masas`.
-- El mapa conceptual de la unidad no se ha tocado: no recoge los dos apartados nuevos.
+- El mapa conceptual recoge los dos apartados nuevos.
 
 ### UD 5. Campo eléctrico — hecha
 - Teoría: permitividad relativa, el electronvoltio y el potencial dentro y fuera de una esfera (maciza y conductora), con sus gráficas.
@@ -84,7 +84,7 @@ Castilla-La Mancha de las fuentes no se añaden: el libro ya tiene los de 2010-2
 - 4 figuras nuevas: `onda_orbita`, `niveles_h`, `reloj_luz` y `contraccion`.
 - Errores de las fuentes que no se han copiado: el ejemplo de los muones (con v = 0,99997c, γ ≈ 129 y t ≈ 260 μs, no 76 μs), el 7.5 del PDF de relatividad (el momento
   del enunciado no es el del cálculo) y la fórmula de Planck, que lleva σ donde va la constante de Boltzmann.
-- El mapa conceptual no recoge los apartados nuevos.
+- El mapa conceptual recoge los apartados nuevos.
 
 ### UD 8. Física nuclear — hecha
 - Teoría: dos subapartados nuevos en el 6, «El modelo estándar» y «Aceleradores de partículas», para el saber D.3 del currículo, que no se trabajaba.
@@ -93,7 +93,11 @@ Castilla-La Mancha de las fuentes no se añaden: el libro ya tiene los de 2010-2
   núcleo; los demás son propios.
 - 3 figuras nuevas: `modelo_estandar`, `quarks` y `colisionador`.
 - Ojo: la fuente da mal las masas del protón y del neutrón (2,01456 u y 2,01734 u, que son las de dos de cada uno).
-- El mapa conceptual no recoge los apartados nuevos.
+- El mapa conceptual recoge los apartados nuevos.
+
+## Mapas conceptuales
+
+- Actualizados el 28/12/2026 los de las UD 2 a 8 con los apartados nuevos. El de la UD 1 no cambia: lo añadido son párrafos de apartados que ya estaban.
 
 ## Cambios en las herramientas
 

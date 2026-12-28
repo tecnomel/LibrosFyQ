@@ -26,11 +26,11 @@ TEMAS.UD2 = {
         { enlace: 'propaga energía sin materia', t: 'Ondas', sub: 'se clasifican en',
           hijos: ['Mecánicas y electromagnéticas', 'Longitudinales y transversales', 'Velocidad de propagación'] },
         { enlace: 'se describen con la', t: 'Onda armónica', sub: 'con',
-          hijos: ['λ, <i>T</i>, <i>f</i>, <i>k</i> y ω', F('<i>y</i> = <i>A</i> sen(ω<i>t</i> − <i>kx</i>)'), 'Doble periodicidad'] },
+          hijos: ['λ, <i>T</i>, <i>f</i>, <i>k</i> y ω', F('<i>y</i> = <i>A</i> sen(ω<i>t</i> − <i>kx</i>)'), 'Doble periodicidad', 'Onda electro&shy;magnética'] },
         { enlace: 'transporta', t: 'Energía e intensidad', sub: 'con',
           hijos: ['Amortiguación', 'El sonido y sus cualidades', 'Nivel de intensidad (dB)'] },
         { enlace: 'se superponen en', t: 'Interferencias', sub: 'dan lugar a',
-          hijos: ['Ondas estacionarias', 'Armónicos'] },
+          hijos: ['Ondas estacionarias', 'Armónicos', 'Tubos sonoros'] },
         { enlace: 'presentan', t: 'Fenómenos ondulatorios', sub: 'son',
           hijos: ['Principio de Huygens', 'Difracción', 'Reflexión y refracción', 'Polarización'] },
         { enlace: 'si la fuente se mueve', t: 'Efecto Doppler', sub: 'cambia la',
@@ -50,9 +50,9 @@ TEMAS.UD3 = {
         { enlace: 'también con', t: 'Espejos', sub: 'pueden ser',
           hijos: ['Planos', 'Cóncavos y convexos'] },
         { enlace: 'y con', t: 'Lentes delgadas', sub: 'con',
-          hijos: ['Convergentes y divergentes', 'Potencia (dioptrías)', 'Trazado de rayos'] },
+          hijos: ['Convergentes y divergentes', 'Potencia (dioptrías)', 'Trazado de rayos', 'Sistemas de lentes'] },
         { enlace: 'se aplica en', t: 'El ojo e instrumentos', sub: 'como',
-          hijos: ['Defectos de la visión', 'La lupa', 'El microscopio'] },
+          hijos: ['Defectos de la visión', 'La lupa y el microscopio', 'Anteojos y telescopios'] },
     ]
 };
 
@@ -64,11 +64,13 @@ TEMAS.UD4 = {
         { enlace: 'se resume en la', t: 'Gravitación universal', sub: 'es',
           hijos: [F('<i>F</i> = <i>G</i>·<i>M</i>·<i>m</i>/<i>r</i><sup>2</sup>'), '3.ª ley de Kepler deducida'] },
         { enlace: 'se describe con el', t: 'Campo gravitatorio', sub: 'con',
-          hijos: [F('<i>g</i> = <i>G</i>·<i>M</i>/<i>r</i><sup>2</sup>'), 'Líneas de campo', 'Campo terrestre'] },
+          hijos: [F('<i>g</i> = <i>G</i>·<i>M</i>/<i>r</i><sup>2</sup>'), 'Líneas de campo', 'Campo terrestre', 'Teorema de Gauss'] },
         { enlace: 'es conservativa: tiene', t: 'Energía potencial y potencial', sub: 'son',
           hijos: [F('<i>E</i><sub>p</sub> = −<i>G</i>·<i>M</i>·<i>m</i>/<i>r</i>'), F('<i>V</i> = −<i>G</i>·<i>M</i>/<i>r</i>')] },
         { enlace: 'explica el', t: 'Movimiento de satélites', sub: 'con',
           hijos: ['Velocidad orbital y período', 'Energía en órbita', 'Velocidad de escape'] },
+        { enlace: 'gobierna el cosmos:', t: 'Astrofísica y cosmología', sub: 'estudia',
+          hijos: ['Vida de las estrellas', 'Agujeros negros y materia oscura', 'Expansión del universo'] },
     ]
 };
 
@@ -84,7 +86,7 @@ TEMAS.UD5 = {
         { enlace: 'es conservativo: tiene', t: 'Energía potencial y potencial', sub: 'con',
           hijos: [F('<i>V</i> = <i>K</i>·<i>q</i>/<i>r</i>'), 'Relación campo-potencial', 'Placas paralelas'] },
         { enlace: 'se calcula con el', t: 'Teorema de Gauss', sub: 'usa el',
-          hijos: ['Flujo eléctrico', 'Esferas, hilos y planos', 'Esferas conductoras unidas'] },
+          hijos: ['Flujo eléctrico', 'Esferas, hilos y planos', 'Potencial de una esfera', 'Esferas conductoras unidas'] },
     ]
 };
 
@@ -94,13 +96,13 @@ TEMAS.UD6 = {
         { enlace: 'lo crean', t: 'Imanes y corrientes', sub: 'se describe con',
           hijos: ['Líneas de campo', 'Experiencia de Oersted'] },
         { enlace: 'sobre cargas actúa la', t: 'Fuerza de Lorentz', sub: 'produce',
-          hijos: [F('<i>F</i> = <i>q</i> <b>v</b> × <b>B</b>'), 'Movimiento circular de cargas'] },
+          hijos: [F('<i>F</i> = <i>q</i> <b>v</b> × <b>B</b>'), 'Movimiento circular de cargas', 'Ciclotrón y espectrómetro de masas', 'Selector de velocidades'] },
         { enlace: 'sobre corrientes actúa la', t: 'Ley de Laplace', sub: 'explica',
           hijos: [F('<i>F</i> = <i>I</i> <b>L</b> × <b>B</b>'), 'El motor eléctrico', 'Fuerzas entre corrientes'] },
         { enlace: 'se calcula con', t: 'Campos de corrientes', sub: 'con',
-          hijos: ['Ley de Biot y Savart', 'Corriente rectilínea y espira', 'Ley de Ampère'] },
+          hijos: ['Ley de Biot y Savart', 'Corriente rectilínea y espira', 'Ley de Ampère: solenoide y toroide'] },
         { enlace: 'si cambia el flujo hay', t: 'Inducción', sub: 'se estudia',
-          hijos: ['Flujo magnético', 'Faraday y Henry', 'Ley de Faraday-Lenz'] },
+          hijos: ['Flujo magnético', 'Faraday y Henry', 'Ley de Faraday-Lenz', 'Autoinducción'] },
         { enlace: 'se aplica en', t: 'Generadores', sub: 'como',
           hijos: ['El alternador', 'El transformador'] },
     ]
@@ -116,11 +118,11 @@ TEMAS.UD7 = {
         { enlace: 'la luz son fotones en el', t: 'Efecto fotoeléctrico', sub: 'y en el',
           hijos: [F('<i>h f</i> = <i>W</i><sub>0</sub> + <i>E</i><sub>c</sub>'), 'Efecto Compton'] },
         { enlace: 'la materia es onda según', t: 'De Broglie', sub: 'con',
-          hijos: [F('λ = <i>h</i>/<i>p</i>'), 'La doble rendija'] },
+          hijos: [F('λ = <i>h</i>/<i>p</i>'), 'La doble rendija', 'Átomo de Bohr y espectros'] },
         { enlace: 'limita la medida el', t: 'Principio de incertidumbre', sub: 'de',
           hijos: ['Heisenberg'] },
         { enlace: 'cambia el espacio-tiempo la', t: 'Relatividad especial', sub: 'con',
-          hijos: ['Postulados de Einstein'] },
+          hijos: ['Postulados de Einstein', 'Dilatación del tiempo', 'Contracción de la longitud', F('<i>E</i> = γ·<i>m</i><sub>0</sub>·<i>c</i><sup>2</sup>')] },
     ]
 };
 
@@ -137,5 +139,7 @@ TEMAS.UD8 = {
           hijos: ['Fisión', 'Fusión'] },
         { enlace: 'tiene', t: 'Aplicaciones', sub: 'como',
           hijos: ['Radiactividad artificial', 'Medicina y datación', 'Energía nuclear'] },
+        { enlace: 'más allá del núcleo está el', t: 'Modelo estándar', sub: 'con',
+          hijos: ['Quarks y leptones', 'Bosones e interacciones', 'Aceleradores de partículas'] },
     ]
 };
