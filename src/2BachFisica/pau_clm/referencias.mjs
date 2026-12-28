@@ -134,7 +134,8 @@ const INI = '% >>> ejercicios (pau_clm/referencias.mjs) >>>', FIN = '% <<< ejerc
 const ordenPAU = (a, b) => b.localeCompare(a, 'es', { numeric: true }); // más recientes primero, como en la sección PAU
 for (const [ud, base] of Object.entries(FICH)) {
   const f = path.join(LIBRO, base + '_Libro.tex');
-  let t = fs.readFileSync(f, 'utf8');
+  const original = fs.readFileSync(f, 'utf8'), crlf = original.includes('\r\n');
+  let t = original.replace(/\r\n/g, '\n');
   // quita los cuadros anteriores
   t = t.replace(new RegExp(`\\n?${INI.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&')}[\\s\\S]*?${FIN}\\n`, 'g'), '');
   const ls = t.split('\n');
@@ -150,13 +151,14 @@ for (const [ud, base] of Object.entries(FICH)) {
     const k = cortes.findIndex(([s]) => s === sec);
     if (k < 0) throw new Error(`No encuentro ${sec} en ${base}_Libro.tex`);
     let fin = k + 1 < cortes.length ? cortes[k + 1][1] : ls.length;
-    while (fin > 0 && ls[fin - 1].trim() === '') fin--;
+    // el cuadro va antes de los comentarios «% [CURRÍCULO …]» del apartado siguiente
+    while (fin > 0 && /^\s*(%.*)?$/.test(ls[fin - 1])) fin--;
     const cuerpo = [];
     if (a.ej.length) cuerpo.push('    \\ejgrupo{Ejercicios} ' + a.ej.map(c => `\\ejref{${c}}`).join(' '));
     if (a.pau.length) cuerpo.push('    \\ejgrupo{PAU} ' + a.pau.sort(ordenPAU).map(c => `\\ejref{${c}}`).join(' '));
     inserciones.push([fin, ['', INI, '\\begin{ejerciciosHasta}', ...cuerpo, '\\end{ejerciciosHasta}', FIN]]);
   }
   for (const [pos, bloque] of inserciones.sort((a, b) => b[0] - a[0])) ls.splice(pos, 0, ...bloque);
-  fs.writeFileSync(f, ls.join('\n'));
+  fs.writeFileSync(f, ls.join(crlf ? '\r\n' : '\n'));
   console.log(`UD${ud}: ${inserciones.length} cuadros`);
 }

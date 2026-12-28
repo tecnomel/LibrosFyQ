@@ -1,5 +1,6 @@
 %! Unidad 1 — Movimiento armónico simple (teoría, actividades resueltas y prácticas)
 %! Fuente: Fuentes/Tema1_Movimiento_Armonico_Simple.pdf (reescrito; datos de las actividades cambiados y recalculados)
+%! Ampliada (28/12/2026) con «Fuentes Fisica 2Bach/UD5_Movimiento_ondulatorio_…tex», apartado 1 (ver completar_progreso.md)
 % ========================================================================================
 % CURRÍCULO DE 2.º DE BACHILLERATO · FÍSICA (LOMLOE, Castilla-La Mancha) · UD 1. Movimiento armónico simple
 % Los códigos están definidos en el materias_2BachFisica.md de esta carpeta. Los \subsubsection comparten los de su apartado.
@@ -188,6 +189,38 @@ cambia el valor de \(\varphi_0\), porque \(\cos\alpha = \sen(\alpha + \pi/2)\));
     En las ecuaciones del m.a.s. los ángulos están en radianes: \textbf{hay que poner la calculadora en modo RAD}.
 \end{remark}
 
+\paragraph{Cómo hallar la fase inicial.} Al poner \(t = 0\) en la ecuación~\eqref{eq:mas-posicion} queda
+\(\sen\varphi_0 = y_0/A\). Casi siempre hay \textbf{dos ángulos} con ese seno, \(\varphi_0\) y \(\pi - \varphi_0\): el móvil pasa por
+cada punto dos veces en cada oscilación, una de ida y otra de vuelta. Para elegir hay que saber hacia dónde se mueve
+(tabla~\ref{tab:mas-fase-inicial}).
+
+\begin{table}[H]
+    \centering
+    \caption{Fase inicial según la posición y el sentido del movimiento en \(t = 0\)}
+    \vspace{-5pt}
+    \begin{tabular}{@{}lcc@{}}
+        \toprule
+        \textbf{Posición inicial} & \textbf{Sentido positivo} & \textbf{Sentido negativo} \\
+        \midrule
+        En el centro, \(y_0 = 0\) & \(0\) & \(\pi\) \\[3pt]
+        A media amplitud, \(y_0 = A/2\) & \(\pi/6\) & \(5\pi/6\) \\[3pt]
+        A media amplitud, \(y_0 = -A/2\) & \(-\pi/6\) & \(7\pi/6\) \\[3pt]
+        En el extremo positivo, \(y_0 = A\) & \multicolumn{2}{c}{\(\pi/2\) (está parado)} \\[3pt]
+        En el extremo negativo, \(y_0 = -A\) & \multicolumn{2}{c}{\(3\pi/2\), o lo que es lo mismo, \(-\pi/2\)} \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:mas-fase-inicial}
+\end{table}
+
+\paragraph{Oscilaciones que no están centradas en el origen.} La elongación se mide desde el centro de oscilación, pero a veces
+el origen de coordenadas está en otro sitio. Si el móvil oscila entre \(x_1\) y \(x_2\), el centro es el punto medio y la amplitud, la
+mitad de la distancia entre los extremos:
+\begin{equation*}
+    x_c = \dfrac{x_1 + x_2}{2} \qquad\qquad A = \dfrac{x_2 - x_1}{2} \qquad\qquad \boxed{x = x_c + A\sen(\omega t + \varphi_0)}
+\end{equation*}
+Sumar la constante \(x_c\) no cambia la velocidad ni la aceleración. Eso sí, la fuerza y la aceleración son proporcionales a la
+elongación, \(x - x_c\), y no a \(x\).
+
 \paragraph{Puntos en fase y en oposición de fase.} La diferencia de fase entre dos instantes \(t_1\) y \(t_2\) del mismo
 movimiento es:
 \begin{equation*}
@@ -261,6 +294,21 @@ movimiento es:
             \item \(y(1{,}3) = 0{,}05\,\sen(32{,}5\pi + 0{,}5\pi) = 0{,}05\,\sen(33\pi) = \textcolor{red}{0}\): pasa por el centro.
             \item \(\Delta\varphi = \omega\,\Delta t = 25\pi\cdot 1{,}3 = \textcolor{red}{32{,}5\pi\ \unit{\radian}}\).
         \end{enumerate}
+    \end{solu}
+\end{exercise}
+
+\begin{exercise}
+    Una partícula se mueve con un m.a.s. a lo largo del eje \(X\) entre los puntos \(x_1 = \qty{-2}{\cm}\) y \(x_2 = \qty{6}{\cm}\), y tarda
+    \qty{0.5}{\second} en ir de uno a otro. En \(t = 0\) está en \(x = \qty{4}{\cm}\) y se mueve en sentido positivo. Escribe la ecuación del
+    movimiento.
+    \begin{solu}
+        \textcolor{blue}{Centro y amplitud: \(x_c = \dfrac{-2 + 6}{2} = \qty{2}{\cm}\); \(A = \dfrac{6 - (-2)}{2} = \qty{4}{\cm}\).}
+
+        \textcolor{blue}{De un extremo al otro hay media oscilación: \(T = \qty{1}{\second}\) y \(\omega = 2\pi\ \unit{\radian\per\second}\).}
+
+        \textcolor{blue}{Fase inicial: \(4 = 2 + 4\sen\varphi_0 \Rightarrow \sen\varphi_0 = \dfrac{1}{2} \Rightarrow \varphi_0 = \dfrac{\pi}{6}\) o
+        \(\dfrac{5\pi}{6}\). Como se mueve en sentido positivo, \(\cos\varphi_0 > 0\) y \(\varphi_0 = \dfrac{\pi}{6}\).}
+        \[ \textcolor{red}{x = 0{,}02 + 0{,}04\,\sen\!\left(2\pi t + \dfrac{\pi}{6}\right)\ \text{(m)}} \]
     \end{solu}
 \end{exercise}
 
@@ -410,7 +458,7 @@ los valores a lo largo de un período (tabla~\ref{tab:mas-valores}) obtenemos la
 
 % >>> ejercicios (pau_clm/referencias.mjs) >>>
 \begin{ejerciciosHasta}
-    \ejgrupo{Ejercicios} \ejref{ej:UD1-01} \ejref{ej:UD1-03} \ejref{ej:UD1-04} \ejref{ej:UD1-05} \ejref{ej:UD1-06} \ejref{ej:UD1-07} \ejref{ej:UD1-08} \ejref{ej:UD1-09} \ejref{ej:UD1-10} \ejref{ej:UD1-18}
+    \ejgrupo{Ejercicios} \ejref{ej:UD1-01} \ejref{ej:UD1-03} \ejref{ej:UD1-04} \ejref{ej:UD1-05} \ejref{ej:UD1-06} \ejref{ej:UD1-07} \ejref{ej:UD1-08} \ejref{ej:UD1-09} \ejref{ej:UD1-10} \ejref{ej:UD1-28} \ejref{ej:UD1-29} \ejref{ej:UD1-30} \ejref{ej:UD1-18}
     \ejgrupo{PAU} \ejref{pau:2013e-1} \ejref{pau:2012o-3}
 \end{ejerciciosHasta}
 % <<< ejercicios <<<
@@ -607,7 +655,7 @@ que tiene la forma \(F = -k\,x\) con \(k = \dfrac{m g}{l}\). Igualando con \(k =
                 \bottomrule
             \end{tabular}
         \end{center}
-        \textcolor{red}{Hasta \ang{10} el error no llega al \qty{0.5}{\percent}: la aproximación es muy buena.}
+        \textcolor{red}{Hasta \ang{10} el error es, como mucho, del \qty{0.5}{\percent}: la aproximación es muy buena.}
     \end{solu}
 \end{exercise}
 
@@ -696,6 +744,35 @@ Es nula en el centro y máxima en los extremos.
     \label{fig:mas-energia}
 \end{figure}
 
+\paragraph{La energía a lo largo del tiempo.} Si en \(E_p = \frac{1}{2}k y^2\) y \(E_c = \frac{1}{2}m v^2\) sustituimos \(y\) y \(v\) por
+sus ecuaciones, obtenemos las energías en cada instante:
+\begin{equation*}
+    \boxed{E_p = \dfrac{1}{2}kA^2\sen^2(\omega t + \varphi_0)} \qquad\qquad \boxed{E_c = \dfrac{1}{2}kA^2\cos^2(\omega t + \varphi_0)}
+\end{equation*}
+Como \(\sen^2\alpha + \cos^2\alpha = 1\), la suma vale siempre \(\frac{1}{2}kA^2\) (figura~\ref{fig:mas-energia-tiempo}). En cada
+oscilación el cuerpo pasa dos veces por el centro y se para dos veces en los extremos, así que las energías se repiten cada
+\textbf{medio período}: oscilan con el doble de frecuencia que el cuerpo.
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}
+        \begin{axis}[fisica, width=0.62\linewidth, height=5.2cm, xmin=0, xmax=1.1, ymin=0, ymax=1.3,
+            xlabel={\(t\)}, ylabel={\(E\)}, xtick={0.25,0.5,0.75,1}, xticklabels={\(\frac{T}{4}\),\(\frac{T}{2}\),\(\frac{3T}{4}\),\(T\)},
+            ytick={0.5,1}, yticklabels={\(\frac{1}{4}kA^2\),\(\frac{1}{2}kA^2\)}, legend style={font=\small, at={(1.06,0.62)}, anchor=west, draw=none}]
+            \addplot[domain=0:1, very thick, red] {sin(deg(2*pi*x))^2};
+            \addlegendentry{\(E_p\)}
+            \addplot[domain=0:1, very thick, blue] {cos(deg(2*pi*x))^2};
+            \addlegendentry{\(E_c\)}
+            \addplot[domain=0:1, very thick, ocre] {1};
+            \addlegendentry{\(E_m\)}
+            \draw[dashed, gray] (axis cs:0,0.5) -- (axis cs:1,0.5);
+        \end{axis}
+    \end{tikzpicture}
+    \caption{Energías de un oscilador en función del tiempo (\(\varphi_0 = 0\)). Se cruzan en \(T/8\), \(3T/8\), \(5T/8\) y \(7T/8\), cuando
+    cada una es la mitad de la energía mecánica.}
+    \label{fig:mas-energia-tiempo}
+\end{figure}
+
 \begin{exercise}
     Un cuerpo de \qty{0.5}{\kg} unido a un muelle de \qty{200}{\newton\per\m} oscila con una amplitud de \qty{10}{\cm}.
     Calcula su energía mecánica y, cuando está a \qty{5}{\cm} del equilibrio, sus energías potencial y cinética y su velocidad.
@@ -710,9 +787,31 @@ Es nula en el centro y máxima en los extremos.
     \end{solu}
 \end{exercise}
 
+\begin{exercise}
+    Un cuerpo de \qty{0.4}{\kg} oscila según la ecuación \(y = 0{,}1\,\sen(5\pi t)\) (SI).
+    \begin{enumerate}[label=\letraminuscula]
+        \item Escribe sus energías cinética y potencial en función del tiempo.
+        \item ¿Cuánto valen en \(t = \qty{0.05}{\second}\) y en \(t = \qty{0.1}{\second}\)?
+        \item ¿Cada cuánto tiempo se repiten sus valores?
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\letraminuscula]
+            \item \textcolor{blue}{\(k = m\omega^2 = 0{,}4\cdot(5\pi)^2 = \qty{98.7}{\newton\per\m}\); \(E_m = \frac{1}{2}kA^2 = \frac{1}{2}\cdot 98{,}7\cdot 0{,}1^2 = \qty{0.493}{\joule}\).}
+
+            \(\textcolor{red}{E_p = 0{,}493\,\sen^2(5\pi t)\ \text{(J)}}\); \(\textcolor{red}{E_c = 0{,}493\,\cos^2(5\pi t)\ \text{(J)}}\).
+            \item \textcolor{blue}{En \(t = \qty{0.05}{\second}\) la fase es \(\pi/4\) y \(\sen^2(\pi/4) = \cos^2(\pi/4) = 0{,}5\):}
+            \(\textcolor{red}{E_p = E_c = \qty{0.247}{\joule}}\).
+
+            \textcolor{blue}{En \(t = \qty{0.1}{\second}\) la fase es \(\pi/2\) (está en el extremo):}
+            \(\textcolor{red}{E_p = \qty{0.493}{\joule}}\) y \(\textcolor{red}{E_c = 0}\).
+            \item \textcolor{blue}{\(T = 2\pi/5\pi = \qty{0.4}{\second}\).} Se repiten cada medio período: \(\textcolor{red}{\qty{0.2}{\second}}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
 % >>> ejercicios (pau_clm/referencias.mjs) >>>
 \begin{ejerciciosHasta}
-    \ejgrupo{Ejercicios} \ejref{ej:UD1-02} \ejref{ej:UD1-13} \ejref{ej:UD1-15} \ejref{ej:UD1-16} \ejref{ej:UD1-24} \ejref{ej:UD1-25} \ejref{ej:UD1-26} \ejref{ej:UD1-27}
+    \ejgrupo{Ejercicios} \ejref{ej:UD1-02} \ejref{ej:UD1-13} \ejref{ej:UD1-15} \ejref{ej:UD1-16} \ejref{ej:UD1-24} \ejref{ej:UD1-25} \ejref{ej:UD1-26} \ejref{ej:UD1-27} \ejref{ej:UD1-31} \ejref{ej:UD1-32} \ejref{ej:UD1-33}
     \ejgrupo{PAU} \ejref{pau:2026o-7} \ejref{pau:2024e-6} \ejref{pau:2012e-1} \ejref{pau:2011e-2} \ejref{pau:2010o-2}
 \end{ejerciciosHasta}
 % <<< ejercicios <<<
@@ -735,7 +834,8 @@ Es nula en el centro y máxima en los extremos.
         Fuerza recuperadora & \(F = -k\,y\), \quad \(k = m\omega^2\) & \(kA\) \\[3pt]
         Período (muelle) & \(T = 2\pi\sqrt{m/k}\) & --- \\[3pt]
         Período (péndulo) & \(T = 2\pi\sqrt{l/g}\) \quad (ángulos pequeños) & --- \\[3pt]
-        Energías & \(E_c = \frac{1}{2}k(A^2 - y^2)\), \quad \(E_p = \frac{1}{2}k y^2\) & \(E_m = \frac{1}{2}kA^2\) \\
+        Energías (posición) & \(E_c = \frac{1}{2}k(A^2 - y^2)\), \quad \(E_p = \frac{1}{2}k y^2\) & \(E_m = \frac{1}{2}kA^2\) \\[3pt]
+        Energías (tiempo) & \multicolumn{2}{l}{\(E_c = E_m\cos^2(\omega t + \varphi_0)\), \quad \(E_p = E_m\sen^2(\omega t + \varphi_0)\)} \\
         \bottomrule
     \end{tabular}
     \label{tab:mas-resumen}

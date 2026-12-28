@@ -1,0 +1,78 @@
+# Física 2.º Bach — completar el libro con las fuentes nuevas
+
+Registro de lo que pide `completar.md`. Fuentes nuevas: `Fuentes Fisica 2Bach/` (raíz del proyecto; apuntes de 2022-2024 en `.tex`,
+un PDF de relatividad y capturas en `images/`). Se va **tema por tema, pidiendo permiso antes de empezar el siguiente**.
+
+## Estado
+
+| UD | Tema | Fuente nueva | Estado |
+|---|---|---|---|
+| 1 | Movimiento armónico simple | `UD5_Movimiento_ondulatorio_…tex`, apartado 1 | **Hecha** (28/12/2026) |
+| 2 | Movimiento ondulatorio | `UD5_Movimiento_ondulatorio_…tex` y `…_EvAU.tex` | Pendiente |
+| 3 | Óptica geométrica | `UD6_Optica_Geometrica.tex` y `…_EvAU.tex` | Pendiente |
+| 4 | Interacción gravitatoria | `UD1_Interaccion_gravitatoria.tex` | Pendiente |
+| 5 | Campo eléctrico | `UD2_Campo_electrico.tex` | Pendiente |
+| 6 | Campo magnético e inducción | `UD3_Campo_Magnetico*.tex`, `UD4_Induccion_magnetica.tex` | Pendiente |
+| 7 | Física cuántica (y relatividad) | `UD7_Fisica_Cuantica*.tex`, `UD9_Fisica_Relativista.pdf` | Pendiente |
+| 8 | Física nuclear | `UD8_Fisica_nuclear*.tex` | Pendiente |
+
+Vacíos (0 bytes): `UD10_Fisica_cuantica.tex`, `UD10_Fisica_cuantica_EvAU.tex` y `UD9_Fisica_Relativista_EvAU.tex`. Las secciones de
+Andalucía, Asturias y Canarias de `UD3_Campo_Magnetico_EvAU.tex` solo tienen huecos numerados, sin enunciados.
+
+## Qué falta en cada unidad
+
+Comparación por apartados y palabras clave; antes de empezar cada unidad se repasan sus ejercicios uno a uno. Los ejercicios EvAU de
+Castilla-La Mancha de las fuentes no se añaden: el libro ya tiene los de 2010-2026 y el modelo 2027.
+
+### UD 1. Movimiento armónico simple — hecha
+- Teoría: método para hallar la fase inicial (los dos ángulos y el sentido del movimiento, con tabla), oscilaciones que no están
+  centradas en el origen, y energías cinética y potencial en función del tiempo (con gráfica). Una fila más de energía en el resumen.
+- 2 actividades resueltas nuevas en la teoría (17 en total) y 6 ejercicios nuevos (`ej:UD1-28` a `ej:UD1-33`; 33 en total).
+- De los 8 problemas de la fuente, 5 dan lugar a ejercicios nuevos (28-32), con los datos cambiados y recalculados; los otros 3 ya
+  tenían uno equivalente (`ej:UD1-23`, `ej:UD1-16` y la actividad resuelta de la velocidad). El 33 es propio, sobre la energía en el tiempo.
+- Corregida una frase: el error de sen φ ≈ φ a 10° es del 0,51 %, no «menos del 0,5 %».
+
+### UD 2. Movimiento ondulatorio
+- Ondas electromagnéticas como ondas: E = E₀ sen(ωt − kx), B = B₀ sen(ωt − kx), c = E/B, c = 1/√(ε₀μ₀) e intensidad. El libro solo las
+  describe, en la UD 7: decidir si van en la 2 o se amplía la 7.
+- Ondas estacionarias en tubos sonoros: solo se citan de pasada los cerrados; faltan los abiertos.
+- Ejercicios: Doppler con eco (coche y montaña) y con observador en movimiento, cálculo de la velocidad del foco, y cuerda de guitarra
+  con nodos y vientres.
+
+### UD 3. Óptica geométrica
+- Telescopio reflector, anteojo de Kepler y anteojo de Galileo (faltan del todo) y la analogía del ojo con la cámara fotográfica.
+- Ejercicios: sistemas de dos lentes (la fuente trae varios de Madrid) y dos posiciones del objeto con la misma ampliación.
+
+### UD 4. Interacción gravitatoria
+- La teoría de la fuente ya está en el libro. Solo falta el teorema de Gauss para el campo gravitatorio, que justifica la variación de g
+  con la profundidad.
+- Currículo A.5, cosmología y astrofísica: no está en el libro **ni en las fuentes**; habría que redactarlo.
+- Ejercicios: relación entre la g de Marte y la de la Tierra, punto de campo nulo y dos masas en coordenadas (comprobar si ya están).
+
+### UD 5. Campo eléctrico
+- Potencial dentro y fuera de una esfera con carga uniforme (el libro solo da el campo).
+- Ejercicios: hexágono de cargas, dos esferas colgadas de hilos, equilibrio entre la fuerza gravitatoria y la eléctrica, y cálculo de una
+  carga a partir de una componente del campo (comprobar cuáles ya están).
+
+### UD 6. Campo magnético e inducción
+- Campo de un **toroide** (currículo B.4; no está).
+- Desarrollar el ciclotrón y el espectrógrafo de masas (hoy, una frase) y el selector de velocidades (solo sale en ejercicios).
+- **Autoinducción**: coeficiente L y el henrio (no está).
+- Repaso del producto vectorial. Ejercicios de hilos en los vértices de un cuadrado o un triángulo y fuerzas en forma vectorial.
+
+### UD 7. Física cuántica (y relatividad)
+- **Relatividad especial** (currículo D.1): el libro solo tiene los postulados. Faltan el factor γ, la dilatación del tiempo, la
+  contracción de la longitud, el momento lineal, la energía relativista y la relación entre energía y momento, con sus ejercicios.
+- **Átomo de Bohr**: postulados, radio y energía de las órbitas, y transiciones (hoy, un párrafo).
+- Ojo con dos ejemplos del PDF, que tienen errores: el de los muones (con v = 0,99997c, γ ≈ 129 y t ≈ 260 μs, no 76 μs) y el 7.5
+  (el momento del enunciado no coincide con el que se usa en el cálculo).
+
+### UD 8. Física nuclear
+- La teoría de la fuente ya está en el libro. Ejercicio nuevo posible: litio-7 + hidrógeno, con la energía por mol y la masa de carbón equivalente.
+- Currículo D.3, modelo estándar y aceleradores: no está en el libro **ni en las fuentes**; habría que redactarlo.
+- Ojo: la fuente da mal las masas del protón y del neutrón (2,01456 u y 2,01734 u, que son las de dos de cada uno).
+
+## Cambios en las herramientas
+
+- `pau_clm/referencias.mjs`: ponía el cuadro «Ejercicios que ya puedes hacer» entre los comentarios `% [CURRÍCULO …]` y su `\section`;
+  ahora lo pone antes de los comentarios. También respeta los finales de línea de cada fichero.
