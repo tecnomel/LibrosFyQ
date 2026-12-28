@@ -8,7 +8,7 @@ un PDF de relatividad y capturas en `images/`). Se va **tema por tema, pidiendo 
 | UD | Tema | Fuente nueva | Estado |
 |---|---|---|---|
 | 1 | Movimiento armónico simple | `UD5_Movimiento_ondulatorio_…tex`, apartado 1 | **Hecha** (28/12/2026) |
-| 2 | Movimiento ondulatorio | `UD5_Movimiento_ondulatorio_…tex` y `…_EvAU.tex` | Pendiente |
+| 2 | Movimiento ondulatorio | `UD5_Movimiento_ondulatorio_…tex` y `…_EvAU.tex` | **Hecha** (28/12/2026) |
 | 3 | Óptica geométrica | `UD6_Optica_Geometrica.tex` y `…_EvAU.tex` | Pendiente |
 | 4 | Interacción gravitatoria | `UD1_Interaccion_gravitatoria.tex` | Pendiente |
 | 5 | Campo eléctrico | `UD2_Campo_electrico.tex` | Pendiente |
@@ -32,12 +32,14 @@ Castilla-La Mancha de las fuentes no se añaden: el libro ya tiene los de 2010-2
   tenían uno equivalente (`ej:UD1-23`, `ej:UD1-16` y la actividad resuelta de la velocidad). El 33 es propio, sobre la energía en el tiempo.
 - Corregida una frase: el error de sen φ ≈ φ a 10° es del 0,51 %, no «menos del 0,5 %».
 
-### UD 2. Movimiento ondulatorio
-- Ondas electromagnéticas como ondas: E = E₀ sen(ωt − kx), B = B₀ sen(ωt − kx), c = E/B, c = 1/√(ε₀μ₀) e intensidad. El libro solo las
-  describe, en la UD 7: decidir si van en la 2 o se amplía la 7.
-- Ondas estacionarias en tubos sonoros: solo se citan de pasada los cerrados; faltan los abiertos.
-- Ejercicios: Doppler con eco (coche y montaña) y con observador en movimiento, cálculo de la velocidad del foco, y cuerda de guitarra
-  con nodos y vientres.
+### UD 2. Movimiento ondulatorio — hecha
+- Teoría: ecuación de una onda electromagnética (5.1; va aquí porque los ejercicios PAU de este tipo están en la UD 2, y el espectro
+  sigue en la UD 7), su intensidad media y tubos sonoros abiertos y cerrados (10.2, con la figura nueva `images/UD2/tubos`).
+  Dos filas más en el resumen.
+- 3 actividades resueltas nuevas en la teoría (25 en total) y 8 ejercicios nuevos (`ej:UD2-35` a `ej:UD2-42`; 42 en total), con los datos
+  cambiados y recalculados.
+- La fuente da la intensidad como I = cεE²; con E₀ (la amplitud) el valor medio lleva un factor 1/2, y así está en el libro.
+- La reflexión y la refracción de la luz de esta fuente se dejan para la UD 3.
 
 ### UD 3. Óptica geométrica
 - Telescopio reflector, anteojo de Kepler y anteojo de Galileo (faltan del todo) y la analogía del ojo con la cámara fotográfica.

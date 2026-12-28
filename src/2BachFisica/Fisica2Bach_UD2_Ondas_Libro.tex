@@ -1,5 +1,6 @@
 %! Unidad 2 — Movimiento ondulatorio (teoría, actividades resueltas y prácticas)
 %! Fuente: Fuentes/Tema_2.pdf (reescrito; datos de las actividades cambiados y recalculados)
+%! Ampliada (28/12/2026) con «Fuentes Fisica 2Bach/UD5_Movimiento_ondulatorio_…tex» (ver completar_progreso.md)
 % ========================================================================================
 % CURRÍCULO DE 2.º DE BACHILLERATO · FÍSICA (LOMLOE, Castilla-La Mancha) · UD 2. Movimiento ondulatorio
 % Los códigos están definidos en el materias_2BachFisica.md de esta carpeta. Los \subsubsection comparten los de su apartado.
@@ -7,17 +8,19 @@
 % SABERES BÁSICOS QUE SE VEN EN ESTE ARCHIVO
 %   C.2  Movimiento ondulatorio: gráficas de oscilación en función de la posición y del tiempo, ecuación de
 %        onda que lo describe y relación con el movimiento armónico simple. Distintos tipos de movimientos
-%        ondulatorios en la naturaleza. [Apartados: Para empezar, 1, 2, 3, 4, 5, 6, 7, 7.1, 17]
+%        ondulatorios en la naturaleza. [Apartados: Para empezar, 1, 2, 3, 4, 5, 5.1, 6, 7, 7.1, 17]
 %   C.3  Fenómenos ondulatorios: situaciones y contextos naturales en los que se ponen de manifiesto distintos
 %        fenómenos ondulatorios y aplicaciones. Ondas sonoras y sus cualidades. Cambios en las propiedades de
 %        las ondas en función del desplazamiento del emisor y receptor. [Apartados: 8, 8.1, 8.2, 9, 9.1, 10,
-%        10.1, 11, 12, 13, 14, 15, 16, 17, 18, 18.1, 18.2]
+%        10.1, 10.2, 11, 12, 13, 14, 15, 16, 17, 18, 18.1, 18.2]
+%   C.4  Naturaleza de la luz: controversias y debates históricos. La luz como onda electromagnética. Espectro
+%        electromagnético. [Apartados: 5.1]
 %
 % CRITERIOS DE EVALUACIÓN QUE SE PUEDEN EVALUAR CON ESTE ARCHIVO
 %   1.2  Resolver problemas de manera experimental y analítica, utilizando principios, leyes y teorías de la
-%        física. [Apartados: 3, 5, 6, 7, 7.1, 8, 8.1, 8.2, 9, 9.1, 10, 10.1, 14, 16, 18, 18.1, 18.2]
+%        física. [Apartados: 3, 5, 5.1, 6, 7, 7.1, 8, 8.1, 8.2, 9, 9.1, 10, 10.1, 10.2, 14, 16, 18, 18.1, 18.2]
 %   2.1  Analizar y comprender la evolución de los sistemas naturales, utilizando modelos, leyes y teorías de
-%        la física. [Apartados: Para empezar, 1, 2, 4, 7, 7.1, 8, 8.1, 9, 9.1, 10, 10.1, 11, 12, 13, 14, 15]
+%        la física. [Apartados: Para empezar, 1, 2, 4, 5.1, 7, 7.1, 8, 8.1, 9, 9.1, 10, 10.1, 10.2, 11, 12, 13, 14, 15]
 %   2.3  Conocer aplicaciones prácticas y productos útiles para la sociedad en el campo tecnológico,
 %        industrial y biosanitario, analizándolos en base a los modelos, las leyes y las teorías de la física.
 %        [Apartados: 8.2, 16]
@@ -243,7 +246,7 @@ Como la onda avanza una longitud de onda en cada período:
 
 % >>> ejercicios (pau_clm/referencias.mjs) >>>
 \begin{ejerciciosHasta}
-    \ejgrupo{Ejercicios} \ejref{ej:UD2-09} \ejref{ej:UD2-30} \ejref{ej:UD2-32}
+    \ejgrupo{Ejercicios} \ejref{ej:UD2-09} \ejref{ej:UD2-32}
 \end{ejerciciosHasta}
 % <<< ejercicios <<<
 
@@ -318,9 +321,64 @@ con valores máximos \(v_{y,\text{máx}} = A\omega\) y \(a_{y,\text{máx}} = A\o
     \end{solu}
 \end{exercise}
 
+% [CURRÍCULO 5.1] Saberes: C.2 Movimiento ondulatorio; C.4 Naturaleza de la luz y espectro
+%                Criterios: 1.2 Resolver problemas; 2.1 Analizar la evolución de los sistemas naturales
+\subsection{Ecuación de una onda electromagnética}\label{subsec:ond-em}
+
+La luz, las ondas de radio o los rayos X son \rojon{ondas electromagnéticas}. En ellas no vibran partículas: lo que oscila es un campo
+eléctrico \(\vec E\) y un campo magnético \(\vec B\), perpendiculares entre sí y a la dirección de propagación. Son, por tanto, ondas
+transversales, y no necesitan ningún medio (figura~\ref{fig:ond-em}).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\linewidth]{images/UD7/onda_em}
+    \caption{En una onda electromagnética, \(\vec E\) y \(\vec B\) oscilan en fase y son perpendiculares entre sí y a la propagación.}
+    \label{fig:ond-em}
+\end{figure}
+
+Se describen con la misma ecuación que las demás ondas armónicas, cambiando la elongación por el valor del campo. Si la onda avanza en el
+sentido positivo del eje \(X\):
+\begin{centeredequation}
+    \boxed{E = E_0\sen(\omega t - kx)} \qquad\qquad \boxed{B = B_0\sen(\omega t - kx)} \label{eq:ond-em}
+\end{centeredequation}
+\(E_0\) y \(B_0\) son las amplitudes: los valores máximos de cada campo, en \unit{\volt\per\m} (o \unit{\newton\per\coulomb}) y en
+\unit{\tesla}. En cada instante los dos campos son proporcionales, y en el vacío su cociente es la velocidad de la luz:
+\begin{centeredequation}
+    \boxed{\dfrac{E}{B} = \dfrac{E_0}{B_0} = c = \dfrac{1}{\sqrt{\varepsilon_0\mu_0}}} = \qty{3e8}{\m\per\second} \label{eq:ond-em-c}
+\end{centeredequation}
+con \(\varepsilon_0 = \qty{8.85e-12}{\coulomb\squared\per\newton\per\m\squared}\) y \(\mu_0 = 4\pi\cdot 10^{-7}\ \unit{\newton\per\ampere\squared}\).
+Maxwell obtuvo este resultado en 1865 y dedujo de él que la luz es una onda electromagnética; Hertz produjo y detectó las primeras ondas
+de radio en 1887.
+
+En un medio material la onda va más despacio, \(v = c/n\), donde \(n\) es el \azuln{índice de refracción} del medio (lo estudiaremos en la
+unidad de óptica). La frecuencia es la misma que en el vacío; la longitud de onda, \(n\) veces menor.
+
+\begin{exercise}
+    Una onda de luz de \qty{500}{\nm} se propaga por el vacío en el sentido positivo del eje \(X\). El valor máximo de su campo eléctrico es
+    \qty{240}{\volt\per\m} y en \(t = 0\) el campo es nulo en el origen.
+    \begin{enumerate}[label=\letraminuscula]
+        \item Calcula la frecuencia, la pulsación y el número de ondas.
+        \item Escribe las ecuaciones del campo eléctrico y del campo magnético.
+        \item ¿Cuánto valen la velocidad, la longitud de onda y el número de ondas en un vidrio con \(n = 1{,}5\)?
+    \end{enumerate}
+    \begin{solu}
+        \begin{enumerate}[label=\letraminuscula]
+            \item \(\nu = \dfrac{c}{\lambda} = \dfrac{3\cdot 10^8}{5\cdot 10^{-7}} = \textcolor{red}{\qty{6e14}{\hertz}}\);
+            \(\omega = 2\pi\nu = \textcolor{red}{\qty{3.77e15}{\radian\per\second}}\);
+            \(k = \dfrac{2\pi}{\lambda} = \textcolor{red}{\qty{1.26e7}{\per\m}}\).
+            \item \textcolor{blue}{\(B_0 = \dfrac{E_0}{c} = \dfrac{240}{3\cdot 10^8} = \qty{8e-7}{\tesla}\).}
+            \[ \textcolor{red}{E = 240\,\sen(3{,}77\cdot 10^{15}\,t - 1{,}26\cdot 10^7\,x)\ \unit{\volt\per\m}} \]
+            \[ \textcolor{red}{B = 8\cdot 10^{-7}\,\sen(3{,}77\cdot 10^{15}\,t - 1{,}26\cdot 10^7\,x)\ \unit{\tesla}} \]
+            \item \textcolor{blue}{La frecuencia no cambia.} \(v = \dfrac{c}{n} = \textcolor{red}{\qty{2e8}{\m\per\second}}\);
+            \(\lambda' = \dfrac{v}{\nu} = \dfrac{\lambda}{n} = \textcolor{red}{\qty{333}{\nm}}\);
+            \(k' = n\,k = \textcolor{red}{\qty{1.88e7}{\per\m}}\).
+        \end{enumerate}
+    \end{solu}
+\end{exercise}
+
 % >>> ejercicios (pau_clm/referencias.mjs) >>>
 \begin{ejerciciosHasta}
-    \ejgrupo{Ejercicios} \ejref{ej:UD2-02} \ejref{ej:UD2-05} \ejref{ej:UD2-06} \ejref{ej:UD2-08} \ejref{ej:UD2-10} \ejref{ej:UD2-12}
+    \ejgrupo{Ejercicios} \ejref{ej:UD2-02} \ejref{ej:UD2-05} \ejref{ej:UD2-06} \ejref{ej:UD2-08} \ejref{ej:UD2-10} \ejref{ej:UD2-12} \ejref{ej:UD2-35} \ejref{ej:UD2-36}
     \ejgrupo{PAU} \ejref{pau:2025e-4b} \ejref{pau:2022o-8} \ejref{pau:2011o-5}
 \end{ejerciciosHasta}
 % <<< ejercicios <<<
@@ -440,6 +498,12 @@ Igualando la potencia que atraviesa dos esferas de radios \(r_1\) y \(r_2\), \(I
 \end{centeredequation}
 La intensidad disminuye con el cuadrado de la distancia y la amplitud, con la distancia.
 
+\paragraph{Intensidad de una onda electromagnética.} También es proporcional al cuadrado de la amplitud, en este caso la del campo
+eléctrico. En el vacío, su valor medio es:
+\begin{equation*}
+    I = \dfrac{1}{2}\,c\,\varepsilon_0\,E_0^2
+\end{equation*}
+
 \begin{exercise}
     Calcula la intensidad de una onda a \qty{4}{\m} de un foco puntual que emite con una potencia de \qty{60}{\watt}.
     \begin{solu}
@@ -493,7 +557,7 @@ La amplitud de una onda disminuye al avanzar por dos causas:
 
 % >>> ejercicios (pau_clm/referencias.mjs) >>>
 \begin{ejerciciosHasta}
-    \ejgrupo{Ejercicios} \ejref{ej:UD2-15}
+    \ejgrupo{Ejercicios} \ejref{ej:UD2-37} \ejref{ej:UD2-15} \ejref{ej:UD2-38}
 \end{ejerciciosHasta}
 % <<< ejercicios <<<
 
@@ -853,7 +917,7 @@ la cuerda debe caber un número entero de semilongitudes de onda:
 La frecuencia más baja, \(\nu_1 = v/2L\), es la \azuln{frecuencia fundamental} (o primer armónico). Las demás son múltiplos
 enteros de ella: son los \azuln{armónicos}.
 
-\paragraph{Cuerda con un extremo fijo y otro libre} (y también un tubo cerrado por un extremo). El extremo fijo es un nodo y
+\paragraph{Cuerda con un extremo fijo y otro libre.} El extremo fijo es un nodo y
 el libre es un vientre, así que la longitud debe ser un número impar de cuartos de longitud de onda:
 \begin{equation*}
     L = (2n - 1)\,\dfrac{\lambda}{4} \;\Rightarrow\; \lambda = \dfrac{4L}{2n - 1} \;\Rightarrow\; \boxed{\nu = (2n - 1)\,\dfrac{v}{4L}} \qquad (n = 1, 2, 3\ldots)
@@ -879,9 +943,57 @@ Solo aparecen los armónicos \textbf{impares} de la fundamental \(\nu_1 = v/4L\)
     \end{solu}
 \end{exercise}
 
+% [CURRÍCULO 10.2] Saberes: C.3 Fenómenos ondulatorios y sonido
+%                 Criterios: 1.2 Resolver problemas; 2.1 Analizar la evolución de los sistemas naturales
+\subsection{Tubos sonoros}\label{subsec:ond-tubos}
+
+En una flauta, un clarinete o un tubo de órgano lo que vibra es el aire que hay dentro. El sonido se refleja en los extremos del tubo y se
+forma una onda estacionaria (figura~\ref{fig:ond-tubos}):
+\begin{itemize}
+    \item En un extremo \textbf{abierto} el aire se mueve con libertad: hay un \textbf{vientre}.
+    \item En un extremo \textbf{cerrado} el aire no puede moverse: hay un \textbf{nodo}.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{images/UD2/tubos}
+    \caption{Modos de vibración del aire en un tubo de longitud \(L\). Las curvas indican cuánto vibra el aire en cada punto (la vibración
+    real es a lo largo del tubo) y los puntos azules son los nodos.}
+    \label{fig:ond-tubos}
+\end{figure}
+
+\paragraph{Tubo abierto por los dos extremos} (flauta). Hay un vientre en cada extremo, así que cabe un número entero de semilongitudes de
+onda. Las frecuencias son las mismas que en una cuerda con los dos extremos fijos:
+\begin{equation*}
+    L = n\,\dfrac{\lambda}{2} \;\Rightarrow\; \boxed{\nu_n = n\,\dfrac{v}{2L}} \qquad (n = 1, 2, 3\ldots)
+\end{equation*}
+
+\paragraph{Tubo cerrado por un extremo} (clarinete, tubo de resonancia). Hay un nodo en el extremo cerrado y un vientre en el abierto, como en
+la cuerda con un extremo libre, y solo aparecen los armónicos impares:
+\begin{equation*}
+    L = (2n - 1)\,\dfrac{\lambda}{4} \;\Rightarrow\; \boxed{\nu = (2n - 1)\,\dfrac{v}{4L}} \qquad (n = 1, 2, 3\ldots)
+\end{equation*}
+
+\begin{remark}
+    En estas fórmulas \(v\) es la velocidad del \textbf{sonido en el aire}, mientras que en una cuerda es la de las ondas en la cuerda. A igual
+    longitud, un tubo cerrado da una nota fundamental con la mitad de frecuencia (más grave) que uno abierto.
+\end{remark}
+
+\begin{exercise}
+    Un tubo mide \qty{60}{\cm}. Calcula las tres primeras frecuencias de resonancia si está abierto por los dos extremos y si está cerrado por
+    uno de ellos (\(v = \qty{340}{\m\per\second}\)).
+    \begin{solu}
+        Abierto: \(\nu_1 = \dfrac{v}{2L} = \dfrac{340}{1{,}2} = \textcolor{red}{\qty{283}{\hertz}}\); \(\nu_2 = 2\nu_1 = \textcolor{red}{\qty{567}{\hertz}}\);
+        \(\nu_3 = 3\nu_1 = \textcolor{red}{\qty{850}{\hertz}}\).
+
+        Cerrado: \(\nu_1 = \dfrac{v}{4L} = \dfrac{340}{2{,}4} = \textcolor{red}{\qty{142}{\hertz}}\); \textcolor{blue}{solo armónicos impares:}
+        \(3\nu_1 = \textcolor{red}{\qty{425}{\hertz}}\); \(5\nu_1 = \textcolor{red}{\qty{708}{\hertz}}\).
+    \end{solu}
+\end{exercise}
+
 % >>> ejercicios (pau_clm/referencias.mjs) >>>
 \begin{ejerciciosHasta}
-    \ejgrupo{Ejercicios} \ejref{ej:UD2-21} \ejref{ej:UD2-22} \ejref{ej:UD2-23} \ejref{ej:UD2-24} \ejref{ej:UD2-25} \ejref{ej:UD2-26} \ejref{ej:UD2-27} \ejref{ej:UD2-28} \ejref{ej:UD2-29}
+    \ejgrupo{Ejercicios} \ejref{ej:UD2-21} \ejref{ej:UD2-22} \ejref{ej:UD2-23} \ejref{ej:UD2-24} \ejref{ej:UD2-25} \ejref{ej:UD2-26} \ejref{ej:UD2-27} \ejref{ej:UD2-28} \ejref{ej:UD2-29} \ejref{ej:UD2-30} \ejref{ej:UD2-39} \ejref{ej:UD2-40} \ejref{ej:UD2-41}
     \ejgrupo{PAU} \ejref{pau:2016e-9} \ejref{pau:2016e-1} \ejref{pau:2013o-1} \ejref{pau:2012o-7} \ejref{pau:2011o-7}
 \end{ejerciciosHasta}
 % <<< ejercicios <<<
@@ -1123,6 +1235,18 @@ Comprobación rápida: al acercarse, la frecuencia percibida debe salir \emph{ma
     \end{solu}
 \end{exercise}
 
+\begin{exercise}
+    Un coche se dirige hacia un muro a \qty{72}{\km\per\hour} y toca el claxon, que emite a \qty{400}{\hertz}. ¿Con qué frecuencia oye el
+    conductor el eco? (\(v = \qty{340}{\m\per\second}\)).
+    \begin{solu}
+        \textcolor{blue}{El efecto Doppler se produce dos veces. Primero, el coche es un foco que se acerca al muro
+        (\(v_F = \qty{20}{\m\per\second}\)). La frecuencia que llega al muro, y que este refleja, es:}
+        \[ \nu_{\text{muro}} = 400\cdot\dfrac{340}{340 - 20} = \qty{425}{\hertz} \]
+        \textcolor{blue}{Después, el muro es un foco quieto y el conductor, un observador que se acerca (\(v_O = \qty{20}{\m\per\second}\)):}
+        \[ \nu' = 425\cdot\dfrac{340 + 20}{340} = \textcolor{red}{\qty{450}{\hertz}} \]
+    \end{solu}
+\end{exercise}
+
 \begin{remark}
     El efecto Doppler tiene muchas aplicaciones: los radares de tráfico miden la velocidad de los coches con el cambio de
     frecuencia de las ondas que rebotan en ellos; las ecografías Doppler miden la velocidad de la sangre; y en astronomía
@@ -1131,7 +1255,7 @@ Comprobación rápida: al acercarse, la frecuencia percibida debe salir \emph{ma
 
 % >>> ejercicios (pau_clm/referencias.mjs) >>>
 \begin{ejerciciosHasta}
-    \ejgrupo{Ejercicios} \ejref{ej:UD2-33} \ejref{ej:UD2-34}
+    \ejgrupo{Ejercicios} \ejref{ej:UD2-33} \ejref{ej:UD2-34} \ejref{ej:UD2-42}
     \ejgrupo{PAU} \ejref{pau:2027m-5} \ejref{pau:2012e-10}
 \end{ejerciciosHasta}
 % <<< ejercicios <<<
@@ -1150,6 +1274,7 @@ Comprobación rápida: al acercarse, la frecuencia percibida debe salir \emph{ma
         \midrule
         Relaciones básicas & \(\lambda = vT = v/\nu\), \quad \(k = 2\pi/\lambda\), \quad \(\omega = 2\pi\nu\), \quad \(v = \omega/k\) \\[3pt]
         Ecuación de onda & \(y = A\sen(\omega t \mp kx + \varphi_0)\) \quad (\(-\): hacia \(+X\); \(+\): hacia \(-X\)) \\[3pt]
+        Onda electromagnética & \(E = E_0\sen(\omega t \mp kx)\), \quad \(B = B_0\sen(\omega t \mp kx)\), \quad \(E_0/B_0 = c\) \\[3pt]
         Velocidad de vibración & \(v_y = A\omega\cos(\omega t - kx + \varphi_0)\), \quad \(v_{y,\text{máx}} = A\omega\) \\[3pt]
         Puntos en fase / oposición & \(\Delta x = n\lambda\) \quad / \quad \(\Delta x = (2n - 1)\lambda/2\) \\[3pt]
         Intensidad & \(I = P/S\), \quad \(I = P/(4\pi r^2)\), \quad \(I_1/I_2 = r_2^2/r_1^2 = A_1^2/A_2^2\) \\[3pt]
@@ -1159,6 +1284,7 @@ Comprobación rápida: al acercarse, la frecuencia percibida debe salir \emph{ma
         Onda estacionaria & \(y = 2A\sen(kx)\cos(\omega t)\) \\[3pt]
         Nodos y vientres & nodos en \(x = n\lambda/2\); \quad vientres en \(x = (2n - 1)\lambda/4\) \\[3pt]
         Armónicos & dos extremos fijos: \(\nu_n = n\,v/2L\); \quad un extremo libre: \(\nu = (2n - 1)\,v/4L\) \\[3pt]
+        Tubos sonoros & abierto por los dos extremos: \(\nu_n = n\,v/2L\); \quad cerrado por uno: \(\nu = (2n - 1)\,v/4L\) \\[3pt]
         Ley de Snell & \(\sen\hat{\imath}/\sen\hat r = v_1/v_2\) \\[3pt]
         Efecto Doppler & \(\nu' = \nu\,(v \pm v_O)/(v \mp v_F)\) \quad (signos de arriba: acercándose) \\
         \bottomrule

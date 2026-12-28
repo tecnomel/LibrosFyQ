@@ -44,7 +44,7 @@ Entre paréntesis, los temas del libro en los que aparece cada uno.
 - **C.1** Movimiento oscilatorio: variables cinemáticas de un cuerpo oscilante y conservación de energía en estos sistemas. *(temas: 1)*
 - **C.2** Movimiento ondulatorio: gráficas de oscilación en función de la posición y del tiempo, ecuación de onda que lo describe y relación con el movimiento armónico simple. Distintos tipos de movimientos ondulatorios en la naturaleza. *(temas: 2)*
 - **C.3** Fenómenos ondulatorios: situaciones y contextos naturales en los que se ponen de manifiesto distintos fenómenos ondulatorios y aplicaciones. Ondas sonoras y sus cualidades. Cambios en las propiedades de las ondas en función del desplazamiento del emisor y receptor. *(temas: 2)*
-- **C.4** Naturaleza de la luz: controversias y debates históricos. La luz como onda electromagnética. Espectro electromagnético. *(temas: 3, 7)*
+- **C.4** Naturaleza de la luz: controversias y debates históricos. La luz como onda electromagnética. Espectro electromagnético. *(temas: 2, 3, 7)*
 - **C.5** Formación de imágenes en medios y objetos con distinto índice de refracción. Sistemas ópticos: lentes delgadas, espejos planos y curvos y sus aplicaciones. *(temas: 3)*
 
 ### D. Física relativista, cuántica, nuclear y de partículas
@@ -200,6 +200,7 @@ Archivos: `Fisica2Bach_UD2_Ondas_Libro.tex`, `Fisica2Bach_UD2_Ondas_Ejercicios.t
 | **3. Velocidad de propagación** | C.2 | 1.2 |
 | **4. Magnitudes características de una onda** | C.2 | 2.1, 3.2 |
 | **5. Ecuación de una onda armónica** | C.2 | 1.2, 3.2 |
+| &emsp;5.1. Ecuación de una onda electromagnética | C.2, C.4 | 1.2, 2.1 |
 | **6. Doble periodicidad. Puntos en fase y en oposición** | C.2 | 1.2 |
 | **7. Energía e intensidad de una onda** | C.2 | 1.2, 2.1 |
 | &emsp;7.1. Amortiguación | C.2 | 1.2, 2.1 |
@@ -210,6 +211,7 @@ Archivos: `Fisica2Bach_UD2_Ondas_Libro.tex`, `Fisica2Bach_UD2_Ondas_Ejercicios.t
 | &emsp;9.1. Interferencia de dos ondas coherentes | C.3 | 1.2, 2.1 |
 | **10. Ondas estacionarias** | C.3 | 1.2, 2.1 |
 | &emsp;10.1. Armónicos | C.3 | 1.2, 2.1 |
+| &emsp;10.2. Tubos sonoros | C.3 | 1.2, 2.1 |
 | **11. Principio de Huygens** | C.3 | 2.1, 6.1 |
 | **12. Difracción** | C.3 | 2.1 |
 | **13. Reflexión** | C.3 | 2.1 |
@@ -615,7 +617,7 @@ Archivos: `Fisica2Bach_UD8_Nuclear_Libro.tex`, `Fisica2Bach_UD8_Nuclear_Ejercici
 | **C.1** Movimiento oscilatorio | ✓ |  |  |  |  |  |  |  |
 | **C.2** Movimiento ondulatorio |  | ✓ |  |  |  |  |  |  |
 | **C.3** Fenómenos ondulatorios y sonido |  | ✓ |  |  |  |  |  |  |
-| **C.4** Naturaleza de la luz y espectro |  |  | ✓ |  |  |  | ✓ |  |
+| **C.4** Naturaleza de la luz y espectro |  | ✓ | ✓ |  |  |  | ✓ |  |
 | **C.5** Formación de imágenes y sistemas ópticos |  |  | ✓ |  |  |  |  |  |
 | **D.1** Relatividad especial |  |  |  |  |  |  | ✓ | ✓ |
 | **D.2** Física cuántica |  |  |  |  |  |  | ✓ |  |

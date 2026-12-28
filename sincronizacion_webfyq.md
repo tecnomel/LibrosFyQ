@@ -29,7 +29,7 @@ Estados: `pendiente` · `en curso` · `hecho` · `no procede` (con el motivo).
 | 4.º ESO | UD 1-13 | UD 1-13 y Anexos I y III (26/12/2026) | Nada |
 | 1.º Bach FyQ | UD 1-13 | UD 1-4 y Anexos I y III (26/12/2026) | Crear las UD 5-13 |
 | 2.º Bach Química | UD 0-10 | ud0-ud10 | «Recuerda de 1.º Bachillerato» y repasar mapas |
-| 2.º Bach Física | UD 1-8 (ampliándose desde el 28/12/2026) | ud1-ud8 | Ampliación de la UD 1 (2F-03) y repasar mapas |
+| 2.º Bach Física | UD 1-8 (ampliándose desde el 28/12/2026) | ud1-ud8 | Ampliación de las UD 1 y 2 (2F-03 y 2F-04) y repasar mapas |
 | Formulación | Apuntes | Inorgánica y orgánica | Nada de contenido nuevo |
 
 La comparación se ha hecho por apartados e historial de los dos proyectos, no ejercicio a ejercicio. Antes de cambiar una unidad hay que comparar su `.tex` con la carpeta de la web.
@@ -210,6 +210,7 @@ Cambios del libro ya incluidos en los `.tex`: mapas conceptuales (19/12/2026; la
 | 2F-01 | UD 1-8 | Mapas conceptuales del libro (19/12/2026): comparar con los de la web | pendiente |
 | 2F-02 | UD 1-8 | Ejercicios PAU y «Ejercicios que ya puedes hacer» (21/11/2026) | hecho (13/12/2026, `7901976`) |
 | 2F-03 | UD 1 | Ampliación con las fuentes nuevas (28/12/2026). Teoría: «Cómo hallar la fase inicial» (con tabla) y «Oscilaciones que no están centradas en el origen», en «Ecuación de la posición»; «La energía a lo largo del tiempo» (con gráfica), en «Energía»; 2 actividades resueltas y una fila en el resumen. 6 ejercicios nuevos: `ej:UD1-28` a `ej:UD1-33` (28-30 al final de «Cinemática», 31-33 al final de «Energía»). Corrección: el error de sen φ ≈ φ a 10° es, como mucho, del 0,5 % (antes, «no llega al 0,5 %») | pendiente |
+| 2F-04 | UD 2 | Ampliación con las fuentes nuevas (28/12/2026). Teoría: apartado nuevo «Ecuación de una onda electromagnética» (5.1; figura `onda_em` de la UD 7), intensidad de una onda electromagnética (en «Energía e intensidad»), apartado nuevo «Tubos sonoros» (10.2; figura nueva `images/UD2/tubos`), 3 actividades resueltas (onda electromagnética, tubo de 60 cm y eco del claxon con Doppler) y 2 filas en el resumen. La frase «y también un tubo cerrado por un extremo» pasa de «Armónicos» a «Tubos sonoros». 8 ejercicios nuevos: `ej:UD2-35` a `ej:UD2-42` (35-37 al final de «Ecuación de una onda», 38 de «Energía, intensidad y sonido», 39-41 de «Ondas estacionarias y armónicos» y 42 de «Interferencias, refracción y efecto Doppler»). Cuadros «Ejercicios que ya puedes hacer» regenerados (`ej:UD2-30` pasa a «Ondas estacionarias») | pendiente |
 
 ## Formulación (`src/Formulacion/`)
 
@@ -232,7 +233,8 @@ Lo más reciente, arriba. Una línea por unidad o cambio: fecha, proyecto, códi
 
 | Fecha | Proyecto | Código | Qué se hizo | Commit |
 |---|---|---|---|---|
-| 28/12/2026 | LibrosFyQ | 2F-03 | 2.º Bach Física, UD 1: ampliación con las fuentes nuevas (fase inicial, oscilaciones no centradas en el origen, energía en función del tiempo y 6 ejercicios). Análisis de lo que falta en las UD 2-8 en `src/2BachFisica/completar_progreso.md` | sin commit |
+| 28/12/2026 | LibrosFyQ | 2F-04 | 2.º Bach Física, UD 2: ampliación con las fuentes nuevas (ecuación e intensidad de las ondas electromagnéticas, tubos sonoros, 3 actividades resueltas y 8 ejercicios) | commit «2.º Bach Física, UD 2» |
+| 28/12/2026 | LibrosFyQ | 2F-03 | 2.º Bach Física, UD 1: ampliación con las fuentes nuevas (fase inicial, oscilaciones no centradas en el origen, energía en función del tiempo y 6 ejercicios). Análisis de lo que falta en las UD 2-8 en `src/2BachFisica/completar_progreso.md` | `fdbfa14` |
 | 26/12/2026 | WebFyQ | 1B-04 | 1.º Bachillerato, UD 4 «El enlace químico», nueva: carpeta `fq1bach/ud4`, con el texto y 99 ejercicios del libro. Anotados W1B-32 a W1B-42 para el libro | `7f4d3f8` |
 | 26/12/2026 | WebFyQ | 1B-03 | 1.º Bachillerato, UD 3 «Estructura atómica y tabla periódica», nueva: carpeta `fq1bach/ud3`, con el texto y 109 ejercicios del libro. Anotados W1B-20 a W1B-31 para el libro | `c255ead` |
 | 26/12/2026 | WebFyQ | 1B-02 | 1.º Bachillerato, UD 2 «Disoluciones», nueva: carpeta `fq1bach/ud2`, con el texto y los 107 ejercicios del libro. Anotados W1B-10 a W1B-19 para el libro | `4c178b0` |
