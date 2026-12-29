@@ -10,7 +10,7 @@
 <div class="canvas">
     <div class="row">
         <div class="card" style="flex: 1.6"><h3>¿Por qué un barco no vuelca al inclinarse?</h3><svg id="a" width="460" height="250"></svg>
-            <div class="t">El peso actúa en el centro de gravedad, G, y el empuje en el centro de empuje, C. Si G está <b>más bajo</b> que C, al inclinarse el barco las dos fuerzas lo hacen girar de vuelta a su posición.</div></div>
+            <div class="t">El peso actúa en el centro de gravedad, G, y el empuje en el centro de empuje, C. Al inclinarse, C se desplaza hacia el <b>lado que se hunde</b> y, si G no está demasiado alto, las dos fuerzas hacen girar el barco de vuelta a su posición.</div></div>
         <div class="card"><h3>Globo aerostático</h3><svg id="b" width="230" height="250"></svg>
             <div class="t">El aire caliente es menos denso que el frío: el empuje del aire supera el peso y el globo sube.</div></div>
     </div>
@@ -34,7 +34,7 @@
         // barco derecho
         const x1 = 110, y1 = 140;
         hull(add, x1, y1, 0);
-        const G1 = [x1, y1 + 14], C1 = [x1, y1 - 4];
+        const G1 = [x1, y1 - 14], C1 = [x1, y1 + 14];
         arrow(add, G1[0], G1[1], G1[0], G1[1] + 80, '#23373B', 3, 11); arrow(add, C1[0], C1[1], C1[0], C1[1] - 90, '#C0392B', 3, 11);
         [[G1, 'G', -18], [C1, 'C', 18]].forEach(([p, n, dx]) => { add('circle', { cx: p[0], cy: p[1], r: 4, fill: '#fff', stroke: '#23373B', 'stroke-width': 1.5 }); label(add, p[0] + dx, p[1] + 5, n, { 'font-size': 14, fill: '#fff' }); });
         label(add, x1 + 12, y1 + 92, 'P', { 'font-style': 'italic', 'text-anchor': 'start' });
@@ -43,7 +43,7 @@
         const x2 = 330, y2 = 140, ang = 18;
         hull(add, x2, y2, ang);
         const rad = ang * Math.PI / 180;
-        const G2 = [x2 - 14 * Math.sin(rad), y2 + 14 * Math.cos(rad)], C2 = [x2 + 24, y2 + 2];
+        const G2 = [x2 + 14 * Math.sin(rad), y2 - 14 * Math.cos(rad)], C2 = [x2 + 28, y2 + 14];
         add('line', { x1: x2, y1: y2 - 110, x2: x2, y2: y2 + 100, stroke: '#525252', 'stroke-dasharray': '4 4' });
         arrow(add, G2[0], G2[1], G2[0], G2[1] + 80, '#23373B', 3, 11); arrow(add, C2[0], C2[1], C2[0], C2[1] - 90, '#C0392B', 3, 11);
         [[G2, 'G', -18], [C2, 'C', 18]].forEach(([p, n, dx]) => { add('circle', { cx: p[0], cy: p[1], r: 4, fill: '#fff', stroke: '#23373B', 'stroke-width': 1.5 }); label(add, p[0] + dx, p[1] + 5, n, { 'font-size': 14, fill: '#fff' }); });
