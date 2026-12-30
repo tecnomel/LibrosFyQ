@@ -28,7 +28,7 @@ Estados: `pendiente` · `en curso` · `hecho` · `no procede` (con el motivo).
 | 3.º ESO | UD 0-10, reordenado el 20/12/2026 | ud1-ud8 y formulación, con el orden **anterior** | Reordenar, crear la UD 0 y la UD 9 y actualizar el resto |
 | 4.º ESO | UD 1-13 | UD 1-13 y Anexos I y III (26/12/2026) | Nada |
 | 1.º Bach FyQ | UD 1-13 | UD 1-9, Prácticas y Situaciones de aprendizaje de las UD 1-9 y Anexos I y III (27/12/2026) | Crear las UD 10-13, con sus prácticas y situaciones de aprendizaje |
-| 2.º Bach Química | UD 0-10 | ud0-ud10 | «Recuerda de 1.º Bachillerato» en las UD 5-10 y repasar los mapas de las UD 0 y 5-10 |
+| 2.º Bach Química | UD 0-10 | ud0-ud10 | Nada |
 | 2.º Bach Física | UD 1-8 (ampliadas el 28/12/2026) | ud1-ud8 | Ampliación y mapas pasados a la web (2F-03 a 2F-11) |
 | Formulación | Apuntes | Inorgánica y orgánica | Nada de contenido nuevo |
 
@@ -208,8 +208,8 @@ Cambios del libro ya incluidos en los `.tex`: mapas conceptuales (19/12/2026; la
 
 | Código | Unidad | Cambio | Estado en la web |
 |---|---|---|---|
-| 2Q-01 | UD 1-10 | Sección «Recuerda de 1.º Bachillerato» al inicio, en una caja (19-20/12/2026) | en curso: UD 1 (`bf0092d`), UD 2 (`76543d5`), UD 3 (`83be8db`) y UD 4 (`0ef5480`) hechas (30/12/2026); faltan las UD 5-10 |
-| 2Q-02 | UD 0-10 | Mapas conceptuales del libro (19/12/2026): comparar con los de la web | en curso: UD 1 y UD 3, sin cambios; UD 2 y UD 4, un nodo (30/12/2026); faltan las UD 0 y 5-10 |
+| 2Q-01 | UD 1-10 | Sección «Recuerda de 1.º Bachillerato» al inicio, en una caja (19-20/12/2026) | hecho (30/12/2026): UD 1 `bf0092d`, UD 2 `76543d5`, UD 3 `83be8db`, UD 4 `0ef5480`, UD 5 `631bd4b`, UD 6 `8b6a547`, UD 7 `14fa139`, UD 8 `58475fd`, UD 9 `7f56808`, UD 10 `d983be9` |
+| 2Q-02 | UD 0-10 | Mapas conceptuales del libro (19/12/2026): comparar con los de la web | hecho (30/12/2026): cambian los de las UD 0, 2, 4 y 8; en los demás no hacía falta |
 | 2Q-03 | UD 1-9 | Ejercicios PAU y «Ejercicios que ya puedes hacer» (21/11/2026) | hecho (30/11/2026, `5b0ae0b`) |
 
 ## 2.º Bachillerato, Física (`src/2BachFisica/`)
@@ -249,6 +249,13 @@ Lo más reciente, arriba. Una línea por unidad o cambio: fecha, proyecto, códi
 
 | Fecha | Proyecto | Código | Qué se hizo | Commit |
 |---|---|---|---|---|
+| 30/12/2026 | WebFyQ | 2Q-02 (parte de la UD 0) | 2.º Bach Química, UD 0: **solo 2Q-02**: en el mapa, «Reacciones ajustadas» (el del libro nombra el ajuste de ecuaciones) | `70d1a34` |
+| 30/12/2026 | WebFyQ | 2Q-01 y 2Q-02 (parte de la UD 10) | 2.º Bach Química, UD 10: sección «Recuerda de 1.º Bachillerato» al principio de la teoría y una diapositiva; cuatro preguntas del test inicial (adición, éster, eteno y condensación) mandan repasarla. La web dice «la mayoría de los polímeros **sintéticos**» se fabrican a partir del petróleo (el libro, «de los polímeros»): conviene pasarlo al libro. El mapa no cambia | `d983be9` |
+| 30/12/2026 | WebFyQ | 2Q-01 y 2Q-02 (parte de la UD 9) | 2.º Bach Química, UD 9: sección «Recuerda de 1.º Bachillerato» al principio de la teoría y una diapositiva, con la tabla de funciones orgánicas (en la web, una fila por función y la fórmula de cada ejemplo); la pregunta del grupo carboxilo manda repasarla. El mapa no cambia | `7f56808` |
+| 30/12/2026 | WebFyQ | 2Q-01 y 2Q-02 (parte de la UD 8) | 2.º Bach Química, UD 8: sección «Recuerda de 1.º Bachillerato» al principio de la teoría y una diapositiva; dos preguntas del test inicial (número de oxidación y oxidación) mandan repasarla. En el mapa, concepto nuevo «Notación» de la pila, que está en el del libro | `58475fd` |
+| 30/12/2026 | WebFyQ | 2Q-01 y 2Q-02 (parte de la UD 7) | 2.º Bach Química, UD 7: sección «Recuerda de 1.º Bachillerato» al principio de la teoría y una diapositiva; dos preguntas del test inicial (moles y neutralización) mandan repasarla. La web precisa que el pH neutro es 7 **a 25 °C**: conviene pasarlo al libro. El mapa no cambia | `14fa139` |
+| 30/12/2026 | WebFyQ | 2Q-01 y 2Q-02 (parte de la UD 6) | 2.º Bach Química, UD 6: sección «Recuerda de 1.º Bachillerato» al principio de la teoría y una diapositiva; cuatro preguntas del test inicial (molaridad, estequiometría, Dalton y gases) mandan repasarla. El mapa no cambia | `8b6a547` |
+| 30/12/2026 | WebFyQ | 2Q-01 y 2Q-02 (parte de la UD 5) | 2.º Bach Química, UD 5: sección «Recuerda de 1.º Bachillerato» al principio de la teoría y una diapositiva; las preguntas del test inicial sobre molaridad y estequiometría mandan repasarla. El mapa no cambia | `631bd4b` |
 | 30/12/2026 | WebFyQ | 2Q-01 y 2Q-02 (parte de la UD 4) | 2.º Bach Química, UD 4: sección «Recuerda de 1.º Bachillerato» al principio de la teoría y una diapositiva; la pregunta del test inicial sobre el signo de Q manda repasarla. En el mapa, concepto nuevo «Ecuación termoquímica y diagrama entálpico», que está en el del libro | `0ef5480` |
 | 30/12/2026 | WebFyQ | 2Q-01 y 2Q-02 (parte de la UD 3) | 2.º Bach Química, UD 3: sección «Recuerda de 1.º Bachillerato» al principio de la teoría y una diapositiva; las dos preguntas del test inicial sobre el compuesto iónico y el octeto mandan repasarla. Dos matices de la web que conviene pasar a la caja del libro: el grafito es blando (el libro llama «muy duros» a todos los cristales covalentes) y no todos los compuestos iónicos son solubles en agua. El mapa no cambia: la «curva de energía potencial» del mapa del libro no se desarrolla en ninguno de los dos | `83be8db` |
 | 30/12/2026 | WebFyQ | 2Q-01 y 2Q-02 (parte de la UD 2) | 2.º Bach Química, UD 2: sección «Recuerda de 1.º Bachillerato» al principio de la teoría y una diapositiva; la web añade la excepción del helio ($1s^2$). En el mapa, los bloques dicen «representativos y de transición», como en el del libro. «Propiedades físicas» está en el mapa del libro, pero no se desarrolla en ninguno de los dos: no se añade | `76543d5` |
