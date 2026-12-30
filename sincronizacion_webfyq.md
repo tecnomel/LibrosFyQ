@@ -28,7 +28,7 @@ Estados: `pendiente` · `en curso` · `hecho` · `no procede` (con el motivo).
 | 3.º ESO | UD 0-10, reordenado el 20/12/2026 | ud1-ud8 y formulación, con el orden **anterior** | Reordenar, crear la UD 0 y la UD 9 y actualizar el resto |
 | 4.º ESO | UD 1-13 | UD 1-13 y Anexos I y III (26/12/2026) | Nada |
 | 1.º Bach FyQ | UD 1-13 | UD 1-9, Prácticas y Situaciones de aprendizaje de las UD 1-9 y Anexos I y III (27/12/2026) | Crear las UD 10-13, con sus prácticas y situaciones de aprendizaje |
-| 2.º Bach Química | UD 0-10 | ud0-ud10 | «Recuerda de 1.º Bachillerato» en las UD 3-10 y repasar los mapas de las UD 0 y 3-10 |
+| 2.º Bach Química | UD 0-10 | ud0-ud10 | «Recuerda de 1.º Bachillerato» en las UD 4-10 y repasar los mapas de las UD 0 y 4-10 |
 | 2.º Bach Física | UD 1-8 (ampliadas el 28/12/2026) | ud1-ud8 | Ampliación y mapas pasados a la web (2F-03 a 2F-11) |
 | Formulación | Apuntes | Inorgánica y orgánica | Nada de contenido nuevo |
 
@@ -208,8 +208,8 @@ Cambios del libro ya incluidos en los `.tex`: mapas conceptuales (19/12/2026; la
 
 | Código | Unidad | Cambio | Estado en la web |
 |---|---|---|---|
-| 2Q-01 | UD 1-10 | Sección «Recuerda de 1.º Bachillerato» al inicio, en una caja (19-20/12/2026) | en curso: UD 1 (`bf0092d`) y UD 2 (`76543d5`) hechas (30/12/2026); faltan las UD 3-10 |
-| 2Q-02 | UD 0-10 | Mapas conceptuales del libro (19/12/2026): comparar con los de la web | en curso: UD 1, sin cambios, y UD 2, un nodo (30/12/2026); faltan las UD 0 y 3-10 |
+| 2Q-01 | UD 1-10 | Sección «Recuerda de 1.º Bachillerato» al inicio, en una caja (19-20/12/2026) | en curso: UD 1 (`bf0092d`), UD 2 (`76543d5`) y UD 3 (`83be8db`) hechas (30/12/2026); faltan las UD 4-10 |
+| 2Q-02 | UD 0-10 | Mapas conceptuales del libro (19/12/2026): comparar con los de la web | en curso: UD 1 y UD 3, sin cambios, y UD 2, un nodo (30/12/2026); faltan las UD 0 y 4-10 |
 | 2Q-03 | UD 1-9 | Ejercicios PAU y «Ejercicios que ya puedes hacer» (21/11/2026) | hecho (30/11/2026, `5b0ae0b`) |
 
 ## 2.º Bachillerato, Física (`src/2BachFisica/`)
@@ -249,6 +249,7 @@ Lo más reciente, arriba. Una línea por unidad o cambio: fecha, proyecto, códi
 
 | Fecha | Proyecto | Código | Qué se hizo | Commit |
 |---|---|---|---|---|
+| 30/12/2026 | WebFyQ | 2Q-01 y 2Q-02 (parte de la UD 3) | 2.º Bach Química, UD 3: sección «Recuerda de 1.º Bachillerato» al principio de la teoría y una diapositiva; las dos preguntas del test inicial sobre el compuesto iónico y el octeto mandan repasarla. Dos matices de la web que conviene pasar a la caja del libro: el grafito es blando (el libro llama «muy duros» a todos los cristales covalentes) y no todos los compuestos iónicos son solubles en agua. El mapa no cambia: la «curva de energía potencial» del mapa del libro no se desarrolla en ninguno de los dos | `83be8db` |
 | 30/12/2026 | WebFyQ | 2Q-01 y 2Q-02 (parte de la UD 2) | 2.º Bach Química, UD 2: sección «Recuerda de 1.º Bachillerato» al principio de la teoría y una diapositiva; la web añade la excepción del helio ($1s^2$). En el mapa, los bloques dicen «representativos y de transición», como en el del libro. «Propiedades físicas» está en el mapa del libro, pero no se desarrolla en ninguno de los dos: no se añade | `76543d5` |
 | 30/12/2026 | WebFyQ | 2Q-01 y 2Q-02 (parte de la UD 1) | 2.º Bach Química, UD 1: sección «Recuerda de 1.º Bachillerato» al principio de la teoría y una diapositiva; las dos preguntas del test inicial sobre Z, A e isótopos mandan repasarla. El mapa de la web ya tiene todos los conceptos del mapa del libro: no cambia | `bf0092d` |
 | 28/12/2026 | WebFyQ | — | Saberes básicos y criterios de evaluación de todos los cursos menos 3.º ESO, tomados de los `materias_*.md` de los libros (`scripts/curriculo.mjs`): página «Currículo» de cada curso y unidad, y códigos en cada sección y ejercicio. Si cambia un `materias_*.md`, volver a ejecutar el script | ver git |
