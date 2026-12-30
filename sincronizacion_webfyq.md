@@ -25,7 +25,7 @@ Estados: `pendiente` · `en curso` · `hecho` · `no procede` (con el motivo).
 | Curso | Libro | Web | Qué falta en la web |
 |---|---|---|---|
 | 2.º ESO | UD 0-9, reordenado el 19-20/12/2026 | UD 0-9 como el libro (25/12/2026) | Nada |
-| 3.º ESO | UD 0-10, reordenado el 20/12/2026 | ud1-ud8 y formulación, con el orden **anterior** | Reordenar, crear la UD 0 y la UD 9 y actualizar el resto |
+| 3.º ESO | UD 0-10, reordenado el 20/12/2026 | UD 0-10 como el libro en la copia «3.º ESO NUEVO», solo para profesorado (30/12/2026); el curso actual sigue con el orden anterior | Nada en la copia; falta que sustituya al curso actual, cuando lo diga Cristóbal |
 | 4.º ESO | UD 1-13 | UD 1-13 y Anexos I y III (26/12/2026) | Nada |
 | 1.º Bach FyQ | UD 1-13 | UD 1-13, con sus prácticas y situaciones de aprendizaje, y Anexos I y III (27/12/2026) | Nada |
 | 2.º Bach Química | UD 0-10 | ud0-ud10 | Nada |
@@ -131,17 +131,17 @@ Principales: `Libro_3_ESO_ES.tex` y `Libro_3_ESO_ENG.tex`. Aquí cada archivo s�
 | 3E-11 | UD 6 | Repaso de los cambios físicos y químicos, con un ejercicio | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `ba5f132`) |
 | 3E-12 | UD 6 | Apartado nuevo «Ley de las proporciones definidas», con ejemplo y 2 ejercicios | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `ba5f132`) |
 | 3E-13 | UD 6 | Apartado nuevo «Química, medio ambiente y sociedad»: efecto invernadero, lluvia ácida, capa de ozono y 2 ejercicios | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `ba5f132`) |
-| 3E-14 | UD 7 | La ecuación de la posición del MRUA y sus 7 ejercicios, a «Ampliación» | pendiente |
-| 3E-15 | UD 7 | Signo de la aceleración (figura y ejercicio) y apartado nuevo «Distancia recorrida: el área bajo la gráfica velocidad-tiempo», con 3 ejercicios | pendiente |
-| 3E-16 | UD 8 | Las tres formas de F = m·a; apartados nuevos «La fuerza de rozamiento» (2 ejercicios) y «Las leyes de Newton y la seguridad vial» (3 ejercicios) | pendiente |
-| 3E-17 | UD 8 | La fuerza eléctrica sale de esta unidad y pasa a la UD 9 | pendiente |
-| 3E-18 | UD 9 | Unidad nueva: electrización, fuerza eléctrica cualitativa, magnetismo (Oersted y electroimán), circuitos y ley de Ohm, y obtención de la energía eléctrica. Ley de Coulomb en «Ampliación» | pendiente |
-| 3E-19 | UD 10 | Conservación de la energía cualitativa, con 3 ejercicios. Trabajo, energías con fórmulas, energía mecánica y potencia, a «Ampliación» | pendiente |
-| 3E-20 | UD 10 | Consumo doméstico: E = P·t en kWh y coste, con 3 ejercicios | pendiente |
-| 3E-21 | UD 10 | Impacto ambiental de las fuentes, eólica en Castilla-La Mancha, equilibrio térmico, dilatación, y conductores y aislantes | pendiente |
-| 3E-22 | Casi todas | Sección «Recuerda de 2.º ESO» / «Remember from 2nd ESO» al inicio, en una caja, sin número. La tienen las UD 1-3, 5-8 y 10 | pendiente |
-| 3E-23 | Todas | Vocabulario: definiciones en el texto y, en inglés, glosario inglés-español | pendiente |
-| 3E-24 | Todas | Mapas conceptuales (`Images/mapas_conceptuales/`): ajustar los de la web al contenido nuevo | pendiente |
+| 3E-14 | UD 7 | La ecuación de la posición del MRUA y sus 7 ejercicios, a «Ampliación» | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `163fb87`) |
+| 3E-15 | UD 7 | Signo de la aceleración (figura y ejercicio) y apartado nuevo «Distancia recorrida: el área bajo la gráfica velocidad-tiempo», con 3 ejercicios | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `163fb87`) |
+| 3E-16 | UD 8 | Las tres formas de F = m·a; apartados nuevos «La fuerza de rozamiento» (2 ejercicios) y «Las leyes de Newton y la seguridad vial» (3 ejercicios) | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `31173fc`) |
+| 3E-17 | UD 8 | La fuerza eléctrica sale de esta unidad y pasa a la UD 9 | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `b31d80b`) |
+| 3E-18 | UD 9 | Unidad nueva: electrización, fuerza eléctrica cualitativa, magnetismo (Oersted y electroimán), circuitos y ley de Ohm, y obtención de la energía eléctrica. Ley de Coulomb en «Ampliación» | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `b31d80b`) |
+| 3E-19 | UD 10 | Conservación de la energía cualitativa, con 3 ejercicios. Trabajo, energías con fórmulas, energía mecánica y potencia, a «Ampliación» | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `83caf42`) |
+| 3E-20 | UD 10 | Consumo doméstico: E = P·t en kWh y coste, con 3 ejercicios | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `83caf42`) |
+| 3E-21 | UD 10 | Impacto ambiental de las fuentes, eólica en Castilla-La Mancha, equilibrio térmico, dilatación, y conductores y aislantes | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `83caf42`) |
+| 3E-22 | Casi todas | Sección «Recuerda de 2.º ESO» / «Remember from 2nd ESO» al inicio, en una caja, sin número. La tienen las UD 1-3, 5-8 y 10 | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `83caf42`) |
+| 3E-23 | Todas | Vocabulario: definiciones en el texto y, en inglés, glosario inglés-español | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `83caf42`) |
+| 3E-24 | Todas | Mapas conceptuales (`Images/mapas_conceptuales/`): ajustar los de la web al contenido nuevo | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `83caf42`) |
 
 ---
 
@@ -239,7 +239,7 @@ Cambios del libro ya incluidos en los `.tex`: mapas conceptuales (19/12/2026; la
 
 | Código | Cambio | Estado en la web |
 |---|---|---|
-| TC-01 | Saberes y criterios de cada apartado en los `.tex` (`[CURRÍCULO …]`) y en `materias_<curso>.md` y `criterios_que_faltan_<curso>.md`. La web tiene currículo de 3.º ESO y de Química: actualizar 3.º con la numeración nueva y ver si se añaden los demás | hecho en todos los cursos menos 3.º ESO (28/12/2026), que espera a su reordenación |
+| TC-01 | Saberes y criterios de cada apartado en los `.tex` (`[CURRÍCULO …]`) y en `materias_<curso>.md` y `criterios_que_faltan_<curso>.md`. La web tiene currículo de 3.º ESO y de Química: actualizar 3.º con la numeración nueva y ver si se añaden los demás | hecho en todos los cursos (28/12/2026); 3.º ESO, en la copia «3.º ESO NUEVO» (30/12/2026, `f25794b`) |
 
 ---
 
@@ -249,6 +249,10 @@ Lo más reciente, arriba. Una línea por unidad o cambio: fecha, proyecto, códi
 
 | Fecha | Proyecto | Código | Qué se hizo | Commit |
 |---|---|---|---|---|
+| 30/12/2026 | WebFyQ | 3E-19, 3E-20, 3E-21, 3E-22, 3E-23, 3E-24 | UD 10 (carpeta `ud4`); con ella quedan completos «Recuerda», vocabulario y mapas de todas las unidades | `83caf42` |
+| 30/12/2026 | WebFyQ | 3E-17, 3E-18 | Unidad nueva `electricidad`; la ley de Coulomb pasa a su «Ampliación» y sale de la UD 8 | `b31d80b` |
+| 30/12/2026 | WebFyQ | 3E-16 | UD8: las tres formas de la segunda ley, la fuerza de rozamiento, las leyes de Newton y la seguridad vial, y «Recuerda de 2.º ESO» | `31173fc` |
+| 30/12/2026 | WebFyQ | 3E-14, 3E-15 | UD7: signo de la aceleración, área bajo la gráfica velocidad-tiempo, «Recuerda de 2.º ESO» y ampliación (ecuación de la posición, frenadas y alcances) | `163fb87` |
 | 30/12/2026 | WebFyQ | 3E-09 | UD4: formulación con el orden del libro (repaso de prefijos, estados de oxidación, iones y cada tipo de compuesto con las dos nomenclaturas) | `a7b73ad` |
 | 30/12/2026 | WebFyQ | 3E-11, 3E-12, 3E-13 | UD6: cambios físicos y químicos, ley de Proust y problemas ambientales | `ba5f132` |
 | 30/12/2026 | WebFyQ | 3E-10 | UD5: aplicaciones de los compuestos y «Recuerda de 2.º ESO» | `107bfe7` |
