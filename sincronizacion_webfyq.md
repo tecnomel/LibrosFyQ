@@ -117,20 +117,20 @@ Principales: `Libro_3_ESO_ES.tex` y `Libro_3_ESO_ENG.tex`. Aquí cada archivo s�
 
 | Código | Unidad | Cambio | Estado en la web |
 |---|---|---|---|
-| 3E-00 | Curso | Orden y números nuevos: UD 1, química (2-6) y física (7-10) | pendiente |
-| 3E-01 | UD 0 | Unidad nueva: potencias, despejar, tablas y gráficas (con la pendiente de la recta) y ecuaciones de segundo grado | pendiente |
-| 3E-02 | UD 1 | Apartado nuevo «La seguridad en el laboratorio y en la red»: normas, pictogramas SGA, etiquetas, seguridad en la red y 3 ejercicios | pendiente |
-| 3E-03 | UD 1 | El despeje de fórmulas se explica en la UD 0, no aquí | pendiente |
-| 3E-04 | UD 2 | «Repaso: leyes de los gases» (Boyle-Mariotte, Gay-Lussac y Charles): enunciado, fórmula, magnitud constante, proporcionalidad y tabla resumen. Sin ejemplos, ejercicios ni ley general | pendiente |
-| 3E-05 | UD 2 | Apartado nuevo «Dilución de una disolución» (C₁·V₁ = C₂·V₂) y 2 ejercicios | pendiente |
-| 3E-06 | UD 2 | Sin las definiciones de materia, átomo, molécula y estado de agregación, ni repaso de las técnicas de separación | pendiente |
-| 3E-07 | UD 3 | Apartado nuevo «La evolución de los modelos atómicos» (Dalton, Thomson, Rutherford y Bohr) y un ejercicio | pendiente |
-| 3E-08 | UD 3 | Apartado nuevo «Electrones de valencia, grupo e iones»: tabla, ejemplo y 2 ejercicios | pendiente |
-| 3E-09 | UD 4 | Unidad rehecha a partir de la de 2.º: estados de oxidación, suma cero, cationes y aniones, peróxidos, hidróxidos, errores frecuentes y repaso final. La web se hizo con `inorganica_apuntes_3_ESO_claude_Libro.tex`, que ya no se incluye | pendiente |
-| 3E-10 | UD 5 | Apartado nuevo «Propiedades y aplicaciones de algunos compuestos», con tabla y 2 ejercicios. Los gases ideales remiten a la UD 2 | pendiente |
-| 3E-11 | UD 6 | Repaso de los cambios físicos y químicos, con un ejercicio | pendiente |
-| 3E-12 | UD 6 | Apartado nuevo «Ley de las proporciones definidas», con ejemplo y 2 ejercicios | pendiente |
-| 3E-13 | UD 6 | Apartado nuevo «Química, medio ambiente y sociedad»: efecto invernadero, lluvia ácida, capa de ozono y 2 ejercicios | pendiente |
+| 3E-00 | Curso | Orden y números nuevos: UD 1, química (2-6) y física (7-10) | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `bacba90`) |
+| 3E-01 | UD 0 | Unidad nueva: potencias, despejar, tablas y gráficas (con la pendiente de la recta) y ecuaciones de segundo grado | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `bacba90`) |
+| 3E-02 | UD 1 | Apartado nuevo «La seguridad en el laboratorio y en la red»: normas, pictogramas SGA, etiquetas, seguridad en la red y 3 ejercicios | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `6cced96`) |
+| 3E-03 | UD 1 | El despeje de fórmulas se explica en la UD 0, no aquí | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `6cced96`) |
+| 3E-04 | UD 2 | «Repaso: leyes de los gases» (Boyle-Mariotte, Gay-Lussac y Charles): enunciado, fórmula, magnitud constante, proporcionalidad y tabla resumen. Sin ejemplos, ejercicios ni ley general | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `959ccdb`) |
+| 3E-05 | UD 2 | Apartado nuevo «Dilución de una disolución» (C₁·V₁ = C₂·V₂) y 2 ejercicios | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `959ccdb`) |
+| 3E-06 | UD 2 | Sin las definiciones de materia, átomo, molécula y estado de agregación, ni repaso de las técnicas de separación | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `959ccdb`) |
+| 3E-07 | UD 3 | Apartado nuevo «La evolución de los modelos atómicos» (Dalton, Thomson, Rutherford y Bohr) y un ejercicio | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `f6e3c6c`) |
+| 3E-08 | UD 3 | Apartado nuevo «Electrones de valencia, grupo e iones»: tabla, ejemplo y 2 ejercicios | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `f6e3c6c`) |
+| 3E-09 | UD 4 | Unidad rehecha a partir de la de 2.º: estados de oxidación, suma cero, cationes y aniones, peróxidos, hidróxidos, errores frecuentes y repaso final. La web se hizo con `inorganica_apuntes_3_ESO_claude_Libro.tex`, que ya no se incluye | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `a7b73ad`) |
+| 3E-10 | UD 5 | Apartado nuevo «Propiedades y aplicaciones de algunos compuestos», con tabla y 2 ejercicios. Los gases ideales remiten a la UD 2 | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `107bfe7`) |
+| 3E-11 | UD 6 | Repaso de los cambios físicos y químicos, con un ejercicio | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `ba5f132`) |
+| 3E-12 | UD 6 | Apartado nuevo «Ley de las proporciones definidas», con ejemplo y 2 ejercicios | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `ba5f132`) |
+| 3E-13 | UD 6 | Apartado nuevo «Química, medio ambiente y sociedad»: efecto invernadero, lluvia ácida, capa de ozono y 2 ejercicios | hecho en la copia «3.º ESO NUEVO» (30/12/2026, `ba5f132`) |
 | 3E-14 | UD 7 | La ecuación de la posición del MRUA y sus 7 ejercicios, a «Ampliación» | pendiente |
 | 3E-15 | UD 7 | Signo de la aceleración (figura y ejercicio) y apartado nuevo «Distancia recorrida: el área bajo la gráfica velocidad-tiempo», con 3 ejercicios | pendiente |
 | 3E-16 | UD 8 | Las tres formas de F = m·a; apartados nuevos «La fuerza de rozamiento» (2 ejercicios) y «Las leyes de Newton y la seguridad vial» (3 ejercicios) | pendiente |
@@ -249,6 +249,13 @@ Lo más reciente, arriba. Una línea por unidad o cambio: fecha, proyecto, códi
 
 | Fecha | Proyecto | Código | Qué se hizo | Commit |
 |---|---|---|---|---|
+| 30/12/2026 | WebFyQ | 3E-09 | UD4: formulación con el orden del libro (repaso de prefijos, estados de oxidación, iones y cada tipo de compuesto con las dos nomenclaturas) | `a7b73ad` |
+| 30/12/2026 | WebFyQ | 3E-11, 3E-12, 3E-13 | UD6: cambios físicos y químicos, ley de Proust y problemas ambientales | `ba5f132` |
+| 30/12/2026 | WebFyQ | 3E-10 | UD5: aplicaciones de los compuestos y «Recuerda de 2.º ESO» | `107bfe7` |
+| 30/12/2026 | WebFyQ | 3E-07, 3E-08 | UD3: evolución de los modelos atómicos, relación grupo–ion y «Recuerda de 2.º ESO» | `f6e3c6c` |
+| 30/12/2026 | WebFyQ | 3E-04, 3E-05, 3E-06 | UD2: repaso de las leyes de los gases, dilución de disoluciones y «Recuerda de 2.º ESO» | `959ccdb` |
+| 30/12/2026 | WebFyQ | 3E-02, 3E-03 | 3.º ESO, UD 1 como el libro (en la copia): sección «La seguridad en el laboratorio y en la red» con normas, pictogramas, etiquetas y 3 ejercicios, «Recuerda de 2.º ESO», vocabulario, mapa, test, flashcards y diapositivas. El despeje no se explicaba aquí en la web | `6cced96` |
+| 30/12/2026 | WebFyQ | 3E-00, 3E-01 | 3.º ESO: curso copiado como «3.º ESO NUEVO» (solo profesorado y admin; el actual no se toca) y ordenado como el libro. UD 0 nueva, en los dos idiomas: potencias, despejar, gráficas con pendiente y ecuaciones de segundo grado, con figura de la parábola y de la fórmula general, 22 ejercicios, test, flashcards, mapa y diapositivas | `bacba90` |
 | 30/12/2026 | WebFyQ | 2Q-02 (parte de la UD 0) | 2.º Bach Química, UD 0: **solo 2Q-02**: en el mapa, «Reacciones ajustadas» (el del libro nombra el ajuste de ecuaciones) | `70d1a34` |
 | 30/12/2026 | WebFyQ | 2Q-01 y 2Q-02 (parte de la UD 10) | 2.º Bach Química, UD 10: sección «Recuerda de 1.º Bachillerato» al principio de la teoría y una diapositiva; cuatro preguntas del test inicial (adición, éster, eteno y condensación) mandan repasarla. La web dice «la mayoría de los polímeros **sintéticos**» se fabrican a partir del petróleo (el libro, «de los polímeros»): conviene pasarlo al libro. El mapa no cambia | `d983be9` |
 | 30/12/2026 | WebFyQ | 2Q-01 y 2Q-02 (parte de la UD 9) | 2.º Bach Química, UD 9: sección «Recuerda de 1.º Bachillerato» al principio de la teoría y una diapositiva, con la tabla de funciones orgánicas (en la web, una fila por función y la fórmula de cada ejemplo); la pregunta del grupo carboxilo manda repasarla. El mapa no cambia | `7f56808` |
