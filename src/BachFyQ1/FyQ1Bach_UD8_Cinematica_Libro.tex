@@ -80,9 +80,9 @@ referencia. Mientras lees, estás en reposo respecto a tu silla, pero te mueves 
 \textbf{relativo}.
 
 \paragraph{Trayectoria y desplazamiento.} La \textbf{trayectoria} es el camino que sigue el cuerpo; según su forma, el movimiento
-es \textbf{rectilíneo} o \textbf{curvilíneo}. El \textbf{desplazamiento} es la distancia en línea recta entre las posiciones
-inicial y final, y el \textbf{espacio recorrido}, la distancia medida sobre la trayectoria. Solo coinciden si la trayectoria es
-recta y el cuerpo no cambia de sentido. En una trayectoria cerrada (una vuelta a la pista) el desplazamiento es nulo, pero el
+es \textbf{rectilíneo} o \textbf{curvilíneo}. El \textbf{desplazamiento} es el vector que va en línea recta de la posición
+inicial a la final, y el \textbf{espacio recorrido}, la distancia medida sobre la trayectoria. La longitud del desplazamiento (su
+módulo) y el espacio solo coinciden si la trayectoria es recta y el cuerpo no cambia de sentido. En una trayectoria cerrada (una vuelta a la pista) el desplazamiento es nulo, pero el
 espacio recorrido no.
 
 \paragraph{Velocidad y aceleración.} La \textbf{velocidad} mide lo deprisa que cambia la posición de un cuerpo, y la
@@ -525,12 +525,12 @@ Si la ecuación de la trayectoria es de primer grado, la trayectoria es una \tex
 \end{example}
 
 \begin{example}
-    \textbf{Trayectoria parabólica.} En los vuelos de entrenamiento en ingravidez, el avión describe una parábola. Determina la
-    ecuación de la trayectoria de un avión de este tipo a partir de su vector posición, \(\vec r(t) = 8t\,\ivec + (2 - 5t^2)\,\jvec\)
-    (en hectómetros y segundos), y represéntala.
+    \textbf{Trayectoria parabólica.} En los vuelos de entrenamiento en ingravidez, el avión describe una parábola. Desde el
+    punto más alto, el vector posición de uno de estos aviones es \(\vec r(t) = 2t\,\ivec + (80 - \num{0.05}\,t^2)\,\jvec\) (en
+    hectómetros y segundos). Determina la ecuación de su trayectoria y represéntala.
 
-    \textbf{Solución.} \(x = 8t\) e \(y = 2 - 5t^2\). Despejamos \(t = \dfrac{x}{8}\) y sustituimos:
-    \[ y = 2 - 5 \left(\frac{x}{8}\right)^2 \quad\Rightarrow\quad y = 2 - \frac{5}{64}\,x^2 \]
+    \textbf{Solución.} \(x = 2t\) e \(y = 80 - \num{0.05}\,t^2\). Despejamos \(t = \dfrac{x}{2}\) y sustituimos:
+    \[ y = 80 - \num{0.05} \left(\frac{x}{2}\right)^2 \quad\Rightarrow\quad y = 80 - \frac{x^2}{80} \]
     Es una función de segundo grado: la trayectoria es una \textbf{parábola} (figura~\ref{fig:ud8-trayectorias}, derecha). Solo
     tiene sentido físico para \(t \geq 0\), es decir, para \(x \geq 0\).
 \end{example}
@@ -548,16 +548,16 @@ Si la ecuación de la trayectoria es de primer grado, la trayectoria es una \tex
         \end{axis}
     \end{tikzpicture}\hspace{1cm}
     \begin{tikzpicture}
-        \begin{axis}[grafica, axis lines=middle, xlabel={\(x\) (hm)}, ylabel={\(y\) (hm)}, xmin=-0.5, xmax=6, ymin=-1, ymax=2.6,
+        \begin{axis}[grafica, axis lines=middle, xlabel={\(x\) (hm)}, ylabel={\(y\) (hm)}, xmin=-4, xmax=68, ymin=-8, ymax=95,
             every axis x label/.style={at={(ticklabel* cs:1)}, anchor=west},
             every axis y label/.style={at={(ticklabel* cs:1)}, anchor=south}]
-            \addplot[very thick, ocre, domain=0:5.5] {2 - 5*x^2/64};
-            \addplot[only marks, mark=*, mark size=1.8pt, ocre] coordinates {(0,2) (4,0.75)};
-            \node[font=\scriptsize, anchor=south west] at (axis cs:0.1,2) {\(t = 0\)};
-            \node[font=\scriptsize, anchor=south west] at (axis cs:4,0.8) {\(t = \qty{0.5}{\s}\)};
+            \addplot[very thick, ocre, domain=0:60] {80 - x^2/80};
+            \addplot[only marks, mark=*, mark size=1.8pt, ocre] coordinates {(0,80) (40,60)};
+            \node[font=\scriptsize, anchor=south west] at (axis cs:1,80) {\(t = 0\)};
+            \node[font=\scriptsize, anchor=south west] at (axis cs:40,60) {\(t = \qty{20}{\s}\)};
         \end{axis}
     \end{tikzpicture}
-    \caption{Trayectorias de los ejemplos: una recta, \(y = (3x - 7)/2\), y una parábola, \(y = 2 - 5x^2/64\).}
+    \caption{Trayectorias de los ejemplos: una recta, \(y = (3x - 7)/2\), y una parábola, \(y = 80 - x^2/80\).}
     \label{fig:ud8-trayectorias}
 \end{figure}
 
@@ -1019,13 +1019,13 @@ las dos (movimiento rectilíneo y uniforme) o ambas a la vez.
 \end{example}
 
 \begin{example}
-    \textbf{En una curva.} Un coche entra en una curva de \qty{20}{\m} de radio a \qty{15}{\m\per\s} y sale de ella a
+    \textbf{En una curva.} Un coche entra en una curva de \qty{100}{\m} de radio a \qty{15}{\m\per\s} y sale de ella a
     \qty{25}{\m\per\s}; tarda \qty{4}{\s} en recorrerla. Calcula: a) la aceleración tangencial, suponiendo que es constante; b) la
     aceleración normal a la entrada y a la salida de la curva; c) el módulo de la aceleración total a la entrada.
 
     \textbf{Solución.} a) \(a_t = \dfrac{\Delta v}{\Delta t} = \dfrac{25 - 15}{4} = \qty{2.5}{\m\per\s\squared}\).
-    b) \(a_{n1} = \dfrac{v_1^2}{R} = \dfrac{15^2}{20} = \qty{11.25}{\m\per\s\squared}\); \(a_{n2} = \dfrac{25^2}{20} =
-    \qty{31.25}{\m\per\s\squared}\). c) \(a = \sqrt{a_t^2 + a_n^2} = \sqrt{\num{2.5}^2 + \num{11.25}^2} = \qty{11.5}{\m\per\s\squared}\).
+    b) \(a_{n1} = \dfrac{v_1^2}{R} = \dfrac{15^2}{100} = \qty{2.25}{\m\per\s\squared}\); \(a_{n2} = \dfrac{25^2}{100} =
+    \qty{6.25}{\m\per\s\squared}\). c) \(a = \sqrt{a_t^2 + a_n^2} = \sqrt{\num{2.5}^2 + \num{2.25}^2} = \qty{3.36}{\m\per\s\squared}\).
 \end{example}
 
 \begin{exercise}
