@@ -27,7 +27,7 @@ Estados: `pendiente` · `en curso` · `hecho` · `no procede` (con el motivo).
 | 2.º ESO | UD 0-9, reordenado el 19-20/12/2026 | UD 0-9 como el libro (25/12/2026) | Nada |
 | 3.º ESO | UD 0-10, reordenado el 20/12/2026 | ud1-ud8 y formulación, con el orden **anterior** | Reordenar, crear la UD 0 y la UD 9 y actualizar el resto |
 | 4.º ESO | UD 1-13 | UD 1-13 y Anexos I y III (26/12/2026) | Nada |
-| 1.º Bach FyQ | UD 1-13 | UD 1-9, Prácticas y Situaciones de aprendizaje de las UD 1-9 y Anexos I y III (27/12/2026) | Crear las UD 10-13, con sus prácticas y situaciones de aprendizaje |
+| 1.º Bach FyQ | UD 1-13 | UD 1-13, con sus prácticas y situaciones de aprendizaje, y Anexos I y III (27/12/2026) | Nada |
 | 2.º Bach Química | UD 0-10 | ud0-ud10 | Nada |
 | 2.º Bach Física | UD 1-8 (ampliadas el 28/12/2026) | ud1-ud8 | Ampliación y mapas pasados a la web (2F-03 a 2F-11) |
 | Formulación | Apuntes | Inorgánica y orgánica | Nada de contenido nuevo |
@@ -186,11 +186,11 @@ Cambios del libro ya incluidos en los `.tex`: mapas conceptuales (19/12/2026; la
 | 1B-07 | 7 La química del carbono | `FyQ1Bach_UD7_Carbono_*` | hecho (27/12/2026, `6b661c8`) |
 | 1B-08 | 8 Principios básicos de cinemática | `FyQ1Bach_UD8_Cinematica_*` | hecho (27/12/2026, `259a834`) |
 | 1B-09 | 9 Movimientos rectilíneos, compuestos y circulares | `FyQ1Bach_UD9_Movimientos_*` | hecho (27/12/2026, `837d796`) |
-| 1B-10 | 10 Fundamentos de la dinámica | `FyQ1Bach_UD10_Dinamica_*` | pendiente |
-| 1B-11 | 11 Dinámica aplicada | `FyQ1Bach_UD11_DinamicaAplicada_*` | pendiente |
-| 1B-12 | 12 Energía y trabajo | `FyQ1Bach_UD12_Energia_*` | pendiente |
-| 1B-13 | 13 Termodinámica | `FyQ1Bach_UD13_Termodinamica_*` | pendiente |
-| 1B-14 | 1-13: prácticas y situaciones de aprendizaje en dos documentos aparte (26/12/2026) | `Practicas_1_Bach.tex`, `Situaciones_aprendizaje_1_bach.tex` | hecho en las UD 1-4 (26/12/2026, `9797e81`): apartados propios `fq1bach/practicas` y `fq1bach/situaciones`; las de las UD 5-13, con cada unidad |
+| 1B-10 | 10 Fundamentos de la dinámica | `FyQ1Bach_UD10_Dinamica_*` | hecho (27/12/2026, `594e589`) |
+| 1B-11 | 11 Dinámica aplicada | `FyQ1Bach_UD11_DinamicaAplicada_*` | hecho (27/12/2026, `29b8a2c`) |
+| 1B-12 | 12 Energía y trabajo | `FyQ1Bach_UD12_Energia_*` | hecho (27/12/2026, `3513387`) |
+| 1B-13 | 13 Termodinámica | `FyQ1Bach_UD13_Termodinamica_*` | hecho (27/12/2026, `c8a06a0`) |
+| 1B-14 | 1-13: prácticas y situaciones de aprendizaje en dos documentos aparte (26/12/2026) | `Practicas_1_Bach.tex`, `Situaciones_aprendizaje_1_bach.tex` | hecho en las UD 1-4 (26/12/2026, `9797e81`): apartados propios `fq1bach/practicas` y `fq1bach/situaciones`; las de las UD 5-13, hechas con cada unidad (27/12/2026) |
 
 **Ojo:** en el libro, la UD 6 (Reacciones) va impresa antes que la UD 5 (Nomenclatura).
 
@@ -239,7 +239,7 @@ Cambios del libro ya incluidos en los `.tex`: mapas conceptuales (19/12/2026; la
 
 | Código | Cambio | Estado en la web |
 |---|---|---|
-| TC-01 | Saberes y criterios de cada apartado en los `.tex` (`[CURRÍCULO …]`) y en `materias_<curso>.md` y `criterios_que_faltan_<curso>.md`. La web tiene currículo de 3.º ESO y de Química: actualizar 3.º con la numeración nueva y ver si se añaden los demás | pendiente |
+| TC-01 | Saberes y criterios de cada apartado en los `.tex` (`[CURRÍCULO …]`) y en `materias_<curso>.md` y `criterios_que_faltan_<curso>.md`. La web tiene currículo de 3.º ESO y de Química: actualizar 3.º con la numeración nueva y ver si se añaden los demás | hecho en todos los cursos menos 3.º ESO (28/12/2026), que espera a su reordenación |
 
 ---
 
